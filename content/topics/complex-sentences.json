@@ -1,0 +1,1640 @@
+{
+  "slug": "complex-sentences",
+  "title": {
+    "zh-TW": "複雜句連接詞精練",
+    "zh-CN": "复杂句连接词精练",
+    "en": "Complex Sentences & Conjunctions"
+  },
+  "subtitle": {
+    "zh-TW": "Unit 3-4 · Complex & Compound-Complex Sentences",
+    "zh-CN": "Unit 3-4 · Complex & Compound-Complex Sentences",
+    "en": "Unit 3-4 · Subordinating Conjunctions & Compound-Complex Sentences"
+  },
+  "description": {
+    "zh-TW": "系統攻克英語複雜句四大類從屬連接詞（時間、條件、轉折、原因），精準突破 if/unless、since/when、while/when、逗號規則與複合複雜句合併。",
+    "zh-CN": "系统攻克英语复杂句四大类从属连词（时间、条件、转折、原因），精准突破 if/unless、since/when、while/when、逗号规则与复合复杂句合并。",
+    "en": "Master the 4 categories of subordinating conjunctions (Time, Condition, Contrast, Reason), conquer common traps like if/unless, since/when, comma placement, and build compound-complex sentences."
+  },
+  "icon": "git-branch",
+  "color": "indigo",
+  "status": "active",
+  "sortOrder": 1,
+  "grammarGuide": {
+    "overview": {
+      "zh-TW": "複雜句（Complex Sentence）由 1 個主句（Independent Clause）和 1 個或多個從句（Dependent / Subordinate Clause）透過從屬連接詞（Subordinating Conjunction）連接而成。做題時請先判斷兩個分句之間的【邏輯關係】，再選連接詞，最後檢查【逗號規則】。",
+      "zh-CN": "复杂句（Complex Sentence）由 1 个主句（Independent Clause）和 1 个或多个从句（Dependent / Subordinate Clause）通过从属连词（Subordinating Conjunction）连接而成。做题时请先判断两个分句之间的【逻辑关系】，再选连词，最后检查【逗号规则】。",
+      "en": "A Complex Sentence joins 1 Independent (main) Clause with 1 or more Dependent (subordinate) Clauses using a subordinating conjunction. Always identify the logical relationship first, choose the matching conjunction, and then check the comma rule."
+    },
+    "commaRule": {
+      "title": {
+        "zh-TW": "黃金逗號規則（高危糾錯點）",
+        "zh-CN": "黄金逗号规则（高危纠错点）",
+        "en": "The Golden Comma Rule (Key Mistake Fix)"
+      },
+      "rules": [
+        {
+          "pattern": {
+            "zh-TW": "從句在前：Dependent Clause + , + Independent Clause",
+            "zh-CN": "从句在前：Dependent Clause + , + Independent Clause",
+            "en": "Dependent Clause First: Dependent Clause + , + Independent Clause"
+          },
+          "example": "When the cake is brown, take it out of the oven.",
+          "note": {
+            "zh-TW": "從句放句首時，中間必須加逗號！",
+            "zh-CN": "从句放句首时，中间必须加逗号！",
+            "en": "Always put a comma after the dependent clause when it comes first."
+          }
+        },
+        {
+          "pattern": {
+            "zh-TW": "主句在前：Independent Clause + Dependent Clause（通常不加逗號）",
+            "zh-CN": "主句在前：Independent Clause + Dependent Clause（通常不加逗号）",
+            "en": "Main Clause First: Independent Clause + Dependent Clause (Usually NO comma)"
+          },
+          "example": "I stayed inside because it was very cold.",
+          "note": {
+            "zh-TW": "because / when / after / before / if / unless / until 引導的從句放在主句後面時，前面不要加逗號！（對比/轉折連接詞 whereas / although 在句中時可加逗號）",
+            "zh-CN": "because / when / after / before / if / unless / until 引导的从句放在主句后面时，前面不要加逗号！（对比/转折连词 whereas / although 在句中时可加逗号）",
+            "en": "Do NOT add a comma before because / when / after / before / if / unless / until when the main clause comes first. (Contrast words like whereas / although may take a comma.)"
+          }
+        }
+      ]
+    },
+    "categories": [
+      {
+        "name": { "zh-TW": "Time 時間", "zh-CN": "Time 时间", "en": "Time" },
+        "color": "sky",
+        "words": ["before", "after", "until", "when", "whenever", "as soon as", "while", "since"],
+        "summary": {
+          "zh-TW": "表示動作發生的先後、持續期間或時間起點。",
+          "zh-CN": "表示动作发生的先后、持续期间或时间起点。",
+          "en": "Shows sequence, duration, or the starting point of an action."
+        },
+        "examples": [
+          "I'll call you as soon as I get home.",
+          "I have loved music since I was a child. (Present Perfect + since)"
+        ]
+      },
+      {
+        "name": { "zh-TW": "Condition 條件", "zh-CN": "Condition 条件", "en": "Condition" },
+        "color": "amber",
+        "words": ["if", "unless", "even if", "in case", "providing"],
+        "summary": {
+          "zh-TW": "表示假設、前提或防範條件。牢記 unless = if ... not（除非）。",
+          "zh-CN": "表示假设、前提或防范条件。牢记 unless = if ... not（除非）。",
+          "en": "Expresses conditions, requirements, or precautions. Remember: unless = if ... not."
+        },
+        "examples": [
+          "I won't go unless you invite me.",
+          "I'll lend you my car, providing you promise to be careful."
+        ]
+      },
+      {
+        "name": { "zh-TW": "Contrast 轉折 / 對比", "zh-CN": "Contrast 转折 / 对比", "en": "Contrast" },
+        "color": "rose",
+        "words": ["although", "though", "even though", "whereas", "while"],
+        "summary": {
+          "zh-TW": "表示前後結果出乎意料（雖然……但是）或兩者對比（然而）。注意：用了 although 絕不能再加 but！",
+          "zh-CN": "表示前后结果出乎意料（虽然……但是）或两者对比（然而）。注意：用了 although 绝不能再加 but！",
+          "en": "Shows unexpected results or direct contrast. Never use 'although' and 'but' together in the same sentence!"
+        },
+        "examples": [
+          "Although she was tired, she smiled.",
+          "John is short, whereas Mary is tall."
+        ]
+      },
+      {
+        "name": { "zh-TW": "Reason 原因", "zh-CN": "Reason 原因", "en": "Reason" },
+        "color": "emerald",
+        "words": ["because", "as", "since"],
+        "summary": {
+          "zh-TW": "解釋為什麼發生某事。注意：because 引出原因，so 引出結果，方向完全相反且不可同時使用！",
+          "zh-CN": "解释为什么发生某事。注意：because 引出原因，so 引出结果，方向完全相反且不能同时使用！",
+          "en": "Explains why something happens. Remember: 'because' introduces a cause, while 'so' introduces a result—never mix them up!"
+        },
+        "examples": [
+          "I'm going to the bank because I need some money.",
+          "Since I have no money, I can't go to the movie."
+        ]
+      }
+    ],
+    "keyTraps": [
+      {
+        "title": {
+          "zh-TW": "if vs. unless（最容易意思反轉！）",
+          "zh-CN": "if vs. unless（最易反义！）",
+          "en": "if vs. unless (Opposite Meaning Trap)"
+        },
+        "detail": {
+          "zh-TW": "unless = if ... not（除非）。「I won't go if you invite me」意思是「如果你邀請我，我就不去」（反了！）；正確表達「除非你邀請我，否則我不去」必須用 unless：I won't go unless you invite me.",
+          "zh-CN": "unless = if ... not（除非）。“I won't go if you invite me”意思是“如果你邀请我，我就不去”（反了！）；正确表达“除非你邀请我，否则我不去”必须用 unless：I won't go unless you invite me.",
+          "en": "unless = if ... not. 'I won't go if you invite me' flips the meaning completely! To say you require an invitation before going, use 'unless': I won't go unless you invite me."
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "since vs. when（時態訊號！）",
+          "zh-CN": "since vs. when（时态信号！）",
+          "en": "since vs. when (Present Perfect Signal)"
+        },
+        "detail": {
+          "zh-TW": "主句是現在完成式（have/has + 過去分詞）+ 過去時間點／過去式從句時，必須用 since（自從……一直到現在），不要用 when！例：I have loved music since I was a child.",
+          "zh-CN": "主句是现在完成时（have/has + 过去分词）+ 过去时间点/过去从句时，必须用 since（自从……一直到现在），不要用 when！例：I have loved music since I was a child.",
+          "en": "When the main clause uses Present Perfect (have/has + past participle) with a past starting point, use 'since'—not 'when'! E.g., I have loved music since I was a child."
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "while vs. when（長動作 vs 短動作）",
+          "zh-CN": "while vs. when（长动作 vs 短动作）",
+          "en": "while vs. when (Ongoing vs. Interrupting Action)"
+        },
+        "detail": {
+          "zh-TW": "while 後面常接【正在進行的持續動作】（was/were doing）；when 可接【突然打斷的短動作】或時間點。兩句都正確：While she was reading, the phone rang. / She was reading when the phone rang.",
+          "zh-CN": "while 后面常接【正在进行的持续动作】（was/were doing）；when 可以接【突然打断的短动作】或时间点。两句都正确：While she was reading, the phone rang. / She was reading when the phone rang.",
+          "en": "Use 'while' before an ongoing action (was/were doing) and 'when' before a sudden short interrupting action. Both are correct: While she was reading, the phone rang. / She was reading when the phone rang."
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "because vs. so（因果方向！）",
+          "zh-CN": "because vs. so（因果方向！）",
+          "en": "because vs. so (Cause vs. Result Direction)"
+        },
+        "detail": {
+          "zh-TW": "because 後面接【原因】，so 後面接【結果】。不能寫 I'm going to the bank so I need money，應寫 I'm going to the bank because I need money 或 I need money, so I'm going to the bank.",
+          "zh-CN": "because 后面接【原因】，so 后面接【结果】。不能写 I'm going to the bank so I need money，应写 I'm going to the bank because I need money 或 I need money, so I'm going to the bank.",
+          "en": "'because' introduces a cause; 'so' introduces a result. Write 'I'm going to the bank because I need money' OR 'I need money, so I'm going to the bank'—never swap them."
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "Compound-Complex 複合複雜句公式",
+          "zh-CN": "Compound-Complex 复合复杂句公式",
+          "en": "Compound-Complex Sentence Formula"
+        },
+        "detail": {
+          "zh-TW": "至少 2 個獨立主句（用 , and/but/so/or 或分號 ; 連接）+ 至少 1 個從句（用從屬連接詞或關係從句 who/which 引導）。例：Although I was tired, I finished my homework, and I watched a movie afterward.",
+          "zh-CN": "至少 2 个独立主句（用 , and/but/so/or 或分号 ; 连接）+ 至少 1 个从句（用从属连词或定语从句 who/which 引导）。例：Although I was tired, I finished my homework, and I watched a movie afterward.",
+          "en": "At least 2 independent clauses (joined by , and/but/so/or or a semicolon ;) PLUS at least 1 dependent clause. E.g., Although I was tired, I finished my homework, and I watched a movie afterward."
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "slug": "categories-basics",
+      "title": {
+        "zh-TW": "Level 1 · 四大邏輯分類與基礎辨識",
+        "zh-CN": "Level 1 · 四大逻辑分类与基础识别",
+        "en": "Level 1 · 4 Logic Categories & Basics"
+      },
+      "description": {
+        "zh-TW": "建立「先判邏輯、再選連接詞」的思維習慣，掌握 Time / Condition / Contrast / Reason 四大類核心語意。",
+        "zh-CN": "建立“先判逻辑、再选连词”的思维习惯，掌握 Time / Condition / Contrast / Reason 四大类连词核心含义。",
+        "en": "Build the habit of identifying logical relationships first across Time, Condition, Contrast, and Reason."
+      },
+      "difficulty": 1,
+      "sortOrder": 1
+    },
+    {
+      "slug": "error-traps",
+      "title": {
+        "zh-TW": "Level 2 · 高頻易錯連接詞專項突破",
+        "zh-CN": "Level 2 · 高频易错连词专项突破",
+        "en": "Level 2 · High-Frequency Conjunction Traps"
+      },
+      "description": {
+        "zh-TW": "針對性攻克 if/unless、since/when、although/after、while/when、because/so、in case 等核心易混點。",
+        "zh-CN": "针对性攻克 if/unless、since/when、although/after、while/when、because/so、in case 等核心易混点。",
+        "en": "Target the trickiest pairs directly: if vs. unless, since vs. when, although vs. after, while vs. when, because vs. so, and in case."
+      },
+      "difficulty": 2,
+      "sortOrder": 2
+    },
+    {
+      "slug": "context-and-comma",
+      "title": {
+        "zh-TW": "Level 3 · 語境填空與逗號位置實戰",
+        "zh-CN": "Level 3 · 语境填空与逗号位置实战",
+        "en": "Level 3 · Context Fill-in & Comma Mastery"
+      },
+      "description": {
+        "zh-TW": "脫離選項提示獨立寫出恰當從屬連接詞，並徹底養成「從句在前加逗號、主句在前不亂加逗號」的規範習慣。",
+        "zh-CN": "脱离选项提示独立写出恰当从属连词，并彻底养成“从句在前加逗号、主句在前不乱加逗号”的规范习惯。",
+        "en": "Produce the right conjunction without options and build rock-solid comma habits through interactive clause assembly."
+      },
+      "difficulty": 3,
+      "sortOrder": 3
+    },
+    {
+      "slug": "combine-and-mastery",
+      "title": {
+        "zh-TW": "Level 4 · 錯句診斷與複雜句合併進階",
+        "zh-CN": "Level 4 · 错句诊断与复杂句合并进阶",
+        "en": "Level 4 · Error Correction & Sentence Combining"
+      },
+      "description": {
+        "zh-TW": "透過真實錯句改錯、雙句合併以及 Unit 4 複合複雜句（Compound-Complex）實戰，達到完全融會貫通。",
+        "zh-CN": "通过真实错句改错、双句合并以及 Unit 4 复合复杂句（Compound-Complex）实战，达到完全融会贯通。",
+        "en": "Fix real-world grammar errors, combine clauses accurately, and conquer Unit 4 Compound-Complex sentences."
+      },
+      "difficulty": 4,
+      "sortOrder": 4
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs-m1-01",
+      "moduleSlug": "categories-basics",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷連接詞 “unless” 屬於哪一類從屬連接詞邏輯關係？",
+        "zh-CN": "判断连词 “unless” 属于哪一类从属连词逻辑关系？",
+        "en": "Which logical category does the subordinating conjunction “unless” belong to?"
+      },
+      "contextSentence": "Unless she finishes her homework soon, she will fail the class.",
+      "options": [
+        { "value": "Time", "label": { "zh-TW": "Time（時間）", "zh-CN": "Time（时间）", "en": "Time" } },
+        { "value": "Condition", "label": { "zh-TW": "Condition（條件）", "zh-CN": "Condition（条件）", "en": "Condition" } },
+        { "value": "Contrast", "label": { "zh-TW": "Contrast（轉折/對比）", "zh-CN": "Contrast（转折/对比）", "en": "Contrast" } },
+        { "value": "Reason", "label": { "zh-TW": "Reason（原因）", "zh-CN": "Reason（原因）", "en": "Reason" } }
+      ],
+      "acceptedAnswers": ["Condition"],
+      "explanation": {
+        "zh-TW": "unless 意為「除非、如果不（= if ... not）」，引導【條件狀語從句（Condition）】。句意：除非她盡快完成作業，否則這門課會不及格。",
+        "zh-CN": "unless 意为“除非、如果不（= if ... not）”，引导【条件状语从句（Condition）】。句意：除非她尽快完成作业，否则这门课会不及格。",
+        "en": "'unless' means 'if ... not' and introduces a Condition clause. The sentence means she will fail if she does not finish her homework soon."
+      },
+      "grammarPoint": { "zh-TW": "四大分類 · Condition", "zh-CN": "四大分类 · Condition", "en": "Categories · Condition" },
+      "tip": {
+        "zh-TW": "條件類 5 大核心詞：if, unless, even if, in case, providing。",
+        "zh-CN": "条件类 5 大核心词：if, unless, even if, in case, providing。",
+        "en": "5 core Condition words: if, unless, even if, in case, providing."
+      },
+      "difficulty": 1,
+      "sortOrder": 1,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-02",
+      "moduleSlug": "categories-basics",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷連接詞 “whereas” 屬於哪一類邏輯關係？",
+        "zh-CN": "判断连词 “whereas” 属于哪一类逻辑关系？",
+        "en": "Which logical category does the conjunction “whereas” express?"
+      },
+      "contextSentence": "John is short, whereas Mary is tall.",
+      "options": [
+        { "value": "Time", "label": { "zh-TW": "Time（時間）", "zh-CN": "Time（时间）", "en": "Time" } },
+        { "value": "Condition", "label": { "zh-TW": "Condition（條件）", "zh-CN": "Condition（条件）", "en": "Condition" } },
+        { "value": "Contrast", "label": { "zh-TW": "Contrast（轉折/對比）", "zh-CN": "Contrast（转折/对比）", "en": "Contrast" } },
+        { "value": "Reason", "label": { "zh-TW": "Reason（原因）", "zh-CN": "Reason（原因）", "en": "Reason" } }
+      ],
+      "acceptedAnswers": ["Contrast"],
+      "explanation": {
+        "zh-TW": "whereas 意為「然而、反之」，用於對比兩個明顯相反的事實，屬於【Contrast（轉折/對比）】。例句將 John 的矮與 Mary 的高做直接對比。",
+        "zh-CN": "whereas 意为“然而、反之”，用于对比两个明显相反的事实，属于【Contrast（转折/对比）】。例句中把 John 的矮与 Mary 的高进行直接对比。",
+        "en": "'whereas' highlights a direct contrast between two opposite facts (John being short vs. Mary being tall), so it belongs to Contrast."
+      },
+      "grammarPoint": { "zh-TW": "四大分類 · Contrast", "zh-CN": "四大分类 · Contrast", "en": "Categories · Contrast" },
+      "tip": {
+        "zh-TW": "Contrast 4 大核心詞：although, (even) though, whereas, while。",
+        "zh-CN": "Contrast 4 大核心词：although, (even) though, whereas, while。",
+        "en": "4 core Contrast words: although, (even) though, whereas, while."
+      },
+      "difficulty": 1,
+      "sortOrder": 2,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-03",
+      "moduleSlug": "categories-basics",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷句中 “since” 表達的是哪一種邏輯關係？",
+        "zh-CN": "判断句中 “since” 表达的是哪一种逻辑关系？",
+        "en": "In this sentence, which logical relationship does “since” express?"
+      },
+      "contextSentence": "Since I have no money, I can't go to the movie.",
+      "options": [
+        { "value": "Time", "label": { "zh-TW": "Time（時間）", "zh-CN": "Time（时间）", "en": "Time" } },
+        { "value": "Condition", "label": { "zh-TW": "Condition（條件）", "zh-CN": "Condition（条件）", "en": "Condition" } },
+        { "value": "Contrast", "label": { "zh-TW": "Contrast（轉折/對比）", "zh-CN": "Contrast（转折/对比）", "en": "Contrast" } },
+        { "value": "Reason", "label": { "zh-TW": "Reason（原因）", "zh-CN": "Reason（原因）", "en": "Reason" } }
+      ],
+      "acceptedAnswers": ["Reason"],
+      "explanation": {
+        "zh-TW": "since 有雙重身分：此句意為「既然／因為我沒錢，所以我不能去看電影」，表示【Reason（原因）】。注意區分：搭配現在完成式（have done）時 since 表時間「自從」。",
+        "zh-CN": "since 有双重身份：在这里句意是“既然/因为我没钱，所以我不能去看电影”，表示【Reason（原因）】。注意区分：搭配现在完成时（have done）时 since 表时间“自从”。",
+        "en": "'since' has two uses: here it means 'because' (Reason). When paired with Present Perfect (have/has done), it expresses Time ('from that point until now')."
+      },
+      "grammarPoint": { "zh-TW": "四大分類 · Reason", "zh-CN": "四大分类 · Reason", "en": "Categories · Reason" },
+      "tip": {
+        "zh-TW": "Reason 3 大核心詞：because, as, since。",
+        "zh-CN": "Reason 3 大核心词：because, as, since。",
+        "en": "3 core Reason words: because, as, since."
+      },
+      "difficulty": 1,
+      "sortOrder": 3,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-04",
+      "moduleSlug": "categories-basics",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷連接詞片語 “as soon as” 屬於哪一類邏輯關係？",
+        "zh-CN": "判断连词短语 “as soon as” 属于哪一类逻辑关系？",
+        "en": "Which logical category does the phrase “as soon as” belong to?"
+      },
+      "contextSentence": "I'll call you as soon as I get home.",
+      "options": [
+        { "value": "Time", "label": { "zh-TW": "Time（時間）", "zh-CN": "Time（时间）", "en": "Time" } },
+        { "value": "Condition", "label": { "zh-TW": "Condition（條件）", "zh-CN": "Condition（条件）", "en": "Condition" } },
+        { "value": "Contrast", "label": { "zh-TW": "Contrast（轉折/對比）", "zh-CN": "Contrast（转折/对比）", "en": "Contrast" } },
+        { "value": "Reason", "label": { "zh-TW": "Reason（原因）", "zh-CN": "Reason（原因）", "en": "Reason" } }
+      ],
+      "acceptedAnswers": ["Time"],
+      "explanation": {
+        "zh-TW": "as soon as 意為「一……就……」，強調兩個動作在時間上緊密銜接，屬於【Time（時間）】從屬連接詞。",
+        "zh-CN": "as soon as 意为“一……就……”，强调两个动作在时间上紧密衔接，属于【Time（时间）】从属连词。",
+        "en": "'as soon as' shows that one action happens immediately after another in Time."
+      },
+      "grammarPoint": { "zh-TW": "四大分類 · Time", "zh-CN": "四大分类 · Time", "en": "Categories · Time" },
+      "tip": {
+        "zh-TW": "Time 類常見詞：before, after, until, when, whenever, as soon as。",
+        "zh-CN": "Time 类常见词：before, after, until, when, whenever, as soon as。",
+        "en": "Common Time words: before, after, until, when, whenever, as soon as."
+      },
+      "difficulty": 1,
+      "sortOrder": 4,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-05",
+      "moduleSlug": "categories-basics",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷連接詞 “providing” 屬於哪一類邏輯關係？",
+        "zh-CN": "判断连词 “providing” 属于哪一类逻辑关系？",
+        "en": "Which logical category does “providing” belong to?"
+      },
+      "contextSentence": "I'll lend you my car, providing you promise to be careful.",
+      "options": [
+        { "value": "Time", "label": { "zh-TW": "Time（時間）", "zh-CN": "Time（时间）", "en": "Time" } },
+        { "value": "Condition", "label": { "zh-TW": "Condition（條件）", "zh-CN": "Condition（条件）", "en": "Condition" } },
+        { "value": "Contrast", "label": { "zh-TW": "Contrast（轉折/對比）", "zh-CN": "Contrast（转折/对比）", "en": "Contrast" } },
+        { "value": "Reason", "label": { "zh-TW": "Reason（原因）", "zh-CN": "Reason（原因）", "en": "Reason" } }
+      ],
+      "acceptedAnswers": ["Condition"],
+      "explanation": {
+        "zh-TW": "providing (that) 意為「只要、在……條件下」，與 if 類似但語氣更強調前提條件，屬於【Condition（條件）】。",
+        "zh-CN": "providing (that) 意为“只要、在……条件下”，与 if 类似但语气更强调前提条件，属于【Condition（条件）】。",
+        "en": "'providing (that)' means 'only if / on the condition that', expressing a Condition."
+      },
+      "grammarPoint": { "zh-TW": "四大分類 · Condition", "zh-CN": "四大分类 · Condition", "en": "Categories · Condition" },
+      "tip": {
+        "zh-TW": "把 providing 直接記成「只要（= on the condition that）」。",
+        "zh-CN": "把 providing 直接记成“只要（= on the condition that）”。",
+        "en": "Think of 'providing' as 'on the condition that'."
+      },
+      "difficulty": 1,
+      "sortOrder": 5,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-06",
+      "moduleSlug": "categories-basics",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "選出最符合句意的時間從屬連接詞：",
+        "zh-CN": "选出最符合句意的时间从属连词：",
+        "en": "Choose the best subordinating conjunction of time:"
+      },
+      "contextSentence": "Don't forget to close the window ______ you go out.",
+      "options": [
+        { "value": "before", "label": "before" },
+        { "value": "unless", "label": "unless" },
+        { "value": "although", "label": "although" },
+        { "value": "whereas", "label": "whereas" }
+      ],
+      "acceptedAnswers": ["before"],
+      "explanation": {
+        "zh-TW": "「出門之前別忘了關窗」，動作先後順序是先關窗再出門，因此用時間連接詞 before。",
+        "zh-CN": "“出门之前别忘了关窗”，动作先后顺序是先关窗再出门，因此用时间连词 before。",
+        "en": "Closing the window should happen earlier than going out, so 'before' fits the time sequence."
+      },
+      "grammarPoint": { "zh-TW": "Time · before", "zh-CN": "Time · before", "en": "Time · before" },
+      "tip": {
+        "zh-TW": "判斷 before/after 時，看哪個動作先發生：A before B 表示 A 在 B 之前。",
+        "zh-CN": "判断 before/after 时，看哪个动作先发生：A before B 表示 A 在 B 之前。",
+        "en": "A before B = action A happens first, then B."
+      },
+      "difficulty": 1,
+      "sortOrder": 6,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m1-07",
+      "moduleSlug": "categories-basics",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "選出最符合句意的原因從屬連接詞：",
+        "zh-CN": "选出最符合句意的原因从属连词：",
+        "en": "Choose the best subordinating conjunction of reason:"
+      },
+      "contextSentence": "We stayed inside ______ the storm was getting stronger.",
+      "options": [
+        { "value": "because", "label": "because" },
+        { "value": "until", "label": "until" },
+        { "value": "even if", "label": "even if" },
+        { "value": "before", "label": "before" }
+      ],
+      "acceptedAnswers": ["because"],
+      "explanation": {
+        "zh-TW": "暴風雨越來越強是「待在室內」的原因，因此使用原因連接詞 because（也可用 since/as）。",
+        "zh-CN": "暴风雨越来越强是“待在室内”的原因，因此使用原因连词 because（也可用 since/as）。",
+        "en": "The strengthening storm is the reason for staying inside, so 'because' (or since/as) is correct."
+      },
+      "grammarPoint": { "zh-TW": "Reason · because", "zh-CN": "Reason · because", "en": "Reason · because" },
+      "tip": {
+        "zh-TW": "先問自己「為什麼待在室內？」——答案就是原因從句！",
+        "zh-CN": "先问自己“为什么待在室内？”——答案就是原因从句！",
+        "en": "Ask 'Why did we stay inside?' — the answer is your Reason clause."
+      },
+      "difficulty": 1,
+      "sortOrder": 7,
+      "sourceTag": "Unit 3 Ex.1 Q10"
+    },
+    {
+      "id": "cs-m1-08",
+      "moduleSlug": "categories-basics",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "選出最符合句意的轉折從屬連接詞：",
+        "zh-CN": "选出最符合句意的转折从属连词：",
+        "en": "Choose the best subordinating conjunction of contrast:"
+      },
+      "contextSentence": "______ it's raining, she's going for a walk in the park.",
+      "options": [
+        { "value": "Although", "label": "Although" },
+        { "value": "Because", "label": "Because" },
+        { "value": "Until", "label": "Until" },
+        { "value": "Before", "label": "Before" }
+      ],
+      "acceptedAnswers": ["Although"],
+      "explanation": {
+        "zh-TW": "「正在下雨」與「去公園散步」構成出乎意料的轉折／讓步關係，因此選 Although（雖然／儘管）。",
+        "zh-CN": "“正在下雨”和“去公园散步”构成出乎意料的转折/让步关系，因此选 Although（虽然/尽管）。",
+        "en": "Going for a walk in the rain is an unexpected result, so 'Although' is the right Contrast conjunction."
+      },
+      "grammarPoint": { "zh-TW": "Contrast · although", "zh-CN": "Contrast · although", "en": "Contrast · although" },
+      "tip": {
+        "zh-TW": "當主句結果「反常識／出乎意料」時，立刻想到 although / even though！",
+        "zh-CN": "当主句结果“反常识/出乎意料”时，立刻想到 although / even though！",
+        "en": "Whenever the outcome surprises you, think of 'although' or 'even though'."
+      },
+      "difficulty": 1,
+      "sortOrder": 8,
+      "sourceTag": "Unit 3 Ex.1 Q3"
+    },
+    {
+      "id": "cs-m1-09",
+      "moduleSlug": "categories-basics",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "選出最符合句意的時間從屬連接詞：",
+        "zh-CN": "选出最符合句意的时间从属连词：",
+        "en": "Choose the best time conjunction to show duration up to a point:"
+      },
+      "contextSentence": "Wait here ______ I come back.",
+      "options": [
+        { "value": "until", "label": "until" },
+        { "value": "because", "label": "because" },
+        { "value": "although", "label": "although" },
+        { "value": "unless", "label": "unless" }
+      ],
+      "acceptedAnswers": ["until"],
+      "explanation": {
+        "zh-TW": "wait（等待）是持續性動作，「一直等到我回來」，表示動作持續的終點，用 until。",
+        "zh-CN": "wait（等待）是一个持续性动作，“一直等到我回来”，表示动作持续的终点，用 until。",
+        "en": "'Wait' is a continuous action lasting up to the time I return, so 'until' is correct."
+      },
+      "grammarPoint": { "zh-TW": "Time · until", "zh-CN": "Time · until", "en": "Time · until" },
+      "tip": {
+        "zh-TW": "until 意為「直到……為止」，常與 wait, stay, keep 等持續動詞搭配。",
+        "zh-CN": "until 意为“直到……为止”，常与 wait, stay, keep 等持续动词搭配。",
+        "en": "'until' pairs naturally with continuous verbs like wait, stay, and keep."
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Worksheet Part 1 Q5"
+    },
+    {
+      "id": "cs-m1-10",
+      "moduleSlug": "categories-basics",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "選出最符合句意的條件從屬連接詞：",
+        "zh-CN": "选出最符合句意的条件从属连词：",
+        "en": "Choose the best conjunction for an extreme hypothetical condition:"
+      },
+      "contextSentence": "______ you win a million dollars, it doesn't mean you'll be happy.",
+      "options": [
+        { "value": "Even if", "label": "Even if" },
+        { "value": "Because", "label": "Because" },
+        { "value": "Before", "label": "Before" },
+        { "value": "As soon as", "label": "As soon as" }
+      ],
+      "acceptedAnswers": ["Even if"],
+      "explanation": {
+        "zh-TW": "even if 意為「即使、就算」，表示假設一種極端條件，但結果仍然不會改變。",
+        "zh-CN": "even if 意为“即使、就算”，表示假设一种极端条件，但结果仍然不会改变。",
+        "en": "'Even if' introduces a hypothetical situation that still does not change the result."
+      },
+      "grammarPoint": { "zh-TW": "Condition · even if", "zh-CN": "Condition · even if", "en": "Condition · even if" },
+      "tip": {
+        "zh-TW": "even if 側重假設（即使……），even though 側重已經發生的事實（儘管……）。",
+        "zh-CN": "even if 侧重假设（即使……），even though 侧重已经发生的事实（尽管……）。",
+        "en": "'even if' = hypothetical; 'even though' = real fact."
+      },
+      "difficulty": 1,
+      "sortOrder": 10,
+      "sourceTag": "Unit 3 Table"
+    },
+
+    {
+      "id": "cs-m2-01",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：if vs. unless】選出能讓句意合乎邏輯的連接詞：",
+        "zh-CN": "【高危陷阱：if vs. unless】选出能让句意合乎逻辑的连词：",
+        "en": "[Key Trap: if vs. unless] Choose the conjunction that makes logical sense:"
+      },
+      "contextSentence": "I won't go to the party ______ you invite me.",
+      "options": [
+        { "value": "unless", "label": "unless" },
+        { "value": "if", "label": "if" },
+        { "value": "after", "label": "after" },
+        { "value": "because", "label": "because" }
+      ],
+      "acceptedAnswers": ["unless"],
+      "explanation": {
+        "zh-TW": "如果填 if，句意會變成「如果你邀請我，我就不去」（邏輯完全相反！）。填 unless（= if ... not）才表示「除非你邀請我，否則我不會去」。",
+        "zh-CN": "如果填 if，句意变成“如果你邀请我，我就不去”（逻辑完全相反！）。填 unless（= if ... not）才表示“除非你邀请我，否则我不会去”。",
+        "en": "Using 'if' flips the meaning to 'If you invite me, I will refuse to go.' Using 'unless' (= if you don't invite me) gives the intended meaning."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · if vs. unless", "zh-CN": "高频陷阱 · if vs. unless", "en": "Trap · if vs. unless" },
+      "tip": {
+        "zh-TW": "看到主句有否定詞（won't / can't / don't）時，務必把 unless 代入「除非」讀一遍檢驗正反邏輯！",
+        "zh-CN": "看到主句有否定词（won't / can't / don't）时，务必把 unless 代入“除非”读一遍检验正反逻辑！",
+        "en": "When the main clause is negative (won't / can't), test 'unless' (= if ... not) to check the logic!"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Worksheet Part 1 Q10"
+    },
+    {
+      "id": "cs-m2-02",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：since vs. when】注意主句的現在完成式（have loved）：",
+        "zh-CN": "【高危陷阱：since vs. when】注意主句的现在完成时（have loved）：",
+        "en": "[Key Trap: since vs. when] Notice the Present Perfect tense (have loved):"
+      },
+      "contextSentence": "I have loved music ______ I was a child.",
+      "options": [
+        { "value": "since", "label": "since" },
+        { "value": "when", "label": "when" },
+        { "value": "while", "label": "while" },
+        { "value": "until", "label": "until" }
+      ],
+      "acceptedAnswers": ["since"],
+      "explanation": {
+        "zh-TW": "主句使用現在完成式（have loved），表示從過去某個時間點一直持續到現在的狀態，必須用 since（自從……以來）。when 不能與表示持續至今的現在完成式連用。",
+        "zh-CN": "主句使用现在完成时（have loved），表示从过去某个时间点一直持续到现在的状态，必须用 since（自从……以来）。when 不能与表示持续至今的现在完成时连用。",
+        "en": "Present Perfect ('have loved') describes a state continuing from a past starting point up to now, which requires 'since'—not 'when'."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · since + 現在完成式", "zh-CN": "高频陷阱 · since + 现在完成时", "en": "Trap · since + Present Perfect" },
+      "tip": {
+        "zh-TW": "口訣：主句看到 have/has + 過去分詞，從句是一般過去式 → 99% 選 since！",
+        "zh-CN": "口诀：主句看到 have/has + 过去分词，从句是一般过去时 → 99% 选 since！",
+        "en": "Formula: have/has + past participle + since + Simple Past!"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Worksheet Part 1 Q6"
+    },
+    {
+      "id": "cs-m2-03",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：although vs. after】先判斷「疲憊」和「微笑」的邏輯關係：",
+        "zh-CN": "【高危陷阱：although vs. after】先判断“疲惫”和“微笑”的逻辑关系：",
+        "en": "[Key Trap: although vs. after] Check the logical relationship between being tired and smiling:"
+      },
+      "contextSentence": "She smiled ______ she was very tired.",
+      "options": [
+        { "value": "although", "label": "although" },
+        { "value": "after", "label": "after" },
+        { "value": "because", "label": "because" },
+        { "value": "unless", "label": "unless" }
+      ],
+      "acceptedAnswers": ["although"],
+      "explanation": {
+        "zh-TW": "人累的時候通常不會笑，但「她依然微笑了」，這是典型的【轉折／讓步】關係，應用 although（雖然）。用 after（在疲憊之後她笑了）不符合語境邏輯。",
+        "zh-CN": "人累的时候通常不会笑，但“她依然微笑了”，这是典型的【转折/让步】关系，应用 although（虽然）。用 after（在疲惫之后她笑了）不符合语境逻辑。",
+        "en": "Smiling despite being tired is a Contrast relationship, so 'although' is required rather than the time word 'after'."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · Contrast vs. Time", "zh-CN": "高频陷阱 · Contrast vs. Time", "en": "Trap · Contrast vs. Time" },
+      "tip": {
+        "zh-TW": "不要只看時間先後！只要前後情緒或結果「反差／出人意料」，就要用 although / even though。",
+        "zh-CN": "不要只看时间先后！只要前后情绪或结果“反差/出人意料”，就要用 although / even though。",
+        "en": "Look beyond time order—when two ideas contrast unexpectedly, use 'although' or 'even though'."
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Worksheet Part 1 Q2"
+    },
+    {
+      "id": "cs-m2-04",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：because vs. so】不要混淆原因和結果的方向！",
+        "zh-CN": "【高危陷阱：because vs. so】不要混淆原因和结果的方向！",
+        "en": "[Key Trap: because vs. so] Watch the direction of cause and result:"
+      },
+      "contextSentence": "I'm going to the bank ______ I need some money.",
+      "options": [
+        { "value": "because", "label": "because" },
+        { "value": "so", "label": "so" },
+        { "value": "but", "label": "but" },
+        { "value": "unless", "label": "unless" }
+      ],
+      "acceptedAnswers": ["because"],
+      "explanation": {
+        "zh-TW": "「需要錢」是「去銀行」的原因，因此用從屬連接詞 because（或 since/as）。so 是對等連接詞，後面必須接【結果】（I need some money, so I'm going to the bank）。",
+        "zh-CN": "“需要钱”是“去银行”的原因，因此用从属连词 because（或 since/as）。so 是并列连词，后面必须接【结果】（I need some money, so I'm going to the bank）。",
+        "en": "'I need some money' is the cause, so use 'because'. 'so' introduces a result ('I need some money, so I'm going to the bank')."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · because vs. so", "zh-CN": "高频陷阱 · because vs. so", "en": "Trap · because vs. so" },
+      "tip": {
+        "zh-TW": "記住公式：結果 + because + 原因；原因 + , so + 結果。",
+        "zh-CN": "记住公式：结果 + because + 原因；原因 + , so + 结果。",
+        "en": "Result + because + Cause  |  Cause + , so + Result."
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "Unit 3 Ex.1 Q1"
+    },
+    {
+      "id": "cs-m2-05",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：if vs. until】仔細區分「條件前提」與「時間終點」：",
+        "zh-CN": "【高危陷阱：if vs. until】仔细区分“条件前提”与“时间终点”：",
+        "en": "[Key Trap: if vs. until] Distinguish a condition from a time endpoint:"
+      },
+      "contextSentence": "You can borrow the book ______ you return it tomorrow.",
+      "options": [
+        { "value": "if", "label": "if" },
+        { "value": "until", "label": "until" },
+        { "value": "although", "label": "although" },
+        { "value": "before", "label": "before" }
+      ],
+      "acceptedAnswers": ["if"],
+      "explanation": {
+        "zh-TW": "「明天歸還」是「你可以借這本書」的【前提條件】，所以選 if（也可用 providing）。borrow（借入）是瞬間動作，不能搭配 until 持續進行。",
+        "zh-CN": "“明天归还”是“你可以借这本书”的【前提条件】，所以选 if（也可以用 providing）。borrow 是瞬间动词，不能和 until 搭配持续使用。",
+        "en": "Returning the book tomorrow is a condition for borrowing it, so 'if' (or 'providing') is needed—not 'until'."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · Condition vs. Time", "zh-CN": "高频陷阱 · Condition vs. Time", "en": "Trap · Condition vs. Time" },
+      "tip": {
+        "zh-TW": "borrow（借入）是瞬間動作，不與 until 連用；表達條件限制請用 if / providing。",
+        "zh-CN": "borrow（借入）是瞬间动作，不能和 until 连用；想表达条件限制，用 if / providing。",
+        "en": "Use 'if' or 'providing' for rules and conditions."
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Worksheet Part 2 Q10"
+    },
+    {
+      "id": "cs-m2-06",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：if vs. unless】哪一項能正確表達「不完成作業就不能出去」？",
+        "zh-CN": "【高危陷阱：if vs. unless】下面哪一项最能表达“不完成作业就不能出去”的严格条件？",
+        "en": "[Key Trap: if vs. unless] Choose the word meaning 'you cannot go out if you don't finish':"
+      },
+      "contextSentence": "You can't go out ______ you finish your homework.",
+      "options": [
+        { "value": "unless", "label": "unless" },
+        { "value": "if", "label": "if" },
+        { "value": "because", "label": "because" },
+        { "value": "while", "label": "while" }
+      ],
+      "acceptedAnswers": ["unless"],
+      "explanation": {
+        "zh-TW": "句意為「除非你完成作業，否則不能出去」，強調必要條件，選 unless（= if you don't finish your homework）。注意不可選 if（那樣意思變成完成作業反而不能出去）。",
+        "zh-CN": "句意为“除非你完成作业，否则你不能出去”，强调必要条件，选 unless（= if you don't finish your homework）。注意不要选 if（如果完成作业就不能出去，意思相反）。",
+        "en": "'unless' (= if you don't) expresses the required condition. Using 'if' would reverse the meaning."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · if vs. unless", "zh-CN": "高频陷阱 · if vs. unless", "en": "Trap · if vs. unless" },
+      "tip": {
+        "zh-TW": "否定主句（can't / won't）+ 肯定從句表達「除非……否則不……」，首選 unless！",
+        "zh-CN": "否定主句（can't / won't）+ 肯定从句表达“除非……否则不……”，首选 unless！",
+        "en": "Negative main clause + positive requirement = 'unless'."
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Worksheet Part 1 Q7"
+    },
+    {
+      "id": "cs-m2-07",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：when vs. while】注意空格後是「瞬間打斷動作（the phone rang）」：",
+        "zh-CN": "【高危陷阱：when vs. while】注意空格后是“瞬间打断动作（the phone rang）”：",
+        "en": "[Key Trap: when vs. while] Notice the sudden interrupting action after the blank:"
+      },
+      "contextSentence": "She was reading a book ______ the phone suddenly rang.",
+      "options": [
+        { "value": "when", "label": "when" },
+        { "value": "while", "label": "while" },
+        { "value": "since", "label": "since" },
+        { "value": "unless", "label": "unless" }
+      ],
+      "acceptedAnswers": ["when"],
+      "explanation": {
+        "zh-TW": "the phone suddenly rang 是瞬間發生的短暫動作，前面要用 when！若把連接詞放在持續動作（was reading）前面，才用 while：While she was reading a book, the phone suddenly rang.",
+        "zh-CN": "the phone suddenly rang 是瞬间发生的短暂动作，前面要用 when！如果把连词放在持续动作（was reading）前面，才用 while：While she was reading a book, the phone suddenly rang.",
+        "en": "Use 'when' right before a short interrupting action ('the phone suddenly rang'). Use 'while' before the ongoing action ('While she was reading...')."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · while vs. when", "zh-CN": "高频陷阱 · while vs. when", "en": "Trap · while vs. when" },
+      "tip": {
+        "zh-TW": "黃金搭配：While + 持續動作 (was doing), 瞬間動作 (did)；持續動作 (was doing) + when + 瞬間動作 (did)。",
+        "zh-CN": "黄金搭配：While + 持续动作 (was doing), 瞬间动作 (did)；持续动作 (was doing) + when + 瞬间动作 (did)。",
+        "en": "While + ongoing (was doing)  |  when + short interruption (did)."
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Worksheet Part 2 Q8"
+    },
+    {
+      "id": "cs-m2-08",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：if vs. in case】注意「以防萬一（提前準備）」與「如果」的差別：",
+        "zh-CN": "【高危陷阱：if vs. in case】注意“以防万一（提前做准备）”与“如果（结果随条件发生）”的区别：",
+        "en": "[Key Trap: if vs. in case] Choose the conjunction for taking a precaution in advance:"
+      },
+      "contextSentence": "Take an umbrella with you ______ it rains later.",
+      "options": [
+        { "value": "in case", "label": "in case" },
+        { "value": "unless", "label": "unless" },
+        { "value": "whereas", "label": "whereas" },
+        { "value": "until", "label": "until" }
+      ],
+      "acceptedAnswers": ["in case"],
+      "explanation": {
+        "zh-TW": "「現在就帶傘，以防待會下雨」是提前採取防範措施，必須用 in case（以防萬一）。而若是直接條件後果（如 Ronald says there will be trouble if he doesn't complete the job）則用 if。",
+        "zh-CN": "“现在就带上伞，以防待会儿下雨”是提前采取防范措施，必须用 in case（以防万一）。如果说“Ronald says there will be trouble if he doesn't complete the job”，那里是直接条件后果，所以用 if。",
+        "en": "'in case' is used when you do something now as a precaution against a possible future event."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · in case vs. if", "zh-CN": "高频陷阱 · in case vs. if", "en": "Trap · in case vs. if" },
+      "tip": {
+        "zh-TW": "提前準備／防備（帶傘、留電話、買保險）用 in case；單純假設後果用 if。",
+        "zh-CN": "提前准备/防备（带伞、留电话、买保险）用 in case；单纯假设后果用 if。",
+        "en": "Precaution in advance = 'in case'; direct condition = 'if'."
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 3 Ex.1 Q9"
+    },
+    {
+      "id": "cs-m2-09",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：條件假設】判斷天氣對出行計畫的條件關係：",
+        "zh-CN": "【高危陷阱：主句条件假设】判断天气对出行计划的条件关系：",
+        "en": "[Key Trap: Conditional Plan] Choose the conjunction expressing a weather condition:"
+      },
+      "contextSentence": "We will go out for a picnic ______ it stops raining.",
+      "options": [
+        { "value": "if", "label": "if" },
+        { "value": "unless", "label": "unless" },
+        { "value": "although", "label": "although" },
+        { "value": "since", "label": "since" }
+      ],
+      "acceptedAnswers": ["if"],
+      "explanation": {
+        "zh-TW": "「如果雨停了，我們就出去野餐」，屬於條件假設，用 if。注意條件從句中用一般現在式（stops）表示將來（主將從現）。",
+        "zh-CN": "“如果雨停了，我们就出去野餐”，不确定雨是否一定会停，属于条件假设，用 if。注意条件状语从句中用一般现在时（stops）表示将来（主将从现）。",
+        "en": "Going on a picnic depends on the condition that the rain stops, so 'if' is correct. Notice Simple Present ('stops') is used in the if-clause for future meaning."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · if 條件與主將從現", "zh-CN": "高频陷阱 · if 条件与主将从现", "en": "Trap · First Conditional (if)" },
+      "tip": {
+        "zh-TW": "在 if / when / as soon as / unless 引導的從句中，主句用 will，從句用一般現在式！",
+        "zh-CN": "在 if / when / as soon as / unless 引导的从句中，主句用 will，从句用一般现在时！",
+        "en": "In future time/condition clauses: Main clause uses 'will', dependent clause uses Simple Present."
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Worksheet Part 1 Q3"
+    },
+    {
+      "id": "cs-m2-10",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：although 不能配 but】選出語法完全正確的句子：",
+        "zh-CN": "【高危陷阱：although 不能配 but】选出语法完全正确的句子：",
+        "en": "[Key Trap: No 'although ... but'] Which sentence is grammatically correct?"
+      },
+      "contextSentence": {
+        "zh-TW": "想表達「雖然他很累，但他還是完成了工作」，哪一句完全正確？",
+        "zh-CN": "想表达“虽然他很累，但他还是完成了工作”，哪一句完全正确？",
+        "en": "Choose the grammatically correct sentence expressing contrast between being tired and finishing work:"
+      },
+      "options": [
+        { "value": "A", "label": "Although he was tired, he finished his work." },
+        { "value": "B", "label": "Although he was tired, but he finished his work." },
+        { "value": "C", "label": "He was tired, after he finished his work." },
+        { "value": "D", "label": "Because he was tired, he finished his work." }
+      ],
+      "acceptedAnswers": ["A"],
+      "explanation": {
+        "zh-TW": "英語中 although 和 but 絕對不能在同一個句子中同時使用（二選一）！C 項用 after 導致邏輯顛倒，D 項用 because 因果不合邏輯。",
+        "zh-CN": "英语中 although 和 but 绝对不能在同一个句子中同时使用（二选一）！C 项用 after 导致逻辑颠倒（变成干完活才累），D 项用 because 因果不合逻辑。",
+        "en": "In English, never use both 'although' and 'but' in the same sentence. Choice A is clean and accurate; C reverses the logic with 'after', and D misuses 'because'."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · although 不與 but 連用", "zh-CN": "高频陷阱 · although 不与 but 连用", "en": "Trap · Never 'although ... but'" },
+      "tip": {
+        "zh-TW": "中文習慣說「雖然……但是……」，英文只能留一個：Although A, B. 或 A, but B.",
+        "zh-CN": "中文习惯说“虽然……但是……”，英文只能留一个：要么用 Although A, B. 要么用 A, but B.",
+        "en": "Pick ONE contrast connector only: 'Although A, B.' OR 'A, but B.'"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Worksheet Part 2 Q5"
+    },
+    {
+      "id": "cs-m2-11",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：unless vs. until】區分「禮貌請求（條件）」與「時間推移」：",
+        "zh-CN": "【高危陷阱：unless vs. until】区分“礼貌请求（条件）”与“时间推移”：",
+        "en": "[Key Trap: unless vs. until] Choose the word for a required condition:"
+      },
+      "contextSentence": "I won't join the meeting ______ you ask me politely.",
+      "options": [
+        { "value": "unless", "label": "unless" },
+        { "value": "until", "label": "until" },
+        { "value": "if", "label": "if" },
+        { "value": "while", "label": "while" }
+      ],
+      "acceptedAnswers": ["unless"],
+      "explanation": {
+        "zh-TW": "「禮貌地邀請我」是一個條件要求而非自然推移的時間點，因此「除非你禮貌地請我，否則我不參加」用 unless 最準確。",
+        "zh-CN": "“礼貌地邀请我”是一个条件要求而非自然推移的时间点，因此“除非你礼貌地请我，否则我不参加”用 unless 最准确。",
+        "en": "Asking politely is a behavioral condition, not a point on a timeline, so 'unless' is the most accurate choice."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · unless vs. until", "zh-CN": "高频陷阱 · unless vs. until", "en": "Trap · unless vs. until" },
+      "tip": {
+        "zh-TW": "問自己：這是在等一個【時間點】（until），還是在提一個【條件要求】（unless）？",
+        "zh-CN": "问自己：这是在等一个【时间点】（until），还是在提一个【条件要求】（unless）？",
+        "en": "Waiting for a time point = 'until'; demanding a condition = 'unless'."
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Worksheet Part 2 Q4"
+    },
+    {
+      "id": "cs-m2-12",
+      "moduleSlug": "error-traps",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高危陷阱：while 引導持續背景動作】注意從句是過去進行式（were walking）：",
+        "zh-CN": "【高危陷阱：while 引导持续背景动作】注意从句是进行时态（were walking）：",
+        "en": "[Key Trap: While + Past Continuous] Notice the ongoing background action (were walking):"
+      },
+      "contextSentence": "______ we were walking to school, she noticed something strange.",
+      "options": [
+        { "value": "While", "label": "While" },
+        { "value": "Before", "label": "Before" },
+        { "value": "Unless", "label": "Unless" },
+        { "value": "Because", "label": "Because" }
+      ],
+      "acceptedAnswers": ["While"],
+      "explanation": {
+        "zh-TW": "were walking to school 是正在進行的持續動作，表示「在去學校的路上（期間）」，應使用 While（或 When）。Before 表示「在……之前」，與進行式語境衝突。",
+        "zh-CN": "were walking to school 是正在进行的持续动作，表示“在去学校的路上（期间）”，应使用 While（或 When）。Before 表示“在……之前”，与进行时语境冲突。",
+        "en": "'were walking' is an ongoing action in progress, which pairs naturally with 'While' (or 'When'), not 'Before'."
+      },
+      "grammarPoint": { "zh-TW": "高頻陷阱 · While + 過去進行式", "zh-CN": "高频陷阱 · While + 过去进行时", "en": "Trap · While + Past Continuous" },
+      "tip": {
+        "zh-TW": "看到從句是 was/were + doing，優先考慮 While 或 When，不要選 Before！",
+        "zh-CN": "看到从句是 was/were + doing，优先考虑 While 或 When，不要选 Before！",
+        "en": "When you see 'was/were + -ing', reach for 'While' or 'When'."
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 3 Ex.1 Q6"
+    },
+
+    {
+      "id": "cs-m3-01",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（支援多種正確答案，大小寫皆可）：",
+        "zh-CN": "根据句意填写一个恰当的从属连词（支持多种正确答案，大小写均可）：",
+        "en": "Type an appropriate subordinating conjunction (multiple valid answers accepted):"
+      },
+      "contextSentence": "Dennis bought a new jacket ______ he had received one as a gift just last week.",
+      "acceptedAnswers": ["although", "though", "even though"],
+      "explanation": {
+        "zh-TW": "上週剛收到一件夾克作為禮物，卻又買了一件新的，這是明顯的【轉折／讓步】關係，可填 although / though / even though。",
+        "zh-CN": "上周刚收到一件夹克作为礼物，却又买了一件新的，这是明显的【转折/让步】关系，可填 although / though / even though。",
+        "en": "Buying a new jacket right after receiving one as a gift shows Contrast, so 'although', 'though', or 'even though' all work."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · Contrast", "zh-CN": "语境填空 · Contrast", "en": "Fill-in · Contrast" },
+      "tip": {
+        "zh-TW": "前後行為看似矛盾時，優先使用 although / even though。",
+        "zh-CN": "前后行为看似矛盾时，优先使用 although / even though。",
+        "en": "Contradictory or surprising actions call for 'although / even though'."
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Unit 3 Ex.1 Q8"
+    },
+    {
+      "id": "cs-m3-02",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（注意現在完成式 has worked）：",
+        "zh-CN": "根据句意填写一个恰当的从属连词（注意现在完成时 has worked）：",
+        "en": "Fill in the right conjunction (notice Present Perfect 'has worked'):"
+      },
+      "contextSentence": "She has worked at this hospital ______ she graduated from university.",
+      "acceptedAnswers": ["since"],
+      "explanation": {
+        "zh-TW": "主句是現在完成式（has worked），從句是過去時間點（graduated），表示「自從大學畢業以來一直在這家醫院工作」，只能填 since。",
+        "zh-CN": "主句是现在完成时（has worked），从句是过去时间点（graduated），表示“自从大学毕业以来一直在这家医院工作”，只能填 since。",
+        "en": "'has worked' (Present Perfect) + 'graduated' (past starting point) requires 'since'."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · since + 完成式", "zh-CN": "语境填空 · since + 完成时", "en": "Fill-in · since + Present Perfect" },
+      "tip": {
+        "zh-TW": "has/have done + ______ + 過去式 → 條件反射填 since！",
+        "zh-CN": "has/have done + ______ + 过去式 → 条件反射填 since！",
+        "en": "has/have done + ______ + Simple Past → 'since'!"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Targeted Drill"
+    },
+    {
+      "id": "cs-m3-03",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的時間從屬連接詞：",
+        "zh-CN": "根据句意填写一个恰当的时间从属连词：",
+        "en": "Fill in a fitting time subordinating conjunction:"
+      },
+      "contextSentence": "I made lunch ______ I got home.",
+      "acceptedAnswers": ["after", "when", "as soon as"],
+      "explanation": {
+        "zh-TW": "「我回到家之後／一回到家就做了午飯」，表達時間先後或緊接著發生，after / when / as soon as 皆完全正確！",
+        "zh-CN": "“我回到家之后 / 一回到家就做了午饭”，表达时间先后或紧接着发生，after / when / as soon as 均完全正确！",
+        "en": "Making lunch right upon getting home can be expressed with 'after', 'when', or 'as soon as'."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · Time", "zh-CN": "语境填空 · Time", "en": "Fill-in · Time" },
+      "tip": {
+        "zh-TW": "英語裡同一語境常有多個正確時間連接詞：after、when、as soon as。",
+        "zh-CN": "英语里同一语境常有多个正确时间连词：after（在……后）、when（当……时）、as soon as（一……就……）。",
+        "en": "Multiple time words can fit depending on emphasis: after, when, as soon as."
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Unit 3 Ex.1 Q2"
+    },
+    {
+      "id": "cs-m3-04",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（注意句首首字母大寫習慣）：",
+        "zh-CN": "根据句意填写一个恰当的从属连词（注意句首首字母大写习惯）：",
+        "en": "Fill in the right conjunction at the start of the sentence:"
+      },
+      "contextSentence": "______ she finishes her homework soon, she will fail the class.",
+      "acceptedAnswers": ["Unless"],
+      "explanation": {
+        "zh-TW": "句意為「除非她很快完成作業，否則她會不及格」。如果填 If 則變成「如果她完成作業就會不及格」，完全相反！正確答案為 Unless。",
+        "zh-CN": "句意为“除非她很快完成作业，否则她会不及格”。如果填 If 则变成“如果她完成作业就会不及格”，完全相反！正确答案为 Unless。",
+        "en": "'Unless' (= if she does not) is the only logical choice here; 'If' would flip the meaning."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · Unless", "zh-CN": "语境填空 · Unless", "en": "Fill-in · Unless" },
+      "tip": {
+        "zh-TW": "句首填連接詞時，養成首字母大寫的習慣（Unless）。",
+        "zh-CN": "句首填连词时，养成首字母大写的习惯（Unless）。",
+        "en": "Capitalize conjunctions at the start of a sentence (Unless)."
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 3 Ex.1 Q4"
+    },
+    {
+      "id": "cs-m3-05",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的原因從屬連接詞：",
+        "zh-CN": "根据句意填写一个恰当的原因从属连词：",
+        "en": "Fill in a fitting conjunction of reason:"
+      },
+      "contextSentence": "He decided to trust Tim ______ he was an honest man.",
+      "acceptedAnswers": ["because", "since", "as"],
+      "explanation": {
+        "zh-TW": "「Tim 是一個誠實的人」是「決定信任他」的原因，因此可填 because / since / as。",
+        "zh-CN": "“Tim 是一个诚实的人”是“决定信任他”的原因，因此可填 because / since / as。",
+        "en": "Tim's honesty is the reason for trusting him, so 'because', 'since', or 'as' are all correct."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · Reason", "zh-CN": "语境填空 · Reason", "en": "Fill-in · Reason" },
+      "tip": {
+        "zh-TW": "because 語氣最強、最直接，常放句中；since/as 語氣較柔和。",
+        "zh-CN": "because 语气最强、最直接，常放句中；since/as 语气较柔和，常放句首或句中。",
+        "en": "'because' is the strongest and most direct; 'since' and 'as' are softer."
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Unit 3 Ex.1 Q5"
+    },
+    {
+      "id": "cs-m3-06",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫一個恰當的條件從屬連接詞（留意從句已有否定 doesn't）：",
+        "zh-CN": "根据句意填写一个恰当的条件从属连词（留意从句已有否定 doesn't）：",
+        "en": "Fill in the right conditional conjunction (note that the clause already has 'doesn't'):"
+      },
+      "contextSentence": "Ronald says there will be trouble ______ he doesn't complete the job.",
+      "acceptedAnswers": ["if"],
+      "explanation": {
+        "zh-TW": "從句已經自帶否定詞 doesn't（「如果他沒有完成這項工作，就會有麻煩」），所以必須填 if！切記不要在已有否定詞的從句前再用 unless（會造成雙重否定）。",
+        "zh-CN": "从句已经自带否定词 doesn't（“如果他没有完成这项工作，就会有麻烦”），所以必须填 if！切记不要在已有否定词的从句前再用 unless（会造成双重否定）。",
+        "en": "Because the clause is already negative ('doesn't complete'), use 'if'. Never pair 'unless' with another negative."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · if + 否定句", "zh-CN": "语境填空 · if + 否定句", "en": "Fill-in · if + Negative Clause" },
+      "tip": {
+        "zh-TW": "避坑指南：unless 本身就帶「不」，所以後面不跟 don't/doesn't！有 doesn't 就用 if！",
+        "zh-CN": "避坑指南：unless 自己就带“不”，所以 unless 后面一般不跟 don't/doesn't！有 doesn't 就用 if！",
+        "en": "Avoid double negatives: 'unless' already means 'if not', so use 'if' before 'doesn't'."
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Unit 3 Ex.1 Q9"
+    },
+    {
+      "id": "cs-m3-07",
+      "moduleSlug": "context-and-comma",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【逗號規則拼裝】請點擊下方模組，按正確語序拼出「當蛋糕烤成棕色時，把它從烤箱裡拿出來」，並判斷是否需要逗號！",
+        "zh-CN": "【逗号规则拼装】请点击下方模块，按正确语序拼出“当蛋糕烤成棕色时，把它从烤箱里拿出来”，并判断是否需要逗号！",
+        "en": "[Comma Assembly] Click the blocks in order with the dependent clause FIRST—decide whether to include the comma!"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：把時間從句（When ...）放在句首。",
+        "zh-CN": "要求：把时间从句（When ...）放在句首。",
+        "en": "Requirement: Start the sentence with the time clause (When ...)."
+      },
+      "options": [
+        { "value": "When the cake is brown", "label": "When the cake is brown" },
+        { "value": ",", "label": { "zh-TW": ", (逗號)", "zh-CN": ", (逗号)", "en": ", (comma)" } },
+        { "value": "take it out of the oven.", "label": "take it out of the oven." }
+      ],
+      "acceptedAnswers": ["When the cake is brown, take it out of the oven."],
+      "explanation": {
+        "zh-TW": "當從句（When the cake is brown）位於主句前面時，中間【必須加逗號】隔開：When the cake is brown, take it out of the oven. 同時注意固定搭配是 take it out OF the oven（不是 at the oven）。",
+        "zh-CN": "当从句（When the cake is brown）位于主句前面时，中间【必须加逗号】隔开：When the cake is brown, take it out of the oven. 同时注意固定搭配是 take it out OF the oven（不是 at the oven）。",
+        "en": "When the dependent clause comes first, you MUST place a comma before the main clause: 'When the cake is brown, take it out of the oven.' (Also note 'out OF the oven'.)"
+      },
+      "grammarPoint": { "zh-TW": "逗號規則 · 從句在前加逗號", "zh-CN": "逗号规则 · 从句在前加逗号", "en": "Comma Rule · Dependent Clause First" },
+      "tip": {
+        "zh-TW": "順口溜：從句站前排，逗號隔開來！",
+        "zh-CN": "顺口溜：从句站前排，逗号隔开来！",
+        "en": "Dependent clause in front → always add a comma!"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Unit 3 Handwritten Note"
+    },
+    {
+      "id": "cs-m3-08",
+      "moduleSlug": "context-and-comma",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【逗號規則拼裝】請拼出「我待在室內，因為外面非常冷」——注意是否需要逗號！",
+        "zh-CN": "【逗号规则拼装】请拼出“我待在室内，因为外面非常冷”——注意是否需要逗号！",
+        "en": "[Comma Assembly] Put the main clause FIRST—decide whether the comma is needed or NOT!"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：主句（I stayed inside）放在句首。（提示：不要多餘的逗號！）",
+        "zh-CN": "要求：主句（I stayed inside）放在句首。（提示：不要多余的逗号！）",
+        "en": "Requirement: Start with the main clause (I stayed inside). Careful with the comma!"
+      },
+      "options": [
+        { "value": "I stayed inside", "label": "I stayed inside" },
+        { "value": ",", "label": { "zh-TW": ", (逗號)", "zh-CN": ", (逗号)", "en": ", (comma)" } },
+        { "value": "because it was very cold.", "label": "because it was very cold." }
+      ],
+      "acceptedAnswers": ["I stayed inside because it was very cold."],
+      "explanation": {
+        "zh-TW": "當主句在前、because 引導的原因從句在後時，中間【不需要加逗號】！正確寫法：I stayed inside because it was very cold. 這是中文母語者最常多加逗號的地方。",
+        "zh-CN": "当主句在前、because 引导的原因从句在后时，中间【不需要加逗号】！正确写法：I stayed inside because it was very cold. 这是中文母语者最常多加逗号的地方。",
+        "en": "When the main clause comes first followed by 'because', NO comma is needed: 'I stayed inside because it was very cold.'"
+      },
+      "grammarPoint": { "zh-TW": "逗號規則 · 主句在前不加逗號", "zh-CN": "逗号规则 · 主句在前不加逗号", "en": "Comma Rule · Main Clause First" },
+      "tip": {
+        "zh-TW": "主句 + because/when/after/before/if/unless/until + 從句 → 中間不加逗號！",
+        "zh-CN": "主句 + because/when/after/before/if/unless/until + 从句 → 中间不加逗号！",
+        "en": "Main clause + because/when/after/before/if/unless/until + Dependent clause → NO comma."
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Worksheet Part 2 Q7"
+    },
+    {
+      "id": "cs-m3-09",
+      "moduleSlug": "context-and-comma",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【逗號規則拼裝】請拼出「看到我的朋友時，我感到很開心」——主句在前，判斷是否需要逗號！",
+        "zh-CN": "【逗号规则拼装】请拼出“看到我的朋友时，我感到很开心”——主句在前，判断是否需要逗号！",
+        "en": "[Comma Assembly] Assemble with the main clause FIRST—decide whether to use a comma!"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：主句（I felt happy）放在句首。",
+        "zh-CN": "要求：主句（I felt happy）放在句首。",
+        "en": "Requirement: Start with the main clause (I felt happy)."
+      },
+      "options": [
+        { "value": "I felt happy", "label": "I felt happy" },
+        { "value": ",", "label": { "zh-TW": ", (逗號)", "zh-CN": ", (逗号)", "en": ", (comma)" } },
+        { "value": "when I saw my friend.", "label": "when I saw my friend." }
+      ],
+      "acceptedAnswers": ["I felt happy when I saw my friend."],
+      "explanation": {
+        "zh-TW": "主句 I felt happy 在前，時間從句 when I saw my friend 在後，兩者直接連接，不要加逗號！如果調換順序放句首，才要加逗號：When I saw my friend, I felt happy.",
+        "zh-CN": "主句 I felt happy 在前，时间从句 when I saw my friend 在后，两者之间直接连接，不要加逗号！如果调换顺序放句首，则要加逗号：When I saw my friend, I felt happy.",
+        "en": "No comma is used before 'when' when the main clause comes first: 'I felt happy when I saw my friend.' (Only add a comma if you invert it: 'When I saw my friend, I felt happy.')"
+      },
+      "grammarPoint": { "zh-TW": "逗號規則 · 主句在前不加逗號", "zh-CN": "逗号规则 · 主句在前不加逗号", "en": "Comma Rule · Main Clause First" },
+      "tip": {
+        "zh-TW": "對比記憶：I felt happy when I saw my friend. ✅  vs.  When I saw my friend, I felt happy. ✅",
+        "zh-CN": "对比记忆：I felt happy when I saw my friend. ✅  vs.  When I saw my friend, I felt happy. ✅",
+        "en": "Compare: 'I felt happy when I saw my friend.' vs. 'When I saw my friend, I felt happy.'"
+      },
+      "difficulty": 3,
+      "sortOrder": 9,
+      "sourceTag": "Worksheet Part 2 Q2"
+    },
+    {
+      "id": "cs-m3-10",
+      "moduleSlug": "context-and-comma",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【逗號規則拼裝】請拼出「因為我沒錢，所以我不能去看電影」——從句在前，判斷是否需要逗號！",
+        "zh-CN": "【逗号规则拼装】请拼出“因为我没钱，所以我不能去看电影”——从句在前，判断是否需要逗号！",
+        "en": "[Comma Assembly] Start with the reason clause (Since ...)—include the comma if needed!"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：原因從句（Since ...）放在句首。",
+        "zh-CN": "要求：原因从句（Since ...）放在句首。",
+        "en": "Requirement: Start with the dependent clause (Since ...)."
+      },
+      "options": [
+        { "value": "Since I have no money", "label": "Since I have no money" },
+        { "value": ",", "label": { "zh-TW": ", (逗號)", "zh-CN": ", (逗号)", "en": ", (comma)" } },
+        { "value": "I can't go to the movie.", "label": "I can't go to the movie." }
+      ],
+      "acceptedAnswers": ["Since I have no money, I can't go to the movie."],
+      "explanation": {
+        "zh-TW": "原因從句 Since I have no money 放在主句前面，必須使用逗號與主句隔開！",
+        "zh-CN": "原因从句 Since I have no money 放在主句前面，必须使用逗号与主句隔开！",
+        "en": "Because the dependent clause ('Since I have no money') comes before the main clause, you must put a comma between them."
+      },
+      "grammarPoint": { "zh-TW": "逗號規則 · 從句在前加逗號", "zh-CN": "逗号规则 · 从句在前加逗号", "en": "Comma Rule · Dependent Clause First" },
+      "tip": {
+        "zh-TW": "只要句子以 Because / Since / When / While / If / Unless / Although / After / Before 開頭，後面都要找準位置加逗號！",
+        "zh-CN": "只要句子以 Because / Since / When / While / If / Unless / Although / After / Before 开头，后面几乎都要找准位置加逗号！",
+        "en": "Starting a sentence with Because/Since/When/While/If/Unless/Although? Don't forget the comma!"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m3-11",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫最恰當的對比連接詞（表「然而、反之」）：",
+        "zh-CN": "根据句意填写最恰当的对比连词（表“然而、反之”）：",
+        "en": "Fill in a conjunction that shows direct contrast between two preferences:"
+      },
+      "contextSentence": "My brother loves spicy food, ______ I prefer sweet desserts.",
+      "acceptedAnswers": ["whereas", "while"],
+      "explanation": {
+        "zh-TW": "前後對比「哥哥喜歡辣食」與「我偏愛甜點」兩種相反喜好，用對比連接詞 whereas 或 while（表示直接對比時前面通常加逗號）。",
+        "zh-CN": "前后对比“哥哥喜欢辣食”与“我偏爱甜品”两种相反喜好，用对比连词 whereas 或 while（这里表示对比时前面通常加逗号）。",
+        "en": "Comparing two opposite preferences calls for 'whereas' or 'while' (with a comma before it for direct contrast)."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · whereas / while 對比", "zh-CN": "语境填空 · whereas / while 对比", "en": "Fill-in · whereas / while" },
+      "tip": {
+        "zh-TW": "while 不僅表時間「當……期間」，也常用來表示兩者對比（= whereas）。",
+        "zh-CN": "while 不仅表时间“当……期间”，也常用来表示两者对比（= whereas）。",
+        "en": "'while' can show direct contrast just like 'whereas'."
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m3-12",
+      "moduleSlug": "context-and-comma",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "根據句意填寫表示「無論什麼時候／每當」的時間從屬連接詞：",
+        "zh-CN": "根据句意填写表示“无论什么时候 / 每当”的时间从属连词：",
+        "en": "Fill in the time conjunction meaning 'every time that':"
+      },
+      "contextSentence": "______ I hear that song, I think of our summer trip.",
+      "acceptedAnswers": ["Whenever", "When"],
+      "explanation": {
+        "zh-TW": "Whenever 意為「每當、無論何時」，比 when 更強調「每一次都會觸發同樣的結果」。填寫 Whenever 或 When 都正確！",
+        "zh-CN": "Whenever 意为“每当、无论何时”，比 when 更强调“每一次都会触发同样的结果”。填写 Whenever 或 When 都正确！",
+        "en": "'Whenever' emphasizes 'every single time'—both 'Whenever' and 'When' are accepted."
+      },
+      "grammarPoint": { "zh-TW": "語境填空 · whenever", "zh-CN": "语境填空 · whenever", "en": "Fill-in · whenever" },
+      "tip": {
+        "zh-TW": "Whenever = every time that（每當……就……）。",
+        "zh-CN": "Whenever = every time that（每当……就……）。",
+        "en": "Whenever = every time that."
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Unit 3 Table"
+    },
+
+    {
+      "id": "cs-m4-01",
+      "moduleSlug": "combine-and-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【真實錯句診斷】下面這句話有連接詞邏輯與逗號錯誤，請選出修改後最正確的一句：",
+        "zh-CN": "【真实错句诊断】下面这句话有连词逻辑与逗号错误，请选出修改后最正确的一句：",
+        "en": "[Error Correction] Fix both the conjunction and comma mistake in the sentence below:"
+      },
+      "contextSentence": "❌ I won't join, until you ask me politely.",
+      "options": [
+        { "value": "A", "label": "I won't join unless you ask me politely." },
+        { "value": "B", "label": "I won't join, if you ask me politely." },
+        { "value": "C", "label": "I won't join because you ask me politely." },
+        { "value": "D", "label": "Until you ask me politely I won't join." }
+      ],
+      "acceptedAnswers": ["A"],
+      "explanation": {
+        "zh-TW": "原句有兩處問題：1) 「禮貌邀請」是條件而非時間點，應用 unless 替代 until；2) 主句在前時 unless 前面不加逗號。A 項兩處都完美修正！",
+        "zh-CN": "原句有两处问题：1) “礼貌邀请”是条件而非时间点，应用 unless 替代 until；2) 主句在前时 unless 前面不加逗号。A 项两处都完美修正！",
+        "en": "Two fixes: (1) Replace 'until' with 'unless' to express a condition; (2) Remove the unnecessary comma before 'unless' since the main clause comes first."
+      },
+      "grammarPoint": { "zh-TW": "錯句診斷 · unless + 逗號規範", "zh-CN": "错句诊断 · unless + 逗号规范", "en": "Error Fix · unless & Comma" },
+      "tip": {
+        "zh-TW": "檢查一個複雜句看兩件事：① 連接詞邏輯對不對？② 逗號加得對不對？",
+        "zh-CN": "检查一个复杂句看两件事：① 连词逻辑对不对？② 逗号加得对不对？",
+        "en": "Always check two things: conjunction logic + comma placement."
+      },
+      "difficulty": 4,
+      "sortOrder": 1,
+      "sourceTag": "Worksheet Part 2 Q4"
+    },
+    {
+      "id": "cs-m4-02",
+      "moduleSlug": "combine-and-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【真實錯句診斷】下面這句話有兩個常見錯誤（時態連接詞 + 逗號），請選出完全正確的一項：",
+        "zh-CN": "【真实错句诊断】下面这句话有两个常见错误（时态连词 + 逗号），请选出完全正确的一项：",
+        "en": "[Error Correction] Fix both the tense conjunction and comma error:"
+      },
+      "contextSentence": "❌ I have lived in this city, when I was ten years old.",
+      "options": [
+        { "value": "A", "label": "I have lived in this city since I was ten years old." },
+        { "value": "B", "label": "I have lived in this city, since I was ten years old." },
+        { "value": "C", "label": "I lived in this city since I was ten years old." },
+        { "value": "D", "label": "When I was ten years old, I have lived in this city." }
+      ],
+      "acceptedAnswers": ["A"],
+      "explanation": {
+        "zh-TW": "1) 主句是現在完成式（have lived），必須用 since 而不是 when；2) 主句在前、時間從句在後時，since 前不要加逗號。因此 A 完全正確！",
+        "zh-CN": "1) 主句是现在完成时（have lived），必须用 since 而不是 when；2) 主句在前、时间从句在后时，since 前不要加逗号。因此 A 完全正确！",
+        "en": "(1) Present Perfect ('have lived') requires 'since', not 'when'; (2) No comma before 'since' when the main clause comes first. Choice A is completely right."
+      },
+      "grammarPoint": { "zh-TW": "錯句診斷 · since + 逗號規範", "zh-CN": "错句诊断 · since + 逗号规范", "en": "Error Fix · since & Comma" },
+      "tip": {
+        "zh-TW": "have/has done + since（無逗號）+ 一般過去式。",
+        "zh-CN": "have/has done + since（无逗号）+ 一般过去时。",
+        "en": "have/has done + since (no comma) + Simple Past."
+      },
+      "difficulty": 4,
+      "sortOrder": 2,
+      "sourceTag": "Targeted Drill"
+    },
+    {
+      "id": "cs-m4-03",
+      "moduleSlug": "combine-and-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【真實錯句診斷】將原題合併為 Compound-Complex 複合複雜句，哪一項結構與語意最規範？",
+        "zh-CN": "【真实错句诊断】将原题合并为 Compound-Complex 复合复杂句，哪一项结构与语义最规范？",
+        "en": "[Unit 4 Diagnosis] Which option properly forms a Compound-Complex sentence preserving the contrast?"
+      },
+      "contextSentence": "We managed to finish the exercise on time and passed the exam. However, it was very difficult.",
+      "options": [
+        { "value": "A", "label": "Although the exam was very difficult, we managed to finish the exercise on time, and we passed it." },
+        { "value": "B", "label": "We managed to finish the exercise and passed the exam which was very difficult." },
+        { "value": "C", "label": "Although it was very difficult, but we finished the exercise and we passed the exam." },
+        { "value": "D", "label": "Because the exam was very difficult, we passed it." }
+      ],
+      "acceptedAnswers": ["A"],
+      "explanation": {
+        "zh-TW": "Compound-Complex（複合複雜句）必須包含【至少 2 個獨立主句 + 至少 1 個從句】：\n• A 項：從句（Although the exam was very difficult,）+ 獨立主句 1（we managed to finish...）+ , and + 獨立主句 2（we passed it），且完整保留了轉折邏輯！\n• B 項只有 1 個主語 we，不是兩個獨立主句，且漏掉了 However 的轉折語意；\n• C 項犯了 although + but 同時使用的語法錯誤。",
+        "zh-CN": "Compound-Complex（复合复杂句）必须包含【至少 2 个独立主句 + 至少 1 个从句】：\n• A 项：从句（Although the exam was very difficult,）+ 独立主句 1（we managed to finish...）+ , and + 独立主句 2（we passed it），且完整保留了转折逻辑！\n• B 项只有 1 个主语 we，不是两个独立主句，且漏掉了 However 的转折含义；\n• C 项犯了 although + but 同时使用的语法错误。",
+        "en": "A Compound-Complex sentence needs at least 2 independent clauses + 1 dependent clause:\n• A has Dependent ('Although the exam was very difficult,') + IC1 ('we managed...') + ', and' + IC2 ('we passed it')!\n• B has only 1 subject ('we') and drops the contrast meaning;\n• C wrongly combines 'Although' with 'but'."
+      },
+      "grammarPoint": { "zh-TW": "Unit 4 · Compound-Complex 複合複雜句", "zh-CN": "Unit 4 · Compound-Complex 复合复杂句", "en": "Unit 4 · Compound-Complex" },
+      "tip": {
+        "zh-TW": "檢查 Compound-Complex：數一數有沒有【2 個帶主語的獨立主句】+【1 個從句】！",
+        "zh-CN": "检查 Compound-Complex：数一数有没有【2 个带主语的独立主句】+【1 个从句】！",
+        "en": "Count clauses: 2+ Independent Clauses (each with its own subject & verb) + 1+ Dependent Clause."
+      },
+      "difficulty": 4,
+      "sortOrder": 3,
+      "sourceTag": "Unit 4 Ex.1 Q1"
+    },
+    {
+      "id": "cs-m4-04",
+      "moduleSlug": "combine-and-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個完整、標點正確的複雜句：",
+        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个完整、标点正确的复杂句：",
+        "en": "[Sentence Combining] Combine the two sentences into one Complex Sentence with proper punctuation:"
+      },
+      "contextSentence": {
+        "zh-TW": "He was tired. He finished his work.  （提示：表達「雖然……還是……」）",
+        "zh-CN": "He was tired. He finished his work.  （提示：表达“虽然……还是……”）",
+        "en": "He was tired. He finished his work.  (Hint: express contrast)"
+      },
+      "acceptedAnswers": [
+        "Although he was tired, he finished his work.",
+        "Even though he was tired, he finished his work.",
+        "Though he was tired, he finished his work.",
+        "He finished his work although he was tired.",
+        "He finished his work, although he was tired.",
+        "He finished his work even though he was tired.",
+        "He finished his work, even though he was tired.",
+        "He finished his work though he was tired."
+      ],
+      "explanation": {
+        "zh-TW": "表達「雖然他很累，但他完成了工作」要用轉折連接詞 although / though / even though。\n標準寫法：\n1. Although he was tired, he finished his work.（從句在前，必須加逗號！）\n2. He finished his work although he was tired.（主句在前）\n切記：絕不能加 but！",
+        "zh-CN": "表达“虽然他很累，但他完成了工作”要用转折连词 although / though / even though。\n标准写法：\n1. Although he was tired, he finished his work.（从句在前，必须加逗号！）\n2. He finished his work although he was tired.（主句在前）\n切记：绝不能加 but！",
+        "en": "Use 'although / though / even though' for contrast:\n1. Although he was tired, he finished his work. (comma after front dependent clause)\n2. He finished his work although he was tired.\nNever add 'but'!"
+      },
+      "grammarPoint": { "zh-TW": "句子合併 · Contrast (although)", "zh-CN": "句子合并 · Contrast (although)", "en": "Combining · Contrast (although)" },
+      "tip": {
+        "zh-TW": "寫完後自查三步：① 句首大寫；② 句尾句號；③ 從句放前面時中間有逗號！",
+        "zh-CN": "写完后自查三步：① 句首大写；② 句尾句号；③ 从句放前面时中间有逗号！",
+        "en": "3-point check: Capital letter, end period, and comma if dependent clause comes first."
+      },
+      "difficulty": 4,
+      "sortOrder": 4,
+      "sourceTag": "Worksheet Part 2 Q5"
+    },
+    {
+      "id": "cs-m4-05",
+      "moduleSlug": "combine-and-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（注意不要亂加逗號！）：",
+        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意不要乱加逗号！）：",
+        "en": "[Sentence Combining] Combine into one Complex Sentence (watch the comma rule!):"
+      },
+      "contextSentence": {
+        "zh-TW": "You can borrow the book. You return it tomorrow.  （提示：表達條件）",
+        "zh-CN": "You can borrow the book. You return it tomorrow.  （提示：表达条件）",
+        "en": "You can borrow the book. You return it tomorrow.  (Hint: express a condition)"
+      },
+      "acceptedAnswers": [
+        "You can borrow the book if you return it tomorrow.",
+        "If you return it tomorrow, you can borrow the book.",
+        "If you return the book tomorrow, you can borrow it.",
+        "You can borrow the book providing you return it tomorrow.",
+        "You can borrow the book, providing you return it tomorrow."
+      ],
+      "explanation": {
+        "zh-TW": "「明天歸還」是「可以借書」的條件，用 if 或 providing 連接：\n• 主句在前：You can borrow the book if you return it tomorrow.（if 前不加逗號！）\n• 從句在前：If you return it tomorrow, you can borrow the book.（從句後加逗號！）",
+        "zh-CN": "“明天归还”是“可以借书”的条件，用 if 或 providing 连接：\n• 主句在前：You can borrow the book if you return it tomorrow.（if 前不加逗号！）\n• 从句在前：If you return it tomorrow, you can borrow the book.（从句后加逗号！）",
+        "en": "Use 'if' or 'providing' for the condition:\n• Main first: You can borrow the book if you return it tomorrow. (NO comma before 'if')\n• Dependent first: If you return it tomorrow, you can borrow the book. (comma required)"
+      },
+      "grammarPoint": { "zh-TW": "句子合併 · Condition (if)", "zh-CN": "句子合并 · Condition (if)", "en": "Combining · Condition (if)" },
+      "tip": {
+        "zh-TW": "不要用 until！借書條件用 if / providing。",
+        "zh-CN": "不要用 until！借书条件用 if / providing。",
+        "en": "Use 'if' or 'providing'—not 'until'."
+      },
+      "difficulty": 4,
+      "sortOrder": 5,
+      "sourceTag": "Worksheet Part 2 Q10"
+    },
+    {
+      "id": "cs-m4-06",
+      "moduleSlug": "combine-and-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（while / when 皆可，但位置不同！）：",
+        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意 while / when 都可以，但位置不同！）：",
+        "en": "[Sentence Combining] Combine into one Complex Sentence (both 'while' and 'when' work in the right position!):"
+      },
+      "contextSentence": "She was reading. The phone rang.",
+      "acceptedAnswers": [
+        "While she was reading, the phone rang.",
+        "When she was reading, the phone rang.",
+        "She was reading when the phone rang.",
+        "The phone rang while she was reading.",
+        "The phone rang when she was reading."
+      ],
+      "explanation": {
+        "zh-TW": "這兩個動作一個是持續背景（was reading），一個是瞬間打斷（rang）。兩種最道地的寫法都完全正確：\n1. While she was reading, the phone rang.（While 接持續動作，從句在前加逗號）\n2. She was reading when the phone rang.（when 接瞬間動作，主句在前不加逗號）",
+        "zh-CN": "这两个动作一个是持续背景（was reading），一个是瞬间打断（rang）。两种最地道的写法都完全正确：\n1. While she was reading, the phone rang.（While 接持续动作，从句在前加逗号）\n2. She was reading when the phone rang.（when 接瞬间动作，主句在前不加逗号）",
+        "en": "Two natural options:\n1. While she was reading, the phone rang. ('While' + ongoing action, comma after front clause)\n2. She was reading when the phone rang. ('when' + sudden interruption, no comma)"
+      },
+      "grammarPoint": { "zh-TW": "句子合併 · while vs. when", "zh-CN": "句子合并 · while vs. when", "en": "Combining · while vs. when" },
+      "tip": {
+        "zh-TW": "記住：While + 進行式；when + 瞬間過去式，兩種寫法都道地！",
+        "zh-CN": "记住：While + 进行时；when + 瞬间过去式，两种写法都地道！",
+        "en": "While + continuous  |  when + short past action."
+      },
+      "difficulty": 4,
+      "sortOrder": 6,
+      "sourceTag": "Worksheet Part 2 Q8"
+    },
+    {
+      "id": "cs-m4-07",
+      "moduleSlug": "combine-and-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（注意因果邏輯與標點）：",
+        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意因果逻辑与标点）：",
+        "en": "[Sentence Combining] Combine into one Complex Sentence showing cause and effect:"
+      },
+      "contextSentence": "He studied hard. He passed the exam.",
+      "acceptedAnswers": [
+        "He passed the exam because he studied hard.",
+        "Because he studied hard, he passed the exam.",
+        "Since he studied hard, he passed the exam.",
+        "As he studied hard, he passed the exam.",
+        "He passed the exam since he studied hard."
+      ],
+      "explanation": {
+        "zh-TW": "「努力學習」是原因，「通過考試」是結果：\n• 主句在前：He passed the exam because he studied hard.（注意：because 前不加逗號！）\n• 從句在前：Because he studied hard, he passed the exam.（從句後必須加逗號！）",
+        "zh-CN": "“努力学习”是原因，“通过考试”是结果：\n• 主句在前：He passed the exam because he studied hard.（注意：because 前不加逗号！）\n• 从句在前：Because he studied hard, he passed the exam.（从句后必须加逗号！）",
+        "en": "Studying hard is the cause, passing is the result:\n• Main first: He passed the exam because he studied hard. (no comma)\n• Dependent first: Because he studied hard, he passed the exam. (comma needed)"
+      },
+      "grammarPoint": { "zh-TW": "句子合併 · Reason (because/since)", "zh-CN": "句子合并 · Reason (because/since)", "en": "Combining · Reason (because/since)" },
+      "tip": {
+        "zh-TW": "注意別寫成 He passed the exam, because... （主句在前不加逗號）。",
+        "zh-CN": "注意别写成 He passed the exam, because... （主句在前不加逗号）。",
+        "en": "Avoid adding a comma before 'because' when the main clause comes first."
+      },
+      "difficulty": 4,
+      "sortOrder": 7,
+      "sourceTag": "Worksheet Part 2 Q9"
+    },
+    {
+      "id": "cs-m4-08",
+      "moduleSlug": "combine-and-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【Unit 4 複合複雜句挑戰】將下面兩句合併為 1 個 Compound-Complex 句子（2 個獨立主句 + 1 個從句）：",
+        "zh-CN": "【Unit 4 复合复杂句挑战】将下面两句合并为 1 个 Compound-Complex 句子（2 个独立主句 + 1 个从句）：",
+        "en": "[Unit 4 Challenge] Combine into ONE Compound-Complex sentence (2 independent clauses + 1 dependent clause):"
+      },
+      "contextSentence": "We finished our work early, so we decided to go out for a drink. We went to Allan's Pub.",
+      "options": [
+        { "value": "A", "label": "Because we finished our work early, we decided to go out for a drink, and we went to Allan's Pub." },
+        { "value": "B", "label": "We finished our work early, so we went to Allan's Pub." },
+        { "value": "C", "label": "After we finished our work early, we went to Allan's Pub for a drink." },
+        { "value": "D", "label": "We finished our work early, and we decided to go to Allan's Pub." }
+      ],
+      "acceptedAnswers": ["A"],
+      "explanation": {
+        "zh-TW": "解析：\n• A 項 = 從句（Because we finished our work early,）+ 獨立主句 1（we decided to go out for a drink）+ , and + 獨立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 結構！\n• B、D 項只有兩個主句、沒有從句（Compound）；\n• C 項只有 1 個從句 + 1 個主句（Complex）。",
+        "zh-CN": "解析：\n• A 项 = 从句（Because we finished our work early,）+ 独立主句 1（we decided to go out for a drink）+ , and + 独立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 结构！\n• B、D 项都是只有两个主句、没有从句的并列句（Compound）；\n• C 项只有 1 个从句 + 1 个主句，是普通复杂句（Complex）。",
+        "en": "Choice A combines Dependent ('Because we finished our work early,') + IC1 ('we decided...') + ', and' + IC2 ('we went to Allan's Pub'). B and D are Compound only; C is Complex only."
+      },
+      "grammarPoint": { "zh-TW": "Unit 4 · Compound-Complex 構造", "zh-CN": "Unit 4 · Compound-Complex 构造", "en": "Unit 4 · Compound-Complex Structure" },
+      "tip": {
+        "zh-TW": "記住區分：Compound = 2 主句；Complex = 1 主句 + 1 從句；Compound-Complex = 2+ 主句 + 1+ 從句！",
+        "zh-CN": "记住区分：Compound = 2 主句；Complex = 1 主句 + 1 从句；Compound-Complex = 2+ 主句 + 1+ 从句！",
+        "en": "Compound = 2 IC | Complex = 1 IC + 1 DC | Compound-Complex = 2+ IC + 1+ DC."
+      },
+      "difficulty": 4,
+      "sortOrder": 8,
+      "sourceTag": "Unit 4 Ex.1 Q3"
+    },
+    {
+      "id": "cs-m4-09",
+      "moduleSlug": "combine-and-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【Unit 4 複合複雜句挑戰】選出最能完整保留原意且符合 Compound-Complex 結構的合併句：",
+        "zh-CN": "【Unit 4 复合复杂句挑战】选出最能完整保留原意且符合 Compound-Complex 结构的合并句：",
+        "en": "[Unit 4 Challenge] Choose the Compound-Complex sentence that preserves the full meaning:"
+      },
+      "contextSentence": "Sheila loves red. The Mustang is red, but she might wait a few months.",
+      "options": [
+        { "value": "A", "label": "Sheila loves the Mustang that is red, but she might wait a few months." },
+        { "value": "B", "label": "Because Sheila loves red, she likes the Mustang, but she might wait a few months." },
+        { "value": "C", "label": "Sheila loves red, and the Mustang is red." },
+        { "value": "D", "label": "Sheila loves the red Mustang, although she might wait a few months." }
+      ],
+      "acceptedAnswers": ["B"],
+      "explanation": {
+        "zh-TW": "本題檢驗完整語意與 Compound-Complex 結構：\n• B 項包含從句（Because Sheila loves red,）+ 獨立主句 1（she likes the Mustang）+ , but + 獨立主句 2（she might wait a few months），完整還原了「Sheila 喜歡紅色」的因果邏輯！\n（C 為 Compound，D 為 Complex。）",
+        "zh-CN": "本题检验完整语义和 Compound-Complex 结构：\n• B 项包含从句（Because Sheila loves red,）+ 独立主句 1（she likes the Mustang）+ , but + 独立主句 2（she might wait a few months），同时保留了“Sheila 喜欢红色”这一因果逻辑！\n（C 为 Compound，D 为 Complex。）",
+        "en": "Choice B has Dependent ('Because Sheila loves red,') + IC1 ('she likes the Mustang') + ', but' + IC2 ('she might wait a few months'), preserving the causal link clearly. (C is Compound; D is Complex.)"
+      },
+      "grammarPoint": { "zh-TW": "Unit 4 · Compound-Complex 語意完整", "zh-CN": "Unit 4 · Compound-Complex 语义完整", "en": "Unit 4 · Compound-Complex Meaning" },
+      "tip": {
+        "zh-TW": "合併句子既要滿足結構要求，也要保留原句的全部核心意思。",
+        "zh-CN": "合并句子既要满足结构要求，也要保留原句的全部核心意思。",
+        "en": "Preserve both the required structure AND the full original meaning."
+      },
+      "difficulty": 4,
+      "sortOrder": 9,
+      "sourceTag": "Unit 4 Ex.1 Q4"
+    },
+    {
+      "id": "cs-m4-10",
+      "moduleSlug": "combine-and-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【Unit 4 終極實戰】原句第 1 句已含條件從句（if）和關係從句（who），只需用 1 個對等連接詞把第 2 句合併成 Compound-Complex 句：",
+        "zh-CN": "【Unit 4 终极实战】原句第 1 句已包含条件从句（if）和定语从句（who），只需用 1 个并列连词把第 2 句合并成一个 Compound-Complex 句子：",
+        "en": "[Unit 4 Final Boss] Sentence 1 already has dependent clauses ('if', 'who'). Join Sentence 2 with a coordinating conjunction to form a Compound-Complex sentence:"
+      },
+      "contextSentence": {
+        "zh-TW": "He can join us if he asks the man who invited us to the party. He can also stay home.  （提示：注意用 , or 連接兩個選擇！）",
+        "zh-CN": "He can join us if he asks the man who invited us to the party. He can also stay home.  （提示：注意用 , or 连接两个选择！）",
+        "en": "He can join us if he asks the man who invited us to the party. He can also stay home.  (Hint: join the two choices with ', or'!)"
+      },
+      "acceptedAnswers": [
+        "He can join us if he asks the man who invited us to the party, or he can stay home.",
+        "He can join us if he asks the man who invited us to the party, or he can also stay home.",
+        "If he asks the man who invited us to the party, he can join us, or he can stay home."
+      ],
+      "explanation": {
+        "zh-TW": "原句第 1 句本身已是複雜句（主句 He can join us + 條件從句 if he asks the man + 關係從句 who invited us to the party）。只需用對等連接詞 `, or`（或者）連接第二個獨立主句 `he can stay home`，立刻構成標準的 Compound-Complex 複合複雜句！（注意用 or 時通常去掉多餘的 also，並保留逗號 `, or`！）",
+        "zh-CN": "原句第 1 句本身已经是一个复杂句（主句 He can join us + 条件从句 if he asks the man + 定语从句 who invited us to the party）。只需用并列连词 `, or`（或者）连接第二个独立主句 `he can stay home`，立刻构成标准的 Compound-Complex 复合复杂句！（注意：用 or 时通常去掉冗余的 also，并保留逗号 `, or`！）",
+        "en": "Sentence 1 is already Complex. Adding `, or he can stay home.` attaches a second independent clause, creating a textbook Compound-Complex sentence (remember the comma before FANBOYS `, or`!)."
+      },
+      "grammarPoint": { "zh-TW": "Unit 4 · Compound-Complex (, or)", "zh-CN": "Unit 4 · Compound-Complex (, or)", "en": "Unit 4 · Compound-Complex (, or)" },
+      "tip": {
+        "zh-TW": "兩個獨立主句用 FANBOYS（for, and, nor, but, or, yet, so）連接時，連接詞前面要加逗號！",
+        "zh-CN": "两个独立主句用 FANBOYS（for, and, nor, but, or, yet, so）连接时，连词前面要加逗号！",
+        "en": "Always put a comma before FANBOYS (for, and, nor, but, or, yet, so) joining two independent clauses."
+      },
+      "difficulty": 4,
+      "sortOrder": 10,
+      "sourceTag": "Unit 4 Ex.1 Q5"
+    }
+  ]
+}

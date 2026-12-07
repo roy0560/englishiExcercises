@@ -1,0 +1,509 @@
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  BookOpen,
+  History,
+  ShieldCheck,
+  UserCheck,
+  RefreshCw,
+} from 'lucide-react';
+import { api } from './api';
+import { useI18n } from './i18n';
+import type {
+  I18nFieldMap,
+  Learner,
+  LearnerHistoryData,
+  PracticeQuestion,
+  PublicStats,
+  SessionDetail,
+  TopicDetailData,
+  TopicSummary,
+} from './types';
+import { LanguageSwitcher } from './components/LanguageSwitcher';
+import { NameGateModal } from './components/NameGateModal';
+import { TopicsHub } from './components/TopicsHub';
+import { TopicDetail } from './components/TopicDetail';
+import { PracticeSession } from './components/PracticeSession';
+import { SessionReview } from './components/SessionReview';
+import { HistoryView } from './components/HistoryView';
+import { AdminDashboard } from './components/AdminDashboard';
+
+type AppView =
+  | { name: 'hub' }
+  | { name: 'topic'; slug: string }
+  | {
+      name: 'practice';
+      topicSlug: string;
+      topicTitle: string;
+      topicI18n?: I18nFieldMap;
+      moduleSlug?: string;
+      moduleTitle?: string;
+      moduleI18n?: I18nFieldMap;
+      mode: 'module' | 'quiz' | 'wrong_review';
+      questions: PracticeQuestion[];
+    }
+  | {
+      name: 'review';
+      session: SessionDetail;
+      returnTo: 'topic' | 'history' | 'admin';
+      retryConfig?: {
+        topicSlug: string;
+        moduleSlug?: string;
+        mode: 'module' | 'quiz' | 'wrong_review';
+        limit?: number;
+      };
+    }
+  | { name: 'history' }
+  | { name: 'admin' };
+
+const LEARNER_NAME_KEY = 'grammarflow_learner_name';
+
+function isAdminPath() {
+  return window.location.pathname.replace(/\/+$/, '') === '/admin';
+}
+
+export default function App() {
+  const { t } = useI18n();
+  const [learner, setLearner] = useState<Learner | null>(null);
+  const [showNameModal, setShowNameModal] = useState(false);
+  const [isSwitchingName, setIsSwitchingName] = useState(false);
+
+  const [view, setView] = useState<AppView>(() =>
+    isAdminPath() ? { name: 'admin' } : { name: 'hub' }
+  );
+  const [topics, setTopics] = useState<TopicSummary[]>([]);
+  const [topicsLoading, setTopicsLoading] = useState(true);
+  const [topicDetail, setTopicDetail] = useState<TopicDetailData | null>(null);
+  const [historyData, setHistoryData] = useState<LearnerHistoryData | null>(null);
+  const [historyLoading, setHistoryLoading] = useState(false);
+  const [publicStats, setPublicStats] = useState<PublicStats | null>(null);
+  const [toastError, setToastError] = useState('');
+
+  const visitRecordedRef = useRef(false);
+
+  const loadPublicStats = useCallback(async () => {
+    try {
+      const stats = await api.getPublicStats();
+      setPublicStats(stats);
+    } catch {
+      // non-critical
+    }
+  }, []);
+
+  const loadTopics = useCallback(
+    async (learnerId?: number) => {
+      setTopicsLoading(true);
+      try {
+        const res = await api.getTopics(learnerId);
+        setTopics(res.topics);
+      } catch (err: unknown) {
+        setToastError(err instanceof Error ? err.message : t.errLoadTopics);
+      } finally {
+        setTopicsLoading(false);
+      }
+    },
+    [t.errLoadTopics]
+  );
+
+  const refreshLearner = useCallback(async (name: string) => {
+    const identified = await api.identifyLearner(name);
+    localStorage.setItem(LEARNER_NAME_KEY, identified.name);
+    setLearner(identified);
+    return identified;
+  }, []);
+
+  useEffect(() => {
+    const onPopState = () => {
+      if (isAdminPath()) {
+        setView({ name: 'admin' });
+        setShowNameModal(false);
+      } else {
+        setView({ name: 'hub' });
+      }
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  const navigateToAdmin = () => {
+    if (!isAdminPath()) {
+      window.history.pushState({}, '', '/admin');
+    }
+    setShowNameModal(false);
+    setView({ name: 'admin' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const navigateToHub = useCallback(() => {
+    if (isAdminPath()) {
+      window.history.pushState({}, '', '/');
+    }
+    setView({ name: 'hub' });
+    loadTopics(learner?.id);
+    if (!learner) {
+      setShowNameModal(true);
+    }
+  }, [learner, loadTopics]);
+
+  useEffect(() => {
+    async function init() {
+      const savedName = localStorage.getItem(LEARNER_NAME_KEY);
+      let currentLearner: Learner | null = null;
+      const onAdmin = isAdminPath();
+
+      if (savedName) {
+        try {
+          currentLearner = await refreshLearner(savedName);
+        } catch {
+          if (!onAdmin) setShowNameModal(true);
+        }
+      } else if (!onAdmin) {
+        setShowNameModal(true);
+      }
+
+      if (!visitRecordedRef.current && !onAdmin) {
+        visitRecordedRef.current = true;
+        api.recordVisit(window.location.pathname, currentLearner?.name || '').catch(() => {});
+      }
+
+      await Promise.all([loadTopics(currentLearner?.id), loadPublicStats()]);
+    }
+    init();
+  }, [loadPublicStats, loadTopics, refreshLearner]);
+
+  async function handleIdentifySubmit(name: string) {
+    const identified = await refreshLearner(name);
+    setShowNameModal(false);
+    setIsSwitchingName(false);
+    await Promise.all([loadTopics(identified.id), loadPublicStats()]);
+    if (view.name === 'topic') {
+      const detail = await api.getTopicDetail(view.slug, identified.id);
+      setTopicDetail(detail);
+    } else if (view.name === 'history') {
+      const hist = await api.getLearnerHistory(identified.id);
+      setHistoryData(hist);
+    }
+  }
+
+  async function openTopic(slug: string) {
+    setToastError('');
+    try {
+      const detail = await api.getTopicDetail(slug, learner?.id);
+      setTopicDetail(detail);
+      setView({ name: 'topic', slug });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err: unknown) {
+      setToastError(err instanceof Error ? err.message : t.errLoadTopic);
+    }
+  }
+
+  async function startPractice(config: {
+    topicSlug: string;
+    mode: 'module' | 'quiz' | 'wrong_review';
+    moduleSlug?: string;
+    limit?: number;
+  }) {
+    if (!learner) {
+      setShowNameModal(true);
+      return;
+    }
+    setToastError('');
+    try {
+      const res = await api.getPracticeQuestions({
+        ...config,
+        learnerId: learner.id,
+      });
+      if (res.questions.length === 0) {
+        setToastError(t.errNoPracticeQuestions);
+        return;
+      }
+      setView({
+        name: 'practice',
+        topicSlug: config.topicSlug,
+        topicTitle: res.topic.title,
+        topicI18n: res.topic.i18n,
+        moduleSlug: config.moduleSlug,
+        moduleTitle: res.module?.title,
+        moduleI18n: res.module?.i18n,
+        mode: config.mode,
+        questions: res.questions,
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err: unknown) {
+      setToastError(err instanceof Error ? err.message : t.errLoadQuestions);
+    }
+  }
+
+  async function openHistory() {
+    if (!learner) {
+      setShowNameModal(true);
+      return;
+    }
+    setView({ name: 'history' });
+    setHistoryLoading(true);
+    try {
+      const hist = await api.getLearnerHistory(learner.id);
+      setHistoryData(hist);
+    } catch (err: unknown) {
+      setToastError(err instanceof Error ? err.message : t.errLoadHistory);
+    } finally {
+      setHistoryLoading(false);
+    }
+  }
+
+  async function inspectSession(sessionId: number, returnTo: 'history' | 'admin') {
+    setToastError('');
+    try {
+      const detail = await api.getSessionDetail(sessionId);
+      setView({ name: 'review', session: detail, returnTo });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err: unknown) {
+      setToastError(err instanceof Error ? err.message : t.errLoadSession);
+    }
+  }
+
+  async function handlePracticeCompleted(result: SessionDetail) {
+    const retryConfig =
+      view.name === 'practice'
+        ? {
+            topicSlug: view.topicSlug,
+            moduleSlug: view.moduleSlug,
+            mode: view.mode,
+          }
+        : undefined;
+
+    setView({
+      name: 'review',
+      session: result,
+      returnTo: 'topic',
+      retryConfig,
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    if (learner) {
+      await Promise.all([
+        refreshLearner(learner.name),
+        loadTopics(learner.id),
+        loadPublicStats(),
+      ]);
+    }
+  }
+
+  return (
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+      {/* Top Navigation */}
+      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-md">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-3">
+          <button
+            onClick={navigateToHub}
+            className="flex items-center gap-2.5 text-left cursor-pointer group shrink-0"
+          >
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm shadow-indigo-200 group-hover:bg-indigo-700 transition">
+              <BookOpen className="h-5 w-5" />
+            </div>
+            <div>
+              <div className="text-base font-extrabold tracking-tight text-slate-900 leading-none">
+                GrammarFlow
+              </div>
+              <div className="text-[11px] font-medium text-slate-400 mt-0.5 hidden sm:block">
+                {t.brandSubtitle}
+              </div>
+            </div>
+          </button>
+
+          <nav className="flex items-center gap-1.5 sm:gap-2">
+            <LanguageSwitcher />
+
+            {learner && (
+              <button
+                onClick={openHistory}
+                className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 sm:px-3 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                  view.name === 'history'
+                    ? 'bg-indigo-50 text-indigo-700'
+                    : 'text-slate-600 hover:bg-slate-100'
+                }`}
+              >
+                <History className="h-4 w-4" />
+                <span className="hidden lg:inline">{t.navHistory}</span>
+                <span className="lg:hidden">{t.navHistoryShort}</span>
+              </button>
+            )}
+
+            {learner ? (
+              <button
+                onClick={() => {
+                  setIsSwitchingName(true);
+                  setShowNameModal(true);
+                }}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-indigo-50 hover:border-indigo-200 px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm font-semibold text-slate-700 transition cursor-pointer"
+                title={t.navSwitchTitle}
+              >
+                <UserCheck className="h-4 w-4 text-indigo-600" />
+                <span className="max-w-[72px] sm:max-w-[90px] truncate">{learner.name}</span>
+                <RefreshCw className="h-3 w-3 text-slate-400" />
+              </button>
+            ) : (
+              <button
+                onClick={() => {
+                  setIsSwitchingName(false);
+                  setShowNameModal(true);
+                }}
+                className="rounded-xl bg-indigo-600 px-3 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700 cursor-pointer"
+              >
+                {t.navEnterName}
+              </button>
+            )}
+          </nav>
+        </div>
+      </header>
+
+      {/* Error Toast */}
+      {toastError && (
+        <div className="mx-auto max-w-6xl w-full px-4 sm:px-6 pt-4">
+          <div className="rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 text-sm text-rose-800 flex items-center justify-between">
+            <span>{toastError}</span>
+            <button
+              onClick={() => setToastError('')}
+              className="text-xs font-bold text-rose-600 hover:underline cursor-pointer"
+            >
+              {t.close}
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Main Content */}
+      <main className="flex-1 mx-auto max-w-6xl w-full px-4 sm:px-6 py-6 sm:py-8">
+        {view.name === 'hub' && (
+          <TopicsHub
+            learner={learner}
+            topics={topics}
+            publicStats={publicStats}
+            loading={topicsLoading}
+            onSelectTopic={openTopic}
+            onOpenHistory={openHistory}
+          />
+        )}
+
+        {view.name === 'topic' && topicDetail && (
+          <TopicDetail
+            topic={topicDetail}
+            onBack={() => {
+              setView({ name: 'hub' });
+              loadTopics(learner?.id);
+            }}
+            onStartPractice={startPractice}
+          />
+        )}
+
+        {view.name === 'practice' && learner && (
+          <PracticeSession
+            learnerId={learner.id}
+            topicSlug={view.topicSlug}
+            topicTitle={view.topicTitle}
+            topicI18n={view.topicI18n}
+            moduleSlug={view.moduleSlug}
+            moduleTitle={view.moduleTitle}
+            moduleI18n={view.moduleI18n}
+            mode={view.mode}
+            questions={view.questions}
+            onExit={() => openTopic(view.topicSlug)}
+            onCompleted={handlePracticeCompleted}
+          />
+        )}
+
+        {view.name === 'review' && (
+          <SessionReview
+            session={view.session}
+            backLabel={
+              view.returnTo === 'admin'
+                ? t.returnAdmin
+                : view.returnTo === 'history'
+                ? t.returnHistory
+                : t.returnTopic
+            }
+            onBack={() => {
+              if (view.returnTo === 'admin') {
+                setView({ name: 'admin' });
+              } else if (view.returnTo === 'history') {
+                openHistory();
+              } else if (view.session.topicSlug) {
+                openTopic(view.session.topicSlug);
+              } else {
+                setView({ name: 'hub' });
+              }
+            }}
+            onRetry={
+              view.retryConfig ? () => startPractice(view.retryConfig!) : undefined
+            }
+          />
+        )}
+
+        {view.name === 'history' && (
+          <HistoryView
+            data={historyData}
+            loading={historyLoading}
+            onBack={() => {
+              setView({ name: 'hub' });
+              loadTopics(learner?.id);
+            }}
+            onViewSession={(id) => inspectSession(id, 'history')}
+            onPracticeWrong={(slug) => startPractice({ topicSlug: slug, mode: 'wrong_review' })}
+          />
+        )}
+
+        {view.name === 'admin' && (
+          <AdminDashboard
+            onBack={navigateToHub}
+            onInspectSession={(id) => inspectSession(id, 'admin')}
+            onContentSynced={() => {
+              loadTopics(learner?.id);
+              loadPublicStats();
+            }}
+          />
+        )}
+      </main>
+
+      {/* Footer */}
+      <footer className="border-t border-slate-200/80 bg-white py-4 mt-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 flex items-center justify-between gap-2 text-xs text-slate-400">
+          {publicStats ? (
+            <span>
+              {t.footerStats(
+                publicStats.totalVisits,
+                publicStats.uniqueVisitors,
+                publicStats.totalSessions
+              )}
+            </span>
+          ) : (
+            <span />
+          )}
+          <button
+            type="button"
+            onClick={navigateToAdmin}
+            className="p-1 text-slate-300 hover:text-slate-500 transition cursor-pointer"
+            aria-label="Admin"
+          >
+            <ShieldCheck className="h-3.5 w-3.5" />
+          </button>
+        </div>
+      </footer>
+
+      {/* Name Gate Modal */}
+      {showNameModal && (
+        <NameGateModal
+          initialName={isSwitchingName ? learner?.name || '' : ''}
+          isSwitching={isSwitchingName}
+          onSubmit={handleIdentifySubmit}
+          onCancel={
+            isSwitchingName
+              ? () => {
+                  setShowNameModal(false);
+                  setIsSwitchingName(false);
+                }
+              : undefined
+          }
+        />
+      )}
+    </div>
+  );
+}

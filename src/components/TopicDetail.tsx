@@ -1,0 +1,334 @@
+import React, { useState } from 'react';
+import {
+  ArrowLeft,
+  BookOpenCheck,
+  Shuffle,
+  Flame,
+  Play,
+  Trophy,
+  AlertTriangle,
+  Sparkles,
+  CheckCircle2,
+  Star,
+} from 'lucide-react';
+import { useI18n } from '../i18n';
+import type { TopicDetailData } from '../types';
+
+interface TopicDetailProps {
+  topic: TopicDetailData;
+  onBack: () => void;
+  onStartPractice: (config: {
+    topicSlug: string;
+    mode: 'module' | 'quiz' | 'wrong_review';
+    moduleSlug?: string;
+    limit?: number;
+  }) => void;
+}
+
+const badgeColors: Record<string, string> = {
+  sky: 'bg-sky-50 border-sky-200 text-sky-900',
+  amber: 'bg-amber-50 border-amber-200 text-amber-900',
+  rose: 'bg-rose-50 border-rose-200 text-rose-900',
+  emerald: 'bg-emerald-50 border-emerald-200 text-emerald-900',
+};
+
+const pillColors: Record<string, string> = {
+  sky: 'bg-sky-100 text-sky-800',
+  amber: 'bg-amber-100 text-amber-800',
+  rose: 'bg-rose-100 text-rose-800',
+  emerald: 'bg-emerald-100 text-emerald-800',
+};
+
+export const TopicDetail: React.FC<TopicDetailProps> = ({
+  topic,
+  onBack,
+  onStartPractice,
+}) => {
+  const { t, pick, pickField } = useI18n();
+  const [tab, setTab] = useState<'practice' | 'guide'>('practice');
+
+  return (
+    <div className="space-y-6 animate-fade-in">
+      {/* Top breadcrumb + header */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <button
+            onClick={onBack}
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-indigo-600 mb-2 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            {t.backAllTopics}
+          </button>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+            {pickField(topic.i18n, 'title', topic.title)}
+          </h1>
+          <p className="text-sm text-slate-500 mt-1">
+            {pickField(topic.i18n, 'subtitle', topic.subtitle)}
+          </p>
+        </div>
+
+        {/* Tab Switcher */}
+        <div className="inline-flex rounded-2xl bg-slate-200/70 p-1 self-start sm:self-auto">
+          <button
+            onClick={() => setTab('practice')}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition cursor-pointer ${
+              tab === 'practice'
+                ? 'bg-white text-indigo-700 shadow-xs'
+                : 'text-slate-600 hover:text-slate-900'
+            }`}
+          >
+            <Play className="h-4 w-4" />
+            {t.tabPractice}
+          </button>
+          <button
+            onClick={() => setTab('guide')}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition cursor-pointer ${
+              tab === 'guide'
+                ? 'bg-white text-indigo-700 shadow-xs'
+                : 'text-slate-600 hover:text-slate-900'
+            }`}
+          >
+            <BookOpenCheck className="h-4 w-4" />
+            {t.tabGuide}
+          </button>
+        </div>
+      </div>
+
+      {tab === 'practice' ? (
+        <div className="space-y-6">
+          {/* Quick Modes Bar */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white p-5 shadow-md shadow-indigo-100 flex items-center justify-between gap-4">
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-xs font-medium text-indigo-100 mb-1">
+                  <Shuffle className="h-3.5 w-3.5" />
+                  {t.quickQuizBadge}
+                </div>
+                <h3 className="text-lg font-bold">{t.quickQuizTitle}</h3>
+                <p className="text-xs text-indigo-100 mt-1">{t.quickQuizDesc(topic.totalQuestions)}</p>
+              </div>
+              <button
+                onClick={() =>
+                  onStartPractice({ topicSlug: topic.slug, mode: 'quiz', limit: 12 })
+                }
+                className="shrink-0 rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-indigo-700 hover:bg-indigo-50 transition cursor-pointer shadow-xs"
+              >
+                {t.startQuiz}
+              </button>
+            </div>
+
+            <div className="rounded-2xl bg-white border border-slate-200 p-5 flex items-center justify-between gap-4">
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-rose-600 mb-1">
+                  <Flame className="h-3.5 w-3.5" />
+                  {t.wrongBadge}
+                </div>
+                <h3 className="text-lg font-bold text-slate-900">
+                  {t.wrongTitle}
+                  <span className="ml-2 inline-flex items-center rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-bold text-rose-700">
+                    {t.wrongCountBadge(topic.wrongCount)}
+                  </span>
+                </h3>
+                <p className="text-xs text-slate-500 mt-1">
+                  {topic.wrongCount > 0 ? t.wrongHasDesc : t.wrongEmptyDesc}
+                </p>
+              </div>
+              <button
+                disabled={topic.wrongCount === 0}
+                onClick={() =>
+                  onStartPractice({ topicSlug: topic.slug, mode: 'wrong_review' })
+                }
+                className="shrink-0 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-rose-700 disabled:bg-slate-200 disabled:text-slate-400 transition cursor-pointer disabled:cursor-not-allowed"
+              >
+                {t.retryWrongBtn}
+              </button>
+            </div>
+          </div>
+
+          {/* Progressive Levels */}
+          <div className="space-y-3">
+            <h2 className="text-base font-bold text-slate-800">
+              {t.levelsHeading(topic.modules.length)}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {topic.modules.map((mod, idx) => {
+                const attempts = mod.stats?.attempts ?? 0;
+                const best = mod.stats?.bestScore ?? 0;
+                const passed = best >= 80;
+
+                return (
+                  <div
+                    key={mod.slug}
+                    className="rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-2.5">
+                        <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
+                          {t.levelBadge(idx + 1, mod.questionCount)}
+                        </span>
+                        <div
+                          className="flex items-center gap-0.5 text-amber-400"
+                          title={t.difficultyTitle(mod.difficulty)}
+                        >
+                          {Array.from({ length: 4 }).map((_, i) => (
+                            <Star
+                              key={i}
+                              className={`h-3.5 w-3.5 ${
+                                i < mod.difficulty ? 'fill-amber-400 text-amber-400' : 'text-slate-200'
+                              }`}
+                            />
+                          ))}
+                        </div>
+                      </div>
+
+                      <h3 className="text-lg font-bold text-slate-900">
+                        {pickField(mod.i18n, 'title', mod.title)}
+                      </h3>
+                      <p className="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                        {pickField(mod.i18n, 'description', mod.description)}
+                      </p>
+                    </div>
+
+                    <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                      <div className="text-xs text-slate-500">
+                        {attempts > 0 ? (
+                          <span className="inline-flex items-center gap-1.5 font-medium">
+                            {passed ? (
+                              <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+                            ) : (
+                              <Trophy className="h-4 w-4 text-amber-500" />
+                            )}
+                            <span className={passed ? 'text-emerald-700 font-semibold' : ''}>
+                              {t.attemptsBest(attempts, best)}
+                            </span>
+                          </span>
+                        ) : (
+                          <span>{t.notChallenged}</span>
+                        )}
+                      </div>
+
+                      <button
+                        onClick={() =>
+                          onStartPractice({
+                            topicSlug: topic.slug,
+                            mode: 'module',
+                            moduleSlug: mod.slug,
+                          })
+                        }
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+                      >
+                        <Play className="h-3.5 w-3.5 fill-current" />
+                        {attempts > 0 ? t.practiceAgain : t.startPractice}
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      ) : (
+        /* Grammar Guide Cheat Sheet Tab */
+        <div className="space-y-6 animate-fade-in">
+          {topic.grammarGuide.overview && (
+            <div className="rounded-2xl bg-indigo-50/80 border border-indigo-200 p-5 sm:p-6">
+              <div className="flex items-center gap-2 text-indigo-800 font-bold mb-2">
+                <Sparkles className="h-5 w-5 text-indigo-600" />
+                {t.guideOverviewTitle}
+              </div>
+              <p className="text-sm sm:text-base text-indigo-950/90 leading-relaxed">
+                {pick(topic.grammarGuide.overview)}
+              </p>
+            </div>
+          )}
+
+          {topic.grammarGuide.categories && (
+            <div className="space-y-3">
+              <h2 className="text-lg font-bold text-slate-900">{t.guideCategoriesTitle}</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {topic.grammarGuide.categories.map((cat, idx) => (
+                  <div
+                    key={idx}
+                    className={`rounded-2xl border p-5 space-y-3 ${
+                      badgeColors[cat.color] || 'bg-white border-slate-200'
+                    }`}
+                  >
+                    <h3 className="text-base font-extrabold">{pick(cat.name)}</h3>
+                    <div className="flex flex-wrap gap-1.5">
+                      {cat.words.map((w) => (
+                        <span
+                          key={w}
+                          className={`rounded-lg px-2.5 py-1 text-xs font-bold font-mono ${
+                            pillColors[cat.color] || 'bg-slate-100 text-slate-800'
+                          }`}
+                        >
+                          {w}
+                        </span>
+                      ))}
+                    </div>
+                    <p className="text-xs sm:text-sm opacity-90">{pick(cat.summary)}</p>
+                    <ul className="space-y-1 text-xs sm:text-sm bg-white/75 rounded-xl p-3">
+                      {cat.examples.map((ex, i) => (
+                        <li key={i} className="leading-relaxed">
+                          • {ex}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {topic.grammarGuide.commaRule && (
+            <div className="rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 space-y-3">
+              <h2 className="text-lg font-bold text-slate-900">
+                ✍️ {pick(topic.grammarGuide.commaRule.title)}
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {topic.grammarGuide.commaRule.rules.map((r, i) => (
+                  <div key={i} className="rounded-xl bg-slate-50 border border-slate-200/80 p-4 space-y-1.5">
+                    <div className="text-xs font-bold text-indigo-700">{pick(r.pattern)}</div>
+                    <div className="text-sm font-semibold text-slate-900 font-mono bg-white rounded-lg px-3 py-2 border border-slate-100">
+                      {r.example}
+                    </div>
+                    <p className="text-xs text-slate-600 leading-relaxed">{pick(r.note)}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {topic.grammarGuide.keyTraps && (
+            <div className="rounded-2xl bg-white border border-slate-200 p-5 sm:p-6 space-y-4">
+              <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                <AlertTriangle className="h-5 w-5 text-amber-500" />
+                {t.guideTrapsTitle}
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                {topic.grammarGuide.keyTraps.map((trap, idx) => (
+                  <div key={idx} className="rounded-xl bg-amber-50/60 border border-amber-200/70 p-4">
+                    <div className="text-sm font-bold text-amber-950 mb-1">{pick(trap.title)}</div>
+                    <p className="text-xs sm:text-sm text-amber-900/85 leading-relaxed">
+                      {pick(trap.detail)}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="flex justify-center pt-2">
+            <button
+              onClick={() => setTab('practice')}
+              className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-md shadow-indigo-200 hover:bg-indigo-700 transition cursor-pointer"
+            >
+              <Play className="h-4 w-4 fill-current" />
+              {t.guideGoPractice}
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

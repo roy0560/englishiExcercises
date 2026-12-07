@@ -1,0 +1,564 @@
+import React, { useEffect, useState } from 'react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  CheckCircle2,
+  XCircle,
+  Clock,
+  RotateCcw,
+  Send,
+  Lightbulb,
+  BookOpen,
+  Sparkles,
+} from 'lucide-react';
+import { api } from '../api';
+import { useI18n } from '../i18n';
+import type { I18nFieldMap, PracticeQuestion, SessionDetail, SingleCheckResult } from '../types';
+
+interface PracticeSessionProps {
+  learnerId: number;
+  topicSlug: string;
+  topicTitle: string;
+  topicI18n?: I18nFieldMap;
+  moduleSlug?: string;
+  moduleTitle?: string;
+  moduleI18n?: I18nFieldMap;
+  mode: 'module' | 'quiz' | 'wrong_review';
+  questions: PracticeQuestion[];
+  onExit: () => void;
+  onCompleted: (result: SessionDetail) => void;
+}
+
+function formatTime(sec: number) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+function assembleClauseTokens(tokens: string[]): string {
+  return tokens
+    .join(' ')
+    .replace(/\s+,/g, ',')
+    .replace(/\s+\./g, '.')
+    .trim();
+}
+
+export const PracticeSession: React.FC<PracticeSessionProps> = ({
+  learnerId,
+  topicSlug,
+  topicTitle,
+  topicI18n,
+  moduleSlug,
+  moduleTitle,
+  moduleI18n,
+  mode,
+  questions,
+  onExit,
+  onCompleted,
+}) => {
+  const { t, pick, pickField } = useI18n();
+  const [currentIdx, setCurrentIdx] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [clauseSelections, setClauseSelections] = useState<Record<string, string[]>>({});
+  const [feedbackMode, setFeedbackMode] = useState<'exam' | 'instant'>('exam');
+  const [instantChecks, setInstantChecks] = useState<Record<string, SingleCheckResult>>({});
+  const [checkingSingle, setCheckingSingle] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+  const [elapsedSeconds, setElapsedSeconds] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setElapsedSeconds((prev) => prev + 1);
+    }, 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const currentQ = questions[currentIdx];
+  const currentAnswer = currentQ ? answers[currentQ.id] || '' : '';
+  const currentCheck = currentQ ? instantChecks[currentQ.id] : undefined;
+  const answeredCount = questions.filter((q) => (answers[q.id] || '').trim().length > 0).length;
+
+  const localizedTopicTitle = pickField(topicI18n, 'title', topicTitle);
+  const sessionHeaderTitle =
+    mode === 'module' && moduleTitle
+      ? pickField(moduleI18n, 'title', moduleTitle)
+      : mode === 'wrong_review'
+      ? t.modeTitleWrong(localizedTopicTitle)
+      : t.modeTitleQuiz(localizedTopicTitle, questions.length);
+
+  function setAnswerFor(qId: string, val: string) {
+    if (instantChecks[qId]) return;
+    setAnswers((prev) => ({ ...prev, [qId]: val }));
+  }
+
+  function toggleClauseChip(qId: string, chipVal: string) {
+    if (instantChecks[qId]) return;
+    setClauseSelections((prev) => {
+      const curr = prev[qId] || [];
+      const next = curr.includes(chipVal) ? curr.filter((x) => x !== chipVal) : [...curr, chipVal];
+      const assembled = assembleClauseTokens(next);
+      setAnswers((aPrev) => ({ ...aPrev, [qId]: assembled }));
+      return { ...prev, [qId]: next };
+    });
+  }
+
+  function resetClauseChips(qId: string) {
+    if (instantChecks[qId]) return;
+    setClauseSelections((prev) => ({ ...prev, [qId]: [] }));
+    setAnswers((prev) => ({ ...prev, [qId]: '' }));
+  }
+
+  async function handleInstantCheck() {
+    if (!currentQ || !currentAnswer.trim()) return;
+    setCheckingSingle(true);
+    setError('');
+    try {
+      const res = await api.checkSingleAnswer(currentQ.id, currentAnswer);
+      setInstantChecks((prev) => ({ ...prev, [currentQ.id]: res }));
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : t.saveFailed);
+    } finally {
+      setCheckingSingle(false);
+    }
+  }
+
+  async function handleSubmitAll() {
+    if (answeredCount < questions.length) {
+      const ok = window.confirm(t.confirmIncomplete(questions.length - answeredCount));
+      if (!ok) return;
+    }
+
+    setSubmitting(true);
+    setError('');
+    try {
+      const payload = {
+        learnerId,
+        topicSlug,
+        moduleSlug,
+        mode,
+        durationSeconds: elapsedSeconds,
+        answers: questions.map((q) => ({
+          questionId: q.id,
+          userAnswer: answers[q.id] || '',
+        })),
+      };
+      const result = await api.submitPractice(payload);
+      onCompleted(result);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : t.saveFailed);
+      setSubmitting(false);
+    }
+  }
+
+  if (!currentQ) {
+    return (
+      <div className="rounded-2xl bg-white p-8 text-center border border-slate-200">
+        <p className="text-slate-600">{t.noQuestions}</p>
+        <button
+          onClick={onExit}
+          className="mt-4 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white cursor-pointer"
+        >
+          {t.back}
+        </button>
+      </div>
+    );
+  }
+
+  const promptText = pickField(currentQ.i18n, 'prompt', currentQ.prompt);
+  const contextText = pickField(currentQ.i18n, 'contextSentence', currentQ.contextSentence);
+
+  const renderContextSentence = (sentence: string) => {
+    if (!sentence) return null;
+    if (currentQ.type === 'fill_blank' && sentence.includes('______')) {
+      const parts = sentence.split('______');
+      return (
+        <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-5 py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
+          {parts[0]}
+          <span className="inline-block min-w-[88px] mx-1.5 border-b-2 border-indigo-500 px-2 py-0.5 text-center font-bold text-indigo-700 bg-indigo-50/70 rounded-t-md">
+            {currentAnswer.trim() || '______'}
+          </span>
+          {parts.slice(1).join('______')}
+        </div>
+      );
+    }
+    return (
+      <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-5 py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
+        {sentence}
+      </div>
+    );
+  };
+
+  return (
+    <div className="max-w-3xl mx-auto space-y-5 animate-fade-in">
+      {/* Top Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <button
+          onClick={() => {
+            if (answeredCount > 0 && !window.confirm(t.confirmExit)) return;
+            onExit();
+          }}
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-800 cursor-pointer"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          {t.exitPractice}
+        </button>
+
+        <div className="flex items-center gap-2.5">
+          <div className="inline-flex rounded-xl bg-slate-200/70 p-0.5 text-xs font-semibold">
+            <button
+              type="button"
+              onClick={() => setFeedbackMode('exam')}
+              className={`rounded-lg px-2.5 py-1.5 transition cursor-pointer ${
+                feedbackMode === 'exam' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
+              }`}
+              title={t.modeExamTitle}
+            >
+              {t.modeExam}
+            </button>
+            <button
+              type="button"
+              onClick={() => setFeedbackMode('instant')}
+              className={`rounded-lg px-2.5 py-1.5 transition cursor-pointer ${
+                feedbackMode === 'instant' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
+              }`}
+              title={t.modeInstantTitle}
+            >
+              {t.modeInstant}
+            </button>
+          </div>
+
+          <span className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-1.5 text-xs font-mono font-semibold text-slate-700">
+            <Clock className="h-3.5 w-3.5 text-indigo-500" />
+            {formatTime(elapsedSeconds)}
+          </span>
+        </div>
+      </div>
+
+      {/* Progress Header */}
+      <div className="rounded-2xl bg-white border border-slate-200/90 p-4 sm:p-5 space-y-3">
+        <div className="flex items-center justify-between gap-2 text-sm">
+          <span className="font-bold text-slate-800 truncate">{sessionHeaderTitle}</span>
+          <span className="shrink-0 font-semibold text-indigo-600">
+            {t.questionProgress(currentIdx + 1, questions.length, answeredCount)}
+          </span>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5">
+          {questions.map((q, idx) => {
+            const isCurr = idx === currentIdx;
+            const hasAns = (answers[q.id] || '').trim().length > 0;
+            const chk = instantChecks[q.id];
+            let cls = 'bg-slate-100 text-slate-500 hover:bg-slate-200';
+            if (chk) {
+              cls = chk.isCorrect
+                ? 'bg-emerald-100 text-emerald-800 border border-emerald-300'
+                : 'bg-rose-100 text-rose-800 border border-rose-300';
+            } else if (hasAns) {
+              cls = 'bg-indigo-100 text-indigo-800 border border-indigo-200';
+            }
+            if (isCurr) {
+              cls += ' ring-2 ring-indigo-600 ring-offset-1 font-bold';
+            }
+            return (
+              <button
+                key={q.id}
+                type="button"
+                onClick={() => setCurrentIdx(idx)}
+                className={`h-8 w-8 rounded-lg text-xs transition cursor-pointer ${cls}`}
+              >
+                {idx + 1}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Question Card */}
+      <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700">
+            <BookOpen className="h-3.5 w-3.5" />
+            {t.typeLabels[currentQ.type] || currentQ.type}
+          </span>
+          {currentQ.sourceTag && (
+            <span className="text-xs text-slate-400">
+              {t.sourceLabel}
+              {pickField(currentQ.i18n, 'sourceTag', currentQ.sourceTag)}
+            </span>
+          )}
+        </div>
+
+        <h2 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">{promptText}</h2>
+
+        {renderContextSentence(contextText)}
+
+        {(currentQ.type === 'single_choice' ||
+          currentQ.type === 'category_match' ||
+          currentQ.type === 'error_correction') && (
+          <div className="grid grid-cols-1 gap-2.5 pt-1">
+            {currentQ.options.map((opt, idx) => {
+              const selected = currentAnswer === opt.value;
+              const letter = String.fromCharCode(65 + idx);
+              let style =
+                'border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/30 text-slate-800';
+              if (currentCheck) {
+                const isAccepted = currentCheck.acceptedAnswers.some(
+                  (a) => a.toLowerCase() === opt.value.toLowerCase()
+                );
+                if (isAccepted) {
+                  style = 'border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold';
+                } else if (selected && !currentCheck.isCorrect) {
+                  style = 'border-rose-400 bg-rose-50 text-rose-900';
+                } else {
+                  style = 'border-slate-100 bg-slate-50/50 text-slate-400';
+                }
+              } else if (selected) {
+                style = 'border-indigo-600 bg-indigo-50/80 text-indigo-950 ring-2 ring-indigo-100';
+              }
+
+              return (
+                <button
+                  key={opt.value}
+                  type="button"
+                  disabled={Boolean(currentCheck)}
+                  onClick={() => setAnswerFor(currentQ.id, opt.value)}
+                  className={`flex items-center gap-3.5 rounded-2xl border p-4 text-left transition cursor-pointer disabled:cursor-default ${style}`}
+                >
+                  <span
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${
+                      selected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
+                    }`}
+                  >
+                    {letter}
+                  </span>
+                  <span className="text-sm sm:text-base leading-snug">{pick(opt.label)}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {currentQ.type === 'fill_blank' && (
+          <div className="space-y-2 pt-1">
+            <label className="block text-xs font-semibold text-slate-500">{t.fillBlankLabel}</label>
+            <input
+              type="text"
+              disabled={Boolean(currentCheck)}
+              value={currentAnswer}
+              onChange={(e) => setAnswerFor(currentQ.id, e.target.value)}
+              onKeyDown={(e) => {
+                if (
+                  e.key === 'Enter' &&
+                  feedbackMode === 'instant' &&
+                  currentAnswer.trim() &&
+                  !currentCheck
+                ) {
+                  handleInstantCheck();
+                }
+              }}
+              placeholder={t.fillBlankPlaceholder}
+              className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3.5 text-base font-medium text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-100 disabled:bg-slate-50"
+            />
+          </div>
+        )}
+
+        {currentQ.type === 'clause_order' && (
+          <div className="space-y-4 pt-1">
+            <div>
+              <div className="flex items-center justify-between mb-1.5">
+                <span className="text-xs font-semibold text-slate-500">{t.clauseOrderHint}</span>
+                {!currentCheck && (clauseSelections[currentQ.id]?.length ?? 0) > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => resetClauseChips(currentQ.id)}
+                    className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-rose-600 cursor-pointer"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    {t.clauseReset}
+                  </button>
+                )}
+              </div>
+              <div className="min-h-[60px] rounded-2xl border-2 border-dashed border-indigo-200 bg-indigo-50/40 px-4 py-3.5 flex flex-wrap items-center gap-2">
+                {(clauseSelections[currentQ.id] || []).length === 0 ? (
+                  <span className="text-sm text-slate-400">{t.clauseEmpty}</span>
+                ) : (
+                  (clauseSelections[currentQ.id] || []).map((tok, i) => (
+                    <button
+                      key={`${tok}-${i}`}
+                      type="button"
+                      disabled={Boolean(currentCheck)}
+                      onClick={() => toggleClauseChip(currentQ.id, tok)}
+                      className="rounded-xl bg-indigo-600 text-white px-3.5 py-2 text-sm font-semibold shadow-xs hover:bg-indigo-700 cursor-pointer disabled:cursor-default"
+                    >
+                      {tok}
+                    </button>
+                  ))
+                )}
+              </div>
+              {currentAnswer && (
+                <p className="mt-2 text-xs text-slate-500">
+                  {t.clausePreview}
+                  <span className="font-mono font-semibold text-slate-800">{currentAnswer}</span>
+                </p>
+              )}
+            </div>
+
+            <div className="flex flex-wrap gap-2.5">
+              {currentQ.options.map((opt) => {
+                const used = (clauseSelections[currentQ.id] || []).includes(opt.value);
+                return (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    disabled={Boolean(currentCheck) || used}
+                    onClick={() => toggleClauseChip(currentQ.id, opt.value)}
+                    className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition cursor-pointer ${
+                      used
+                        ? 'border-slate-200 bg-slate-100 text-slate-300 cursor-not-allowed'
+                        : 'border-slate-300 bg-white text-slate-800 hover:border-indigo-500 hover:bg-indigo-50 shadow-xs'
+                    }`}
+                  >
+                    {pick(opt.label)}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {currentQ.type === 'sentence_combine' && (
+          <div className="space-y-2.5 pt-1">
+            <label className="block text-xs font-semibold text-slate-500">{t.combineLabel}</label>
+            <textarea
+              rows={3}
+              disabled={Boolean(currentCheck)}
+              value={currentAnswer}
+              onChange={(e) => setAnswerFor(currentQ.id, e.target.value)}
+              placeholder={t.combinePlaceholder}
+              className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-base font-medium text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-100 disabled:bg-slate-50"
+            />
+            <p className="text-xs text-slate-500">{t.combineChecklist}</p>
+          </div>
+        )}
+
+        {feedbackMode === 'instant' && !currentCheck && (
+          <div className="pt-1">
+            <button
+              type="button"
+              disabled={!currentAnswer.trim() || checkingSingle}
+              onClick={handleInstantCheck}
+              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-emerald-700 disabled:opacity-50 transition cursor-pointer"
+            >
+              <Sparkles className="h-4 w-4" />
+              {checkingSingle ? t.checkingSingle : t.checkSingleBtn}
+            </button>
+          </div>
+        )}
+
+        {currentCheck && (
+          <div
+            className={`rounded-2xl border p-5 space-y-3 animate-fade-in ${
+              currentCheck.isCorrect
+                ? 'bg-emerald-50/80 border-emerald-200'
+                : 'bg-rose-50/80 border-rose-200'
+            }`}
+          >
+            <div className="flex items-center gap-2 font-bold">
+              {currentCheck.isCorrect ? (
+                <>
+                  <CheckCircle2 className="h-5 w-5 text-emerald-600" />
+                  <span className="text-emerald-900">{t.correctTitle}</span>
+                </>
+              ) : (
+                <>
+                  <XCircle className="h-5 w-5 text-rose-600" />
+                  <span className="text-rose-900">{t.wrongFeedbackTitle}</span>
+                </>
+              )}
+              {currentCheck.grammarPoint && (
+                <span className="ml-auto rounded-full bg-white/80 px-2.5 py-0.5 text-xs font-semibold text-slate-600">
+                  {pickField(currentCheck.i18n, 'grammarPoint', currentCheck.grammarPoint)}
+                </span>
+              )}
+            </div>
+
+            {pick(currentCheck.feedbackNote) && (
+              <p className="text-sm font-semibold text-slate-800">{pick(currentCheck.feedbackNote)}</p>
+            )}
+
+            <div className="text-sm text-slate-800">
+              <span className="font-semibold text-slate-600">{t.modelAnswerLabel}</span>
+              <span className="font-mono font-bold text-emerald-800">
+                {currentCheck.acceptedAnswers.join('  /  ')}
+              </span>
+            </div>
+
+            <p className="text-sm text-slate-700 leading-relaxed whitespace-pre-line">
+              {pickField(currentCheck.i18n, 'explanation', currentCheck.explanation)}
+            </p>
+
+            {pickField(currentCheck.i18n, 'tip', currentCheck.tip) && (
+              <div className="flex items-start gap-2 rounded-xl bg-white/80 px-3.5 py-2.5 text-xs text-amber-900 border border-amber-200/70">
+                <Lightbulb className="h-4 w-4 shrink-0 text-amber-500 mt-0.5" />
+                <span>{pickField(currentCheck.i18n, 'tip', currentCheck.tip)}</span>
+              </div>
+            )}
+          </div>
+        )}
+
+        {error && <p className="text-sm text-rose-600 font-medium">{error}</p>}
+      </div>
+
+      {/* Bottom Navigation & Final Submit */}
+      <div className="flex items-center justify-between gap-3 pt-1">
+        <button
+          type="button"
+          disabled={currentIdx === 0}
+          onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
+          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          {t.prevQuestion}
+        </button>
+
+        <div className="flex items-center gap-2.5">
+          {currentIdx < questions.length - 1 ? (
+            <button
+              type="button"
+              onClick={() => setCurrentIdx((i) => Math.min(questions.length - 1, i + 1))}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+            >
+              {t.nextQuestion}
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          ) : (
+            <button
+              type="button"
+              disabled={submitting}
+              onClick={handleSubmitAll}
+              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-6 py-2.5 text-sm font-bold text-white shadow-md shadow-emerald-200 hover:bg-emerald-700 disabled:opacity-60 transition cursor-pointer"
+            >
+              <Send className="h-4 w-4" />
+              {submitting ? t.submitting : t.submitAllBtn}
+            </button>
+          )}
+        </div>
+      </div>
+
+      {currentIdx < questions.length - 1 && answeredCount === questions.length && (
+        <div className="flex justify-center pt-1">
+          <button
+            type="button"
+            disabled={submitting}
+            onClick={handleSubmitAll}
+            className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 px-7 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-200 hover:bg-emerald-700 transition cursor-pointer"
+          >
+            <Send className="h-4 w-4" />
+            {submitting ? t.submitting : t.submitReadyBtn}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+};

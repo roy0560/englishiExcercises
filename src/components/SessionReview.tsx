@@ -1,0 +1,274 @@
+import React, { useState } from 'react';
+import {
+  CheckCircle2,
+  XCircle,
+  Trophy,
+  Clock,
+  Lightbulb,
+  ArrowLeft,
+  RotateCcw,
+  Filter,
+} from 'lucide-react';
+import { useI18n } from '../i18n';
+import type { QuestionOption, SessionDetail } from '../types';
+
+interface SessionReviewProps {
+  session: SessionDetail;
+  onBack: () => void;
+  onRetry?: () => void;
+  backLabel: string;
+}
+
+export const SessionReview: React.FC<SessionReviewProps> = ({
+  session,
+  onBack,
+  onRetry,
+  backLabel,
+}) => {
+  const { t, pick, pickField } = useI18n();
+  const [filter, setFilter] = useState<'all' | 'wrong' | 'correct'>('all');
+
+  const wrongCount = session.totalQuestions - session.correctCount;
+  const filteredItems = session.items.filter((item) => {
+    if (filter === 'wrong') return !item.isCorrect;
+    if (filter === 'correct') return item.isCorrect;
+    return true;
+  });
+
+  const scoreTone =
+    session.scorePercent >= 90
+      ? 'from-emerald-600 to-teal-600'
+      : session.scorePercent >= 70
+      ? 'from-indigo-600 to-violet-600'
+      : 'from-amber-500 to-orange-600';
+
+  const praise =
+    session.scorePercent === 100
+      ? t.praise100
+      : session.scorePercent >= 85
+      ? t.praise85
+      : session.scorePercent >= 60
+      ? t.praise60
+      : t.praiseLow;
+
+  const mins = Math.floor(session.durationSeconds / 60);
+  const secs = session.durationSeconds % 60;
+
+  const displayOptionLabel = (answer: string, options: QuestionOption[]) => {
+    if (!answer) return t.notAnswered;
+    const match = options.find((o) => o.value.toLowerCase() === answer.toLowerCase());
+    return match ? pick(match.label, answer) : answer;
+  };
+
+  const topicLabel = pickField(session.topicI18n, 'title', session.topicTitle);
+  const moduleLabel = session.moduleTitle
+    ? pickField(session.moduleI18n, 'title', session.moduleTitle)
+    : '';
+
+  return (
+    <div className="max-w-4xl mx-auto space-y-6 animate-fade-in">
+      <div className="flex items-center justify-between gap-3">
+        <button
+          onClick={onBack}
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600 cursor-pointer"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          {backLabel}
+        </button>
+        {onRetry && (
+          <button
+            onClick={onRetry}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-2 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 transition cursor-pointer"
+          >
+            <RotateCcw className="h-4 w-4" />
+            {t.retryBtn}
+          </button>
+        )}
+      </div>
+
+      {/* Score Summary Card */}
+      <div className={`rounded-3xl bg-gradient-to-br ${scoreTone} text-white p-7 sm:p-8 shadow-lg`}>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
+              <Trophy className="h-3.5 w-3.5 text-amber-200" />
+              <span>
+                {session.learnerName} · {topicLabel}
+                {moduleLabel ? ` / ${moduleLabel}` : ''}
+              </span>
+            </div>
+            <h1 className="text-2xl sm:text-3xl font-extrabold">
+              {t.scoreHeading(session.scorePercent)}
+            </h1>
+            <p className="text-sm sm:text-base text-white/90 max-w-xl">{praise}</p>
+          </div>
+
+          <div className="grid grid-cols-3 gap-3 shrink-0">
+            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
+              <div className="text-2xl font-extrabold">
+                {session.correctCount}/{session.totalQuestions}
+              </div>
+              <div className="text-xs text-white/85 mt-0.5">{t.statCorrectCount}</div>
+            </div>
+            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
+              <div className="text-2xl font-extrabold">{wrongCount}</div>
+              <div className="text-xs text-white/85 mt-0.5">{t.statWrongCount}</div>
+            </div>
+            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
+              <div className="text-lg font-extrabold flex items-center justify-center gap-1 pt-0.5">
+                <Clock className="h-4 w-4" />
+                {t.formatDuration(mins, secs)}
+              </div>
+              <div className="text-xs text-white/85 mt-1">{t.statDuration}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Filter Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+          <Filter className="h-4 w-4 text-indigo-600" />
+          {t.reviewSectionTitle}
+        </h2>
+        <div className="inline-flex rounded-xl bg-slate-200/70 p-1 text-xs font-semibold">
+          <button
+            onClick={() => setFilter('all')}
+            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+              filter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+            }`}
+          >
+            {t.filterAll(session.totalQuestions)}
+          </button>
+          <button
+            onClick={() => setFilter('wrong')}
+            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+              filter === 'wrong' ? 'bg-white text-rose-700 shadow-xs' : 'text-slate-600'
+            }`}
+          >
+            {t.filterWrong(wrongCount)}
+          </button>
+          <button
+            onClick={() => setFilter('correct')}
+            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+              filter === 'correct' ? 'bg-white text-emerald-700 shadow-xs' : 'text-slate-600'
+            }`}
+          >
+            {t.filterCorrect(session.correctCount)}
+          </button>
+        </div>
+      </div>
+
+      {/* Question Review Cards */}
+      <div className="space-y-4">
+        {filteredItems.length === 0 ? (
+          <div className="rounded-2xl bg-white border border-slate-200 p-8 text-center text-slate-500">
+            {t.noFilterMatch}
+          </div>
+        ) : (
+          filteredItems.map((item, idx) => {
+            const feedbackText = pick(item.feedbackNote);
+            const tipText = pickField(item.i18n, 'tip', item.tip);
+            const gpText = pickField(item.i18n, 'grammarPoint', item.grammarPoint);
+            const ctxText = pickField(item.i18n, 'contextSentence', item.contextSentence);
+
+            return (
+              <div
+                key={`${item.questionId}-${idx}`}
+                className={`rounded-2xl bg-white border p-5 sm:p-6 space-y-3.5 shadow-xs ${
+                  item.isCorrect ? 'border-emerald-200/90' : 'border-rose-200'
+                }`}
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    {item.isCorrect ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        {t.badgeCorrect}
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-bold text-rose-800">
+                        <XCircle className="h-3.5 w-3.5" />
+                        {t.badgeNeedsReview}
+                      </span>
+                    )}
+                    <span className="text-xs font-semibold text-slate-400">#{idx + 1}</span>
+                  </div>
+                  {gpText && (
+                    <span className="rounded-full bg-indigo-50 px-3 py-0.5 text-xs font-semibold text-indigo-700">
+                      {gpText}
+                    </span>
+                  )}
+                </div>
+
+                <div>
+                  <h3 className="text-base font-bold text-slate-900">
+                    {pickField(item.i18n, 'prompt', item.prompt)}
+                  </h3>
+                  {ctxText && (
+                    <p className="mt-1.5 rounded-xl bg-slate-50 px-4 py-2.5 text-sm sm:text-base font-medium text-slate-800 border border-slate-100">
+                      {ctxText}
+                    </p>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                  <div
+                    className={`rounded-xl px-4 py-3 border ${
+                      item.isCorrect
+                        ? 'bg-emerald-50/70 border-emerald-200'
+                        : 'bg-rose-50/70 border-rose-200'
+                    }`}
+                  >
+                    <div className="text-xs font-semibold text-slate-500 mb-1">{t.yourAnswer}</div>
+                    <div
+                      className={`font-semibold break-words ${
+                        item.isCorrect ? 'text-emerald-900' : 'text-rose-900'
+                      }`}
+                    >
+                      {displayOptionLabel(item.userAnswer, item.options)}
+                    </div>
+                  </div>
+
+                  <div className="rounded-xl bg-emerald-50/50 border border-emerald-200/80 px-4 py-3">
+                    <div className="text-xs font-semibold text-slate-500 mb-1">{t.standardAnswer}</div>
+                    <div className="font-semibold text-emerald-900 break-words">
+                      {item.acceptedAnswers
+                        .map((ans) => displayOptionLabel(ans, item.options))
+                        .join('  /  ')}
+                    </div>
+                  </div>
+                </div>
+
+                {feedbackText && (
+                  <div className="rounded-xl bg-amber-50 border border-amber-200 px-4 py-2.5 text-xs sm:text-sm font-medium text-amber-950">
+                    {t.gradingNotePrefix}
+                    {feedbackText}
+                  </div>
+                )}
+
+                <div className="rounded-xl bg-slate-50/90 border border-slate-200/70 p-4 space-y-2">
+                  <div className="text-xs font-bold uppercase tracking-wide text-slate-500">
+                    {t.explanationHeading}
+                  </div>
+                  <p className="text-sm text-slate-700 leading-relaxed whitespace-pre-line">
+                    {pickField(item.i18n, 'explanation', item.explanation)}
+                  </p>
+                  {tipText && (
+                    <div className="flex items-start gap-2 pt-2 border-t border-slate-200/70 text-xs text-amber-900">
+                      <Lightbulb className="h-4 w-4 shrink-0 text-amber-500 mt-0.5" />
+                      <span className="font-medium">
+                        {t.tipPrefix}
+                        {tipText}
+                      </span>
+                    </div>
+                  )}
+                </div>
+              </div>
+            );
+          })
+        )}
+      </div>
+    </div>
+  );
+};
