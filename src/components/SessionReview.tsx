@@ -87,12 +87,12 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
       </div>
 
       {/* Score Summary Card */}
-      <div className={`rounded-3xl bg-gradient-to-br ${scoreTone} text-white p-7 sm:p-8 shadow-lg`}>
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-          <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
-              <Trophy className="h-3.5 w-3.5 text-amber-200" />
-              <span>
+      <div className={`rounded-2xl sm:rounded-3xl bg-gradient-to-br ${scoreTone} text-white p-5 sm:p-8 shadow-lg`}>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 sm:gap-6">
+          <div className="space-y-2 min-w-0">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold max-w-full">
+              <Trophy className="h-3.5 w-3.5 shrink-0 text-amber-200" />
+              <span className="truncate">
                 {session.learnerName} · {topicLabel}
                 {moduleLabel ? ` / ${moduleLabel}` : ''}
               </span>
@@ -100,41 +100,41 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
             <h1 className="text-2xl sm:text-3xl font-extrabold">
               {t.scoreHeading(session.scorePercent)}
             </h1>
-            <p className="text-sm sm:text-base text-white/90 max-w-xl">{praise}</p>
+            <p className="text-xs sm:text-base text-white/90 max-w-xl leading-relaxed">{praise}</p>
           </div>
 
-          <div className="grid grid-cols-3 gap-3 shrink-0">
-            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
-              <div className="text-2xl font-extrabold">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3 shrink-0">
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 px-2.5 sm:px-4 py-2.5 sm:py-3 text-center">
+              <div className="text-lg sm:text-2xl font-extrabold">
                 {session.correctCount}/{session.totalQuestions}
               </div>
-              <div className="text-xs text-white/85 mt-0.5">{t.statCorrectCount}</div>
+              <div className="text-[11px] sm:text-xs text-white/85 mt-0.5">{t.statCorrectCount}</div>
             </div>
-            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
-              <div className="text-2xl font-extrabold">{wrongCount}</div>
-              <div className="text-xs text-white/85 mt-0.5">{t.statWrongCount}</div>
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 px-2.5 sm:px-4 py-2.5 sm:py-3 text-center">
+              <div className="text-lg sm:text-2xl font-extrabold">{wrongCount}</div>
+              <div className="text-[11px] sm:text-xs text-white/85 mt-0.5">{t.statWrongCount}</div>
             </div>
-            <div className="rounded-2xl bg-white/15 px-4 py-3 text-center">
-              <div className="text-lg font-extrabold flex items-center justify-center gap-1 pt-0.5">
-                <Clock className="h-4 w-4" />
-                {t.formatDuration(mins, secs)}
+            <div className="rounded-xl sm:rounded-2xl bg-white/15 px-2.5 sm:px-4 py-2.5 sm:py-3 text-center">
+              <div className="text-sm sm:text-lg font-extrabold flex items-center justify-center gap-1 pt-0.5">
+                <Clock className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
+                <span className="truncate">{t.formatDuration(mins, secs)}</span>
               </div>
-              <div className="text-xs text-white/85 mt-1">{t.statDuration}</div>
+              <div className="text-[11px] sm:text-xs text-white/85 mt-1">{t.statDuration}</div>
             </div>
           </div>
         </div>
       </div>
 
       {/* Filter Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <h2 className="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
           <Filter className="h-4 w-4 text-indigo-600" />
           {t.reviewSectionTitle}
         </h2>
-        <div className="inline-flex rounded-xl bg-slate-200/70 p-1 text-xs font-semibold">
+        <div className="grid grid-cols-3 sm:inline-flex rounded-xl bg-slate-200/70 p-1 text-xs font-semibold w-full sm:w-auto">
           <button
             onClick={() => setFilter('all')}
-            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+            className={`rounded-lg px-2.5 sm:px-3 py-1.5 transition cursor-pointer text-center ${
               filter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
             }`}
           >
@@ -142,7 +142,7 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
           </button>
           <button
             onClick={() => setFilter('wrong')}
-            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+            className={`rounded-lg px-2.5 sm:px-3 py-1.5 transition cursor-pointer text-center ${
               filter === 'wrong' ? 'bg-white text-rose-700 shadow-xs' : 'text-slate-600'
             }`}
           >
@@ -150,7 +150,7 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
           </button>
           <button
             onClick={() => setFilter('correct')}
-            className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+            className={`rounded-lg px-2.5 sm:px-3 py-1.5 transition cursor-pointer text-center ${
               filter === 'correct' ? 'bg-white text-emerald-700 shadow-xs' : 'text-slate-600'
             }`}
           >
@@ -175,7 +175,7 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
             return (
               <div
                 key={`${item.questionId}-${idx}`}
-                className={`rounded-2xl bg-white border p-5 sm:p-6 space-y-3.5 shadow-xs ${
+                className={`rounded-2xl bg-white border p-4 sm:p-6 space-y-3.5 shadow-xs ${
                   item.isCorrect ? 'border-emerald-200/90' : 'border-rose-200'
                 }`}
               >
@@ -206,7 +206,7 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
                     {pickField(item.i18n, 'prompt', item.prompt)}
                   </h3>
                   {ctxText && (
-                    <p className="mt-1.5 rounded-xl bg-slate-50 px-4 py-2.5 text-sm sm:text-base font-medium text-slate-800 border border-slate-100">
+                    <p className="mt-1.5 rounded-xl bg-slate-50 px-3.5 sm:px-4 py-2.5 text-sm sm:text-base font-medium text-slate-800 border border-slate-100 break-words">
                       {ctxText}
                     </p>
                   )}

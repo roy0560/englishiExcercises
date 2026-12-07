@@ -56,38 +56,38 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
   return (
     <div className="space-y-8 animate-fade-in">
       {/* Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-700 to-violet-700 text-white p-7 sm:p-9 shadow-xl shadow-indigo-200/60">
+      <section className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-700 to-violet-700 text-white p-5 sm:p-9 shadow-xl shadow-indigo-200/60">
         <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/10 blur-2xl" />
         <div className="pointer-events-none absolute -bottom-20 left-1/3 h-56 w-56 rounded-full bg-sky-400/20 blur-2xl" />
 
-        <div className="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-          <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-1 text-xs font-medium backdrop-blur-xs">
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+        <div className="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 sm:gap-6">
+          <div className="space-y-2.5 sm:space-y-3 max-w-2xl">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-[11px] sm:text-xs font-medium backdrop-blur-xs">
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-300" />
               <span>{t.heroBadge}</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            <h1 className="text-xl sm:text-3xl font-extrabold tracking-tight leading-snug">
               {learner ? t.heroGreeting(learner.name) : t.heroGuest}
             </h1>
-            <p className="text-indigo-100 text-sm sm:text-base leading-relaxed">{t.heroDesc}</p>
+            <p className="text-indigo-100 text-xs sm:text-base leading-relaxed">{t.heroDesc}</p>
           </div>
 
           {learner && (
-            <div className="grid grid-cols-3 gap-3 sm:gap-4 shrink-0">
-              <div className="rounded-2xl bg-white/12 backdrop-blur-xs border border-white/15 px-4 py-3 text-center">
-                <div className="text-2xl font-extrabold">{learner.summary.sessionCount}</div>
-                <div className="text-xs text-indigo-100 mt-0.5">{t.statSessions}</div>
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 shrink-0">
+              <div className="rounded-xl sm:rounded-2xl bg-white/12 backdrop-blur-xs border border-white/15 px-2 sm:px-4 py-2.5 sm:py-3 text-center">
+                <div className="text-xl sm:text-2xl font-extrabold">{learner.summary.sessionCount}</div>
+                <div className="text-[11px] sm:text-xs text-indigo-100 mt-0.5 leading-tight">{t.statSessions}</div>
               </div>
-              <div className="rounded-2xl bg-white/12 backdrop-blur-xs border border-white/15 px-4 py-3 text-center">
-                <div className="text-2xl font-extrabold">{learner.summary.avgScore}%</div>
-                <div className="text-xs text-indigo-100 mt-0.5">{t.statAvgScore}</div>
+              <div className="rounded-xl sm:rounded-2xl bg-white/12 backdrop-blur-xs border border-white/15 px-2 sm:px-4 py-2.5 sm:py-3 text-center">
+                <div className="text-xl sm:text-2xl font-extrabold">{learner.summary.avgScore}%</div>
+                <div className="text-[11px] sm:text-xs text-indigo-100 mt-0.5 leading-tight">{t.statAvgScore}</div>
               </div>
               <button
                 onClick={onOpenHistory}
-                className="rounded-2xl bg-white text-indigo-700 hover:bg-indigo-50 px-4 py-3 text-center transition shadow-sm cursor-pointer"
+                className="rounded-xl sm:rounded-2xl bg-white text-indigo-700 hover:bg-indigo-50 px-2 sm:px-4 py-2.5 sm:py-3 text-center transition shadow-sm cursor-pointer"
               >
-                <div className="text-2xl font-extrabold">{learner.summary.bestScore}%</div>
-                <div className="text-xs font-semibold text-indigo-600 mt-0.5">{t.statBestReview}</div>
+                <div className="text-xl sm:text-2xl font-extrabold">{learner.summary.bestScore}%</div>
+                <div className="text-[11px] sm:text-xs font-semibold text-indigo-600 mt-0.5 leading-tight">{t.statBestReview}</div>
               </button>
             </div>
           )}
@@ -134,39 +134,39 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
                 <div
                   key={topic.slug}
                   onClick={() => onSelectTopic(topic.slug)}
-                  className="group relative flex flex-col justify-between rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-7 shadow-xs hover:shadow-xl hover:shadow-indigo-100/70 hover:border-indigo-300 transition-all duration-200 cursor-pointer"
+                  className="group relative flex flex-col justify-between rounded-2xl sm:rounded-3xl bg-white border border-slate-200/90 p-5 sm:p-7 shadow-xs hover:shadow-xl hover:shadow-indigo-100/70 hover:border-indigo-300 transition-all duration-200 cursor-pointer"
                 >
                   <div>
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="flex items-center gap-3.5">
-                        <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex items-start sm:items-center gap-3 sm:gap-3.5 min-w-0">
+                        <div className="flex h-11 w-11 sm:h-13 sm:w-13 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
                           {getTopicIcon(topic.icon)}
                         </div>
-                        <div>
-                          <span className="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 mb-1">
+                        <div className="min-w-0">
+                          <span className="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold text-emerald-700 mb-1">
                             {t.topicOpenBadge(topic.moduleCount, topic.questionCount)}
                           </span>
-                          <h3 className="text-xl font-bold text-slate-900 group-hover:text-indigo-700 transition-colors">
+                          <h3 className="text-lg sm:text-xl font-bold text-slate-900 group-hover:text-indigo-700 transition-colors leading-snug">
                             {pickField(topic.i18n, 'title', topic.title)}
                           </h3>
-                          <p className="text-xs font-medium text-slate-500 mt-0.5">
+                          <p className="text-xs font-medium text-slate-500 mt-0.5 break-words">
                             {pickField(topic.i18n, 'subtitle', topic.subtitle)}
                           </p>
                         </div>
                       </div>
                     </div>
 
-                    <p className="mt-4 text-sm text-slate-600 leading-relaxed">
+                    <p className="mt-3.5 sm:mt-4 text-sm text-slate-600 leading-relaxed">
                       {pickField(topic.i18n, 'description', topic.description)}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-5 border-t border-slate-100 space-y-3">
+                  <div className="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t border-slate-100 space-y-3">
                     {topic.progress && (
                       <div className="space-y-1.5">
-                        <div className="flex items-center justify-between text-xs">
+                        <div className="flex flex-wrap items-center justify-between gap-1 text-xs">
                           <span className="text-slate-500 font-medium inline-flex items-center gap-1">
-                            <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
+                            <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
                             {t.masteredCount(mastered, topic.questionCount)}
                           </span>
                           <span className="font-semibold text-indigo-600">
@@ -189,7 +189,7 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
                       </div>
                     )}
 
-                    <div className="flex items-center justify-between pt-1">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1">
                       <span className="text-xs text-slate-400">{t.topicCardMeta}</span>
                       <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 group-hover:translate-x-1 transition-transform">
                         {t.enterTopic}
@@ -248,7 +248,7 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
                     {pickField(slot.i18n, 'description', slot.description)}
                   </p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-slate-200/70 text-[11px] text-slate-400 font-mono">
+                <div className="mt-4 pt-3 border-t border-slate-200/70 text-[11px] text-slate-400 font-mono break-all">
                   content/topics/{slot.slug}.json
                 </div>
               </div>

@@ -40,21 +40,22 @@ export const NameGateModal: React.FC<NameGateModalProps> = ({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/45 backdrop-blur-xs p-4">
-      <div className="w-full max-w-md rounded-3xl bg-white shadow-2xl border border-slate-100 p-7 sm:p-8 animate-fade-in">
-        <div className="flex items-start justify-between gap-3 mb-5">
-          <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-200">
-              <BookOpen className="h-6 w-6" />
-            </div>
-            <div>
-              <h2 className="text-lg sm:text-xl font-bold text-slate-900">
-                {isSwitching ? t.switchLearnerTitle : t.welcomeTitle}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500">{t.welcomeSub}</p>
-            </div>
-          </div>
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/45 backdrop-blur-xs p-3.5 sm:p-4">
+      <div className="w-full max-w-md max-h-[92dvh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-slate-100 p-5 sm:p-8 animate-fade-in">
+        <div className="flex justify-end mb-3">
           <LanguageSwitcher compact />
+        </div>
+
+        <div className="flex items-center gap-3 mb-4 sm:mb-5">
+          <div className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-200">
+            <BookOpen className="h-5 w-5 sm:h-6 sm:w-6" />
+          </div>
+          <div className="min-w-0">
+            <h2 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+              {isSwitching ? t.switchLearnerTitle : t.welcomeTitle}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500">{t.welcomeSub}</p>
+          </div>
         </div>
 
         <p className="text-sm text-slate-600 leading-relaxed mb-6">

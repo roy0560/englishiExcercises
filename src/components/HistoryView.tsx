@@ -76,45 +76,45 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
           <p className="text-sm text-slate-500 mt-0.5">{t.historySub}</p>
         </div>
 
-        <div className="inline-flex rounded-2xl bg-slate-200/70 p-1 self-start sm:self-auto">
+        <div className="grid grid-cols-2 sm:inline-flex rounded-2xl bg-slate-200/70 p-1 w-full sm:w-auto">
           <button
             onClick={() => setTab('sessions')}
-            className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold transition cursor-pointer ${
+            className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
               tab === 'sessions' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
             }`}
           >
-            <History className="h-4 w-4" />
-            {t.tabSessions(data.sessions.length)}
+            <History className="h-4 w-4 shrink-0" />
+            <span className="truncate">{t.tabSessions(data.sessions.length)}</span>
           </button>
           <button
             onClick={() => setTab('wrong')}
-            className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold transition cursor-pointer ${
+            className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
               tab === 'wrong' ? 'bg-white text-rose-700 shadow-xs' : 'text-slate-600'
             }`}
           >
-            <Flame className="h-4 w-4" />
-            {t.tabWrongBank(data.wrongQuestions.length)}
+            <Flame className="h-4 w-4 shrink-0" />
+            <span className="truncate">{t.tabWrongBank(data.wrongQuestions.length)}</span>
           </button>
         </div>
       </div>
 
       {/* KPI Row */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
           <div className="text-xs font-medium text-slate-500">{t.kpiTotalSessions}</div>
-          <div className="text-2xl font-extrabold text-slate-900 mt-1">{data.summary.sessionCount}</div>
+          <div className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">{data.summary.sessionCount}</div>
         </div>
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
           <div className="text-xs font-medium text-slate-500">{t.kpiTotalAnswered}</div>
-          <div className="text-2xl font-extrabold text-slate-900 mt-1">{data.summary.totalAnswered}</div>
+          <div className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">{data.summary.totalAnswered}</div>
         </div>
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
           <div className="text-xs font-medium text-slate-500">{t.kpiAvgAccuracy}</div>
-          <div className="text-2xl font-extrabold text-indigo-600 mt-1">{data.summary.avgScore}%</div>
+          <div className="text-xl sm:text-2xl font-extrabold text-indigo-600 mt-1">{data.summary.avgScore}%</div>
         </div>
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
           <div className="text-xs font-medium text-slate-500">{t.kpiPendingWrong}</div>
-          <div className="text-2xl font-extrabold text-rose-600 mt-1">{data.wrongQuestions.length}</div>
+          <div className="text-xl sm:text-2xl font-extrabold text-rose-600 mt-1">{data.wrongQuestions.length}</div>
         </div>
       </div>
 
@@ -142,7 +142,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                           : t.modeQuizTag}
                       </span>
                     </div>
-                    <div className="flex items-center gap-3 text-xs text-slate-500">
+                    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500">
                       <span>{formatUtcToLocal(s.completedAt, locale)}</span>
                       <span>·</span>
                       <span className="inline-flex items-center gap-1">
@@ -194,7 +194,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                   <button
                     key={slug}
                     onClick={() => onPracticeWrong(slug)}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-rose-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-rose-100 hover:bg-rose-700 transition cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-rose-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-rose-100 hover:bg-rose-700 transition cursor-pointer"
                   >
                     <Play className="h-4 w-4 fill-current" />
                     {t.retryAllWrong(info.title, info.count)}

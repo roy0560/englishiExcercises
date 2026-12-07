@@ -173,9 +173,9 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     if (currentQ.type === 'fill_blank' && sentence.includes('______')) {
       const parts = sentence.split('______');
       return (
-        <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-5 py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
+        <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-4 py-3.5 sm:px-5 sm:py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed break-words">
           {parts[0]}
-          <span className="inline-block min-w-[88px] mx-1.5 border-b-2 border-indigo-500 px-2 py-0.5 text-center font-bold text-indigo-700 bg-indigo-50/70 rounded-t-md">
+          <span className="inline-block min-w-[76px] sm:min-w-[88px] mx-1 border-b-2 border-indigo-500 px-2 py-0.5 text-center font-bold text-indigo-700 bg-indigo-50/70 rounded-t-md">
             {currentAnswer.trim() || '______'}
           </span>
           {parts.slice(1).join('______')}
@@ -183,7 +183,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       );
     }
     return (
-      <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-5 py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
+      <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-4 py-3.5 sm:px-5 sm:py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed break-words">
         {sentence}
       </div>
     );
@@ -275,7 +275,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       </div>
 
       {/* Question Card */}
-      <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+      <div className="rounded-2xl sm:rounded-3xl bg-white border border-slate-200/90 p-4 sm:p-8 shadow-xs space-y-4 sm:space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700">
             <BookOpen className="h-3.5 w-3.5" />
@@ -323,16 +323,18 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                   type="button"
                   disabled={Boolean(currentCheck)}
                   onClick={() => setAnswerFor(currentQ.id, opt.value)}
-                  className={`flex items-center gap-3.5 rounded-2xl border p-4 text-left transition cursor-pointer disabled:cursor-default ${style}`}
+                  className={`flex items-start sm:items-center gap-3 sm:gap-3.5 rounded-2xl border p-3.5 sm:p-4 text-left transition cursor-pointer disabled:cursor-default ${style}`}
                 >
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${
+                    className={`flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${
                       selected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
                     }`}
                   >
                     {letter}
                   </span>
-                  <span className="text-sm sm:text-base leading-snug">{pick(opt.label)}</span>
+                  <span className="text-sm sm:text-base leading-snug break-words min-w-0">
+                    {pick(opt.label)}
+                  </span>
                 </button>
               );
             })}
@@ -389,7 +391,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                       type="button"
                       disabled={Boolean(currentCheck)}
                       onClick={() => toggleClauseChip(currentQ.id, tok)}
-                      className="rounded-xl bg-indigo-600 text-white px-3.5 py-2 text-sm font-semibold shadow-xs hover:bg-indigo-700 cursor-pointer disabled:cursor-default"
+                      className="rounded-xl bg-indigo-600 text-white px-3 py-1.5 sm:px-3.5 sm:py-2 text-xs sm:text-sm font-semibold shadow-xs hover:bg-indigo-700 cursor-pointer disabled:cursor-default text-left break-words max-w-full"
                     >
                       {tok}
                     </button>
@@ -397,14 +399,14 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                 )}
               </div>
               {currentAnswer && (
-                <p className="mt-2 text-xs text-slate-500">
+                <p className="mt-2 text-xs text-slate-500 break-words">
                   {t.clausePreview}
                   <span className="font-mono font-semibold text-slate-800">{currentAnswer}</span>
                 </p>
               )}
             </div>
 
-            <div className="flex flex-wrap gap-2.5">
+            <div className="flex flex-wrap gap-2">
               {currentQ.options.map((opt) => {
                 const used = (clauseSelections[currentQ.id] || []).includes(opt.value);
                 return (
@@ -413,7 +415,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                     type="button"
                     disabled={Boolean(currentCheck) || used}
                     onClick={() => toggleClauseChip(currentQ.id, opt.value)}
-                    className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition cursor-pointer ${
+                    className={`rounded-xl border px-3.5 py-2 sm:px-4 sm:py-2.5 text-xs sm:text-sm font-semibold transition cursor-pointer text-left break-words max-w-full ${
                       used
                         ? 'border-slate-200 bg-slate-100 text-slate-300 cursor-not-allowed'
                         : 'border-slate-300 bg-white text-slate-800 hover:border-indigo-500 hover:bg-indigo-50 shadow-xs'
@@ -511,23 +513,23 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       </div>
 
       {/* Bottom Navigation & Final Submit */}
-      <div className="flex items-center justify-between gap-3 pt-1">
+      <div className="flex items-center justify-between gap-2.5 pt-1">
         <button
           type="button"
           disabled={currentIdx === 0}
           onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed shrink-0"
         >
           <ArrowLeft className="h-4 w-4" />
           {t.prevQuestion}
         </button>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2 min-w-0">
           {currentIdx < questions.length - 1 ? (
             <button
               type="button"
               onClick={() => setCurrentIdx((i) => Math.min(questions.length - 1, i + 1))}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer shrink-0"
             >
               {t.nextQuestion}
               <ArrowRight className="h-4 w-4" />
@@ -537,10 +539,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               type="button"
               disabled={submitting}
               onClick={handleSubmitAll}
-              className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-6 py-2.5 text-sm font-bold text-white shadow-md shadow-emerald-200 hover:bg-emerald-700 disabled:opacity-60 transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 sm:gap-2 rounded-xl bg-emerald-600 px-4 sm:px-6 py-2.5 text-xs sm:text-sm font-bold text-white shadow-md shadow-emerald-200 hover:bg-emerald-700 disabled:opacity-60 transition cursor-pointer"
             >
-              <Send className="h-4 w-4" />
-              {submitting ? t.submitting : t.submitAllBtn}
+              <Send className="h-4 w-4 shrink-0" />
+              <span className="truncate">{submitting ? t.submitting : t.submitAllBtn}</span>
             </button>
           )}
         </div>

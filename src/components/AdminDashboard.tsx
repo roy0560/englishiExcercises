@@ -219,51 +219,51 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       )}
 
       {/* KPI Cards */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
-          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
-            <span>{t.kpiPV}</span>
-            <Eye className="h-4 w-4 text-indigo-500" />
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
+          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold gap-1">
+            <span className="truncate">{t.kpiPV}</span>
+            <Eye className="h-4 w-4 shrink-0 text-indigo-500" />
           </div>
-          <div className="text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalVisits}</div>
-          <div className="text-xs text-slate-500 mt-1">
+          <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalVisits}</div>
+          <div className="text-[11px] sm:text-xs text-slate-500 mt-1">
             {t.kpiUV}
             <strong className="text-slate-700">{data.kpis.uniqueVisitors}</strong> · {t.kpiToday}{' '}
             <strong className="text-indigo-600">{data.kpis.todayVisits}</strong>
           </div>
         </div>
 
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
-          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
-            <span>{t.kpiLearners}</span>
-            <Users className="h-4 w-4 text-emerald-500" />
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
+          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold gap-1">
+            <span className="truncate">{t.kpiLearners}</span>
+            <Users className="h-4 w-4 shrink-0 text-emerald-500" />
           </div>
-          <div className="text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalLearners}</div>
-          <div className="text-xs text-slate-500 mt-1">
+          <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalLearners}</div>
+          <div className="text-[11px] sm:text-xs text-slate-500 mt-1">
             {t.kpiSessionsDone}{' '}
             <strong className="text-slate-700">{data.kpis.totalSessions}</strong> {t.kpiTimesUnit}
           </div>
         </div>
 
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
-          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
-            <span>{t.kpiSiteAvg}</span>
-            <TrendingUp className="h-4 w-4 text-amber-500" />
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
+          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold gap-1">
+            <span className="truncate">{t.kpiSiteAvg}</span>
+            <TrendingUp className="h-4 w-4 shrink-0 text-amber-500" />
           </div>
-          <div className="text-3xl font-extrabold text-indigo-600 mt-2">{data.kpis.avgScore}%</div>
-          <div className="text-xs text-slate-500 mt-1">
+          <div className="text-2xl sm:text-3xl font-extrabold text-indigo-600 mt-2">{data.kpis.avgScore}%</div>
+          <div className="text-[11px] sm:text-xs text-slate-500 mt-1">
             {t.kpiTotalAnswers}{' '}
             <strong className="text-slate-700">{data.kpis.totalAnswers}</strong> {t.kpiQuestionsUnit}
           </div>
         </div>
 
-        <div className="rounded-2xl bg-white border border-slate-200 p-5">
-          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold">
-            <span>{t.kpiBankSize}</span>
-            <Database className="h-4 w-4 text-violet-500" />
+        <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5">
+          <div className="flex items-center justify-between text-slate-500 text-xs font-semibold gap-1">
+            <span className="truncate">{t.kpiBankSize}</span>
+            <Database className="h-4 w-4 shrink-0 text-violet-500" />
           </div>
-          <div className="text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalQuestions}</div>
-          <div className="text-xs text-slate-500 mt-1">
+          <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">{data.kpis.totalQuestions}</div>
+          <div className="text-[11px] sm:text-xs text-slate-500 mt-1">
             {t.kpiActiveTopics}{' '}
             <strong className="text-slate-700">{data.kpis.activeTopics}</strong> {t.kpiTopicsUnit}
           </div>
@@ -272,28 +272,30 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
       {/* 14-day Visits Chart & Topic Inventory */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <div className="lg:col-span-2 rounded-2xl bg-white border border-slate-200 p-5 sm:p-6">
+        <div className="lg:col-span-2 rounded-2xl bg-white border border-slate-200 p-4 sm:p-6">
           <h2 className="text-base font-bold text-slate-900 mb-4">{t.dailyChartTitle}</h2>
           {data.dailyVisits.length === 0 ? (
             <p className="text-sm text-slate-400 py-8 text-center">{t.noVisitData}</p>
           ) : (
-            <div className="flex items-end gap-2 h-44 pt-4">
-              {data.dailyVisits.map((d) => {
-                const hPct = Math.max(8, Math.round((d.visits / maxDailyVisits) * 100));
-                return (
-                  <div key={d.day} className="flex-1 flex flex-col items-center gap-1.5 min-w-0">
-                    <span className="text-[11px] font-bold text-indigo-700">{d.visits}</span>
-                    <div className="w-full flex justify-center h-28 items-end">
-                      <div
-                        className="w-full max-w-[34px] rounded-t-lg bg-gradient-to-t from-indigo-600 to-indigo-400 transition-all"
-                        style={{ height: `${hPct}%` }}
-                        title={`${d.day}: ${d.visits} PV, ${d.uniqueVisitors} UV`}
-                      />
+            <div className="overflow-x-auto pb-1">
+              <div className="flex items-end gap-1.5 sm:gap-2 h-44 pt-4 min-w-[300px]">
+                {data.dailyVisits.map((d) => {
+                  const hPct = Math.max(8, Math.round((d.visits / maxDailyVisits) * 100));
+                  return (
+                    <div key={d.day} className="flex-1 flex flex-col items-center gap-1.5 min-w-[26px]">
+                      <span className="text-[11px] font-bold text-indigo-700">{d.visits}</span>
+                      <div className="w-full flex justify-center h-28 items-end">
+                        <div
+                          className="w-full max-w-[34px] rounded-t-lg bg-gradient-to-t from-indigo-600 to-indigo-400 transition-all"
+                          style={{ height: `${hPct}%` }}
+                          title={`${d.day}: ${d.visits} PV, ${d.uniqueVisitors} UV`}
+                        />
+                      </div>
+                      <span className="text-[10px] text-slate-400 truncate">{d.day.slice(5)}</span>
                     </div>
-                    <span className="text-[10px] text-slate-400 truncate">{d.day.slice(5)}</span>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
           )}
         </div>
@@ -336,33 +338,33 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </h2>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-sm text-left">
+          <table className="w-full text-sm text-left whitespace-nowrap">
             <thead className="bg-slate-50 text-xs text-slate-500 uppercase">
               <tr>
-                <th className="px-5 py-3">{t.colName}</th>
-                <th className="px-5 py-3">{t.colSessions}</th>
-                <th className="px-5 py-3">{t.colAnswered}</th>
-                <th className="px-5 py-3">{t.colAvg}</th>
-                <th className="px-5 py-3">{t.colBest}</th>
-                <th className="px-5 py-3">{t.colLastActive}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colName}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colSessions}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colAnswered}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colAvg}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colBest}</th>
+                <th className="px-4 sm:px-5 py-3">{t.colLastActive}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
               {data.learners.length === 0 ? (
                 <tr>
-                  <td colSpan={6} className="px-5 py-8 text-center text-slate-400">
+                  <td colSpan={6} className="px-4 sm:px-5 py-8 text-center text-slate-400">
                     {t.noLearners}
                   </td>
                 </tr>
               ) : (
                 data.learners.map((l) => (
                   <tr key={l.id} className="hover:bg-slate-50/70">
-                    <td className="px-5 py-3 font-bold text-slate-900">{l.name}</td>
-                    <td className="px-5 py-3 text-slate-700">{l.sessionCount}</td>
-                    <td className="px-5 py-3 text-slate-700">{l.totalQuestions}</td>
-                    <td className="px-5 py-3 font-semibold text-indigo-700">{l.avgScore}%</td>
-                    <td className="px-5 py-3 font-semibold text-emerald-700">{l.bestScore}%</td>
-                    <td className="px-5 py-3 text-xs text-slate-500">{formatUtc(l.lastActiveAt, locale)}</td>
+                    <td className="px-4 sm:px-5 py-3 font-bold text-slate-900">{l.name}</td>
+                    <td className="px-4 sm:px-5 py-3 text-slate-700">{l.sessionCount}</td>
+                    <td className="px-4 sm:px-5 py-3 text-slate-700">{l.totalQuestions}</td>
+                    <td className="px-4 sm:px-5 py-3 font-semibold text-indigo-700">{l.avgScore}%</td>
+                    <td className="px-4 sm:px-5 py-3 font-semibold text-emerald-700">{l.bestScore}%</td>
+                    <td className="px-4 sm:px-5 py-3 text-xs text-slate-500">{formatUtc(l.lastActiveAt, locale)}</td>
                   </tr>
                 ))
               )}
