@@ -14,8 +14,8 @@ function stripEndPeriod(str) {
   return str.replace(/[.]+$/, '').trim();
 }
 
-function msg(zhTW, zhCN, en) {
-  return { 'zh-TW': zhTW, 'zh-CN': zhCN, en };
+function msg(zhTW, zhCN, en, ja, th) {
+  return { 'zh-TW': zhTW, 'zh-CN': zhCN, en, ja, th };
 }
 
 export function gradeAnswer(question, rawUserAnswer) {
@@ -25,7 +25,7 @@ export function gradeAnswer(question, rawUserAnswer) {
   if (!userAnswer) {
     return {
       isCorrect: false,
-      feedbackNote: msg('未作答。', '未作答。', 'Not answered.'),
+      feedbackNote: msg('未作答。', '未作答。', 'Not answered.', '未回答です。', 'ยังไม่ได้ตอบ'),
     };
   }
 
@@ -57,7 +57,9 @@ export function gradeAnswer(question, rawUserAnswer) {
         feedbackNote: msg(
           '語序與逗號位置完全正確！',
           '语序和逗号位置完全正确！',
-          'Word order and comma placement are spot on!'
+          'Word order and comma placement are spot on!',
+          '語順もカンマの位置も完璧です！',
+          'ลำดับประโยคและตำแหน่งเครื่องหมายจุลภาคถูกต้องสมบูรณ์!'
         ),
       };
     }
@@ -73,12 +75,16 @@ export function gradeAnswer(question, rawUserAnswer) {
           ? msg(
               '語序對了，但缺少逗號！記住：從句在前時，中間必須加逗號。',
               '语序对了，但缺少逗号！记住：从句在前时，中间必须加逗号。',
-              'Right word order, but missing a comma! Remember: use a comma when the dependent clause comes first.'
+              'Right word order, but missing a comma! Remember: use a comma when the dependent clause comes first.',
+              '語順は合っていますが、カンマが抜けています！従属節が先に来るときはカンマが必要です。',
+              'เรียงประโยคถูกแล้ว แต่ขาดเครื่องหมายจุลภาค! จำไว้ว่าเมื่ออนุประโยคอยู่ข้างหน้า ต้องใส่จุลภาคคั่นเสมอ'
             )
           : msg(
               '語序對了，但多加了逗號！記住：主句在前接 because/when/if 等從句時，中間不要加逗號。',
               '语序对了，但多加了逗号！记住：主句在前接 because/when/if 等从句时，中间不要加逗号。',
-              'Right word order, but extra comma! Remember: no comma is needed before because/when/if when the main clause comes first.'
+              'Right word order, but extra comma! Remember: no comma is needed before because/when/if when the main clause comes first.',
+              '語順は合っていますが、不要なカンマが入っています！主節が先に来るとき、because/when/if などの前にカンマは不要です。',
+              'เรียงประโยคถูกแล้ว แต่ใส่จุลภาคเกินมา! เมื่อประโยคหลักอยู่ข้างหน้า ไม่ต้องใส่จุลภาคก่อน because/when/if'
             ),
       };
     }
@@ -87,7 +93,9 @@ export function gradeAnswer(question, rawUserAnswer) {
       feedbackNote: msg(
         '請核對分句先後順序與逗號位置。',
         '请核对分句先后顺序和逗号位置。',
-        'Please double-check the clause order and comma placement.'
+        'Please double-check the clause order and comma placement.',
+        '節の順番とカンマの位置をもう一度確認してください。',
+        'กรุณาตรวจสอบลำดับอนุประโยคและตำแหน่งจุลภาคอีกครั้ง'
       ),
     };
   }
@@ -107,9 +115,17 @@ export function gradeAnswer(question, rawUserAnswer) {
           ? msg(
               '語意與標點結構正確！（小提醒：正式寫作記得補上句尾句號 "."）',
               '语义和标点结构正确！（小提醒：正式写作记得补上句尾句号 "."）',
-              'Great meaning and structure! (Tip: remember to end formal sentences with a period ".")'
+              'Great meaning and structure! (Tip: remember to end formal sentences with a period ".")',
+              '意味も文構造もバッチリです！（ポイント：文末のピリオド "." も忘れずに）',
+              'ความหมายและโครงสร้างถูกต้อง! (เคล็ดลับ: อย่าลืมใส่จุด "." ท้ายประโยคในการเขียนทางการ)'
             )
-          : msg('完全正確，結構清晰！', '完全正确，结构清晰！', 'Perfect sentence and structure!'),
+          : msg(
+              '完全正確，結構清晰！',
+              '完全正确，结构清晰！',
+              'Perfect sentence and structure!',
+              '完璧な文構造です！',
+              'ถูกต้องสมบูรณ์และโครงสร้างชัดเจน!'
+            ),
       };
     }
 
@@ -127,12 +143,16 @@ export function gradeAnswer(question, rawUserAnswer) {
           ? msg(
               '主幹和連接詞選對了，但注意標點：主句在前時，because/when/if/unless 前通常不要加逗號！',
               '主干和连词选对了，但注意标点：主句在前时，because/when/if/unless 前通常不要加逗号！',
-              'Right clauses and conjunction, but watch the comma: usually no comma before because/when/if/unless when the main clause comes first!'
+              'Right clauses and conjunction, but watch the comma: usually no comma before because/when/if/unless when the main clause comes first!',
+              '節と接続詞は合っていますが、カンマに注意！主節が先に来るとき、because/when/if/unless の前には通常カンマを置きません。',
+              'เลือกประโยคและคำสันธานถูกแล้ว แต่ระวังจุลภาค: เมื่อประโยคหลักอยู่ข้างหน้า ปกติไม่ใส่จุลภาคหน้า because/when/if/unless!'
             )
           : msg(
               '主幹和連接詞選對了，但缺少逗號！從句放句首或用 , or / , and 連接兩個獨立主句時，必須加逗號。',
               '主干和连词选对了，但缺少逗号！从句放在句首或用 , or / , and 连接两个独立主句时，必须加逗号。',
-              'Right clauses and conjunction, but missing a comma! Add a comma after a front dependent clause or before coordinating conjunctions (, or / , and) joining two independent clauses.'
+              'Right clauses and conjunction, but missing a comma! Add a comma after a front dependent clause or before coordinating conjunctions (, or / , and) joining two independent clauses.',
+              '節と接続詞は合っていますが、カンマが抜けています！従属節が文頭に来るときや、2つの独立節を , or / , and でつなぐときはカンマが必要です。',
+              'เลือกประโยคและคำสันธานถูกแล้ว แต่ขาดจุลภาค! ต้องใส่จุลภาคหลังอนุประโยคที่อยู่ต้นประโยค หรือหน้า , or / , and เมื่อเชื่อมประโยคหลักสองประโยค'
             ),
       };
     }
@@ -142,7 +162,9 @@ export function gradeAnswer(question, rawUserAnswer) {
       feedbackNote: msg(
         '請對照參考答案，重點檢查：連接詞邏輯是否準確、分句順序與逗號是否規範。',
         '请对照参考答案，重点检查：连词逻辑是否准确、分句顺序与逗号是否规范。',
-        'Compare with the model answers: check the conjunction logic, clause order, and comma rules.'
+        'Compare with the model answers: check the conjunction logic, clause order, and comma rules.',
+        '解答例と見比べて、接続詞の論理関係・語順・カンマのルールを確認しましょう。',
+        'เปรียบเทียบกับคำตอบตัวอย่าง แล้วตรวจดูตรรกะของคำสันธาน ลำดับประโยค และกฎจุลภาค'
       ),
     };
   }

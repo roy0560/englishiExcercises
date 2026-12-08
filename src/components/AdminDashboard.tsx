@@ -27,7 +27,9 @@ function formatUtc(utcStr: string, locale: Locale) {
   if (!utcStr) return '-';
   const d = new Date(utcStr.includes('T') ? utcStr : `${utcStr.replace(' ', 'T')}Z`);
   if (Number.isNaN(d.getTime())) return utcStr;
-  return d.toLocaleString(locale === 'en' ? 'en-US' : locale, {
+  const intlLocale =
+    locale === 'en' ? 'en-US' : locale === 'ja' ? 'ja-JP' : locale === 'th' ? 'th-TH' : locale;
+  return d.toLocaleString(intlLocale, {
     month: '2-digit',
     day: '2-digit',
     hour: '2-digit',

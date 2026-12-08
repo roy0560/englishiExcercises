@@ -1,4 +1,4 @@
-export type Locale = 'zh-TW' | 'zh-CN' | 'en';
+export type Locale = 'zh-TW' | 'zh-CN' | 'en' | 'ja' | 'th';
 
 export type LocalizedText = string | Partial<Record<Locale, string>>;
 

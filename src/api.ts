@@ -1,5 +1,6 @@
 import type {
   AdminOverviewData,
+  I18nFieldMap,
   Learner,
   LearnerHistoryData,
   PracticeQuestion,
@@ -86,8 +87,8 @@ export const api = {
     if (params.learnerId) sp.set('learnerId', String(params.learnerId));
     if (params.limit) sp.set('limit', String(params.limit));
     return request<{
-      topic: { id: number; slug: string; title: string; i18n?: Record<string, string | Partial<Record<'zh-TW' | 'zh-CN' | 'en', string>>> };
-      module: { id: number; slug: string; title: string; i18n?: Record<string, string | Partial<Record<'zh-TW' | 'zh-CN' | 'en', string>>> } | null;
+      topic: { id: number; slug: string; title: string; i18n?: I18nFieldMap };
+      module: { id: number; slug: string; title: string; i18n?: I18nFieldMap } | null;
       mode: string;
       questions: PracticeQuestion[];
     }>(`/api/practice/questions?${sp.toString()}`);

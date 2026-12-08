@@ -1,41 +1,37 @@
 import React from 'react';
-import { Globe } from 'lucide-react';
+import { Globe, ChevronDown } from 'lucide-react';
 import { useI18n } from '../i18n';
 import type { Locale } from '../types';
 
 const OPTIONS: { code: Locale; label: string }[] = [
-  { code: 'zh-TW', label: '繁中' },
-  { code: 'zh-CN', label: '简中' },
-  { code: 'en', label: 'EN' },
+  { code: 'zh-TW', label: '繁體中文' },
+  { code: 'zh-CN', label: '简体中文' },
+  { code: 'en', label: 'English' },
+  { code: 'ja', label: '日本語' },
+  { code: 'th', label: 'ภาษาไทย' },
 ];
 
 export const LanguageSwitcher: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   const { locale, setLocale } = useI18n();
 
   return (
-    <div
-      className="inline-flex items-center rounded-xl bg-slate-100 border border-slate-200/80 p-0.5"
-      role="group"
-      aria-label="Language switcher"
-    >
-      {!compact && <Globe className="h-3.5 w-3.5 text-slate-400 ml-1.5 mr-1 hidden sm:block" />}
-      {OPTIONS.map((opt) => {
-        const active = locale === opt.code;
-        return (
-          <button
-            key={opt.code}
-            type="button"
-            onClick={() => setLocale(opt.code)}
-            className={`rounded-lg px-2 py-1 text-xs font-semibold transition cursor-pointer ${
-              active
-                ? 'bg-white text-indigo-700 shadow-xs'
-                : 'text-slate-500 hover:text-slate-800'
-            }`}
-          >
+    <div className="relative inline-flex items-center">
+      <Globe className="pointer-events-none absolute left-2.5 h-3.5 w-3.5 text-slate-400" />
+      <select
+        aria-label="Language"
+        value={locale}
+        onChange={(e) => setLocale(e.target.value as Locale)}
+        className={`appearance-none rounded-xl border border-slate-200/90 bg-slate-50 hover:bg-white hover:border-indigo-300 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-100 font-semibold text-slate-700 transition cursor-pointer ${
+          compact ? 'pl-7 pr-7 py-1.5 text-xs' : 'pl-8 pr-8 py-1.5 text-xs sm:text-sm'
+        }`}
+      >
+        {OPTIONS.map((opt) => (
+          <option key={opt.code} value={opt.code}>
             {opt.label}
-          </button>
-        );
-      })}
+          </option>
+        ))}
+      </select>
+      <ChevronDown className="pointer-events-none absolute right-2 h-3.5 w-3.5 text-slate-400" />
     </div>
   );
 };

@@ -4,17 +4,23 @@
     "title": {
       "zh-TW": "定語從句與關係代名詞",
       "zh-CN": "定语从句与关系代词",
-      "en": "Relative Clauses & Pronouns"
+      "en": "Relative Clauses & Pronouns",
+      "ja": "関係代名詞と関係節",
+      "th": "อนุประโยคคุณานุประโยคและสรรพนามเชื่อมความ"
     },
     "subtitle": {
       "zh-TW": "即將推出 · Relative Clauses (who / which / that / whose)",
       "zh-CN": "即将推出 · Relative Clauses (who / which / that / whose)",
-      "en": "Upcoming · Relative Clauses (who / which / that / whose)"
+      "en": "Upcoming · Relative Clauses (who / which / that / whose)",
+      "ja": "近日公開 · Relative Clauses (who / which / that / whose)",
+      "th": "เร็วๆ นี้ · Relative Clauses (who / which / that / whose)"
     },
     "description": {
       "zh-TW": "預留擴展板塊：將新課程筆記或照片放入 lerningContent 資料夾，即可快速擴充定語從句專項題庫。",
       "zh-CN": "预留扩展板块：将新课程笔记或照片放入 lerningContent 文件夹，即可快速扩充定语从句专项题库。",
-      "en": "Reserved expansion slot: drop new class notes or photos into lerningContent to generate a full Relative Clauses question bank."
+      "en": "Reserved expansion slot: drop new class notes or photos into lerningContent to generate a full Relative Clauses question bank.",
+      "ja": "拡張予定スロット：新しい教材写真やノートを lerningContent に追加すると、関係節の問題集をすぐ拡充できます。",
+      "th": "ช่องขยายบทเรียนสำรอง: ใส่รูปภาพหรือโน้ตบทเรียนใหม่ใน lerningContent เพื่อสร้างคลังข้อสอบเรื่อง Relative Clauses ได้ทันที"
     },
     "icon": "link",
     "color": "emerald",
@@ -26,17 +32,23 @@
     "title": {
       "zh-TW": "時態進階與假設語氣",
       "zh-CN": "时态进阶与虚拟语气",
-      "en": "Advanced Tenses & Conditionals"
+      "en": "Advanced Tenses & Conditionals",
+      "ja": "時制の応用と仮定法・条件文",
+      "th": "กาลขั้นสูงและประโยคเงื่อนไข"
     },
     "subtitle": {
       "zh-TW": "即將推出 · Perfect Tenses & Conditionals",
       "zh-CN": "即将推出 · Perfect Tenses & Conditionals",
-      "en": "Upcoming · Perfect Tenses & Conditionals"
+      "en": "Upcoming · Perfect Tenses & Conditionals",
+      "ja": "近日公開 · Perfect Tenses & Conditionals",
+      "th": "เร็วๆ นี้ · Perfect Tenses & Conditionals"
     },
     "description": {
       "zh-TW": "預留擴展板塊：支援隨時按學習進度新增現在完成式、過去完成式與各類條件句專題訓練。",
       "zh-CN": "预留扩展板块：支持随时按学习进度新增现在完成时、过去完成时与各类条件句专题训练。",
-      "en": "Reserved expansion slot: ready to expand with Perfect Tenses and Zero/1st/2nd/3rd Conditionals as your study progresses."
+      "en": "Reserved expansion slot: ready to expand with Perfect Tenses and Zero/1st/2nd/3rd Conditionals as your study progresses.",
+      "ja": "拡張予定スロット：学習進度に合わせて現在完了・過去完了・条件文の演習をいつでも追加できます。",
+      "th": "ช่องขยายบทเรียนสำรอง: พร้อมเพิ่มแบบฝึกหัด Perfect Tenses และ Conditionals ตามความก้าวหน้าการเรียน"
     },
     "icon": "clock",
     "color": "amber",
@@ -48,17 +60,23 @@
     "title": {
       "zh-TW": "自訂新學習板塊",
       "zh-CN": "自定义新学习板块",
-      "en": "Custom Next Grammar Topic"
+      "en": "Custom Next Grammar Topic",
+      "ja": "カスタム新規トピック枠",
+      "th": "หัวข้อไวยากรณ์ใหม่แบบกำหนดเอง"
     },
     "subtitle": {
       "zh-TW": "熱插拔擴展位 · 放入 ./lerningContent 即可生成",
       "zh-CN": "热插拔扩展位 · 放入 ./lerningContent 即可生成",
-      "en": "Extensible Slot · Drop files into ./lerningContent"
+      "en": "Extensible Slot · Drop files into ./lerningContent",
+      "ja": "拡張スロット · ./lerningContent に資料を追加して生成",
+      "th": "ช่องขยายอิสระ · เพิ่มไฟล์ใน ./lerningContent เพื่อสร้างบทเรียน"
     },
     "description": {
       "zh-TW": "架構已原生支援熱插拔題庫：只需在 content/topics/ 新增 JSON 檔案並點擊同步，頁面即自動呈現新板塊。",
       "zh-CN": "架构已原生支持热插拔题库：只需在 content/topics/ 添加新的 JSON 文件并点击同步，页面自动呈现新板块。",
-      "en": "Built for zero-code expansion: simply add a new JSON file under content/topics/ and click Sync to publish a new topic."
+      "en": "Built for zero-code expansion: simply add a new JSON file under content/topics/ and click Sync to publish a new topic.",
+      "ja": "コード変更なしで拡張可能：content/topics/ に新しい JSON を追加して同期するだけで自動公開されます。",
+      "th": "รองรับการขยายคลังข้อสอบโดยไม่ต้องแก้โค้ด เพียงเพิ่มไฟล์ JSON ใน content/topics/ แล้วกดซิงก์"
     },
     "icon": "plus-circle",
     "color": "violet",

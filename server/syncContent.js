@@ -9,7 +9,7 @@ function isLocalizedMap(val) {
     val !== null &&
     typeof val === 'object' &&
     !Array.isArray(val) &&
-    ('zh-TW' in val || 'zh-CN' in val || 'en' in val)
+    ('zh-TW' in val || 'zh-CN' in val || 'en' in val || 'ja' in val || 'th' in val)
   );
 }
 
@@ -17,7 +17,7 @@ function defaultText(val) {
   if (val == null) return '';
   if (typeof val === 'string') return val;
   if (isLocalizedMap(val)) {
-    return val['zh-TW'] ?? val['zh-CN'] ?? val.en ?? '';
+    return val['zh-TW'] ?? val['zh-CN'] ?? val.en ?? val.ja ?? val.th ?? '';
   }
   return String(val);
 }
