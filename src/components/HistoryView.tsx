@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   History,
   Flame,
@@ -10,6 +10,8 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
+import { getCorrectSpokenEnglish, stopSpeaking } from '../speech';
+import { AudioButton } from './AudioButton';
 import type { LearnerHistoryData, Locale } from '../types';
 
 interface HistoryViewProps {
@@ -43,6 +45,8 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
 }) => {
   const { locale, t, pickField } = useI18n();
   const [tab, setTab] = useState<'sessions' | 'wrong'>('sessions');
+
+  useEffect(() => () => stopSpeaking(), []);
 
   if (loading || !data) {
     return (
@@ -207,6 +211,12 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
               {data.wrongQuestions.map((wq) => {
                 const ctxText = pickField(wq.i18n, 'contextSentence', wq.contextSentence);
                 const tipText = pickField(wq.i18n, 'tip', wq.tip);
+                const spokenCorrect = getCorrectSpokenEnglish({
+                  type: wq.type,
+                  contextSentence: ctxText,
+                  acceptedAnswers: wq.acceptedAnswers,
+                  options: wq.options,
+                });
 
                 return (
                   <div
@@ -242,13 +252,24 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                           {wq.lastUserAnswer || t.notAnswered}
                         </span>
                       </div>
-                      <div className="rounded-xl bg-emerald-50 px-3.5 py-2.5 border border-emerald-200">
-                        <span className="text-xs text-emerald-700 font-semibold block">
-                          {t.standardAnswer}
-                        </span>
-                        <span className="font-semibold text-emerald-900">
-                          {wq.acceptedAnswers.join(' / ')}
-                        </span>
+                      <div className="rounded-xl bg-emerald-50 px-3.5 py-2.5 border border-emerald-200 space-y-2">
+                        <div>
+                          <span className="text-xs text-emerald-700 font-semibold block">
+                            {t.standardAnswer}
+                          </span>
+                          <span className="font-semibold text-emerald-900 break-words">
+                            {wq.acceptedAnswers.join(' / ')}
+                          </span>
+                        </div>
+                        {spokenCorrect && (
+                          <AudioButton
+                            text={spokenCorrect}
+                            audioId={`wrong-${wq.id}`}
+                            label={t.audioPlayCorrect}
+                            showSlow
+                            variant="emerald"
+                          />
+                        )}
                       </div>
                     </div>
 

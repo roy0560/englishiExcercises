@@ -13,6 +13,13 @@ import {
 } from 'lucide-react';
 import { api } from '../api';
 import { useI18n } from '../i18n';
+import {
+  extractSpokenEnglish,
+  getCorrectSpokenEnglish,
+  isEnglishSentence,
+  stopSpeaking,
+} from '../speech';
+import { AudioButton } from './AudioButton';
 import type { I18nFieldMap, PracticeQuestion, SessionDetail, SingleCheckResult } from '../types';
 
 interface PracticeSessionProps {
@@ -71,8 +78,15 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     const timer = setInterval(() => {
       setElapsedSeconds((prev) => prev + 1);
     }, 1000);
-    return () => clearInterval(timer);
+    return () => {
+      clearInterval(timer);
+      stopSpeaking();
+    };
   }, []);
+
+  useEffect(() => {
+    stopSpeaking();
+  }, [currentIdx]);
 
   const currentQ = questions[currentIdx];
   const currentAnswer = currentQ ? answers[currentQ.id] || '' : '';
@@ -167,24 +181,45 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
 
   const promptText = pickField(currentQ.i18n, 'prompt', currentQ.prompt);
   const contextText = pickField(currentQ.i18n, 'contextSentence', currentQ.contextSentence);
+  const spokenContext = extractSpokenEnglish(contextText);
+  const spokenCorrect = currentCheck
+    ? getCorrectSpokenEnglish({
+        type: currentQ.type,
+        contextSentence: contextText,
+        acceptedAnswers: currentCheck.acceptedAnswers,
+        options: currentQ.options,
+      })
+    : '';
 
   const renderContextSentence = (sentence: string) => {
     if (!sentence) return null;
-    if (currentQ.type === 'fill_blank' && sentence.includes('______')) {
-      const parts = sentence.split('______');
-      return (
-        <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-4 py-3.5 sm:px-5 sm:py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed break-words">
-          {parts[0]}
+    const content =
+      currentQ.type === 'fill_blank' && sentence.includes('______') ? (
+        <>
+          {sentence.split('______')[0]}
           <span className="inline-block min-w-[76px] sm:min-w-[88px] mx-1 border-b-2 border-indigo-500 px-2 py-0.5 text-center font-bold text-indigo-700 bg-indigo-50/70 rounded-t-md">
             {currentAnswer.trim() || '______'}
           </span>
-          {parts.slice(1).join('______')}
-        </div>
+          {sentence.split('______').slice(1).join('______')}
+        </>
+      ) : (
+        sentence
       );
-    }
+
     return (
-      <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-4 py-3.5 sm:px-5 sm:py-4 text-base sm:text-lg font-medium text-slate-900 leading-relaxed break-words">
-        {sentence}
+      <div className="rounded-2xl bg-slate-50 border border-slate-200/80 px-4 py-3.5 sm:px-5 sm:py-4 space-y-2.5">
+        <div className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed break-words">
+          {content}
+        </div>
+        {spokenContext && (
+          <div className="pt-0.5">
+            <AudioButton
+              text={spokenContext}
+              audioId={`practice-q-${currentQ.id}`}
+              showSlow
+            />
+          </div>
+        )}
       </div>
     );
   };
@@ -318,24 +353,38 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               }
 
               return (
-                <button
+                <div
                   key={opt.value}
-                  type="button"
-                  disabled={Boolean(currentCheck)}
-                  onClick={() => setAnswerFor(currentQ.id, opt.value)}
-                  className={`flex items-start sm:items-center gap-3 sm:gap-3.5 rounded-2xl border p-3.5 sm:p-4 text-left transition cursor-pointer disabled:cursor-default ${style}`}
+                  className={`flex items-start sm:items-center gap-2 rounded-2xl border transition ${style}`}
                 >
-                  <span
-                    className={`flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${
-                      selected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
-                    }`}
+                  <button
+                    type="button"
+                    disabled={Boolean(currentCheck)}
+                    onClick={() => setAnswerFor(currentQ.id, opt.value)}
+                    className="flex flex-1 items-start sm:items-center gap-3 sm:gap-3.5 p-3.5 sm:p-4 text-left cursor-pointer disabled:cursor-default min-w-0"
                   >
-                    {letter}
-                  </span>
-                  <span className="text-sm sm:text-base leading-snug break-words min-w-0">
-                    {pick(opt.label)}
-                  </span>
-                </button>
+                    <span
+                      className={`flex h-7 w-7 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold ${
+                        selected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
+                      }`}
+                    >
+                      {letter}
+                    </span>
+                    <span className="text-sm sm:text-base leading-snug break-words min-w-0 flex-1">
+                      {pick(opt.label)}
+                    </span>
+                  </button>
+                  {isEnglishSentence(pick(opt.label)) && (
+                    <div className="pr-3 pt-3.5 sm:pt-0 shrink-0">
+                      <AudioButton
+                        text={extractSpokenEnglish(pick(opt.label))}
+                        audioId={`practice-opt-${currentQ.id}-${opt.value}`}
+                        compact
+                        variant="subtle"
+                      />
+                    </div>
+                  )}
+                </div>
               );
             })}
           </div>
@@ -399,10 +448,20 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                 )}
               </div>
               {currentAnswer && (
-                <p className="mt-2 text-xs text-slate-500 break-words">
-                  {t.clausePreview}
-                  <span className="font-mono font-semibold text-slate-800">{currentAnswer}</span>
-                </p>
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-xs text-slate-500 break-words">
+                    {t.clausePreview}
+                    <span className="font-mono font-semibold text-slate-800">{currentAnswer}</span>
+                  </p>
+                  {extractSpokenEnglish(currentAnswer) && (
+                    <AudioButton
+                      text={extractSpokenEnglish(currentAnswer)}
+                      audioId={`practice-yours-${currentQ.id}`}
+                      label={t.audioPlayYours}
+                      variant="subtle"
+                    />
+                  )}
+                </div>
               )}
             </div>
 
@@ -440,7 +499,17 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               placeholder={t.combinePlaceholder}
               className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-base font-medium text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-100 disabled:bg-slate-50"
             />
-            <p className="text-xs text-slate-500">{t.combineChecklist}</p>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-xs text-slate-500">{t.combineChecklist}</p>
+              {extractSpokenEnglish(currentAnswer) && (
+                <AudioButton
+                  text={extractSpokenEnglish(currentAnswer)}
+                  audioId={`practice-combine-yours-${currentQ.id}`}
+                  label={t.audioPlayYours}
+                  variant="subtle"
+                />
+              )}
+            </div>
           </div>
         )}
 
@@ -489,11 +558,22 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               <p className="text-sm font-semibold text-slate-800">{pick(currentCheck.feedbackNote)}</p>
             )}
 
-            <div className="text-sm text-slate-800">
-              <span className="font-semibold text-slate-600">{t.modelAnswerLabel}</span>
-              <span className="font-mono font-bold text-emerald-800">
-                {currentCheck.acceptedAnswers.join('  /  ')}
-              </span>
+            <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-slate-800">
+              <div>
+                <span className="font-semibold text-slate-600">{t.modelAnswerLabel}</span>
+                <span className="font-mono font-bold text-emerald-800">
+                  {currentCheck.acceptedAnswers.join('  /  ')}
+                </span>
+              </div>
+              {spokenCorrect && (
+                <AudioButton
+                  text={spokenCorrect}
+                  audioId={`practice-correct-${currentQ.id}`}
+                  label={t.audioPlayCorrect}
+                  showSlow
+                  variant="emerald"
+                />
+              )}
             </div>
 
             <p className="text-sm text-slate-700 leading-relaxed whitespace-pre-line">

@@ -12,6 +12,8 @@ import {
   Star,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
+import { extractSpokenEnglish } from '../speech';
+import { AudioButton } from './AudioButton';
 import type { TopicDetailData } from '../types';
 
 interface TopicDetailProps {
@@ -267,10 +269,16 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                       ))}
                     </div>
                     <p className="text-xs sm:text-sm opacity-90">{pick(cat.summary)}</p>
-                    <ul className="space-y-1 text-xs sm:text-sm bg-white/75 rounded-xl p-3">
+                    <ul className="space-y-2 text-xs sm:text-sm bg-white/75 rounded-xl p-3">
                       {cat.examples.map((ex, i) => (
-                        <li key={i} className="leading-relaxed">
-                          • {ex}
+                        <li key={i} className="flex items-start justify-between gap-2 leading-relaxed">
+                          <span>• {ex}</span>
+                          <AudioButton
+                            text={extractSpokenEnglish(ex)}
+                            audioId={`guide-cat-${idx}-${i}`}
+                            compact
+                            variant="subtle"
+                          />
                         </li>
                       ))}
                     </ul>
@@ -289,8 +297,14 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                 {topic.grammarGuide.commaRule.rules.map((r, i) => (
                   <div key={i} className="rounded-xl bg-slate-50 border border-slate-200/80 p-4 space-y-1.5">
                     <div className="text-xs font-bold text-indigo-700">{pick(r.pattern)}</div>
-                    <div className="text-xs sm:text-sm font-semibold text-slate-900 font-mono bg-white rounded-lg px-3 py-2 border border-slate-100 break-words">
-                      {r.example}
+                    <div className="flex items-center justify-between gap-2 text-xs sm:text-sm font-semibold text-slate-900 font-mono bg-white rounded-lg px-3 py-2 border border-slate-100 break-words">
+                      <span>{r.example}</span>
+                      <AudioButton
+                        text={extractSpokenEnglish(r.example)}
+                        audioId={`guide-comma-${i}`}
+                        compact
+                        variant="subtle"
+                      />
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">{pick(r.note)}</p>
                   </div>

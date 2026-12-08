@@ -227,6 +227,11 @@ const messages = {
     errNoPracticeQuestions: '目前條件下沒有可練習的題目！',
     errLoadHistory: '載入練習紀錄失敗',
     errLoadSession: '載入紀錄詳情失敗',
+    audioPlay: '朗讀英語',
+    audioStop: '停止朗讀',
+    audioSlow: '慢速朗讀 (0.75x)',
+    audioPlayCorrect: '聽完整正確例句',
+    audioPlayYours: '試聽你的句子',
   },
 
   'zh-CN': {
@@ -445,6 +450,11 @@ const messages = {
     errNoPracticeQuestions: '当前条件下没有可练习的题目！',
     errLoadHistory: '加载练习记录失败',
     errLoadSession: '加载记录详情失败',
+    audioPlay: '朗读英语',
+    audioStop: '停止朗读',
+    audioSlow: '慢速朗读 (0.75x)',
+    audioPlayCorrect: '听完整正确例句',
+    audioPlayYours: '试听你的句子',
   },
 
   en: {
@@ -664,6 +674,11 @@ const messages = {
     errNoPracticeQuestions: 'No questions available for this selection!',
     errLoadHistory: 'Failed to load history',
     errLoadSession: 'Failed to load session details',
+    audioPlay: 'Listen',
+    audioStop: 'Stop',
+    audioSlow: 'Slow speed (0.75x)',
+    audioPlayCorrect: 'Listen to Correct Sentence',
+    audioPlayYours: 'Hear Your Sentence',
   },
 
   ja: {
@@ -883,6 +898,11 @@ const messages = {
     errNoPracticeQuestions: '該当する問題がありません！',
     errLoadHistory: '学習履歴の読み込みに失敗しました',
     errLoadSession: '詳細の読み込みに失敗しました',
+    audioPlay: '英語を聞く',
+    audioStop: '停止',
+    audioSlow: 'ゆっくり聞く (0.75x)',
+    audioPlayCorrect: '正解の英文を聞く',
+    audioPlayYours: '自分の文を聞く',
   },
 
   th: {
@@ -1102,6 +1122,11 @@ const messages = {
     errNoPracticeQuestions: 'ไม่มีข้อสอบให้ฝึกในเงื่อนไขนี้!',
     errLoadHistory: 'โหลดประวัติการฝึกไม่สำเร็จ',
     errLoadSession: 'โหลดรายละเอียดชุดข้อสอบไม่สำเร็จ',
+    audioPlay: 'ฟังเสียงอังกฤษ',
+    audioStop: 'หยุด',
+    audioSlow: 'ฟังแบบช้า (0.75x)',
+    audioPlayCorrect: 'ฟังประโยคที่ถูกต้อง',
+    audioPlayYours: 'ฟังประโยคของคุณ',
   },
 } as const;
 

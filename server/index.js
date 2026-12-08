@@ -13,6 +13,28 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
 const bootSync = syncContentFromDisk();
 console.log(`[GrammarFlow] Synced content into ${getDbPath()}:`, bootSync);
 
+// Watch content/topics/*.json so edits / git pull / rsync auto-sync into SQLite without restart
+const topicsWatchDir = path.resolve(process.cwd(), 'content', 'topics');
+if (fs.existsSync(topicsWatchDir)) {
+  let syncTimer = null;
+  try {
+    fs.watch(topicsWatchDir, (_event, filename) => {
+      if (filename && !filename.endsWith('.json')) return;
+      clearTimeout(syncTimer);
+      syncTimer = setTimeout(() => {
+        try {
+          const summary = syncContentFromDisk();
+          console.log('[GrammarFlow] Auto-synced updated content JSON:', summary);
+        } catch (err) {
+          console.error('[GrammarFlow] Auto-sync error:', err.message);
+        }
+      }, 400);
+    });
+  } catch (err) {
+    console.warn('[GrammarFlow] File watcher unavailable:', err.message);
+  }
+}
+
 const app = express();
 app.set('trust proxy', true);
 app.use(cors());

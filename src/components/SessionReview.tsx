@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   CheckCircle2,
   XCircle,
@@ -10,6 +10,8 @@ import {
   Filter,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
+import { getCorrectSpokenEnglish, stopSpeaking } from '../speech';
+import { AudioButton } from './AudioButton';
 import type { QuestionOption, SessionDetail } from '../types';
 
 interface SessionReviewProps {
@@ -27,6 +29,8 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
 }) => {
   const { t, pick, pickField } = useI18n();
   const [filter, setFilter] = useState<'all' | 'wrong' | 'correct'>('all');
+
+  useEffect(() => () => stopSpeaking(), []);
 
   const wrongCount = session.totalQuestions - session.correctCount;
   const filteredItems = session.items.filter((item) => {
@@ -171,6 +175,12 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
             const tipText = pickField(item.i18n, 'tip', item.tip);
             const gpText = pickField(item.i18n, 'grammarPoint', item.grammarPoint);
             const ctxText = pickField(item.i18n, 'contextSentence', item.contextSentence);
+            const spokenCorrect = getCorrectSpokenEnglish({
+              type: item.type,
+              contextSentence: ctxText,
+              acceptedAnswers: item.acceptedAnswers,
+              options: item.options,
+            });
 
             return (
               <div
@@ -230,13 +240,24 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
                     </div>
                   </div>
 
-                  <div className="rounded-xl bg-emerald-50/50 border border-emerald-200/80 px-4 py-3">
-                    <div className="text-xs font-semibold text-slate-500 mb-1">{t.standardAnswer}</div>
+                <div className="rounded-xl bg-emerald-50/50 border border-emerald-200/80 px-4 py-3 space-y-2">
+                    <div className="text-xs font-semibold text-slate-500">{t.standardAnswer}</div>
                     <div className="font-semibold text-emerald-900 break-words">
                       {item.acceptedAnswers
                         .map((ans) => displayOptionLabel(ans, item.options))
                         .join('  /  ')}
                     </div>
+                    {spokenCorrect && (
+                      <div className="pt-0.5">
+                        <AudioButton
+                          text={spokenCorrect}
+                          audioId={`review-${item.questionId}-${idx}`}
+                          label={t.audioPlayCorrect}
+                          showSlow
+                          variant="emerald"
+                        />
+                      </div>
+                    )}
                   </div>
                 </div>
 
