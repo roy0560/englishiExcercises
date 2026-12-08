@@ -324,6 +324,7 @@ app.get('/api/practice/questions', (req, res) => {
 
   let rows = [];
   let moduleInfo = null;
+  let inProgressSession = null;
 
   if (mode === 'module') {
     const mod = db
@@ -347,6 +348,33 @@ app.get('/api/practice/questions', (req, res) => {
          ORDER BY q.sort_order ASC, q.id ASC`
       )
       .all(mod.id);
+
+    if (learnerId) {
+      const openSess = db
+        .prepare(
+          `SELECT id, duration_seconds AS durationSeconds
+           FROM practice_sessions
+           WHERE learner_id = ? AND topic_id = ? AND module_id = ? AND mode = 'module' AND status = 'in_progress'
+           ORDER BY id DESC
+           LIMIT 1`
+        )
+        .get(Number(learnerId), topic.id, mod.id);
+
+      if (openSess) {
+        const savedRows = db
+          .prepare(`SELECT question_id AS questionId, user_answer AS userAnswer FROM practice_answers WHERE session_id = ?`)
+          .all(openSess.id);
+        const savedMap = {};
+        for (const r of savedRows) {
+          savedMap[r.questionId] = r.userAnswer;
+        }
+        inProgressSession = {
+          sessionId: openSess.id,
+          durationSeconds: openSess.durationSeconds || 0,
+          answers: savedMap,
+        };
+      }
+    }
   } else if (mode === 'wrong_review') {
     if (!learnerId) {
       return res.status(400).json({ error: 'LEARNER_REQUIRED' });
@@ -391,8 +419,152 @@ app.get('/api/practice/questions', (req, res) => {
     },
     module: moduleInfo,
     mode,
+    inProgressSession,
     questions: rows.map(toClientQuestion),
   });
+});
+
+// Save a single question answer immediately to SQLite (progressive per-question persistence)
+app.post('/api/practice/save-answer', (req, res) => {
+  const {
+    sessionId: incomingSessionId,
+    learnerId,
+    topicSlug,
+    moduleSlug,
+    mode = 'module',
+    totalQuestions = 1,
+    durationSeconds = 0,
+    questionId,
+    userAnswer: rawUserAnswer = '',
+    reveal = false,
+  } = req.body || {};
+
+  if (!learnerId || !questionId) {
+    return res.status(400).json({ error: 'INCOMPLETE_SAVE' });
+  }
+
+  const learner = db.prepare(`SELECT * FROM learners WHERE id = ?`).get(Number(learnerId));
+  if (!learner) {
+    return res.status(404).json({ error: 'LEARNER_NOT_FOUND' });
+  }
+
+  const question = db.prepare(`SELECT * FROM questions WHERE id = ?`).get(String(questionId));
+  if (!question) {
+    return res.status(404).json({ error: 'QUESTION_NOT_FOUND' });
+  }
+
+  const topic = topicSlug
+    ? db.prepare(`SELECT * FROM topics WHERE slug = ?`).get(String(topicSlug))
+    : db.prepare(`SELECT * FROM topics WHERE id = ?`).get(question.topic_id);
+  if (!topic) {
+    return res.status(404).json({ error: 'TOPIC_NOT_FOUND' });
+  }
+
+  let moduleId = null;
+  if (moduleSlug) {
+    const mod = db
+      .prepare(`SELECT id FROM modules WHERE topic_id = ? AND slug = ?`)
+      .get(topic.id, String(moduleSlug));
+    if (mod) moduleId = mod.id;
+  }
+
+  const userAnswer = String(rawUserAnswer ?? '').trim();
+  const graded = gradeAnswer(question, userAnswer);
+  const safeTotal = Math.max(1, Number(totalQuestions) || 1);
+  const safeDuration = Math.max(0, Math.round(Number(durationSeconds) || 0));
+
+  let sessionId = incomingSessionId ? Number(incomingSessionId) : null;
+  let savedCount = 0;
+
+  db.exec('BEGIN');
+  try {
+    if (sessionId) {
+      const existingSess = db
+        .prepare(`SELECT id, total_questions FROM practice_sessions WHERE id = ? AND learner_id = ?`)
+        .get(sessionId, learner.id);
+      if (!existingSess) {
+        sessionId = null;
+      }
+    }
+
+    if (!sessionId) {
+      const info = db
+        .prepare(
+          `INSERT INTO practice_sessions
+            (learner_id, topic_id, module_id, mode, status, total_questions, correct_count, score_percent, duration_seconds)
+           VALUES (?, ?, ?, ?, 'in_progress', ?, 0, 0, ?)`
+        )
+        .run(learner.id, topic.id, moduleId, String(mode), safeTotal, safeDuration);
+      sessionId = Number(info.lastInsertRowid);
+    }
+
+    const existingAns = db
+      .prepare(`SELECT id FROM practice_answers WHERE session_id = ? AND question_id = ?`)
+      .get(sessionId, question.id);
+
+    if (existingAns) {
+      db.prepare(
+        `UPDATE practice_answers
+         SET user_answer = ?, is_correct = ?, answered_at = datetime('now')
+         WHERE id = ?`
+      ).run(userAnswer, graded.isCorrect ? 1 : 0, existingAns.id);
+    } else {
+      db.prepare(
+        `INSERT INTO practice_answers (session_id, learner_id, question_id, user_answer, is_correct)
+         VALUES (?, ?, ?, ?, ?)`
+      ).run(sessionId, learner.id, question.id, userAnswer, graded.isCorrect ? 1 : 0);
+    }
+
+    const stats = db
+      .prepare(
+        `SELECT
+          COUNT(*) AS savedCount,
+          COALESCE(SUM(is_correct), 0) AS correctCount
+         FROM practice_answers
+         WHERE session_id = ?`
+      )
+      .get(sessionId);
+
+    savedCount = stats.savedCount;
+    const scorePercent = Math.round((stats.correctCount / safeTotal) * 100);
+
+    db.prepare(
+      `UPDATE practice_sessions
+       SET total_questions = ?,
+           correct_count = ?,
+           score_percent = ?,
+           duration_seconds = ?,
+           completed_at = datetime('now')
+       WHERE id = ?`
+    ).run(safeTotal, stats.correctCount, scorePercent, safeDuration, sessionId);
+
+    db.prepare(`UPDATE learners SET last_active_at = datetime('now') WHERE id = ?`).run(learner.id);
+    db.exec('COMMIT');
+  } catch (err) {
+    db.exec('ROLLBACK');
+    throw err;
+  }
+
+  const payload = {
+    sessionId,
+    questionId: question.id,
+    savedCount,
+    savedAt: new Date().toISOString(),
+  };
+
+  if (reveal) {
+    Object.assign(payload, {
+      isCorrect: graded.isCorrect,
+      feedbackNote: graded.feedbackNote,
+      acceptedAnswers: parseJsonSafe(question.accepted_answers_json, []),
+      explanation: question.explanation,
+      grammarPoint: question.grammar_point,
+      tip: question.tip,
+      i18n: parseJsonSafe(question.i18n_json, {}),
+    });
+  }
+
+  res.json(payload);
 });
 
 app.post('/api/practice/check-single', (req, res) => {
@@ -416,8 +588,15 @@ app.post('/api/practice/check-single', (req, res) => {
 });
 
 app.post('/api/practice/submit', (req, res) => {
-  const { learnerId, topicSlug, moduleSlug, mode = 'module', durationSeconds = 0, answers = [] } =
-    req.body || {};
+  const {
+    sessionId: incomingSessionId,
+    learnerId,
+    topicSlug,
+    moduleSlug,
+    mode = 'module',
+    durationSeconds = 0,
+    answers = [],
+  } = req.body || {};
 
   if (!learnerId || !Array.isArray(answers) || answers.length === 0) {
     return res.status(400).json({ error: 'INCOMPLETE_SUBMISSION' });
@@ -482,36 +661,67 @@ app.post('/api/practice/submit', (req, res) => {
 
   const totalQuestions = gradedItems.length;
   const scorePercent = Math.round((correctCount / totalQuestions) * 100);
+  const safeDuration = Math.max(0, Math.round(Number(durationSeconds) || 0));
 
-  let sessionId;
+  let sessionId = incomingSessionId ? Number(incomingSessionId) : null;
   db.exec('BEGIN');
   try {
-    const info = db
-      .prepare(
-        `INSERT INTO practice_sessions
-          (learner_id, topic_id, module_id, mode, total_questions, correct_count, score_percent, duration_seconds)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
-      )
-      .run(
-        learner.id,
-        topic.id,
-        moduleId,
-        String(mode),
-        totalQuestions,
-        correctCount,
-        scorePercent,
-        Math.max(0, Math.round(Number(durationSeconds) || 0))
-      );
+    if (sessionId) {
+      const existingSess = db
+        .prepare(`SELECT id FROM practice_sessions WHERE id = ? AND learner_id = ?`)
+        .get(sessionId, learner.id);
+      if (!existingSess) sessionId = null;
+    }
 
-    sessionId = Number(info.lastInsertRowid);
+    if (sessionId) {
+      db.prepare(
+        `UPDATE practice_sessions
+         SET status = 'completed',
+             total_questions = ?,
+             correct_count = ?,
+             score_percent = ?,
+             duration_seconds = ?,
+             completed_at = datetime('now')
+         WHERE id = ?`
+      ).run(totalQuestions, correctCount, scorePercent, safeDuration, sessionId);
+    } else {
+      const info = db
+        .prepare(
+          `INSERT INTO practice_sessions
+            (learner_id, topic_id, module_id, mode, status, total_questions, correct_count, score_percent, duration_seconds)
+           VALUES (?, ?, ?, ?, 'completed', ?, ?, ?, ?)`
+        )
+        .run(
+          learner.id,
+          topic.id,
+          moduleId,
+          String(mode),
+          totalQuestions,
+          correctCount,
+          scorePercent,
+          safeDuration
+        );
+      sessionId = Number(info.lastInsertRowid);
+    }
 
+    const findAns = db.prepare(
+      `SELECT id FROM practice_answers WHERE session_id = ? AND question_id = ?`
+    );
+    const updateAns = db.prepare(
+      `UPDATE practice_answers SET user_answer = ?, is_correct = ?, answered_at = datetime('now') WHERE id = ?`
+    );
     const insertAns = db.prepare(
       `INSERT INTO practice_answers (session_id, learner_id, question_id, user_answer, is_correct)
        VALUES (?, ?, ?, ?, ?)`
     );
 
     for (const g of gradedItems) {
-      insertAns.run(sessionId, learner.id, g.questionId, g.userAnswer, g.isCorrect ? 1 : 0);
+      const existing = findAns.get(sessionId, g.questionId);
+      if (existing) {
+        updateAns.run(g.userAnswer, g.isCorrect ? 1 : 0, existing.id);
+      } else {
+        insertAns.run(sessionId, learner.id, g.questionId, g.userAnswer, g.isCorrect ? 1 : 0);
+      }
     }
 
     db.prepare(`UPDATE learners SET last_active_at = datetime('now') WHERE id = ?`).run(learner.id);
@@ -530,10 +740,11 @@ app.post('/api/practice/submit', (req, res) => {
     moduleTitle,
     moduleI18n,
     mode,
+    status: 'completed',
     totalQuestions,
     correctCount,
     scorePercent,
-    durationSeconds: Math.max(0, Math.round(Number(durationSeconds) || 0)),
+    durationSeconds: safeDuration,
     items: gradedItems,
   });
 });
@@ -564,11 +775,13 @@ app.get('/api/learners/:learnerId/history', (req, res) => {
       `SELECT
         ps.id,
         ps.mode,
+        ps.status,
         ps.total_questions AS totalQuestions,
         ps.correct_count AS correctCount,
         ps.score_percent AS scorePercent,
         ps.duration_seconds AS durationSeconds,
         ps.completed_at AS completedAt,
+        (SELECT COUNT(*) FROM practice_answers pa WHERE pa.session_id = ps.id) AS answeredCount,
         t.slug AS topicSlug,
         t.title AS topicTitle,
         t.i18n_json AS topicI18nJson,
@@ -585,6 +798,8 @@ app.get('/api/learners/:learnerId/history', (req, res) => {
     .map((s) => ({
       id: s.id,
       mode: s.mode,
+      status: s.status || 'completed',
+      answeredCount: s.answeredCount,
       totalQuestions: s.totalQuestions,
       correctCount: s.correctCount,
       scorePercent: s.scorePercent,
@@ -798,6 +1013,7 @@ app.get('/api/admin/overview', requireAdmin, (_req, res) => {
         m.title AS moduleTitle,
         m.i18n_json AS moduleI18nJson,
         ps.mode,
+        ps.status,
         ps.total_questions AS totalQuestions,
         ps.correct_count AS correctCount,
         ps.score_percent AS scorePercent,
@@ -819,6 +1035,7 @@ app.get('/api/admin/overview', requireAdmin, (_req, res) => {
       moduleTitle: s.moduleTitle,
       moduleI18n: parseJsonSafe(s.moduleI18nJson, {}),
       mode: s.mode,
+      status: s.status || 'completed',
       totalQuestions: s.totalQuestions,
       correctCount: s.correctCount,
       scorePercent: s.scorePercent,

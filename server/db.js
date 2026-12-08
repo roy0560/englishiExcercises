@@ -78,6 +78,7 @@ db.exec(`
     topic_id INTEGER NOT NULL,
     module_id INTEGER,
     mode TEXT NOT NULL DEFAULT 'module',
+    status TEXT NOT NULL DEFAULT 'completed',
     total_questions INTEGER NOT NULL,
     correct_count INTEGER NOT NULL,
     score_percent INTEGER NOT NULL,
@@ -118,13 +119,22 @@ db.exec(`
   CREATE INDEX IF NOT EXISTS idx_visits_time ON site_visits(visited_at DESC);
 `);
 
-// Safe migration for existing databases created before i18n_json was added
+// Safe migration for existing databases created before i18n_json / status were added
 for (const table of ['topics', 'modules', 'questions']) {
   const cols = db.prepare(`PRAGMA table_info(${table})`).all();
   if (!cols.some((c) => c.name === 'i18n_json')) {
     db.exec(`ALTER TABLE ${table} ADD COLUMN i18n_json TEXT DEFAULT '{}'`);
   }
 }
+
+{
+  const psCols = db.prepare(`PRAGMA table_info(practice_sessions)`).all();
+  if (!psCols.some((c) => c.name === 'status')) {
+    db.exec(`ALTER TABLE practice_sessions ADD COLUMN status TEXT NOT NULL DEFAULT 'completed'`);
+  }
+}
+
+db.exec(`CREATE INDEX IF NOT EXISTS idx_answers_session_q ON practice_answers(session_id, question_id);`);
 
 export function getDbPath() {
   return dbPath;

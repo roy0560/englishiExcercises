@@ -1,10 +1,12 @@
 import type {
   AdminOverviewData,
   I18nFieldMap,
+  InProgressSession,
   Learner,
   LearnerHistoryData,
   PracticeQuestion,
   PublicStats,
+  SaveAnswerResult,
   SessionDetail,
   SingleCheckResult,
   TopicDetailData,
@@ -90,8 +92,27 @@ export const api = {
       topic: { id: number; slug: string; title: string; i18n?: I18nFieldMap };
       module: { id: number; slug: string; title: string; i18n?: I18nFieldMap } | null;
       mode: string;
+      inProgressSession: InProgressSession | null;
       questions: PracticeQuestion[];
     }>(`/api/practice/questions?${sp.toString()}`);
+  },
+
+  saveAnswer(payload: {
+    sessionId?: number | null;
+    learnerId: number;
+    topicSlug: string;
+    moduleSlug?: string;
+    mode: string;
+    totalQuestions: number;
+    durationSeconds: number;
+    questionId: string;
+    userAnswer: string;
+    reveal?: boolean;
+  }) {
+    return request<SaveAnswerResult>('/api/practice/save-answer', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
   },
 
   checkSingleAnswer(questionId: string, userAnswer: string) {
@@ -102,6 +123,7 @@ export const api = {
   },
 
   submitPractice(payload: {
+    sessionId?: number | null;
     learnerId: number;
     topicSlug: string;
     moduleSlug?: string;

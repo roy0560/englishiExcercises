@@ -43,7 +43,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
   onViewSession,
   onPracticeWrong,
 }) => {
-  const { locale, t, pickField } = useI18n();
+  const { locale, t, pick, pickField } = useI18n();
   const [tab, setTab] = useState<'sessions' | 'wrong'>('sessions');
 
   useEffect(() => () => stopSpeaking(), []);
@@ -147,6 +147,11 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                           ? t.modeWrongTag
                           : t.modeQuizTag}
                       </span>
+                      {s.status === 'in_progress' && (
+                        <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                          {t.statusInProgress}
+                        </span>
+                      )}
                     </div>
                     <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500">
                       <span>{formatUtcToLocal(s.completedAt, locale)}</span>
@@ -242,6 +247,50 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                         {ctxText}
                       </p>
                     )}
+
+                    {wq.options &&
+                      wq.options.length > 0 &&
+                      (wq.type === 'single_choice' ||
+                        wq.type === 'category_match' ||
+                        wq.type === 'error_correction') && (
+                        <div className="grid grid-cols-1 gap-1.5">
+                          {wq.options.map((opt, optIdx) => {
+                            const letter = String.fromCharCode(65 + optIdx);
+                            const optLabel = pick(opt.label, opt.value);
+                            const isAccepted = wq.acceptedAnswers.some(
+                              (a) => a.toLowerCase() === opt.value.toLowerCase()
+                            );
+                            const isLastPick =
+                              (wq.lastUserAnswer || '').toLowerCase() === opt.value.toLowerCase();
+                            const cls = isAccepted
+                              ? 'border-emerald-300 bg-emerald-50 text-emerald-950 font-semibold'
+                              : isLastPick
+                              ? 'border-rose-300 bg-rose-50 text-rose-950 font-semibold'
+                              : 'border-slate-200/80 bg-slate-50/50 text-slate-600';
+                            return (
+                              <div
+                                key={opt.value}
+                                className={`flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs sm:text-sm ${cls}`}
+                              >
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <span className="font-bold">{letter}.</span>
+                                  <span className="break-words">{optLabel}</span>
+                                </div>
+                                {isAccepted && (
+                                  <span className="shrink-0 text-[11px] font-bold text-emerald-700">
+                                    ✓ {t.optionBadgeCorrect}
+                                  </span>
+                                )}
+                                {!isAccepted && isLastPick && (
+                                  <span className="shrink-0 text-[11px] font-bold text-rose-700">
+                                    ✗ {t.optionBadgeYourWrong}
+                                  </span>
+                                )}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      )}
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
                       <div className="rounded-xl bg-rose-50 px-3.5 py-2.5 border border-rose-200">

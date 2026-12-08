@@ -10,6 +10,7 @@ import { api } from './api';
 import { useI18n } from './i18n';
 import type {
   I18nFieldMap,
+  InProgressSession,
   Learner,
   LearnerHistoryData,
   PracticeQuestion,
@@ -39,6 +40,7 @@ type AppView =
       moduleTitle?: string;
       moduleI18n?: I18nFieldMap;
       mode: 'module' | 'quiz' | 'wrong_review';
+      inProgressSession: InProgressSession | null;
       questions: PracticeQuestion[];
     }
   | {
@@ -225,6 +227,7 @@ export default function App() {
         moduleTitle: res.module?.title,
         moduleI18n: res.module?.i18n,
         mode: config.mode,
+        inProgressSession: res.inProgressSession,
         questions: res.questions,
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -453,8 +456,12 @@ export default function App() {
             moduleTitle={view.moduleTitle}
             moduleI18n={view.moduleI18n}
             mode={view.mode}
+            inProgressSession={view.inProgressSession}
             questions={view.questions}
-            onExit={() => openTopic(view.topicSlug)}
+            onExit={async () => {
+              await refreshLearner(learner.name).catch(() => {});
+              await openTopic(view.topicSlug);
+            }}
             onCompleted={handlePracticeCompleted}
           />
         )}

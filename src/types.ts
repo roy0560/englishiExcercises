@@ -118,6 +118,26 @@ export interface PracticeQuestion {
   i18n?: I18nFieldMap;
 }
 
+export interface InProgressSession {
+  sessionId: number;
+  durationSeconds: number;
+  answers: Record<string, string>;
+}
+
+export interface SaveAnswerResult {
+  sessionId: number;
+  questionId: string;
+  savedCount: number;
+  savedAt: string;
+  isCorrect?: boolean;
+  feedbackNote?: LocalizedText;
+  acceptedAnswers?: string[];
+  explanation?: string;
+  grammarPoint?: string;
+  tip?: string;
+  i18n?: I18nFieldMap;
+}
+
 export interface SingleCheckResult {
   questionId: string;
   isCorrect: boolean;
@@ -166,6 +186,8 @@ export interface SessionDetail {
 export interface HistorySessionItem {
   id: number;
   mode: string;
+  status?: 'completed' | 'in_progress';
+  answeredCount?: number;
   totalQuestions: number;
   correctCount: number;
   scorePercent: number;
@@ -242,6 +264,7 @@ export interface AdminOverviewData {
     moduleTitle: string | null;
     moduleI18n?: I18nFieldMap;
     mode: string;
+    status?: 'completed' | 'in_progress';
     totalQuestions: number;
     correctCount: number;
     scorePercent: number;

@@ -10,7 +10,12 @@ import {
   Filter,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
-import { getCorrectSpokenEnglish, stopSpeaking } from '../speech';
+import {
+  extractSpokenEnglish,
+  getCorrectSpokenEnglish,
+  isEnglishSentence,
+  stopSpeaking,
+} from '../speech';
 import { AudioButton } from './AudioButton';
 import type { QuestionOption, SessionDetail } from '../types';
 
@@ -182,6 +187,12 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
               options: item.options,
             });
 
+            const hasChoiceOptions =
+              (item.type === 'single_choice' ||
+                item.type === 'category_match' ||
+                item.type === 'error_correction') &&
+              item.options.length > 0;
+
             return (
               <div
                 key={`${item.questionId}-${idx}`}
@@ -222,33 +233,86 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
                   )}
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-                  <div
-                    className={`rounded-xl px-4 py-3 border ${
-                      item.isCorrect
-                        ? 'bg-emerald-50/70 border-emerald-200'
-                        : 'bg-rose-50/70 border-rose-200'
-                    }`}
-                  >
-                    <div className="text-xs font-semibold text-slate-500 mb-1">{t.yourAnswer}</div>
-                    <div
-                      className={`font-semibold break-words ${
-                        item.isCorrect ? 'text-emerald-900' : 'text-rose-900'
-                      }`}
-                    >
-                      {displayOptionLabel(item.userAnswer, item.options)}
+                {/* Full Options Breakdown for choice questions so user can inspect confusing distractors */}
+                {hasChoiceOptions ? (
+                  <div className="space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-xs font-semibold text-slate-500">
+                        {t.optionsReviewTitle}
+                      </span>
+                      {!item.userAnswer && (
+                        <span className="text-xs font-semibold text-rose-600">{t.notAnswered}</span>
+                      )}
                     </div>
-                  </div>
+                    <div className="grid grid-cols-1 gap-2">
+                      {item.options.map((opt, optIdx) => {
+                        const letter = String.fromCharCode(65 + optIdx);
+                        const optLabel = pick(opt.label, opt.value);
+                        const isAccepted = item.acceptedAnswers.some(
+                          (a) => a.toLowerCase() === opt.value.toLowerCase()
+                        );
+                        const isUserPick =
+                          item.userAnswer.toLowerCase() === opt.value.toLowerCase();
 
-                <div className="rounded-xl bg-emerald-50/50 border border-emerald-200/80 px-4 py-3 space-y-2">
-                    <div className="text-xs font-semibold text-slate-500">{t.standardAnswer}</div>
-                    <div className="font-semibold text-emerald-900 break-words">
-                      {item.acceptedAnswers
-                        .map((ans) => displayOptionLabel(ans, item.options))
-                        .join('  /  ')}
+                        let rowCls = 'border-slate-200/80 bg-slate-50/40 text-slate-600';
+                        let letterCls = 'bg-slate-200/70 text-slate-600';
+                        if (isAccepted) {
+                          rowCls = 'border-emerald-400 bg-emerald-50/80 text-emerald-950 font-semibold';
+                          letterCls = 'bg-emerald-600 text-white';
+                        } else if (isUserPick) {
+                          rowCls = 'border-rose-400 bg-rose-50/85 text-rose-950 font-semibold';
+                          letterCls = 'bg-rose-600 text-white';
+                        }
+
+                        return (
+                          <div
+                            key={opt.value}
+                            className={`flex items-start sm:items-center justify-between gap-2.5 rounded-xl border px-3 py-2.5 text-sm ${rowCls}`}
+                          >
+                            <div className="flex items-start sm:items-center gap-2.5 min-w-0 flex-1">
+                              <span
+                                className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${letterCls}`}
+                              >
+                                {letter}
+                              </span>
+                              <span className="break-words leading-snug">{optLabel}</span>
+                            </div>
+
+                            <div className="flex items-center gap-1.5 shrink-0">
+                              {isAccepted && isUserPick && (
+                                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-600 px-2 py-0.5 text-[11px] font-bold text-white">
+                                  <CheckCircle2 className="h-3 w-3" />
+                                  {t.optionBadgeYourCorrect}
+                                </span>
+                              )}
+                              {isAccepted && !isUserPick && (
+                                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 border border-emerald-300 px-2 py-0.5 text-[11px] font-bold text-emerald-800">
+                                  <CheckCircle2 className="h-3 w-3" />
+                                  {t.optionBadgeCorrect}
+                                </span>
+                              )}
+                              {!isAccepted && isUserPick && (
+                                <span className="inline-flex items-center gap-1 rounded-full bg-rose-600 px-2 py-0.5 text-[11px] font-bold text-white">
+                                  <XCircle className="h-3 w-3" />
+                                  {t.optionBadgeYourWrong}
+                                </span>
+                              )}
+                              {isEnglishSentence(optLabel) && (
+                                <AudioButton
+                                  text={extractSpokenEnglish(optLabel)}
+                                  audioId={`review-opt-${item.questionId}-${opt.value}-${idx}`}
+                                  compact
+                                  variant="subtle"
+                                />
+                              )}
+                            </div>
+                          </div>
+                        );
+                      })}
                     </div>
+
                     {spokenCorrect && (
-                      <div className="pt-0.5">
+                      <div className="pt-1">
                         <AudioButton
                           text={spokenCorrect}
                           audioId={`review-${item.questionId}-${idx}`}
@@ -259,7 +323,46 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
                       </div>
                     )}
                   </div>
-                </div>
+                ) : (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    <div
+                      className={`rounded-xl px-4 py-3 border ${
+                        item.isCorrect
+                          ? 'bg-emerald-50/70 border-emerald-200'
+                          : 'bg-rose-50/70 border-rose-200'
+                      }`}
+                    >
+                      <div className="text-xs font-semibold text-slate-500 mb-1">{t.yourAnswer}</div>
+                      <div
+                        className={`font-semibold break-words ${
+                          item.isCorrect ? 'text-emerald-900' : 'text-rose-900'
+                        }`}
+                      >
+                        {displayOptionLabel(item.userAnswer, item.options)}
+                      </div>
+                    </div>
+
+                    <div className="rounded-xl bg-emerald-50/50 border border-emerald-200/80 px-4 py-3 space-y-2">
+                      <div className="text-xs font-semibold text-slate-500">{t.standardAnswer}</div>
+                      <div className="font-semibold text-emerald-900 break-words">
+                        {item.acceptedAnswers
+                          .map((ans) => displayOptionLabel(ans, item.options))
+                          .join('  /  ')}
+                      </div>
+                      {spokenCorrect && (
+                        <div className="pt-0.5">
+                          <AudioButton
+                            text={spokenCorrect}
+                            audioId={`review-${item.questionId}-${idx}`}
+                            label={t.audioPlayCorrect}
+                            showSlow
+                            variant="emerald"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                )}
 
                 {feedbackText && (
                   <div className="rounded-xl bg-amber-50 border border-amber-200 px-4 py-2.5 text-xs sm:text-sm font-medium text-amber-950">

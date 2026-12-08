@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -10,6 +10,8 @@ import {
   Lightbulb,
   BookOpen,
   Sparkles,
+  Check,
+  Loader2,
 } from 'lucide-react';
 import { api } from '../api';
 import { useI18n } from '../i18n';
@@ -20,7 +22,13 @@ import {
   stopSpeaking,
 } from '../speech';
 import { AudioButton } from './AudioButton';
-import type { I18nFieldMap, PracticeQuestion, SessionDetail, SingleCheckResult } from '../types';
+import type {
+  I18nFieldMap,
+  InProgressSession,
+  PracticeQuestion,
+  SessionDetail,
+  SingleCheckResult,
+} from '../types';
 
 interface PracticeSessionProps {
   learnerId: number;
@@ -31,6 +39,7 @@ interface PracticeSessionProps {
   moduleTitle?: string;
   moduleI18n?: I18nFieldMap;
   mode: 'module' | 'quiz' | 'wrong_review';
+  inProgressSession: InProgressSession | null;
   questions: PracticeQuestion[];
   onExit: () => void;
   onCompleted: (result: SessionDetail) => void;
@@ -50,6 +59,30 @@ function assembleClauseTokens(tokens: string[]): string {
     .trim();
 }
 
+function restoreClauseSelections(
+  questions: PracticeQuestion[],
+  savedAnswers: Record<string, string>
+): Record<string, string[]> {
+  const result: Record<string, string[]> = {};
+  for (const q of questions) {
+    if (q.type !== 'clause_order') continue;
+    const saved = (savedAnswers[q.id] || '').trim();
+    if (!saved) continue;
+    let remaining = saved;
+    const matched: string[] = [];
+    const available = q.options.map((o) => o.value);
+    while (remaining.length > 0) {
+      const idx = available.findIndex((tok) => remaining.startsWith(tok));
+      if (idx === -1) break;
+      const tok = available.splice(idx, 1)[0];
+      matched.push(tok);
+      remaining = remaining.slice(tok.length).trim();
+    }
+    if (matched.length > 0) result[q.id] = matched;
+  }
+  return result;
+}
+
 export const PracticeSession: React.FC<PracticeSessionProps> = ({
   learnerId,
   topicSlug,
@@ -59,20 +92,47 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   moduleTitle,
   moduleI18n,
   mode,
+  inProgressSession,
   questions,
   onExit,
   onCompleted,
 }) => {
   const { t, pick, pickField } = useI18n();
-  const [currentIdx, setCurrentIdx] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [clauseSelections, setClauseSelections] = useState<Record<string, string[]>>({});
+
+  const initialAnswers = inProgressSession?.answers || {};
+  const firstUnansweredIdx = Math.max(
+    0,
+    questions.findIndex((q) => !(initialAnswers[q.id] || '').trim())
+  );
+
+  const [currentIdx, setCurrentIdx] = useState(
+    Object.keys(initialAnswers).length > 0 ? firstUnansweredIdx : 0
+  );
+  const [answers, setAnswers] = useState<Record<string, string>>(initialAnswers);
+  const [clauseSelections, setClauseSelections] = useState<Record<string, string[]>>(() =>
+    restoreClauseSelections(questions, initialAnswers)
+  );
+  // Default to whole-session exam mode (交卷看解析)
   const [feedbackMode, setFeedbackMode] = useState<'exam' | 'instant'>('exam');
   const [instantChecks, setInstantChecks] = useState<Record<string, SingleCheckResult>>({});
   const [checkingSingle, setCheckingSingle] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
-  const [elapsedSeconds, setElapsedSeconds] = useState(0);
+  const [elapsedSeconds, setElapsedSeconds] = useState(inProgressSession?.durationSeconds || 0);
+  const [saveState, setSaveState] = useState<'idle' | 'saving' | 'saved'>(
+    inProgressSession ? 'saved' : 'idle'
+  );
+  const [resumedBanner, setResumedBanner] = useState(
+    Boolean(inProgressSession && Object.keys(initialAnswers).length > 0)
+  );
+
+  const sessionIdRef = useRef<number | null>(inProgressSession?.sessionId ?? null);
+  const elapsedRef = useRef<number>(elapsedSeconds);
+  const saveQueueRef = useRef<Promise<unknown>>(Promise.resolve());
+  const debounceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const lastSavedValueRef = useRef<Record<string, string>>({ ...initialAnswers });
+
+  elapsedRef.current = elapsedSeconds;
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -80,6 +140,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     }, 1000);
     return () => {
       clearInterval(timer);
+      if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
       stopSpeaking();
     };
   }, []);
@@ -87,6 +148,62 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   useEffect(() => {
     stopSpeaking();
   }, [currentIdx]);
+
+  // Enqueue a single-question save into SQLite sequentially so sessionId is never duplicated
+  const persistAnswer = useCallback(
+    (questionId: string, value: string, reveal = false) => {
+      const trimmed = value.trim();
+      if (!trimmed && !reveal) return Promise.resolve(null);
+      if (!reveal && lastSavedValueRef.current[questionId] === trimmed) {
+        return Promise.resolve(null);
+      }
+
+      setSaveState('saving');
+      setResumedBanner(false);
+
+      const job = saveQueueRef.current
+        .catch(() => {})
+        .then(async () => {
+          const res = await api.saveAnswer({
+            sessionId: sessionIdRef.current,
+            learnerId,
+            topicSlug,
+            moduleSlug,
+            mode,
+            totalQuestions: questions.length,
+            durationSeconds: elapsedRef.current,
+            questionId,
+            userAnswer: trimmed,
+            reveal,
+          });
+          sessionIdRef.current = res.sessionId;
+          lastSavedValueRef.current[questionId] = trimmed;
+          setSaveState('saved');
+          return res;
+        })
+        .catch((err) => {
+          setSaveState('idle');
+          throw err;
+        });
+
+      saveQueueRef.current = job;
+      return job;
+    },
+    [learnerId, mode, moduleSlug, questions.length, topicSlug]
+  );
+
+  const flushPendingTextSave = useCallback(() => {
+    if (debounceTimerRef.current) {
+      clearTimeout(debounceTimerRef.current);
+      debounceTimerRef.current = null;
+    }
+    const q = questions[currentIdx];
+    if (!q) return;
+    const val = answers[q.id] || '';
+    if (val.trim() && lastSavedValueRef.current[q.id] !== val.trim()) {
+      persistAnswer(q.id, val, false).catch(() => {});
+    }
+  }, [answers, currentIdx, persistAnswer, questions]);
 
   const currentQ = questions[currentIdx];
   const currentAnswer = currentQ ? answers[currentQ.id] || '' : '';
@@ -101,9 +218,28 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       ? t.modeTitleWrong(localizedTopicTitle)
       : t.modeTitleQuiz(localizedTopicTitle, questions.length);
 
-  function setAnswerFor(qId: string, val: string) {
+  function goToQuestion(nextIdx: number) {
+    flushPendingTextSave();
+    setCurrentIdx(nextIdx);
+  }
+
+  function handleOptionSelect(qId: string, val: string) {
     if (instantChecks[qId]) return;
     setAnswers((prev) => ({ ...prev, [qId]: val }));
+    persistAnswer(qId, val, false).catch((err) => {
+      setError(err instanceof Error ? err.message : t.saveFailed);
+    });
+  }
+
+  function handleTextChange(qId: string, val: string) {
+    if (instantChecks[qId]) return;
+    setAnswers((prev) => ({ ...prev, [qId]: val }));
+    if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
+    if (val.trim()) {
+      debounceTimerRef.current = setTimeout(() => {
+        persistAnswer(qId, val, false).catch(() => {});
+      }, 550);
+    }
   }
 
   function toggleClauseChip(qId: string, chipVal: string) {
@@ -113,6 +249,9 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       const next = curr.includes(chipVal) ? curr.filter((x) => x !== chipVal) : [...curr, chipVal];
       const assembled = assembleClauseTokens(next);
       setAnswers((aPrev) => ({ ...aPrev, [qId]: assembled }));
+      if (assembled.trim()) {
+        persistAnswer(qId, assembled, false).catch(() => {});
+      }
       return { ...prev, [qId]: next };
     });
   }
@@ -125,11 +264,26 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
 
   async function handleInstantCheck() {
     if (!currentQ || !currentAnswer.trim()) return;
+    if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
     setCheckingSingle(true);
     setError('');
     try {
-      const res = await api.checkSingleAnswer(currentQ.id, currentAnswer);
-      setInstantChecks((prev) => ({ ...prev, [currentQ.id]: res }));
+      const res = await persistAnswer(currentQ.id, currentAnswer, true);
+      if (res && res.acceptedAnswers) {
+        setInstantChecks((prev) => ({
+          ...prev,
+          [currentQ.id]: {
+            questionId: currentQ.id,
+            isCorrect: Boolean(res.isCorrect),
+            feedbackNote: res.feedbackNote || '',
+            acceptedAnswers: res.acceptedAnswers || [],
+            explanation: res.explanation || '',
+            grammarPoint: res.grammarPoint || '',
+            tip: res.tip || '',
+            i18n: res.i18n,
+          },
+        }));
+      }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : t.saveFailed);
     } finally {
@@ -138,6 +292,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   }
 
   async function handleSubmitAll() {
+    flushPendingTextSave();
     if (answeredCount < questions.length) {
       const ok = window.confirm(t.confirmIncomplete(questions.length - answeredCount));
       if (!ok) return;
@@ -146,7 +301,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     setSubmitting(true);
     setError('');
     try {
+      // Wait for any in-flight per-question save before finalizing the session
+      await saveQueueRef.current.catch(() => {});
       const payload = {
+        sessionId: sessionIdRef.current,
         learnerId,
         topicSlug,
         moduleSlug,
@@ -163,6 +321,13 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       setError(err instanceof Error ? err.message : t.saveFailed);
       setSubmitting(false);
     }
+  }
+
+  async function handleExitClick() {
+    flushPendingTextSave();
+    await saveQueueRef.current.catch(() => {});
+    if (answeredCount > 0 && !window.confirm(t.confirmExitSaved)) return;
+    onExit();
   }
 
   if (!currentQ) {
@@ -225,21 +390,18 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   };
 
   return (
-    <div className="max-w-3xl mx-auto space-y-5 animate-fade-in">
+    <div className="max-w-3xl mx-auto space-y-4 sm:space-y-5 animate-fade-in">
       {/* Top Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
         <button
-          onClick={() => {
-            if (answeredCount > 0 && !window.confirm(t.confirmExit)) return;
-            onExit();
-          }}
+          onClick={handleExitClick}
           className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-800 cursor-pointer"
         >
           <ArrowLeft className="h-4 w-4" />
           {t.exitPractice}
         </button>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2">
           <div className="inline-flex rounded-xl bg-slate-200/70 p-0.5 text-xs font-semibold">
             <button
               type="button"
@@ -263,21 +425,41 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
             </button>
           </div>
 
-          <span className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-1.5 text-xs font-mono font-semibold text-slate-700">
+          <span className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-2.5 sm:px-3 py-1.5 text-xs font-mono font-semibold text-slate-700">
             <Clock className="h-3.5 w-3.5 text-indigo-500" />
             {formatTime(elapsedSeconds)}
           </span>
         </div>
       </div>
 
-      {/* Progress Header */}
+      {/* Progress Header + Auto-Save Status */}
       <div className="rounded-2xl bg-white border border-slate-200/90 p-4 sm:p-5 space-y-3">
-        <div className="flex items-center justify-between gap-2 text-sm">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           <span className="font-bold text-slate-800 truncate">{sessionHeaderTitle}</span>
-          <span className="shrink-0 font-semibold text-indigo-600">
-            {t.questionProgress(currentIdx + 1, questions.length, answeredCount)}
-          </span>
+          <div className="flex items-center gap-2.5 shrink-0">
+            {saveState === 'saving' && (
+              <span className="inline-flex items-center gap-1 text-xs font-medium text-slate-400">
+                <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                {t.savingProgress}
+              </span>
+            )}
+            {saveState === 'saved' && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
+                <Check className="h-3.5 w-3.5" />
+                {t.savedProgress}
+              </span>
+            )}
+            <span className="font-semibold text-indigo-600 text-xs sm:text-sm">
+              {t.questionProgress(currentIdx + 1, questions.length, answeredCount)}
+            </span>
+          </div>
         </div>
+
+        {resumedBanner && (
+          <div className="rounded-xl bg-indigo-50 border border-indigo-100 px-3 py-2 text-xs font-medium text-indigo-700">
+            ✨ {t.resumedNotice}
+          </div>
+        )}
 
         <div className="flex flex-wrap gap-1.5">
           {questions.map((q, idx) => {
@@ -299,7 +481,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               <button
                 key={q.id}
                 type="button"
-                onClick={() => setCurrentIdx(idx)}
+                onClick={() => goToQuestion(idx)}
                 className={`h-8 w-8 rounded-lg text-xs transition cursor-pointer ${cls}`}
               >
                 {idx + 1}
@@ -360,7 +542,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                   <button
                     type="button"
                     disabled={Boolean(currentCheck)}
-                    onClick={() => setAnswerFor(currentQ.id, opt.value)}
+                    onClick={() => handleOptionSelect(currentQ.id, opt.value)}
                     className="flex flex-1 items-start sm:items-center gap-3 sm:gap-3.5 p-3.5 sm:p-4 text-left cursor-pointer disabled:cursor-default min-w-0"
                   >
                     <span
@@ -397,7 +579,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               type="text"
               disabled={Boolean(currentCheck)}
               value={currentAnswer}
-              onChange={(e) => setAnswerFor(currentQ.id, e.target.value)}
+              onChange={(e) => handleTextChange(currentQ.id, e.target.value)}
+              onBlur={flushPendingTextSave}
               onKeyDown={(e) => {
                 if (
                   e.key === 'Enter' &&
@@ -495,7 +678,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               rows={3}
               disabled={Boolean(currentCheck)}
               value={currentAnswer}
-              onChange={(e) => setAnswerFor(currentQ.id, e.target.value)}
+              onChange={(e) => handleTextChange(currentQ.id, e.target.value)}
+              onBlur={flushPendingTextSave}
               placeholder={t.combinePlaceholder}
               className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-base font-medium text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-100 disabled:bg-slate-50"
             />
@@ -597,7 +781,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
         <button
           type="button"
           disabled={currentIdx === 0}
-          onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
+          onClick={() => goToQuestion(Math.max(0, currentIdx - 1))}
           className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed shrink-0"
         >
           <ArrowLeft className="h-4 w-4" />
@@ -608,7 +792,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
           {currentIdx < questions.length - 1 ? (
             <button
               type="button"
-              onClick={() => setCurrentIdx((i) => Math.min(questions.length - 1, i + 1))}
+              onClick={() => goToQuestion(Math.min(questions.length - 1, currentIdx + 1))}
               className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer shrink-0"
             >
               {t.nextQuestion}
