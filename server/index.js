@@ -257,13 +257,39 @@ app.get('/api/topics/:slug', (req, res) => {
   const enrichedModules = modules.map((m) => {
     let stats = null;
     if (learnerId) {
-      stats = db
+      const completed = db
         .prepare(
           `SELECT COUNT(*) AS attempts, COALESCE(MAX(score_percent), 0) AS bestScore
            FROM practice_sessions
-           WHERE learner_id = ? AND module_id = ?`
+           WHERE learner_id = ? AND module_id = ? AND status = 'completed'`
         )
         .get(learnerId, m.id);
+
+      const openSess = db
+        .prepare(
+          `SELECT
+             ps.id AS sessionId,
+             (SELECT COUNT(*) FROM practice_answers pa WHERE pa.session_id = ps.id AND TRIM(pa.user_answer) != '') AS answeredCount
+           FROM practice_sessions ps
+           WHERE ps.learner_id = ? AND ps.module_id = ? AND ps.mode = 'module' AND ps.status = 'in_progress'
+           ORDER BY ps.id DESC
+           LIMIT 1`
+        )
+        .get(learnerId, m.id);
+
+      const hasInProgress = Boolean(openSess && openSess.answeredCount > 0);
+      const status = hasInProgress
+        ? 'in_progress'
+        : completed.attempts > 0
+        ? 'completed'
+        : 'not_started';
+
+      stats = {
+        status,
+        attempts: completed.attempts,
+        bestScore: completed.bestScore,
+        inProgressAnswered: hasInProgress ? openSess.answeredCount : 0,
+      };
     }
     return {
       id: m.id,

@@ -427,11 +427,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P1 vs P4】辦公室冷氣太強，你想很有禮貌地請同事幫忙調高溫度，哪句最得體且語法正確？",
-        "zh-CN": "【真实情境选句 · P1 vs P4】办公室空调太冷，你想很有礼貌地请同事帮忙调高温度，哪句最得体且语法正确？",
-        "en": "[Real Scenario · P1] The office AC is freezing. Which is the most polite, grammatically accurate request?",
-        "ja": "【場面選択 · P1】オフィスの冷房が寒すぎます。同僚に丁寧に温度調整を頼む正しい表現は？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P1] แอร์ในออฟฟิศหนาวมาก ประโยคใดขอร้องเพื่อนร่วมงานได้สุภาพและถูกไวยากรณ์ที่สุด?"
+        "zh-TW": "辦公室冷氣太強，你想很有禮貌地請同事幫忙調高溫度，哪句最得體且語法正確？",
+        "zh-CN": "办公室空调太冷，你想很有礼貌地请同事帮忙调高温度，哪句最得体且语法正确？",
+        "en": "The office AC is freezing. Which is the most polite, grammatically accurate request?",
+        "ja": "オフィスの冷房が寒すぎます。同僚に丁寧に温度調整を頼む正しい表現はどれですか？",
+        "th": "แอร์ในออฟฟิศหนาวมาก ประโยคใดขอร้องเพื่อนร่วมงานได้สุภาพและถูกไวยากรณ์ที่สุด?"
       },
       "contextSentence": "Scenario: Asking a coworker politely to turn up the AC temperature.",
       "options": [
@@ -485,11 +485,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P2】看到客戶手上拿著好幾份沉重文件，你想非常禮貌地詢問「需要我幫您提嗎？」：",
-        "zh-CN": "【真实情境选句 · P2】看到客户手上拿着好几份沉重文件，你想非常礼貌地询问“需要我帮您拿吗？”：",
-        "en": "[Real Scenario · P2] A client is carrying heavy boxes. Choose the most polite offer using Pattern 2:",
-        "ja": "【場面選択 · P2】お客様が重い荷物を抱えています。「お持ちしましょうか？」を最も丁寧に言うなら？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P2] ลูกค้าถือกล่องหนักมาก ต้องการเสนอตัวช่วยอย่างสุภาพที่สุด:"
+        "zh-TW": "看到客戶手上拿著好幾份沉重文件，你想禮貌地詢問「需要我幫您提嗎？」，哪句最合適？",
+        "zh-CN": "看到客户手上拿着好几份沉重文件，你想礼貌地询问“需要我帮您提吗？”，哪句最合适？",
+        "en": "A client is carrying heavy boxes. Which sentence politely offers to help carry them?",
+        "ja": "お客様が重い荷物を抱えています。「お持ちしましょうか？」と丁寧に申し出る正しい表現は？",
+        "th": "เห็นลูกค้าถือกล่องหนักๆ คุณอยากเสนอตัวช่วยถืออย่างสุภาพ ประโยคใดเหมาะสมที่สุด?"
       },
       "contextSentence": "Scenario: Politely offering to carry heavy boxes for a guest.",
       "options": [
@@ -543,11 +543,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P3】你在飯店櫃檯想詢問「今天有可能延遲退房嗎？」（不確定規定允不允許）：",
-        "zh-CN": "【真实情境选句 · P3】你在酒店前台想询问“今天有可能延迟退房吗？”（不确定规定允不允许）：",
-        "en": "[Real Scenario · P3] At a hotel front desk, you want to ask if late checkout is allowed:",
-        "ja": "【場面選択 · P3】ホテルのフロントで「レイトチェックアウトは可能ですか？」と尋ねるときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P3] ที่เคาน์เตอร์โรงแรม อยากถามว่าขอเช็กเอาต์ช้าได้ไหม:"
+        "zh-TW": "你在飯店櫃檯想詢問「今天有可能延遲退房嗎？」，選出最適合填入空格的句型：",
+        "zh-CN": "你在酒店前台想询问“今天有可能延迟退房吗？”，选出最适合填入空格的句型：",
+        "en": "At a hotel front desk, you want to ask if a late checkout is allowed today. Choose the best expression:",
+        "ja": "ホテルのフロントで「今日レイトチェックアウトは可能ですか？」と尋ねるとき、空欄に最も適切な表現は？",
+        "th": "ที่เคาน์เตอร์โรงแรม คุณอยากถามว่า \"วันนี้ขอเช็กเอาต์สายได้ไหม\" เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "A: ______ get a late checkout today?  B: Let me check availability for you.",
       "options": [
@@ -601,11 +601,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P4】朋友正要出門去超市，你想問他「要不要我順便幫你把包裹寄了？」（自然口語）：",
-        "zh-CN": "【真实对话 · P4】朋友正要出门去超市，你想问他“要不要我顺便帮你把包裹寄了？”（自然口语）：",
-        "en": "[Dialogue · P4] You are heading to the post office and casually offer to mail your friend's package:",
-        "ja": "【会話 · P4】友達に気軽に「荷物を出してこようか？」と尋ねるときは？",
-        "th": "[บทสนทนา · P4] คุณกำลังจะไปไปรษณีย์และเสนอตัวส่งพัสดุให้เพื่อนแบบเป็นกันเอง:"
+        "zh-TW": "朋友正要出門，你想自然地問他「要不要我順便幫你把包裹寄了？」，選出最適合的一項：",
+        "zh-CN": "朋友正要出门，你想自然地问他“要不要我顺便帮你把包裹寄了？”，选出最适合的一项：",
+        "en": "You want to naturally offer to drop off your friend's package on your way out. Choose the best expression:",
+        "ja": "友達に「ついでに小包を出してこようか？」と自然に申し出るとき、空欄に最も適切な表現は？",
+        "th": "คุณอยากเสนอตัวไปส่งพัสดุให้เพื่อนอย่างเป็นธรรมชาติ เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "I'm heading to the post office anyway. ______ drop off your package?",
       "options": [
@@ -659,11 +659,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P5】會議快結束時，主持人問大家「還有人有什麼要補充的嗎？」：",
-        "zh-CN": "【真实对话 · P5】会议快结束时，主持人问大家“还有人有什么要补充的吗？”：",
-        "en": "[Dialogue · P5] Wrapping up a meeting, the host asks if anyone has more points to add:",
-        "ja": "【会話 · P5】会議の終わりに「他に付け加えることはありますか？」と尋ねるときは？",
-        "th": "[บทสนทนา · P5] ช่วงท้ายการประชุม ผู้ดำเนินรายการถามว่ามีใครอยากเสริมอะไรอีกไหม:"
+        "zh-TW": "會議快結束時，主持人問大家「還有人有什麼要補充的嗎？」，選出最適合的一項：",
+        "zh-CN": "会议快结束时，主持人问大家“还有人有什么要补充的吗？”，选出最适合的一项：",
+        "en": "As a meeting wraps up, the host asks if anyone has anything else to add. Choose the best expression:",
+        "ja": "会議の終わりに「他に付け加えることはありますか？」と尋ねるとき、空欄に最も適切な表現は？",
+        "th": "ใกล้จบการประชุม ผู้ดำเนินรายการถามว่า \"มีอะไรจะเพิ่มเติมอีกไหม\" เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "Before we wrap up the meeting, ______ add?",
       "options": [
@@ -717,11 +717,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【學生真實錯句診斷】下面這句是套公式最常犯的語法錯，請選出完全正確的一句：",
-        "zh-CN": "【学生真实错句诊断】下面这句是套公式最常犯的语法错，请选出完全正确的一句：",
-        "en": "[Error Fix] Spot and fix the classic infinitive mistake in this student sentence:",
-        "ja": "【誤文訂正】パターン当てはめで最も多いミスを正しく直した文はどれ？",
-        "th": "[แก้ประโยคผิด] หาจุดพลาดยอดฮิตเรื่อง to แล้วเลือกประโยคที่ถูกต้อง:"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ Would you please to speak a bit more slowly?",
       "options": [
@@ -775,11 +775,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【學生真實錯句診斷】想問「你希望 Tom 加入我們的專案嗎？」，哪一句完全符合 Pattern 2 / 4 的正確結構？",
-        "zh-CN": "【学生真实错句诊断】想问“你希望 Tom 加入我们的项目吗？”，哪一句完全符合 Pattern 2 / 4 的正确结构？",
-        "en": "[Error Fix] Choose the grammatically accurate sentence asking if someone wants Tom to join:",
-        "ja": "【誤文訂正】「トムにプロジェクトへ参加してほしいですか？」を文法的に正しく表した文は？",
-        "th": "[แก้ประโยคผิด] ประโยคใดถามว่า \"คุณอยากให้ Tom เข้าร่วมโปรเจกต์ไหม?\" ได้ถูกไวยากรณ์?"
+        "zh-TW": "想表達「你希望 Tom 加入我們的專案嗎？」，下面這句有語法錯誤，請選出正確的一句：",
+        "zh-CN": "想表达“你希望 Tom 加入我们的项目吗？”，下面这句有语法错误，请选出正确的一句：",
+        "en": "The sentence below tries to ask if someone wants Tom to join the project, but it has a grammar error. Choose the correct sentence:",
+        "ja": "「トムにプロジェクトに参加してほしいですか？」を表す正しい文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์ จงเลือกประโยคที่ถูกต้องสำหรับความหมาย \"คุณอยากให้ Tom เข้าร่วมโปรเจกต์ของเราไหม\":"
       },
       "contextSentence": "❌ Do you want that Tom joins our project?",
       "options": [
@@ -833,11 +833,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【對話語境填空 · P3】填入正確的詞組，詢問「是否可能用信用卡付款？」（注意別漏掉 to）：",
-        "zh-CN": "【对话语境填空 · P3】填入正确的词组，询问“是否可能用信用卡付款？”（注意别漏掉 to）：",
-        "en": "[Dialogue Fill-in · P3] Complete the polite feasibility question (don't forget \"to\"!):",
-        "ja": "【会話穴埋め · P3】「クレジットカードで支払えますか？」の空欄を完成させましょう：",
-        "th": "[เติมคำบทสนทนา · P3] เติมรูปประโยคถามความเป็นไปได้อย่างสุภาพ (อย่าลืม to!):"
+        "zh-TW": "在空格中填入恰當的問句開頭，禮貌詢問「這裡可以用信用卡付款嗎？」：",
+        "zh-CN": "在空格中填入恰当的问句开头，礼貌询问“这里可以用信用卡付款吗？”：",
+        "en": "Fill in the blank to politely ask whether paying by credit card is possible here:",
+        "ja": "「ここでクレジットカード払いは可能ですか？」と尋ねる適切な語句を空欄に入力してください：",
+        "th": "เติมวลีที่เหมาะสมเพื่อถามอย่างสุภาพว่า \"ที่นี่สามารถจ่ายด้วยบัตรเครดิตได้ไหม\":"
       },
       "contextSentence": "______ pay by credit card here?",
       "acceptedAnswers": [
@@ -874,11 +874,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語法接續填空 · P5】在對話中填入正確的不定詞短語（提示：使用 wear）：",
-        "zh-CN": "【语法接续填空 · P5】在对话中填入正确的不定式短语（提示：使用 wear）：",
-        "en": "[Grammar Fill-in · P5] Complete the question using the verb \"wear\" in the right form:",
-        "ja": "【文法穴埋め · P5】動詞 wear を適切な形にして空欄に入れましょう：",
-        "th": "[เติมคำไวยากรณ์ · P5] เติมกริยา wear ในรูปที่ถูกต้อง:"
+        "zh-TW": "根據句意，使用動詞 wear 的正確形式填入空格：",
+        "zh-CN": "根据句意，使用动词 wear 的正确形式填入空格：",
+        "en": "Fill in the blank using the correct form of the verb \"wear\":",
+        "ja": "文脈に合わせて、動詞 wear を正しい形にして空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำกริยา wear ลงในช่องว่าง:"
       },
       "contextSentence": "It's freezing outside. Do you have anything warm ______?",
       "acceptedAnswers": [
@@ -914,11 +914,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【口語詞塊拼裝 · P2】將下方語塊拼成一句自然客氣的提議：「您希望我幫您叫一台計程車嗎？」",
-        "zh-CN": "【口语词块拼装 · P2】将下方语块拼成一句自然客气的提议：“您希望我帮您叫一台出租车吗？”",
-        "en": "[Spoken Chunk Assembly · P2] Assemble the blocks into a natural polite offer:",
-        "ja": "【語塊組み立て · P2】自然な丁寧表現「タクシーをお呼びしましょうか？」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำพูด · P2] เรียงกลุ่มคำให้เป็นประโยคเสนอความช่วยเหลืออย่างสุภาพ:"
+        "zh-TW": "請點擊下方詞塊，拼出自然客氣的提議：「您希望我幫您叫一台計程車嗎？」",
+        "zh-CN": "请点击下方词块，拼出自然客气的提议：“您希望我帮您叫一台出租车吗？”",
+        "en": "Arrange the blocks into a polite offer to call a taxi for someone:",
+        "ja": "下のブロックを並べ替えて「タクシーをお呼びしましょうか？」という丁寧な申し出の文を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคเสนอความช่วยเหลืออย่างสุภาพ: \"คุณต้องการให้ฉันเรียกแท็กซี่ให้ไหม?\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：您想要我幫您叫輛計程車嗎？",
@@ -974,11 +974,11 @@
       "moduleSlug": "requests-and-offers",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【生硬句升級改寫 · P1】直接說 \"Close the window.\" 太像命令！請用 Pattern 1（Would you please...）改寫成禮貌請求：",
-        "zh-CN": "【生硬句升级改写 · P1】直接说 \"Close the window.\" 太像命令！请用 Pattern 1（Would you please...）改写成礼貌请求：",
-        "en": "[Polite Upgrade · P1] \"Close the window.\" sounds blunt. Upgrade it into a polite request using \"Would you please...\":",
-        "ja": "【丁寧な言い換え · P1】\"Close the window.\" は命令口調です。Would you please... で丁寧に言い換えましょう：",
-        "th": "[อัปเกรดประโยคให้สุภาพ · P1] \"Close the window.\" ฟังดูเหมือนสั่ง เปลี่ยนเป็นคำขอสุภาพด้วย Would you please...:"
+        "zh-TW": "直接說 \"Close the window.\" 太像命令！請用本關句型（Pattern 1）改寫成禮貌請求：",
+        "zh-CN": "直接说 \"Close the window.\" 太像命令！请用本关句型（Pattern 1）改写成礼貌请求：",
+        "en": "\"Close the window.\" sounds too blunt. Rewrite it as a polite request using Pattern 1 from this level:",
+        "ja": "「Close the window.」は命令的で強すぎます。このレベルの Pattern 1 を使って丁寧な依頼に書き換えてください：",
+        "th": "\"Close the window.\" ฟังดูเหมือนคำสั่งเกินไป จงเขียนใหม่เป็นประโยคขอร้องอย่างสุภาพโดยใช้ Pattern 1 ของด่านนี้:"
       },
       "contextSentence": "Close the window.",
       "acceptedAnswers": [
@@ -1015,18 +1015,18 @@
       "moduleSlug": "requests-and-offers",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【情境轉換寫作 · P4】朋友看起來很累，請用 Pattern 4（Do you want me to...）主動問「要我幫你開車嗎？」（提示：drive）：",
-        "zh-CN": "【情境转换写作 · P4】朋友看起来很累，请用 Pattern 4（Do you want me to...）主动问“要我帮你开车吗？”（提示：drive）：",
-        "en": "[Scenario Rewrite · P4] Your friend looks exhausted at the wheel. Ask casually using \"Do you want me to...\" (verb: drive):",
-        "ja": "【場面英作文 · P4】運転中の友達が疲れています。「私が運転しようか？」と Do you want me to... で言いましょう：",
-        "th": "[ฝึกเขียนตามสถานการณ์ · P4] เพื่อนขับรถดูเหนื่อยมาก ถามอย่างเป็นกันเองด้วย Do you want me to... (ใช้กริยา drive):"
+        "zh-TW": "朋友看起來很累，請用本關句型主動詢問「要我幫你開車嗎？」（關鍵動詞：drive）：",
+        "zh-CN": "朋友看起来很累，请用本关句型主动询问“要我帮你开车吗？”（关键动词：drive）：",
+        "en": "Your friend looks exhausted. Use a pattern from this level to offer to drive for them (verb: drive):",
+        "ja": "友達がとても疲れています。このレベルの表現を使って「私が運転しようか？」と申し出る文を書いてください（動詞：drive）：",
+        "th": "เพื่อนดูเหนื่อยมาก จงใช้แพตเทิร์นของด่านนี้เสนอตัวขับรถให้ (กริยา: drive):"
       },
       "contextSentence": {
-        "zh-TW": "情境：主動提議幫對方開車（使用 Do you want me to + drive）。",
-        "zh-CN": "情境：主动提议帮对方开车（使用 Do you want me to + drive）。",
-        "en": "Scenario: Offer to drive using \"Do you want me to...\" + \"drive\".",
-        "ja": "場面：代わりに運転することを申し出る（Do you want me to ＋ drive）。",
-        "th": "สถานการณ์: เสนอตัวช่วยขับรถแทน (ใช้ Do you want me to + drive)"
+        "zh-TW": "情境：朋友很累，主動提議幫對方開車。",
+        "zh-CN": "情境：朋友很累，主动提议帮对方开车。",
+        "en": "Scenario: Offering to drive because your friend looks tired.",
+        "ja": "場面：疲れている友達に代わって運転を申し出る。",
+        "th": "สถานการณ์: เสนอตัวขับรถให้เพื่อนที่ดูเหนื่อยล้า"
       },
       "acceptedAnswers": [
         "Do you want me to drive?",
@@ -1064,11 +1064,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【三大提問時態大對決 · P6 vs P10 vs P11】你想問對方「這輩子有沒有去過冰島（人生經歷）」：",
-        "zh-CN": "【三大提问时态大对决 · P6 vs P10 vs P11】你想问对方“这辈子有没有去过冰岛（人生经历）”：",
-        "en": "[Question Tenses · P6 vs P10 vs P11] You want to ask about a life experience (ever in their life):",
-        "ja": "【3大質問の使い分け · P6 vs P10 vs P11】「これまでにアイスランドへ行ったことがありますか（人生経験）」は？",
-        "th": "[แยกแยะ 3 คำถาม · P6 vs P10 vs P11] ต้องการถามประสบการณ์ชีวิตว่าเคยไปไอซ์แลนด์ไหม:"
+        "zh-TW": "你想問對方「這輩子有沒有去過冰島？」，選出最適合填入空格的句型：",
+        "zh-CN": "你想问对方“这辈子有没有去过冰岛？”，选出最适合填入空格的句型：",
+        "en": "You want to ask about someone's life experience visiting Iceland. Choose the correct expression:",
+        "ja": "相手に「これまでにアイスランドへ行ったことはありますか？」と尋ねるとき、空欄に入る正しい表現は？",
+        "th": "คุณอยากถามว่าอีกฝ่ายเคยไปไอซ์แลนด์มาก่อนในชีวิตหรือไม่ เลือกสำนวนที่ถูกต้อง:"
       },
       "contextSentence": "______ been to Iceland?",
       "options": [
@@ -1122,11 +1122,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【語法接續 · P7】你想問朋友「你覺得週末去露營怎麼樣？」（注意介系詞 of 後的動詞形式！）：",
-        "zh-CN": "【语法接续 · P7】你想问朋友“你觉得周末去露营怎么样？”（注意介词 of 后的动词形式！）：",
-        "en": "[Grammar Follow-up · P7] Choose the right verb form after \"What do you think of...\":",
-        "ja": "【後続文法 · P7】「週末にキャンプへ行くのはどう思う？」——前置詞 of の後ろの形に注意！",
-        "th": "[ไวยากรณ์ตามหลัง · P7] \"คุณคิดยังไงกับการไปตั้งแคมป์สุดสัปดาห์นี้?\" ระวังรูปกริยาหลัง of!"
+        "zh-TW": "你想問朋友「你覺得週末去露營怎麼樣？」，選出空格中正確的動詞形式：",
+        "zh-CN": "你想问朋友“你觉得周末去露营怎么样？”，选出空格中正确的动词形式：",
+        "en": "You want to ask your friend how they feel about a weekend camping trip. Choose the correct form:",
+        "ja": "友達に「週末キャンプに行くのはどう思う？」と尋ねるとき、空欄に入る正しい形は？",
+        "th": "คุณอยากถามเพื่อนว่าคิดอย่างไรกับการไปตั้งแคมป์สุดสัปดาห์นี้ เลือกรูปกริยาที่ถูกต้อง:"
       },
       "contextSentence": "What do you think of ______ camping this weekend?",
       "options": [
@@ -1180,11 +1180,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P8】你剛到東京，想向當地人請教「去機場最快、最好的方法是什麼？」：",
-        "zh-CN": "【真实情境选句 · P8】你刚到东京，想向当地人请教“去机场最快、最好的方法是什么？”：",
-        "en": "[Real Scenario · P8] Asking a local for the smartest method to get to the airport:",
-        "ja": "【場面選択 · P8】地元の人に「空港へ行く一番いい方法は何ですか？」と尋ねるときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P8] ถามคนท้องถิ่นว่าวิธีที่ดีที่สุดในการไปสนามบินคือวิธีไหน:"
+        "zh-TW": "你剛到東京，想向當地人請教「去機場最好的方法是什麼？」，選出最適合的一項：",
+        "zh-CN": "你刚到东京，想向当地人请教“去机场最好的方法是什么？”，选出最适合的一项：",
+        "en": "You just arrived in Tokyo and want to ask a local for the best way to reach the airport. Choose the best expression:",
+        "ja": "空港へ行く一番よい方法を尋ねるとき、空欄に最も適切な表現は？",
+        "th": "คุณอยากถามคนท้องถิ่นว่าวิธีที่ดีที่สุดในการไปสนามบินคืออะไร เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "Excuse me, ______ get to the airport from here?",
       "options": [
@@ -1238,11 +1238,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P9】部門分工會議中，你想確認「誰負責做下週的客戶簡報？」：",
-        "zh-CN": "【真实对话 · P9】部门分工会议中，你想确认“谁负责做下周的客户汇报？”：",
-        "en": "[Dialogue · P9] In a team meeting, you ask who will handle next week's client presentation:",
-        "ja": "【会話 · P9】チーム会議で「来週のプレゼンは誰が担当しますか？」と尋ねるときは？",
-        "th": "[บทสนทนา · P9] ในที่ประชุมทีม อยากถามว่าใครจะเป็นคนนำเสนองานสัปดาห์หน้า:"
+        "zh-TW": "部門分工會議中，你想確認「誰負責做下週的客戶簡報？」，選出最適合的一項：",
+        "zh-CN": "部门分工会议中，你想确认“谁负责做下周的客户简报？”，选出最适合的一项：",
+        "en": "In a team meeting, you want to confirm who will give next week's client presentation. Choose the best expression:",
+        "ja": "チーム会議で「来週のプレゼンは誰が担当しますか？」と確認するとき、最も適切な表現は？",
+        "th": "ในการประชุมทีม คุณอยากยืนยันว่าใครจะเป็นคนนำเสนองานลูกค้าสัปดาห์หน้า เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "______ give the presentation to the client next Tuesday?",
       "options": [
@@ -1296,11 +1296,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P10】看對方回答 \"About two years ago.\"（大約兩年前），反推問句該用哪個 Pattern？",
-        "zh-CN": "【真实对话 · P10】看对方回答 \"About two years ago.\"（大约两年前），反推问句该用哪个 Pattern？",
-        "en": "[Dialogue Clue · P10] Read Person B's answer (\"About two years ago.\") and pick the matching question:",
-        "ja": "【会話のヒント · P10】返答が「About two years ago.（約2年前）」なので、質問はどれ？",
-        "th": "[จับจุดจากคำตอบ · P10] คำตอบคือ \"About two years ago.\" (ประมาณ 2 ปีที่แล้ว) คำถามควรเป็นข้อใด?"
+        "zh-TW": "根據對方的回答 “About two years ago.”，選出最適合填入問句空格的句型：",
+        "zh-CN": "根据对方的回答 “About two years ago.”，选出最适合填入问句空格的句型：",
+        "en": "Based on the reply \"About two years ago.\", choose the correct question starter:",
+        "ja": "返答「About two years ago.」に合う正しい疑問文の始まりを選んでください：",
+        "th": "จากคำตอบ \"About two years ago.\" จงเลือกส่วนขึ้นต้นคำถามที่เหมาะสมที่สุด:"
       },
       "contextSentence": "A: ______ you took a real vacation?  B: About two years ago.",
       "options": [
@@ -1354,11 +1354,11 @@
       "moduleSlug": "everyday-questions",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P11】看對方回答 \"Three times a week.\"（每週三次），反推問句該用哪個 Pattern？",
-        "zh-CN": "【真实对话 · P11】看对方回答 \"Three times a week.\"（每周三次），反推问句该用哪个 Pattern？",
-        "en": "[Dialogue Clue · P11] Read Person B's answer (\"Three times a week.\") and pick the matching question:",
-        "ja": "【会話のヒント · P11】返答が「Three times a week.（週に3回）」なので、質問はどれ？",
-        "th": "[จับจุดจากคำตอบ · P11] คำตอบคือ \"Three times a week.\" (สัปดาห์ละ 3 ครั้ง) คำถามควรเป็นข้อใด?"
+        "zh-TW": "根據對方的回答 “Three times a week.”，選出最適合填入問句空格的句型：",
+        "zh-CN": "根据对方的回答 “Three times a week.”，选出最适合填入问句空格的句型：",
+        "en": "Based on the reply \"Three times a week.\", choose the correct question starter:",
+        "ja": "返答「Three times a week.」に合う正しい疑問文の始まりを選んでください：",
+        "th": "จากคำตอบ \"Three times a week.\" จงเลือกส่วนขึ้นต้นคำถามที่เหมาะสมที่สุด:"
       },
       "contextSentence": "A: ______ work out at the gym?  B: Three times a week.",
       "options": [
@@ -1412,11 +1412,11 @@
       "moduleSlug": "everyday-questions",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P6】下面這句問人生經歷的句子動詞形態寫錯了，請選出完全正確的一句：",
-        "zh-CN": "【高危错句诊断 · P6】下面这句问人生经历的句子动词形态写错了，请选出完全正确的一句：",
-        "en": "[Error Fix · P6] Fix the verb form mistake after \"Have you ever\":",
-        "ja": "【誤文訂正 · P6】Have you ever の後ろの動詞の形を正しく直した文はどれ？",
-        "th": "[แก้ประโยคผิด · P6] แก้รูปกริยาหลัง Have you ever ให้ถูกต้อง:"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ Have you ever ate raw oysters?",
       "options": [
@@ -1470,11 +1470,11 @@
       "moduleSlug": "everyday-questions",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P10】檢查 `When was the last time...` 後面的時態與語序，哪一句完全正確？",
-        "zh-CN": "【高危错句诊断 · P10】检查 `When was the last time...` 后面的时态与语序，哪一句完全正确？",
-        "en": "[Error Fix · P10] Check tense and word order after \"When was the last time...\":",
-        "ja": "【誤文訂正 · P10】When was the last time の後の時制と語順が正しい文はどれ？",
-        "th": "[แก้ประโยคผิด · P10] ตรวจ tense และลำดับคำหลัง When was the last time ข้อใดถูกที่สุด?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ When was the last time did you see your cousin?",
       "options": [
@@ -1528,11 +1528,11 @@
       "moduleSlug": "everyday-questions",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語法變形填空 · P6】填入動詞 `ride` 的正確形態（提示：ride 的過去分詞）：",
-        "zh-CN": "【语法变形填空 · P6】填入动词 `ride` 的正确形态（提示：ride 的过去分词）：",
-        "en": "[Verb Form Fill-in · P6] Type the correct form of \"ride\" in this experience question:",
-        "ja": "【動詞変化穴埋め · P6】動詞 ride を適切な形にして入力しましょう：",
-        "th": "[เติมรูปกริยา · P6] พิมพ์รูปที่ถูกต้องของคำว่า ride ในคำถามประสบการณ์:"
+        "zh-TW": "根據句意，使用動詞 ride 的正確形式填入空格：",
+        "zh-CN": "根据句意，使用动词 ride 的正确形式填入空格：",
+        "en": "Fill in the blank using the correct form of the verb \"ride\":",
+        "ja": "文脈に合わせて、動詞 ride を正しい形にして空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำกริยา ride ลงในช่องว่าง:"
       },
       "contextSentence": "Have you ever ______ a horse on the beach?",
       "acceptedAnswers": [
@@ -1568,11 +1568,11 @@
       "moduleSlug": "everyday-questions",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語法變形填空 · P7】填入動詞 `move` 的正確形態（留意前面是介系詞 of！）：",
-        "zh-CN": "【语法变形填空 · P7】填入动词 `move` 的正确形态（留意前面是介词 of！）：",
-        "en": "[Verb Form Fill-in · P7] Type the right form of \"move\" after the preposition \"of\":",
-        "ja": "【動詞変化穴埋め · P7】前置詞 of の後ろに合う move の形を入力しましょう：",
-        "th": "[เติมรูปกริยา · P7] พิมพ์รูปที่ถูกต้องของ move หลังบุพบท of:"
+        "zh-TW": "根據句意，使用動詞 move 的正確形式填入空格：",
+        "zh-CN": "根据句意，使用动词 move 的正确形式填入空格：",
+        "en": "Fill in the blank using the correct form of the verb \"move\":",
+        "ja": "文脈に合わせて、動詞 move を正しい形にして空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำกริยา move ลงในช่องว่าง:"
       },
       "contextSentence": "What do you think of ______ to a smaller town someday?",
       "acceptedAnswers": [
@@ -1608,11 +1608,11 @@
       "moduleSlug": "everyday-questions",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【口語詞塊拼裝 · P8】拼出自然口語問句：「記住新英文單字最好的方法是什麼？」",
-        "zh-CN": "【口语词块拼装 · P8】拼出自然口语问句：“记住新英文单词最好的方法是什么？”",
-        "en": "[Chunk Assembly · P8] Assemble the natural question asking for the best vocabulary method:",
-        "ja": "【語塊組み立て · P8】「新しい英単語を覚える一番いい方法は何ですか？」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำ · P8] เรียงประโยคคำถาม \"วิธีที่ดีที่สุดในการจำคำศัพท์ใหม่คืออะไร?\":"
+        "zh-TW": "請點擊下方詞塊，拼出自然口語問句：「記住新英文單字最好的方法是什麼？」",
+        "zh-CN": "请点击下方词块，拼出自然口语问句：“记住新英文单词最好的方法是什么？”",
+        "en": "Arrange the blocks into a natural question asking how to memorize new English vocabulary:",
+        "ja": "下のブロックを並べ替えて「新しい英単語を覚える一番良い方法は何ですか？」という文を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคคำถามที่เป็นธรรมชาติ: \"วิธีที่ดีที่สุดในการจำคำศัพท์ภาษาอังกฤษใหม่ๆ คืออะไร?\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：記憶新單字最好的方法是什麼？",
@@ -1668,18 +1668,18 @@
       "moduleSlug": "everyday-questions",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【情境轉換寫作 · P10】請用 Pattern 10（When was the last time...）詢問朋友「你上次看醫生是什麼時候？」（提示：saw a doctor）：",
-        "zh-CN": "【情境转换写作 · P10】请用 Pattern 10（When was the last time...）询问朋友“你上次看医生是什么时候？”（提示：saw a doctor）：",
-        "en": "[Scenario Rewrite · P10] Ask a friend using \"When was the last time...\" + \"saw a doctor\":",
-        "ja": "【場面英作文 · P10】When was the last time... と saw a doctor を使って「最後に医者に行ったのはいつ？」と書きましょう：",
-        "th": "[ฝึกเขียนตามสถานการณ์ · P10] ถามเพื่อนด้วย When was the last time... + saw a doctor:"
+        "zh-TW": "請用本關句型詢問朋友「你上次看醫生是什麼時候？」（關鍵詞組：see a doctor）：",
+        "zh-CN": "请用本关句型询问朋友“你上次看医生是什么时候？”（关键词组：see a doctor）：",
+        "en": "Use a pattern from this level to ask your friend when they last saw a doctor (phrase: see a doctor):",
+        "ja": "このレベルの表現を使って「最後に医者に行ったのはいつですか？」と尋ねる文を書いてください（語句：see a doctor）：",
+        "th": "ใช้แพตเทิร์นของด่านนี้ถามเพื่อนว่าไปหาหมอครั้งล่าสุดเมื่อไร (วลี: see a doctor):"
       },
       "contextSentence": {
-        "zh-TW": "情境：詢問對方上次看醫生的時間（記住不要加 did！）。",
-        "zh-CN": "情境：询问对方上次看医生的时间（记住不要加 did！）。",
-        "en": "Scenario: Ask when they last saw a doctor (remember: NO \"did\"!).",
-        "ja": "場面：最後に病院へ行った時期を尋ねる（did は入れない！）。",
-        "th": "สถานการณ์: ถามว่าไปหาหมอครั้งล่าสุดเมื่อไหร่ (ห้ามใส่ did!)"
+        "zh-TW": "情境：詢問對方上次看醫生的時間。",
+        "zh-CN": "情境：询问对方上次看医生的时间。",
+        "en": "Scenario: Asking when your friend last saw a doctor.",
+        "ja": "場面：友達に最後に病院へ行った時期を尋ねる。",
+        "th": "สถานการณ์: ถามเพื่อนว่าครั้งล่าสุดที่ไปหาหมอคือเมื่อไร"
       },
       "acceptedAnswers": [
         "When was the last time you saw a doctor?",
@@ -1716,11 +1716,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P12】朋友面試前超緊張，你想很有把握地鼓勵他「我敢肯定你會表現得很棒！」：",
-        "zh-CN": "【真实情境选句 · P12】朋友面试前超紧张，你想很有把握地鼓励他“我敢肯定你会表现得很棒！”：",
-        "en": "[Real Scenario · P12] Your friend is nervous before an interview. Express warm confidence:",
-        "ja": "【場面選択 · P12】面接前で緊張する友達に「絶対にうまくいくよ！」と励ます表現は？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P12] เพื่อนตื่นเต้นก่อนสัมภาษณ์งาน อยากให้กำลังใจอย่างมั่นใจ:"
+        "zh-TW": "朋友面試前很緊張，你想很有把握地鼓勵他「我敢肯定你會表現得很棒！」，選出最適合的一項：",
+        "zh-CN": "朋友面试前很紧张，你想很有把握地鼓励他“我敢肯定你会表现得很棒！”，选出最适合的一项：",
+        "en": "Your friend is nervous before an interview. Choose the best way to confidently reassure them:",
+        "ja": "面接前で緊張している友達に「きっとうまくいくよ！」と自信を持って励ます表現は？",
+        "th": "เพื่อนตื่นเต้นก่อนสัมภาษณ์งาน เลือกสำนวนที่ให้กำลังใจอย่างมั่นใจที่สุด:"
       },
       "contextSentence": "Don't worry about the interview. ______ you'll do great!",
       "options": [
@@ -1774,11 +1774,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P13】第一次嚐到抹茶拿鐵，覺得意外地合胃口，想自然地說「我想我還挺喜歡這個的」：",
-        "zh-CN": "【真实情境选句 · P13】第一次尝到抹茶拿铁，觉得意外地合胃口，想自然地说“我想我还挺喜欢这个的”：",
-        "en": "[Real Scenario · P13] Tasting matcha latte for the first time and pleasantly realizing you enjoy it:",
-        "ja": "【場面選択 · P13】初めて飲んだ抹茶ラテが意外と美味しくて「これ気に入ったかも」と言うときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P13] เพิ่งลองชิมมัทฉะลาเต้ครั้งแรกแล้วรู้สึกว่าชอบมากกว่าที่คิด:"
+        "zh-TW": "第一次嚐到抹茶拿鐵覺得意外合胃口，想自然地說「我想我挺喜歡這杯飲料的」，選出最適合的一項：",
+        "zh-CN": "第一次尝到抹茶拿铁觉得意外合胃口，想自然地说“我想我挺喜欢这杯饮料的”，选出最适合的一项：",
+        "en": "You try a new drink and unexpectedly enjoy it. Choose the most natural expression:",
+        "ja": "初めて飲んだドリンクが意外と美味しく、「これ気に入ったかも」と自然に言う表現は？",
+        "th": "ลองชิมเครื่องดื่มใหม่แล้วชอบอย่างไม่น่าเชื่อ เลือกสำนวนที่เป็นธรรมชาติที่สุด:"
       },
       "contextSentence": "Hmm, that's surprisingly smooth! ______ this drink.",
       "options": [
@@ -1832,11 +1832,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P14】面對一場千載難逢的極光之旅，你感嘆「這輩子我可能再也不會看到這麼美的景色了」：",
-        "zh-CN": "【真实情境选句 · P14】面对一场千载难逢的极光之旅，你感叹“这辈子我可能再也不会看到这么美的景色了”：",
-        "en": "[Real Scenario · P14] Watching the Northern Lights, you feel this may be a once-in-a-lifetime sight:",
-        "ja": "【場面選択 · P14】オーロラを見て「こんな絶景は二度と見られないかもしれない」と感動するときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P14] ชมแสงเหนือแล้วรู้สึกว่าทั้งชีวิตนี้อาจไม่มีโอกาสเห็นภาพสวยแบบนี้อีก:"
+        "zh-TW": "面對千載難逢的極光美景，你感嘆「我可能再也看不到這麼美的天空了」，選出最適合的一項：",
+        "zh-CN": "面对千载难逢的极光美景，你感叹“我可能再也看不到这么美的天空了”，选出最适合的一项：",
+        "en": "Watching a once-in-a-lifetime aurora, you feel you might not see such a sky again. Choose the best expression:",
+        "ja": "一生に一度の絶景を見て「こんな美しい空は二度と見られないかもしれない」と言う表現は？",
+        "th": "เมื่อเห็นท้องฟ้าสวยหายากมาก คุณรำพึงว่าอาจไม่มีโอกาสได้เห็นอีกแล้ว เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "Take plenty of photos! ______ see a sky this beautiful again.",
       "options": [
@@ -1890,11 +1890,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高情商委婉拒絕 · P15】同事邀你去看恐怖片，但你其實不太喜歡——比起直接說 \"I hate horror movies\"，哪句更委婉得體？",
-        "zh-CN": "【高情商委婉拒绝 · P15】同事邀你去看恐怖片，但你其实不太喜欢——比起直接说 \"I hate horror movies\"，哪句更委婉得体？",
-        "en": "[Polite Softening · P15] A coworker invites you to a horror movie, which isn't your thing. Which sounds polite and natural?",
-        "ja": "【柔らかい断り方 · P15】ホラー映画に誘われましたが苦手です。角を立てずに伝えるなら？",
-        "th": "[ปฏิเสธอย่างนุ่มนวล · P15] เพื่อนชวนดูหนังสยองขวัญแต่คุณไม่ค่อยชอบ ข้อใดฟังดูสุภาพและเป็นธรรมชาติที่สุด?"
+        "zh-TW": "同事邀你去看恐怖片，但你其實不太喜歡——想委婉得體地回應，哪一項最自然？",
+        "zh-CN": "同事邀你去看恐怖片，但你其实不太喜欢——想委婉得体地回应，哪一项最自然？",
+        "en": "A coworker invites you to a horror movie, which isn't your style. Choose the most polite, indirect response:",
+        "ja": "同僚にホラー映画に誘われましたが、あまり好みではありません。角を立てずに断る最も自然な表現は？",
+        "th": "เพื่อนร่วมงานชวนดูหนังสยองขวัญแต่คุณไม่ค่อยชอบ เลือกสำนวนปฏิเสธอย่างนุ่มนวลที่สุด:"
       },
       "contextSentence": "Thanks for asking, though ______ into horror movies.",
       "options": [
@@ -1948,11 +1948,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高情商開場白 · P16】你打電話給老師，只是想簡單確認明天的上課教室，不想顯得太突兀，哪個開場最自然？",
-        "zh-CN": "【高情商开场白 · P16】你打电话给老师，只是想简单确认明天的上课教室，不想显得太突兀，哪个开场最自然？",
-        "en": "[Polite Opener · P16] You call someone briefly just to double-check tomorrow's meeting room:",
-        "ja": "【丁寧な切り出し · P16】電話で「明日の教室を確認したかっただけなのですが」と控えめに切り出すときは？",
-        "th": "[เปิดบทสนทนาอย่างสุภาพ · P16] โทรไปแค่เพื่อเช็กห้องเรียนพรุ่งนี้ อยากเกริ่นอย่างนุ่มนวลไม่ให้ดูรบกวน:"
+        "zh-TW": "你打電話給老師，只是想禮貌地確認明天的上課教室，哪個開場白最自然得體？",
+        "zh-CN": "你打电话给老师，只是想礼貌地确认明天的上课教室，哪个开场白最自然得体？",
+        "en": "You call your teacher simply to confirm tomorrow's classroom. Choose the most natural, polite opener:",
+        "ja": "先生に電話して明日の教室を軽く確認したいとき、最も自然で丁寧な切り出し方は？",
+        "th": "คุณโทรหาอาจารย์เพียงเพื่อสอบถามห้องเรียนของวันพรุ่งนี้ เลือกคำขึ้นต้นที่สุภาพและเป็นธรรมชาติที่สุด:"
       },
       "contextSentence": "Hi Ms. Lin, ______ check which room tomorrow's class is in.",
       "options": [
@@ -2006,11 +2006,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P17】你聽朋友說那家新開的拉麵店超好吃，但自己還沒去吃過，想聊這個話題：",
-        "zh-CN": "【真实对话 · P17】你听朋友说那家新开的拉面店超好吃，但自己还没去吃过，想聊这个话题：",
-        "en": "[Dialogue · P17] You haven't tried the new ramen shop yet, but friends say it's amazing:",
-        "ja": "【会話 · P17】自分はまだ行っていませんが「新しいラーメン屋が美味しいって聞いたよ」と伝えるときは？",
-        "th": "[บทสนทนา · P17] ยังไม่เคยไปกินร้านราเมนเปิดใหม่เอง แต่ได้ยินมาว่าอร่อยมาก:"
+        "zh-TW": "你聽朋友說那家新開的拉麵店超好吃，自己還沒去過，想聊這個話題，選出最適合的一項：",
+        "zh-CN": "你听朋友说那家新开的拉面店超好吃，自己还没去过，想聊这个话题，选出最适合的一项：",
+        "en": "You haven't tried the new ramen shop yet, but friends told you it's great. Choose the best expression:",
+        "ja": "新しいラーメン屋がおいしいと人づてに聞きました。空欄に最も適切な表現は？",
+        "th": "คุณได้ยินมาว่าร้านราเมงเปิดใหม่นี้อร่อยมากแต่ยังไม่เคยไปเอง เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "______ the new ramen shop on Main Street has amazing broth. Let's try it!",
       "options": [
@@ -2064,11 +2064,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實對話 · P18】你有一個重要消息要告訴家人，先吸引大家注意：「我有一件重要的事要告訴你們」：",
-        "zh-CN": "【真实对话 · P18】你有一个重要消息要告诉家人，先吸引大家注意：“我有一件重要的事要告诉你们”：",
-        "en": "[Dialogue · P18] You have exciting news to share with your family and want their attention:",
-        "ja": "【会話 · P18】家族に大事なニュースがあるとき「みんなに言いたいことがあるんだ」と言うなら？",
-        "th": "[บทสนทนา · P18] มีข่าวสำคัญจะบอกครอบครัว อยากเกริ่นให้ทุกคนตั้งใจฟัง:"
+        "zh-TW": "你有一個重要消息要告訴家人，想先引起大家注意：「我有件事要告訴你們」，選出最適合的一項：",
+        "zh-CN": "你有一个重要消息要告诉家人，想先引起大家注意：“我有件事要告诉你们”，选出最适合的一项：",
+        "en": "You have big news for your family and want to get their attention. Choose the best expression:",
+        "ja": "家族に大事な報告があり、まず注目を集めたいときの表現として最も適切なものは？",
+        "th": "คุณมีข่าวสำคัญจะบอกครอบครัวและอยากเรียกความสนใจ เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "Hey everyone, ______ tell you—I got accepted into the program!",
       "options": [
@@ -2122,11 +2122,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P18】形容詞修飾 something 時應該放在前面還是後面？選出語序完全正確的一句：",
-        "zh-CN": "【高危错句诊断 · P18】形容词修饰 something 时应该放在前面还是后面？选出语序完全正确的一句：",
-        "en": "[Error Fix · P18] Where does the adjective \"important\" go with \"something\"? Pick the right sentence:",
-        "ja": "【誤文訂正 · P18】something を形容詞 important で修飾するときの正しい語順は？",
-        "th": "[แก้ประโยคผิด · P18] คำคุณศัพท์ important ต้องวางไว้ตรงไหนเมื่อขยาย something?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ I have important something to discuss with you.",
       "options": [
@@ -2180,11 +2180,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【對話填空 · P16】填入委婉開場詞塊，向朋友表達「我只是想打個電話祝你生日快樂」：",
-        "zh-CN": "【对话填空 · P16】填入委婉开场词块，向朋友表达“我只是想打个电话祝你生日快乐”：",
-        "en": "[Dialogue Fill-in · P16] Complete this warm, polite call opener:",
-        "ja": "【会話穴埋め · P16】「お誕生日おめでとうと言いたくて電話しただけだよ」の空欄を埋めましょう：",
-        "th": "[เติมคำบทสนทนา · P16] เติมประโยคเกริ่นอย่างอบอุ่นเวลาโทรไปอวยพรวันเกิด:"
+        "zh-TW": "在空格中填入委婉自然的開場詞組，表達「我只是想打個電話祝你生日快樂」：",
+        "zh-CN": "在空格中填入委婉自然的开场词组，表达“我只是想打个电话祝你生日快乐”：",
+        "en": "Fill in the blank with a polite, natural opener meaning \"I simply wanted to\":",
+        "ja": "「ただ〜したかっただけなんです」という丁寧な切り出しの語句を空欄に入力してください：",
+        "th": "เติมวลีขึ้นต้นที่นุ่มนวลและเป็นธรรมชาติที่มีความหมายว่า \"ฉันแค่อยากจะ...\":"
       },
       "contextSentence": "Hey Bella, ______ call and wish you a happy birthday!",
       "acceptedAnswers": [
@@ -2220,11 +2220,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · P17】填入轉述資訊的固定詞塊（我聽說……）：",
-        "zh-CN": "【语境填空 · P17】填入转述信息的固定词块（我听说……）：",
-        "en": "[Fill-in · P17] Fill in the pattern meaning \"People say / I have been told that...\":",
-        "ja": "【穴埋め · P17】「〜だと聞いているよ」を表すパターンを入力しましょう：",
-        "th": "[เติมคำ · P17] เติมรูปประโยคที่แปลว่า \"ฉันได้ยินมาว่า...\":"
+        "zh-TW": "在空格中填入合適的詞組，表達「我聽說一月的北海道會下很多雪」：",
+        "zh-CN": "在空格中填入合适的词组，表达“我听说一月的北海道会下很多雪”：",
+        "en": "Fill in the blank with an expression meaning \"People have told me / I heard that\":",
+        "ja": "「〜だと聞いています」という伝聞の表現を空欄に入力してください：",
+        "th": "เติมสำนวนที่มีความหมายว่า \"ฉันได้ยินมาว่า...\" ลงในช่องว่าง:"
       },
       "contextSentence": "______ it snows a lot in Hokkaido during January.",
       "acceptedAnswers": [
@@ -2263,11 +2263,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【口語詞塊拼裝 · P15】拼出自然委婉的一句話：「老實說，我不太喜歡太甜的甜點。」",
-        "zh-CN": "【口语词块拼装 · P15】拼出自然委婉的一句话：“老实说，我不太喜欢太甜的甜点。”",
-        "en": "[Chunk Assembly · P15] Assemble a polite way to say you are not a fan of overly sweet desserts:",
-        "ja": "【語塊組み立て · P15】「甘すぎるデザートはあまり得意ではないんです」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำ · P15] เรียงประโยคบอกอย่างสุภาพว่าไม่ค่อยชอบขนมหวานจัด:"
+        "zh-TW": "請點擊下方詞塊，拼出自然委婉的一句話：「我其實不太喜歡太甜的甜點。」",
+        "zh-CN": "请点击下方词块，拼出自然委婉的一句话：“我其实不太喜欢太甜的甜点。”",
+        "en": "Arrange the blocks into a polite way of saying you do not enjoy overly sweet desserts:",
+        "ja": "下のブロックを並べ替えて「すごく甘いデザートはあまり得意ではないんです」という表現を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่สุภาพและเป็นธรรมชาติ: \"ฉันไม่ค่อยชอบของหวานที่หวานมากนัก\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：我其實不太喜歡非常甜的甜點。",
@@ -2323,11 +2323,11 @@
       "moduleSlug": "opinions-and-softening",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【情境升級改寫 · P12】把生硬的 \"You will pass the exam. I believe it.\" 用 Pattern 12（I'm sure...）改寫成一句自然流暢的鼓勵：",
-        "zh-CN": "【情境升级改写 · P12】把生硬的 \"You will pass the exam. I believe it.\" 用 Pattern 12（I'm sure...）改写成一句自然流畅的鼓励：",
-        "en": "[Natural Upgrade · P12] Combine \"You will pass the exam. I believe it.\" smoothly using \"I'm sure...\":",
-        "ja": "【自然な言い換え · P12】\"You will pass the exam. I believe it.\" を I'm sure... で1文にまとめましょう：",
-        "th": "[อัปเกรดประโยค · P12] รวม \"You will pass the exam. I believe it.\" เป็นประโยคเดียวด้วย I'm sure...:"
+        "zh-TW": "把下面較生硬的兩句，用本關句型（Pattern 12）改寫成一句自然流暢的鼓勵：",
+        "zh-CN": "把下面较生硬的两句，用本关句型（Pattern 12）改写成一句自然流畅的鼓励：",
+        "en": "Combine and rewrite the two choppy sentences below into one natural, confident encouragement using Pattern 12:",
+        "ja": "下のぎこちない2文を、このレベルの Pattern 12 を使って自然な励ましの1文に書き換えてください：",
+        "th": "รวมและเขียนสองประโยคด้านล่างใหม่ให้เป็นคำให้กำลังใจที่เป็นธรรมชาติโดยใช้ Pattern 12:"
       },
       "contextSentence": "You will pass the exam. I believe it.",
       "acceptedAnswers": [
@@ -2368,11 +2368,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【正式表態 · P19】開會時你想禮貌但堅定地表達「我實在看不出這個方案哪裡有問題／我無法理解為什麼要取消」：",
-        "zh-CN": "【正式表态 · P19】开会时你想礼貌但坚定地表达“我实在看不出这个方案哪里有问题/我无法理解为什么要取消”：",
-        "en": "[Real Scenario · P19] In a meeting, politely but firmly say you do not understand why the plan was canceled:",
-        "ja": "【場面選択 · P19】会議で「なぜ計画を中止するのか理解できません」と丁寧に主張するときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P19] ในที่ประชุม อยากพูดอย่างสุภาพแต่หนักแน่นว่า \"ฉันไม่เข้าใจเลยว่าทำไมถึงยกเลิกแผน\":"
+        "zh-TW": "開會時你想禮貌但堅定地表達「我實在無法理解為什麼要取消這個方案」，選出最適合的一項：",
+        "zh-CN": "开会时你想礼貌但坚定地表达“我实在无法理解为什么要取消这个方案”，选出最适合的一项：",
+        "en": "In a meeting, you want to firmly yet politely say you cannot understand why a profitable project would be canceled:",
+        "ja": "会議で「なぜ黒字の計画を中止するのか理解できません」と丁寧かつ毅然と伝える表現は？",
+        "th": "ในการประชุม คุณอยากพูดอย่างสุภาพแต่มั่นคงว่าไม่เข้าใจเหตุผลที่จะยกเลิกโครงการ เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "______ see why we should cancel a project that is already profitable.",
       "options": [
@@ -2426,11 +2426,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【轉述請求 · P20】你要跟主管匯報「我已經請他今天下午前把報告寄來了」，哪個結構完全正確？",
-        "zh-CN": "【转述请求 · P20】你要跟主管汇报“我已经请他今天下午前把报告寄来了”，哪个结构完全正确？",
-        "en": "[Reporting Requests · P20] Report to your boss that you requested him to send the report:",
-        "ja": "【依頼の報告 · P20】「彼に午後までにレポートを送るよう頼みました」の正しい文は？",
-        "th": "[รายงานคำขอ · P20] รายงานหัวหน้าว่า \"ฉันขอให้เขาส่งรายงานก่อนบ่ายนี้แล้ว\" ข้อใดถูกไวยากรณ์?"
+        "zh-TW": "你要跟主管匯報「我已經請他在下午三點前把報告寄來了」，選出結構完全正確的一項：",
+        "zh-CN": "你要跟主管汇报“我已经请他在下午三点前把报告寄来了”，选出结构完全正确的一项：",
+        "en": "You want to report to your manager that you asked a colleague to send the report before 3 p.m. Choose the correct expression:",
+        "ja": "上司に「午後3時までにレポートを送るよう彼に頼みました」と報告する正しい表現は？",
+        "th": "คุณต้องการรายงานหัวหน้าว่าได้ขอให้เขาส่งรายงานก่อนบ่าย 3 โมง เลือกสำนวนที่ถูกต้อง:"
       },
       "contextSentence": "Don't worry about the numbers. ______ send the report before 3 p.m.",
       "options": [
@@ -2484,11 +2484,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【共同提議 · P21】團隊卡關時，你想正向提議「我們試著在午餐前把這部分搞定吧！」：",
-        "zh-CN": "【共同提议 · P21】团队卡关时，你想正向提议“我们试着在午饭前把这部分搞定吧！”：",
-        "en": "[Team Suggestion · P21] Motivate your team to aim at finishing before lunch:",
-        "ja": "【前向きな提案 · P21】「ランチ前にこの部分を終わらせるようにしよう！」と提案するときは？",
-        "th": "[ชวนกันทำ · P21] กระตุ้นทีมให้ลองช่วยกันทำส่วนนี้ให้เสร็จก่อนพักเที่ยง:"
+        "zh-TW": "團隊進度不錯，你想正向提議「我們試著在午餐前把這部分完成吧！」，選出最適合的一項：",
+        "zh-CN": "团队进度不错，你想正向提议“我们试着在午餐前把这部分完成吧！”，选出最适合的一项：",
+        "en": "Your team is making good progress and you want to suggest finishing this section before lunch. Choose the best expression:",
+        "ja": "チームに「昼休み前にこの部分を終わらせよう！」と前向きに提案する表現は？",
+        "th": "คุณอยากชวนทีมพยายามทำงานส่วนนี้ให้เสร็จก่อนพักเที่ยง เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "We are making good progress. ______ finish this section before lunch!",
       "options": [
@@ -2542,11 +2542,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【展開故事／介紹 · P22】朋友問起你剛結束的京都之旅，你想熱情地展開分享「讓我跟你說說我們住的那家溫泉旅館！」：",
-        "zh-CN": "【展开故事/介绍 · P22】朋友问起你刚结束的京都之旅，你想热情地展开分享“让我跟你说说我们住的那家温泉旅馆！”：",
-        "en": "[Storytelling Opener · P22] Excitedly launch into sharing a highlight from your Kyoto trip:",
-        "ja": "【話題の切り出し · P22】「京都で泊まった素敵な旅館について話させて！」とワクワク切り出すときは？",
-        "th": "[เริ่มเล่าเรื่อง · P22] อยากเล่าเรื่องเรียวกังสุดประทับใจที่เกียวโตให้เพื่อนฟังอย่างตื่นเต้น:"
+        "zh-TW": "朋友問起你的京都之旅，你想熱情地展開分享「讓我跟你說說我們住的那家旅館！」，選出最適合的一項：",
+        "zh-CN": "朋友问起你的京都之旅，你想热情地展开分享“让我跟你说说我们住的那家旅馆！”，选出最适合的一项：",
+        "en": "A friend asks about your Kyoto trip and you eagerly start sharing about the inn you stayed at. Choose the best expression:",
+        "ja": "友達に京都旅行の宿について熱心に話し始めるときの表現として正しいものは？",
+        "th": "เพื่อนถามเรื่องทริปเกียวโตและคุณอยากเริ่มเล่าเรื่องที่พักอย่างกระตือรือร้น เลือกสำนวนที่ถูกต้อง:"
       },
       "contextSentence": "You would have loved Kyoto! ______ the cozy inn we stayed at.",
       "options": [
@@ -2600,11 +2600,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【貼心建議 · P23】朋友連續熬夜三天開始頭暈，你想關心並給出溫和建議「我覺得你應該早點睡」：",
-        "zh-CN": "【贴心建议 · P23】朋友连续熬夜三天开始头晕，你想关心并给出温和建议“我觉得你应该早点睡”：",
-        "en": "[Friendly Advice · P23] Your friend stayed up late 3 nights in a row. Give caring, gentle advice:",
-        "ja": "【優しいアドバイス · P23】徹夜続きの友達に「今夜は早く寝た方がいいと思うよ」と助言するときは？",
-        "th": "[ให้คำแนะนำอย่างห่วงใย · P23] เพื่อนนอนดึกติดกัน 3 คืนจนเวียนหัว อยากแนะนำอย่างนุ่มนวล:"
+        "zh-TW": "朋友看起來非常疲憊，你想關心並給出溫和建議「我覺得你今晚應該休息一下」，選出最適合的一項：",
+        "zh-CN": "朋友看起来非常疲惫，你想关心并给出温和建议“我觉得你今晚应该休息一下”，选出最适合的一项：",
+        "en": "Your friend looks exhausted and you want to give warm, friendly advice to get some rest. Choose the best expression:",
+        "ja": "疲れている友達に「今夜は休んだ方がいいと思うよ」と優しく助言する表現は？",
+        "th": "เพื่อนดูเหนื่อยล้ามาก คุณอยากแนะนำอย่างห่วงใยว่าควรพักผ่อนคืนนี้ เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "You look exhausted. ______ get some rest tonight.",
       "options": [
@@ -2658,11 +2658,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真誠反省道歉 · P24】你發現自己不該對對方發脾氣／在開會時一直看手機，想真誠道歉並自我反省：",
-        "zh-CN": "【真诚反省道歉 · P24】你发现自己不该对对方发脾气/在开会时一直看手机，想真诚道歉并自我反省：",
-        "en": "[Apology & Self-Reflection · P24] Apologize sincerely for checking your phone during a conversation:",
-        "ja": "【誠実な謝罪 · P24】会話中にスマホばかり見ていたことを素直に謝るときは？",
-        "th": "[ขอโทษอย่างจริงใจ · P24] รู้สึกผิดที่มัวแต่เล่นมือถือระหว่างคุยกับเพื่อน ต้องการขอโทษ:"
+        "zh-TW": "你意識到自己在別人說話時看手機很失禮，想真誠道歉並自我反省，選出最適合的一項：",
+        "zh-CN": "你意识到自己在别人说话时看手机很失礼，想真诚道歉并自我反省，选出最适合的一项：",
+        "en": "You realize it was rude to check your phone while someone was speaking to you. Choose the most sincere apology:",
+        "ja": "相手が話しているのにスマホを見てしまったことを素直に謝る表現として最も適切なものは？",
+        "th": "คุณรู้ตัวว่าเสียมารยาทที่ดูมือถือขณะอีกฝ่ายกำลังพูด อยากขอโทษอย่างจริงใจ เลือกสำนวนที่เหมาะสมที่สุด:"
       },
       "contextSentence": "______ checking my phone while you are talking to me.",
       "options": [
@@ -2716,11 +2716,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P25】「這首歌讓我感覺很平靜」，哪一句的使役動詞 `make` 語法完全正確？",
-        "zh-CN": "【高危错句诊断 · P25】“这首歌让我感觉很平静”，哪一句的使役动词 `make` 语法完全正确？",
-        "en": "[Error Fix · P25] Fix the classic causative \"make\" mistake:",
-        "ja": "【誤文訂正 · P25】使役動詞 make の定番ミスを直した正しい文はどれ？",
-        "th": "[แก้ประโยคผิด · P25] แก้ข้อผิดพลาดยอดฮิตของคำว่า make ให้ถูกต้อง:"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ This song makes me to feel peaceful.",
       "options": [
@@ -2774,11 +2774,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P22】檢查 `Let me` 後面是否誤加了 `to`，選出唯一正確的一句：",
-        "zh-CN": "【高危错句诊断 · P22】检查 `Let me` 后面是否误加了 `to`，选出唯一正确的一句：",
-        "en": "[Error Fix · P22] Fix the mistake after \"Let me\":",
-        "ja": "【誤文訂正 · P22】Let me の後ろの誤りを正しく直した文は？",
-        "th": "[แก้ประโยคผิด · P22] แก้ข้อผิดพลาดหลังคำว่า Let me:"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ Let me to tell you about my new hobby.",
       "options": [
@@ -2832,11 +2832,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【對話填空 · P25】填入讓句意完整的短語（提示：使用 make 與 feel，注意單數主語 It！）：",
-        "zh-CN": "【对话填空 · P25】填入让句意完整的短语（提示：使用 make 与 feel，注意单数主语 It！）：",
-        "en": "[Fill-in · P25] Complete the feeling expression (watch 3rd-person singular \"It\"!):",
-        "ja": "【穴埋め · P25】「それは私をとても誇らしい気持ちにさせる」の空欄を埋めましょう（三単現の s に注意！）：",
-        "th": "[เติมคำ · P25] เติมสำนวนบอกความรู้สึกให้สมบูรณ์ (ระวังประธานเอกพจน์ It!):"
+        "zh-TW": "根據句意，使用動詞 make 與 feel 的正確形式填入空格（表達「讓我感到非常驕傲」）：",
+        "zh-CN": "根据句意，使用动词 make 与 feel 的正确形式填入空格（表达“让我感到非常骄傲”）：",
+        "en": "Fill in the blank using the correct forms of \"make\" and \"feel\" to express \"causes me to feel\":",
+        "ja": "文脈に合わせて、動詞 make と feel を使った正しい表現を空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำกริยา make และ feel ลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "Seeing my students improve so fast—it ______ so proud!",
       "acceptedAnswers": [
@@ -2873,11 +2873,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · P20】填入正確形式補全轉述句（提示：動詞 pick）：",
-        "zh-CN": "【语境填空 · P20】填入正确形式补全转述句（提示：动词 pick）：",
-        "en": "[Fill-in · P20] Fill in the correct form of \"pick\" after \"I asked him\":",
-        "ja": "【穴埋め · P20】I asked him の後に続く pick の正しい形を入力しましょう：",
-        "th": "[เติมคำ · P20] เติมรูปที่ถูกต้องของ pick หลัง I asked him:"
+        "zh-TW": "根據句意，使用動詞 pick 的正確形式填入空格：",
+        "zh-CN": "根据句意，使用动词 pick 的正确形式填入空格：",
+        "en": "Fill in the blank using the correct form of the verb \"pick\":",
+        "ja": "文脈に合わせて、動詞 pick を正しい形にして空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำกริยา pick ลงในช่องว่าง:"
       },
       "contextSentence": "I was stuck in traffic, so I asked him ______ up the kids from school.",
       "acceptedAnswers": [
@@ -2913,11 +2913,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【口語詞塊拼裝 · P24】拼出一句真誠的道歉：「對不起，我不應該對你這麼沒耐心的。」",
-        "zh-CN": "【口语词块拼装 · P24】拼出一句真诚的道歉：“对不起，我不应该对你这么没耐心的。”",
-        "en": "[Chunk Assembly · P24] Assemble a sincere apology for being impatient:",
-        "ja": "【語塊組み立て · P24】「ごめん、そんなにイライラするべきじゃなかったね」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำ · P24] เรียงประโยคขอโทษอย่างจริงใจที่ใจร้อนใส่เพื่อน:"
+        "zh-TW": "請點擊下方詞塊，拼出一句真誠的道歉：「對不起，我不應該對你這麼沒耐心的。」",
+        "zh-CN": "请点击下方词块，拼出一句真诚的道歉：“对不起，我不应该对你这么没耐心的。”",
+        "en": "Arrange the blocks into a sincere apology for losing patience with someone:",
+        "ja": "下のブロックを並べ替えて「ごめんなさい、こんなに短気になるべきじゃなかったです」という文を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคขอโทษอย่างจริงใจ: \"ขอโทษนะ ฉันไม่ควรใจร้อนกับคุณแบบนี้เลย\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：對不起，我不應該這麼沒耐心。",
@@ -2973,11 +2973,11 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【情境升級改寫 · P23】直接說 \"See a doctor.\" 太生硬！請用 Pattern 23（I think you should...）改寫成友善建議：",
-        "zh-CN": "【情境升级改写 · P23】直接说 \"See a doctor.\" 太生硬！请用 Pattern 23（I think you should...）改写成友善建议：",
-        "en": "[Friendly Upgrade · P23] \"See a doctor.\" sounds abrupt. Soften it into caring advice with \"I think you should...\":",
-        "ja": "【丁寧な言い換え · P23】\"See a doctor.\" を I think you should... で優しいアドバイスに変えましょう：",
-        "th": "[อัปเกรดคำแนะนำ · P23] \"See a doctor.\" ฟังดูห้วนไป ปรับให้นุ่มนวลด้วย I think you should...:"
+        "zh-TW": "直接說 \"See a doctor.\" 太生硬！請用本關句型（Pattern 23）改寫成友善的建議：",
+        "zh-CN": "直接说 \"See a doctor.\" 太生硬！请用本关句型（Pattern 23）改写成友善的建议：",
+        "en": "\"See a doctor.\" sounds too blunt. Rewrite it as warm, friendly advice using Pattern 23 from this level:",
+        "ja": "「See a doctor.」は直接的すぎます。このレベルの Pattern 23 を使って優しい助言に書き換えてください：",
+        "th": "\"See a doctor.\" ฟังดูห้วนเกินไป จงเขียนใหม่เป็นคำแนะนำที่เป็นมิตรโดยใช้ Pattern 23 ของด่านนี้:"
       },
       "contextSentence": "See a doctor.",
       "acceptedAnswers": [
@@ -3014,11 +3014,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【真實情境選句 · P26】朋友竟然想在颱風天騎單車上山，你震驚地勸阻「你一定是瘋了才會這麼做！」：",
-        "zh-CN": "【真实情境选句 · P26】朋友竟然想在台风天骑单车上山，你震惊地劝阻“你一定是疯了才会这么做！”：",
-        "en": "[Real Scenario · P26] Your friend plans to bike up a mountain during a typhoon! Express shock:",
-        "ja": "【場面選択 · P26】台風の日に自転車で山へ行くと言う友達に「そんなの正気じゃないよ！」と言うときは？",
-        "th": "[เลือกประโยคตามสถานการณ์ · P26] เพื่อนจะปั่นจักรยานขึ้นเขาตอนพายุเข้า! แสดงความตกใจว่าทำแบบนั้นไม่ได้นะ:"
+        "zh-TW": "朋友竟然想在颱風天騎單車上山，你震驚地勸阻「你一定是瘋了才會這麼做！」，選出最適合的一項：",
+        "zh-CN": "朋友竟然想在台风天骑单车上山，你震惊地劝阻“你一定是疯了才会这么做！”，选出最适合的一项：",
+        "en": "Your friend wants to bike up a mountain during a typhoon! Choose the expression that shows strong disbelief:",
+        "ja": "台風の中、自転車で山へ登ろうとする友達に「そんなことをするなんて正気じゃないよ！」と驚いて止める表現は？",
+        "th": "เพื่อนคิดจะปั่นจักรยานขึ้นเขาตอนพายุไต้ฝุ่นเข้า เลือกสำนวนที่แสดงความตกใจและห้ามปรามได้ดีที่สุด:"
       },
       "contextSentence": "______ ride a bike up the mountain during a typhoon!",
       "options": [
@@ -3072,11 +3072,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【語法接續 · P27】注意介系詞 `in` 後面必須接【名詞】或【動名詞 V-ing】：",
-        "zh-CN": "【语法接续 · P27】注意介词 `in` 后面必须接【名词】或【动名词 V-ing】：",
-        "en": "[Grammar Follow-up · P27] Choose the right form after \"The most important thing in...\":",
-        "ja": "【後続文法 · P27】The most important thing in の後ろに来る正しい形は？",
-        "th": "[ไวยากรณ์ตามหลัง · P27] เลือกรูปคำที่ถูกต้องหลัง The most important thing in...:"
+        "zh-TW": "選出空格中語法正確的動詞形式：",
+        "zh-CN": "选出空格中语法正确的动词形式：",
+        "en": "Choose the grammatically correct verb form to complete the sentence:",
+        "ja": "文を完成させるために、文法的に正しい動詞の形を選んでください：",
+        "th": "เลือกรูปคำกริยาที่ถูกต้องตามหลักไวยากรณ์เพื่อเติมประโยคให้สมบูรณ์:"
       },
       "contextSentence": "The most important thing in ______ a new language is practicing every day.",
       "options": [
@@ -3130,11 +3130,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【全書頭號高危陷阱 · P28】`one of the + 最高級 + 複數名詞 + I have ever + 過去分詞`！下面哪一句 100% 沒有任何漏洞？",
-        "zh-CN": "【全书头号高危陷阱 · P28】`one of the + 最高级 + 复数名词 + I have ever + 过去分词`！下面哪一句 100% 没有任何漏洞？",
-        "en": "[Top Grammar Trap · P28] Spot the ONLY sentence that gets plural noun + superlative + Present Perfect 100% right:",
-        "ja": "【最重要トラップ · P28】最上級＋複数名詞＋現在完了の3条件すべてが完璧な文はどれ？",
-        "th": "[กับดักอันดับหนึ่ง · P28] ประโยคใดใช้ ขั้นสุด + คำนามพหูพจน์ + Present Perfect ถูกต้องครบ 100%?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ It's one of the best movie I have ever saw.",
       "options": [
@@ -3188,11 +3188,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【假設語氣 · P29】現實中你不會彈吉他，想感嘆「真希望我會彈吉他啊！」（注意 I wish I 後的時態！）：",
-        "zh-CN": "【虚拟语气 · P29】现实中你不会弹吉他，想感叹“真希望我会弹吉他啊！”（注意 I wish I 后的时态！）：",
-        "en": "[Unreal Present Wish · P29] You cannot play the guitar now. Express this wish accurately:",
-        "ja": "【仮定法過去 · P29】今はギターが弾けません。「弾けたらいいのになあ」の正しい時制は？",
-        "th": "[ประโยคปรารถนาตรงข้ามความจริง · P29] ตอนนี้คุณเล่นกีตาร์ไม่เป็น อยากบอกว่า \"ฉันหวังว่าฉันจะเล่นกีตาร์เป็น\":"
+        "zh-TW": "現實中你不會彈吉他，想感嘆「真希望我會彈吉他啊！」，選出語法正確的一項：",
+        "zh-CN": "现实中你不会弹吉他，想感叹“真希望我会弹吉他啊！”，选出语法正确的一项：",
+        "en": "You cannot play the guitar in reality, and you want to express that wish. Choose the grammatically correct word:",
+        "ja": "現実にはギターが弾けず、「弾けたらいいのになぁ」と願う文です。文法的に正しい語を選んでください：",
+        "th": "ในความเป็นจริงคุณเล่นกีตาร์ไม่ได้และอยากแสดงความปรารถนา เลือกคำที่ถูกต้องตามไวยากรณ์:"
       },
       "contextSentence": "I love acoustic music. I wish I ______ play the guitar.",
       "options": [
@@ -3246,11 +3246,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【條件句主將從現 · P30】搭火車快遲到了，你安撫同行夥伴「只要我們搭上九點的班次，就沒問題的！」（留意 if 從句時態！）：",
-        "zh-CN": "【条件句主将从现 · P30】搭火车快迟到了，你安抚同行伙伴“只要我们赶上九点的班次，就没问题的！”（留意 if 从句时态！）：",
-        "en": "[First Conditional · P30] Reassure your travel buddy (watch the verb tense inside the if-clause!):",
-        "ja": "【条件文の現在形 · P30】「9時の電車に間に合えば大丈夫だよ！」——if 節の時制に注意！",
-        "th": "[ประโยคเงื่อนไข · P30] ปลอบเพื่อนว่า \"เราจะไม่เป็นไรถ้าขึ้นรถไฟรอบ 9 โมงทัน\" (ระวัง tense ในประโยค if!):"
+        "zh-TW": "搭火車快遲到了，你安撫夥伴「只要我們搭上九點的班次，就沒問題的！」，選出語法正確的一項：",
+        "zh-CN": "坐火车快迟到了，你安抚伙伴“只要我们赶上九点的班次，就没问题的！”，选出语法正确的一项：",
+        "en": "Choose the grammatically correct verb form to complete this conditional reassurance:",
+        "ja": "「9時の電車に乗れれば大丈夫だよ！」という文で、空欄に入る文法的に正しい動詞の形は？",
+        "th": "เลือกรูปคำกริยาที่ถูกต้องตามไวยากรณ์เพื่อเติมประโยคเงื่อนไขนี้ให้สมบูรณ์:"
       },
       "contextSentence": "Don't panic! We'll be all right if we ______ the 9 o'clock train.",
       "options": [
@@ -3304,11 +3304,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句診斷 · P29】想表達「真希望我現在有更多空閒時間（但現在超忙）」，選出語法完全正確的一句：",
-        "zh-CN": "【高危错句诊断 · P29】想表达“真希望我现在有更多空闲时间（但现在超忙）”，选出语法完全正确的一句：",
-        "en": "[Error Fix · P29] Fix the unreal-present tense error after \"I wish I\":",
-        "ja": "【誤文訂正 · P29】「もっと自由時間があればいいのに」を仮定法過去で正しく表した文は？",
-        "th": "[แก้ประโยคผิด · P29] แก้ tense หลัง I wish I เพื่อบอกว่า \"อยากมีเวลาว่างมากกว่านี้จัง\":"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ I wish I have more free time to travel.",
       "options": [
@@ -3362,11 +3362,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語法變形填空 · P28】填入括號名詞 `city` 的正確形式（千萬別忘了複數拼法！）：",
-        "zh-CN": "【语法变形填空 · P28】填入括号名词 `city` 的正确形式（千万别忘了复数拼法！）：",
-        "en": "[Plural Trap Fill-in · P28] Type the correct plural form of \"city\":",
-        "ja": "【複数形穴埋め · P28】city を正しい複数形にして入力しましょう：",
-        "th": "[เติมคำนามพหูพจน์ · P28] พิมพ์รูปพหูพจน์ที่ถูกต้องของคำว่า city:"
+        "zh-TW": "根據句意，使用名詞 city 的正確形式填入空格：",
+        "zh-CN": "根据句意，使用名词 city 的正确形式填入空格：",
+        "en": "Fill in the blank using the correct form of the noun \"city\":",
+        "ja": "文脈に合わせて、名詞 city を正しい形にして空欄に入力してください：",
+        "th": "เติมรูปที่ถูกต้องของคำนาม city ลงในช่องว่าง:"
       },
       "contextSentence": "Kyoto is one of the most charming ______ I have ever visited.",
       "acceptedAnswers": [
@@ -3402,11 +3402,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · P27】填入正確的 be 動詞（提示：主詞是單數 The most important thing！）：",
-        "zh-CN": "【语境填空 · P27】填入正确的 be 动词（提示：主语是单数 The most important thing！）：",
-        "en": "[Agreement Fill-in · P27] Fill in the correct singular verb (\"is\" vs \"are\"):",
-        "ja": "【主語と動詞の一致 · P27】主語 The most important thing に合う be 動詞を入力しましょう：",
-        "th": "[เติมคำกริยา · P27] เติม verb to be ให้สอดคล้องกับประธานเอกพจน์ The most important thing:"
+        "zh-TW": "根據句意，在空格中填入正確的 be 動詞：",
+        "zh-CN": "根据句意，在空格中填入正确的 be 动词：",
+        "en": "Fill in the blank with the grammatically correct form of the verb \"be\":",
+        "ja": "文脈と主語に合わせて、適切な be 動詞を空欄に入力してください：",
+        "th": "เติมคำกริยา be ในรูปที่ถูกต้องตามหลักไวยากรณ์ลงในช่องว่าง:"
       },
       "contextSentence": "The most important thing in teamwork ______ listening to each other.",
       "acceptedAnswers": [
@@ -3442,11 +3442,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【高階詞塊拼裝 · P28】拼出全書最實用的高分讚嘆句：「這是我吃過最好吃的餐廳之一。」",
-        "zh-CN": "【高阶词块拼装 · P28】拼出全书最实用的高分赞叹句：“这是我吃过最好吃的餐厅之一。”",
-        "en": "[Chunk Assembly · P28] Assemble this high-value superlative sentence:",
-        "ja": "【語塊組み立て · P28】「今まで試した中で最高のレストランの1つです」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำ · P28] เรียงประโยคชมเชยขั้นสุด \"นี่คือหนึ่งในร้านอาหารที่ดีที่สุดที่ฉันเคยลอง\":"
+        "zh-TW": "請點擊下方詞塊，拼出自然讚嘆句：「這是我吃過最好吃的餐廳之一。」",
+        "zh-CN": "请点击下方词块，拼出自然赞叹句：“这是我吃过最好吃的餐厅之一。”",
+        "en": "Arrange the blocks into an enthusiastic compliment about a restaurant you visited:",
+        "ja": "下のブロックを並べ替えて「今まで行った中で一番おいしいレストランの一つです」という文を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคชมที่เป็นธรรมชาติ: \"นี่เป็นหนึ่งในร้านอาหารที่ดีที่สุดที่ฉันเคยลอง\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：這是我嚐過最棒的餐廳之一。",
@@ -3502,11 +3502,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【高階詞塊拼裝 · P30】拼出安撫夥伴的條件句：「只要我們保持冷靜並按照計畫走，就會沒事的。」",
-        "zh-CN": "【高阶词块拼装 · P30】拼出安抚伙伴的条件句：“只要我们保持冷静并按照计划走，就会没事的。”",
-        "en": "[Chunk Assembly · P30] Assemble this reassuring conditional sentence:",
-        "ja": "【語塊組み立て · P30】「落ち着いて計画通りに進めば大丈夫だよ」を組み立てましょう：",
-        "th": "[เรียงกลุ่มคำ · P30] เรียงประโยคให้กำลังใจ \"เราจะไม่เป็นไรถ้าเราใจเย็นและทำตามแผน\":"
+        "zh-TW": "請點擊下方詞塊，拼出安撫夥伴的句子：「只要我們保持冷靜並按照計畫走，就會沒事的。」",
+        "zh-CN": "请点击下方词块，拼出安抚伙伴的句子：“只要我们保持冷静并按照计划走，就会没事的。”",
+        "en": "Arrange the blocks into a reassuring statement about staying calm and following the plan:",
+        "ja": "下のブロックを並べ替えて「落ち着いて計画通りに進めれば大丈夫です」という文を作ってください：",
+        "th": "เรียงบล็อกให้เป็นประโยคปลอบใจ: \"พวกเราจะไม่เป็นไรถ้าเราใจเย็นและทำตามแผน\""
       },
       "contextSentence": {
         "zh-TW": "目標句意：如果我們保持冷靜並照計畫做，就不會有事。",
@@ -3562,11 +3562,11 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【情境轉換寫作 · P29】現實是你現在不會游泳（I cannot swim），請用 Pattern 29（I wish I...）寫出你的願望：",
-        "zh-CN": "【情境转换写作 · P29】现实是你现在不会游泳（I cannot swim），请用 Pattern 29（I wish I...）写出你的愿望：",
-        "en": "[Scenario Rewrite · P29] Reality: \"I cannot swim.\" Turn this into a wish using \"I wish I...\":",
-        "ja": "【場面英作文 · P29】現実：\"I cannot swim.\" を I wish I... の願望文に書き換えましょう：",
-        "th": "[ฝึกเขียนตามสถานการณ์ · P29] ความจริง: \"I cannot swim.\" เปลี่ยนเป็นประโยคปรารถนาด้วย I wish I...:"
+        "zh-TW": "現實是你現在不會游泳，請用本關句型（Pattern 29）寫出「真希望我會游泳」：",
+        "zh-CN": "现实是你现在不会游泳，请用本关句型（Pattern 29）写出“真希望我会游泳”：",
+        "en": "In reality you cannot swim right now. Use Pattern 29 from this level to express your wish to be able to swim:",
+        "ja": "現実には今泳げません。このレベルの Pattern 29 を使って「泳げたらいいのに」という願望を書いてください：",
+        "th": "ในความเป็นจริงตอนนี้คุณว่ายน้ำไม่เป็น ใช้ Pattern 29 ของด่านนี้เขียนความปรารถนาว่าอยากว่ายน้ำเป็น:"
       },
       "contextSentence": "Reality: I cannot swim.",
       "acceptedAnswers": [
@@ -3604,19 +3604,13 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【終極整合改寫 · P28】把這兩句升級為一句高分口語句（使用 Pattern 28: It's one of the best books I have ever read.）：",
-        "zh-CN": "【终极整合改写 · P28】把这两句升级为一句高分口语句（使用 Pattern 28: It's one of the best books I have ever read.）：",
-        "en": "[Final Upgrade · P28] Upgrade \"This book is amazing. I have read many books.\" using \"It's one of the...\":",
-        "ja": "【最終仕上げ · P28】下の2文を Pattern 28（It's one of the best books...）で洗練された1文に言い換えましょう：",
-        "th": "[อัปเกรดขั้นสุด · P28] ปรับสองประโยคนี้เป็นประโยคขั้นสุดด้วย Pattern 28 (It's one of the...):"
+        "zh-TW": "請用本關句型（Pattern 28），將下面兩句升級改寫成「這是我讀過最棒的書之一」：",
+        "zh-CN": "请用本关句型（Pattern 28），将下面两句升级改写成“这是我读过最棒的书之一”：",
+        "en": "Combine and upgrade the two sentences below into one enthusiastic compliment using Pattern 28:",
+        "ja": "下の2文を、このレベルの Pattern 28 を使って「今まで読んだ中で最高の本の一つです」という1文にまとめてください：",
+        "th": "รวมและยกระดับสองประโยคด้านล่างเป็นประโยคเดียว (\"นี่เป็นหนึ่งในหนังสือที่ดีที่สุดที่ฉันเคยอ่าน\") โดยใช้ Pattern 28:"
       },
-      "contextSentence": {
-        "zh-TW": "This book is amazing. I have read many books.  （提示：one of the best + 複數名詞 + I have ever read）",
-        "zh-CN": "This book is amazing. I have read many books.  （提示：one of the best + 复数名词 + I have ever read）",
-        "en": "This book is amazing. I have read many books.  (Hint: It's one of the best + plural noun + I have ever read.)",
-        "ja": "This book is amazing. I have read many books.  （ヒント：It's one of the best ＋ 複数名詞 ＋ I have ever read）",
-        "th": "This book is amazing. I have read many books.  (คำใบ้: It's one of the best + นามพหูพจน์ + I have ever read)"
-      },
+      "contextSentence": "This book is amazing. I have read many books.",
       "acceptedAnswers": [
         "It's one of the best books I have ever read.",
         "It's one of the best books I've ever read.",

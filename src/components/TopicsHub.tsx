@@ -13,7 +13,6 @@ import {
   Sparkles,
   Eye,
   Users,
-  FolderPlus,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
 import type { Learner, PublicStats, TopicSummary } from '../types';
@@ -54,7 +53,6 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
 }) => {
   const { t, pickField } = useI18n();
   const activeTopics = topics.filter((tp) => tp.status === 'active');
-  const upcomingTopics = topics.filter((tp) => tp.status !== 'active');
 
   return (
     <div className="space-y-8 animate-fade-in">
@@ -206,59 +204,6 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
           </div>
         )}
       </section>
-
-      {/* Extensible / Reserved Future Topic Slots */}
-      {upcomingTopics.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <h2 className="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
-                <FolderPlus className="h-5 w-5 text-slate-400" />
-                {t.upcomingTitle}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-                {t.upcomingDesc1}
-                <code className="rounded bg-slate-200/70 px-1.5 py-0.5 text-slate-700 font-mono text-xs">
-                  ./lerningContent
-                </code>
-                {t.upcomingDesc2}
-              </p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {upcomingTopics.map((slot) => (
-              <div
-                key={slot.slug}
-                className="rounded-2xl border-2 border-dashed border-slate-200 bg-slate-50/70 p-5 flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white border border-slate-200 text-slate-400">
-                      {getTopicIcon(slot.icon)}
-                    </div>
-                    <span className="rounded-full bg-slate-200/80 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
-                      {t.reservedBadge}
-                    </span>
-                  </div>
-                  <h3 className="font-bold text-slate-700">
-                    {pickField(slot.i18n, 'title', slot.title)}
-                  </h3>
-                  <p className="text-xs text-slate-400 mt-0.5">
-                    {pickField(slot.i18n, 'subtitle', slot.subtitle)}
-                  </p>
-                  <p className="text-xs text-slate-500 mt-2.5 leading-relaxed">
-                    {pickField(slot.i18n, 'description', slot.description)}
-                  </p>
-                </div>
-                <div className="mt-4 pt-3 border-t border-slate-200/70 text-[11px] text-slate-400 font-mono break-all">
-                  content/topics/{slot.slug}.json
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
     </div>
   );
 };

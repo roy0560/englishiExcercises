@@ -41,7 +41,7 @@ interface PracticeSessionProps {
   mode: 'module' | 'quiz' | 'wrong_review';
   inProgressSession: InProgressSession | null;
   questions: PracticeQuestion[];
-  onExit: () => void;
+  onExit: (pendingSave?: Promise<unknown>) => void;
   onCompleted: (result: SessionDetail) => void;
 }
 
@@ -131,6 +131,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   const saveQueueRef = useRef<Promise<unknown>>(Promise.resolve());
   const debounceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const lastSavedValueRef = useRef<Record<string, string>>({ ...initialAnswers });
+  const queuedValueRef = useRef<Record<string, string>>({ ...initialAnswers });
 
   elapsedRef.current = elapsedSeconds;
 
@@ -154,10 +155,11 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     (questionId: string, value: string, reveal = false) => {
       const trimmed = value.trim();
       if (!trimmed && !reveal) return Promise.resolve(null);
-      if (!reveal && lastSavedValueRef.current[questionId] === trimmed) {
+      if (!reveal && queuedValueRef.current[questionId] === trimmed) {
         return Promise.resolve(null);
       }
 
+      queuedValueRef.current[questionId] = trimmed;
       setSaveState('saving');
       setResumedBanner(false);
 
@@ -182,6 +184,9 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
           return res;
         })
         .catch((err) => {
+          if (queuedValueRef.current[questionId] === trimmed) {
+            delete queuedValueRef.current[questionId];
+          }
           setSaveState('idle');
           throw err;
         });
@@ -265,24 +270,35 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   async function handleInstantCheck() {
     if (!currentQ || !currentAnswer.trim()) return;
     if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
+    const trimmed = currentAnswer.trim();
     setCheckingSingle(true);
     setError('');
     try {
-      const res = await persistAnswer(currentQ.id, currentAnswer, true);
-      if (res && res.acceptedAnswers) {
+      // If this exact answer is already saved or in-flight to SQLite, avoid waiting behind
+      // saveQueueRef (eliminates the double sequential round-trip in instant review mode).
+      if (queuedValueRef.current[currentQ.id] === trimmed) {
+        const res = await api.checkSingleAnswer(currentQ.id, trimmed);
         setInstantChecks((prev) => ({
           ...prev,
-          [currentQ.id]: {
-            questionId: currentQ.id,
-            isCorrect: Boolean(res.isCorrect),
-            feedbackNote: res.feedbackNote || '',
-            acceptedAnswers: res.acceptedAnswers || [],
-            explanation: res.explanation || '',
-            grammarPoint: res.grammarPoint || '',
-            tip: res.tip || '',
-            i18n: res.i18n,
-          },
+          [currentQ.id]: res,
         }));
+      } else {
+        const res = await persistAnswer(currentQ.id, currentAnswer, true);
+        if (res && res.acceptedAnswers) {
+          setInstantChecks((prev) => ({
+            ...prev,
+            [currentQ.id]: {
+              questionId: currentQ.id,
+              isCorrect: Boolean(res.isCorrect),
+              feedbackNote: res.feedbackNote || '',
+              acceptedAnswers: res.acceptedAnswers || [],
+              explanation: res.explanation || '',
+              grammarPoint: res.grammarPoint || '',
+              tip: res.tip || '',
+              i18n: res.i18n,
+            },
+          }));
+        }
       }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : t.saveFailed);
@@ -323,11 +339,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     }
   }
 
-  async function handleExitClick() {
+  function handleExitClick() {
     flushPendingTextSave();
-    await saveQueueRef.current.catch(() => {});
     if (answeredCount > 0 && !window.confirm(t.confirmExitSaved)) return;
-    onExit();
+    onExit(saveQueueRef.current);
   }
 
   if (!currentQ) {
@@ -335,7 +350,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       <div className="rounded-2xl bg-white p-8 text-center border border-slate-200">
         <p className="text-slate-600">{t.noQuestions}</p>
         <button
-          onClick={onExit}
+          onClick={() => onExit()}
           className="mt-4 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white cursor-pointer"
         >
           {t.back}

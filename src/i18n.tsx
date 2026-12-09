@@ -241,6 +241,11 @@ const messages = {
     optionBadgeYourWrong: '你的選擇',
     optionBadgeCorrect: '正確答案',
     statusInProgress: '作答中（已保存）',
+    levelStatusCompleted: '已完成',
+    levelStatusInProgress: '進行中',
+    levelStatusNotStarted: '尚未開始',
+    continuePractice: '繼續作答',
+    inProgressCount: (a: number, t: number) => `已答 ${a} / ${t} 題`,
   },
 
   'zh-CN': {
@@ -473,6 +478,11 @@ const messages = {
     optionBadgeYourWrong: '你的选择',
     optionBadgeCorrect: '正确答案',
     statusInProgress: '作答中（已保存）',
+    levelStatusCompleted: '已完成',
+    levelStatusInProgress: '进行中',
+    levelStatusNotStarted: '尚未开始',
+    continuePractice: '继续作答',
+    inProgressCount: (a: number, t: number) => `已答 ${a} / ${t} 题`,
   },
 
   en: {
@@ -706,6 +716,11 @@ const messages = {
     optionBadgeYourWrong: 'Your Choice',
     optionBadgeCorrect: 'Correct Answer',
     statusInProgress: 'In Progress (Saved)',
+    levelStatusCompleted: 'Completed',
+    levelStatusInProgress: 'In Progress',
+    levelStatusNotStarted: 'Not Started',
+    continuePractice: 'Continue',
+    inProgressCount: (a: number, t: number) => `${a} / ${t} answered`,
   },
 
   ja: {
@@ -939,6 +954,11 @@ const messages = {
     optionBadgeYourWrong: 'あなたの選択',
     optionBadgeCorrect: '正解',
     statusInProgress: '途中保存',
+    levelStatusCompleted: '完了済み',
+    levelStatusInProgress: '進行中',
+    levelStatusNotStarted: '未開始',
+    continuePractice: '続きから再開',
+    inProgressCount: (a: number, t: number) => `${a} / ${t} 問回答済み`,
   },
 
   th: {
@@ -1172,6 +1192,11 @@ const messages = {
     optionBadgeYourWrong: 'ที่คุณเลือก',
     optionBadgeCorrect: 'คำตอบที่ถูก',
     statusInProgress: 'กำลังทำ (บันทึกแล้ว)',
+    levelStatusCompleted: 'ทำเสร็จแล้ว',
+    levelStatusInProgress: 'กำลังทำ',
+    levelStatusNotStarted: 'ยังไม่เริ่ม',
+    continuePractice: 'ทำต่อจากเดิม',
+    inProgressCount: (a: number, t: number) => `ตอบแล้ว ${a} / ${t} ข้อ`,
   },
 } as const;
 

@@ -10,6 +10,8 @@ import {
   Sparkles,
   CheckCircle2,
   Star,
+  Clock,
+  Circle,
 } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { extractSpokenEnglish } from '../speech';
@@ -150,26 +152,91 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
           </div>
 
           {/* Progressive Levels */}
-          <div className="space-y-3">
-            <h2 className="text-base font-bold text-slate-800">
-              {t.levelsHeading(topic.modules.length)}
-            </h2>
+          <div className="space-y-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base font-bold text-slate-800">
+                {t.levelsHeading(topic.modules.length)}
+              </h2>
+              <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
+                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-emerald-700">
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                  {t.levelStatusCompleted}{' '}
+                  {topic.modules.filter((m) => m.stats?.status === 'completed').length}
+                </span>
+                <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-amber-700">
+                  <Clock className="h-3.5 w-3.5" />
+                  {t.levelStatusInProgress}{' '}
+                  {topic.modules.filter((m) => m.stats?.status === 'in_progress').length}
+                </span>
+                <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 border border-slate-200 px-2.5 py-0.5 text-slate-600">
+                  <Circle className="h-3 w-3" />
+                  {t.levelStatusNotStarted}{' '}
+                  {
+                    topic.modules.filter(
+                      (m) => !m.stats || m.stats.status === 'not_started'
+                    ).length
+                  }
+                </span>
+              </div>
+            </div>
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {topic.modules.map((mod, idx) => {
+                const status = mod.stats?.status ?? 'not_started';
                 const attempts = mod.stats?.attempts ?? 0;
                 const best = mod.stats?.bestScore ?? 0;
-                const passed = best >= 80;
+                const inProgCount = mod.stats?.inProgressAnswered ?? 0;
+                const inProgPct = Math.min(
+                  100,
+                  Math.round((inProgCount / Math.max(1, mod.questionCount)) * 100)
+                );
+
+                const cardBorder =
+                  status === 'in_progress'
+                    ? 'border-amber-300 bg-amber-50/25 hover:border-amber-400'
+                    : status === 'completed'
+                    ? 'border-emerald-200/90 bg-white hover:border-emerald-300'
+                    : 'border-slate-200/90 bg-white hover:border-indigo-300';
+
+                const btnStyle =
+                  status === 'in_progress'
+                    ? 'bg-amber-500 hover:bg-amber-600 text-white'
+                    : status === 'completed'
+                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                    : 'bg-indigo-600 hover:bg-indigo-700 text-white';
 
                 return (
                   <div
                     key={mod.slug}
-                    className="rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition"
+                    className={`rounded-2xl border p-5 sm:p-6 flex flex-col justify-between hover:shadow-md transition ${cardBorder}`}
                   >
                     <div>
-                      <div className="flex items-center justify-between gap-2 mb-2.5">
-                        <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
-                          {t.levelBadge(idx + 1, mod.questionCount)}
-                        </span>
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                        <div className="flex items-center gap-2">
+                          <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
+                            {t.levelBadge(idx + 1, mod.questionCount)}
+                          </span>
+
+                          {status === 'completed' && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800">
+                              <CheckCircle2 className="h-3.5 w-3.5" />
+                              {t.levelStatusCompleted}
+                            </span>
+                          )}
+                          {status === 'in_progress' && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800">
+                              <Clock className="h-3.5 w-3.5" />
+                              {t.levelStatusInProgress}
+                            </span>
+                          )}
+                          {status === 'not_started' && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-500">
+                              <Circle className="h-3 w-3" />
+                              {t.levelStatusNotStarted}
+                            </span>
+                          )}
+                        </div>
+
                         <div
                           className="flex items-center gap-0.5 text-amber-400"
                           title={t.difficultyTitle(mod.difficulty)}
@@ -191,20 +258,39 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                       <p className="text-sm text-slate-600 mt-1.5 leading-relaxed">
                         {pickField(mod.i18n, 'description', mod.description)}
                       </p>
+
+                      {status === 'in_progress' && (
+                        <div className="mt-3.5 space-y-1">
+                          <div className="flex items-center justify-between text-xs font-semibold text-amber-800">
+                            <span>{t.inProgressCount(inProgCount, mod.questionCount)}</span>
+                            <span>{inProgPct}%</span>
+                          </div>
+                          <div className="h-2 w-full rounded-full bg-amber-100 overflow-hidden">
+                            <div
+                              className="h-full rounded-full bg-amber-500 transition-all"
+                              style={{ width: `${inProgPct}%` }}
+                            />
+                          </div>
+                        </div>
+                      )}
                     </div>
 
-                    <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                    <div className="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                       <div className="text-xs text-slate-500">
                         {attempts > 0 ? (
                           <span className="inline-flex items-center gap-1.5 font-medium">
-                            {passed ? (
+                            {best >= 80 ? (
                               <CheckCircle2 className="h-4 w-4 text-emerald-500" />
                             ) : (
                               <Trophy className="h-4 w-4 text-amber-500" />
                             )}
-                            <span className={passed ? 'text-emerald-700 font-semibold' : ''}>
+                            <span className={best >= 80 ? 'text-emerald-700 font-semibold' : ''}>
                               {t.attemptsBest(attempts, best)}
                             </span>
+                          </span>
+                        ) : status === 'in_progress' ? (
+                          <span className="text-amber-700 font-medium">
+                            {t.inProgressCount(inProgCount, mod.questionCount)}
                           </span>
                         ) : (
                           <span>{t.notChallenged}</span>
@@ -219,10 +305,14 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                             moduleSlug: mod.slug,
                           })
                         }
-                        className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+                        className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold transition cursor-pointer ${btnStyle}`}
                       >
                         <Play className="h-3.5 w-3.5 fill-current" />
-                        {attempts > 0 ? t.practiceAgain : t.startPractice}
+                        {status === 'in_progress'
+                          ? t.continuePractice
+                          : status === 'completed'
+                          ? t.practiceAgain
+                          : t.startPractice}
                       </button>
                     </div>
                   </div>

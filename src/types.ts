@@ -61,6 +61,8 @@ export interface GrammarGuide {
   keyTraps?: { title: LocalizedText; detail: LocalizedText }[];
 }
 
+export type ModuleStatus = 'not_started' | 'in_progress' | 'completed';
+
 export interface ModuleItem {
   id: number;
   slug: string;
@@ -70,7 +72,12 @@ export interface ModuleItem {
   sortOrder: number;
   questionCount: number;
   i18n?: I18nFieldMap;
-  stats: { attempts: number; bestScore: number } | null;
+  stats: {
+    status: ModuleStatus;
+    attempts: number;
+    bestScore: number;
+    inProgressAnswered: number;
+  } | null;
 }
 
 export interface TopicDetailData {

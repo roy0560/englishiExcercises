@@ -81,6 +81,9 @@ export default function App() {
   const [toastError, setToastError] = useState('');
 
   const visitRecordedRef = useRef(false);
+  const topicsCountRef = useRef(0);
+  const topicDetailCacheRef = useRef<Map<string, TopicDetailData>>(new Map());
+  const activeTopicSlugRef = useRef<string | null>(null);
 
   const loadPublicStats = useCallback(async () => {
     try {
@@ -93,9 +96,12 @@ export default function App() {
 
   const loadTopics = useCallback(
     async (learnerId?: number) => {
-      setTopicsLoading(true);
+      if (topicsCountRef.current === 0) {
+        setTopicsLoading(true);
+      }
       try {
         const res = await api.getTopics(learnerId);
+        topicsCountRef.current = res.topics.length;
         setTopics(res.topics);
       } catch (err: unknown) {
         setToastError(err instanceof Error ? err.message : t.errLoadTopics);
@@ -131,15 +137,18 @@ export default function App() {
       window.history.pushState({}, '', '/admin');
     }
     setShowNameModal(false);
+    activeTopicSlugRef.current = null;
     setView({ name: 'admin' });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
   };
 
   const navigateToHub = useCallback(() => {
     if (isAdminPath()) {
       window.history.pushState({}, '', '/');
     }
+    activeTopicSlugRef.current = null;
     setView({ name: 'hub' });
+    window.scrollTo(0, 0);
     loadTopics(learner?.id);
     if (!learner) {
       setShowNameModal(true);
@@ -179,6 +188,7 @@ export default function App() {
     await Promise.all([loadTopics(identified.id), loadPublicStats()]);
     if (view.name === 'topic') {
       const detail = await api.getTopicDetail(view.slug, identified.id);
+      topicDetailCacheRef.current.set(`${identified.id}:${view.slug}`, detail);
       setTopicDetail(detail);
     } else if (view.name === 'history') {
       const hist = await api.getLearnerHistory(identified.id);
@@ -186,15 +196,35 @@ export default function App() {
     }
   }
 
-  async function openTopic(slug: string) {
+  async function openTopic(slug: string, options?: { waitBeforeRefresh?: Promise<unknown> }) {
     setToastError('');
-    try {
-      const detail = await api.getTopicDetail(slug, learner?.id);
-      setTopicDetail(detail);
+    const cacheKey = `${learner?.id ?? 0}:${slug}`;
+    const cached = topicDetailCacheRef.current.get(cacheKey);
+    activeTopicSlugRef.current = slug;
+
+    if (cached) {
+      setTopicDetail(cached);
       setView({ name: 'topic', slug });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(0, 0);
+    }
+
+    try {
+      if (options?.waitBeforeRefresh) {
+        await options.waitBeforeRefresh.catch(() => {});
+      }
+      const detail = await api.getTopicDetail(slug, learner?.id);
+      topicDetailCacheRef.current.set(cacheKey, detail);
+      if (activeTopicSlugRef.current === slug) {
+        setTopicDetail(detail);
+        if (!cached) {
+          setView({ name: 'topic', slug });
+          window.scrollTo(0, 0);
+        }
+      }
     } catch (err: unknown) {
-      setToastError(err instanceof Error ? err.message : t.errLoadTopic);
+      if (!cached) {
+        setToastError(err instanceof Error ? err.message : t.errLoadTopic);
+      }
     }
   }
 
@@ -218,6 +248,7 @@ export default function App() {
         setToastError(t.errNoPracticeQuestions);
         return;
       }
+      activeTopicSlugRef.current = null;
       setView({
         name: 'practice',
         topicSlug: config.topicSlug,
@@ -230,7 +261,7 @@ export default function App() {
         inProgressSession: res.inProgressSession,
         questions: res.questions,
       });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(0, 0);
     } catch (err: unknown) {
       setToastError(err instanceof Error ? err.message : t.errLoadQuestions);
     }
@@ -241,8 +272,10 @@ export default function App() {
       setShowNameModal(true);
       return;
     }
+    activeTopicSlugRef.current = null;
     setView({ name: 'history' });
-    setHistoryLoading(true);
+    window.scrollTo(0, 0);
+    if (!historyData) setHistoryLoading(true);
     try {
       const hist = await api.getLearnerHistory(learner.id);
       setHistoryData(hist);
@@ -257,8 +290,9 @@ export default function App() {
     setToastError('');
     try {
       const detail = await api.getSessionDetail(sessionId);
+      activeTopicSlugRef.current = null;
       setView({ name: 'review', session: detail, returnTo });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(0, 0);
     } catch (err: unknown) {
       setToastError(err instanceof Error ? err.message : t.errLoadSession);
     }
@@ -274,20 +308,21 @@ export default function App() {
           }
         : undefined;
 
+    activeTopicSlugRef.current = null;
     setView({
       name: 'review',
       session: result,
       returnTo: 'topic',
       retryConfig,
     });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
 
     if (learner) {
-      await Promise.all([
+      Promise.all([
         refreshLearner(learner.name),
         loadTopics(learner.id),
         loadPublicStats(),
-      ]);
+      ]).catch(() => {});
     }
   }
 
@@ -458,9 +493,14 @@ export default function App() {
             mode={view.mode}
             inProgressSession={view.inProgressSession}
             questions={view.questions}
-            onExit={async () => {
-              await refreshLearner(learner.name).catch(() => {});
-              await openTopic(view.topicSlug);
+            onExit={(pendingSave) => {
+              openTopic(view.topicSlug, { waitBeforeRefresh: pendingSave });
+              (pendingSave || Promise.resolve())
+                .catch(() => {})
+                .then(() => {
+                  refreshLearner(learner.name).catch(() => {});
+                  loadTopics(learner.id).catch(() => {});
+                });
             }}
             onCompleted={handlePracticeCompleted}
           />
@@ -511,6 +551,7 @@ export default function App() {
             onBack={navigateToHub}
             onInspectSession={(id) => inspectSession(id, 'admin')}
             onContentSynced={() => {
+              topicDetailCacheRef.current.clear();
               loadTopics(learner?.id);
               loadPublicStats();
             }}

@@ -909,11 +909,11 @@
       "moduleSlug": "categories-basics",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出最符合句意的時間從屬連接詞：",
-        "zh-CN": "选出最符合句意的时间从属连词：",
-        "en": "Choose the best subordinating conjunction of time:",
-        "ja": "文意に最も合う「時間」の従属接続詞を選びましょう：",
-        "th": "เลือกคำสันธานบอกเวลาที่เหมาะสมกับความหมายที่สุด:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Don't forget to close the window ______ you go out.",
       "options": [
@@ -967,11 +967,11 @@
       "moduleSlug": "categories-basics",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出最符合句意的原因從屬連接詞：",
-        "zh-CN": "选出最符合句意的原因从属连词：",
-        "en": "Choose the best subordinating conjunction of reason:",
-        "ja": "文意に最も合う「理由」の従属接続詞を選びましょう：",
-        "th": "เลือกคำสันธานบอกเหตุผลที่เหมาะสมที่สุด:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "We stayed inside ______ the storm was getting stronger.",
       "options": [
@@ -1025,11 +1025,11 @@
       "moduleSlug": "categories-basics",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出最符合句意的轉折從屬連接詞：",
-        "zh-CN": "选出最符合句意的转折从属连词：",
-        "en": "Choose the best subordinating conjunction of contrast:",
-        "ja": "文意に最も合う「対比・譲歩」の従属接続詞を選びましょう：",
-        "th": "เลือกคำสันธานแสดงความขัดแย้งที่เหมาะสมที่สุด:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ it's raining, she's going for a walk in the park.",
       "options": [
@@ -1083,11 +1083,11 @@
       "moduleSlug": "categories-basics",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出最符合句意的時間從屬連接詞：",
-        "zh-CN": "选出最符合句意的时间从属连词：",
-        "en": "Choose the best time conjunction to show duration up to a point:",
-        "ja": "動作の継続の終点を表す「時間」の接続詞を選びましょう：",
-        "th": "เลือกคำสันธานบอกเวลาที่แสดงจุดสิ้นสุดของการกระทำต่อเนื่อง:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Wait here ______ I come back.",
       "options": [
@@ -1141,11 +1141,11 @@
       "moduleSlug": "categories-basics",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出最符合句意的條件從屬連接詞：",
-        "zh-CN": "选出最符合句意的条件从属连词：",
-        "en": "Choose the best conjunction for an extreme hypothetical condition:",
-        "ja": "極端な仮定条件を表す接続詞を選びましょう：",
-        "th": "เลือกคำสันธานเงื่อนไขที่แสดงสมมติฐานสุดขั้ว:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ you win a million dollars, it doesn't mean you'll be happy.",
       "options": [
@@ -1199,11 +1199,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：if vs. unless】選出能讓句意合乎邏輯的連接詞：",
-        "zh-CN": "【高危陷阱：if vs. unless】选出能让句意合乎逻辑的连词：",
-        "en": "[Key Trap: if vs. unless] Choose the conjunction that makes logical sense:",
-        "ja": "【頻出ミス：if vs. unless】論理的に正しい接続詞を選びましょう：",
-        "th": "[จุดพลาดบ่อย: if vs. unless] เลือกคำสันธานที่ทำให้ประโยคสมเหตุสมผล:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I won't go to the party ______ you invite me.",
       "options": [
@@ -1257,11 +1257,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：since vs. when】注意主句的現在完成式（have loved）：",
-        "zh-CN": "【高危陷阱：since vs. when】注意主句的现在完成时（have loved）：",
-        "en": "[Key Trap: since vs. when] Notice the Present Perfect tense (have loved):",
-        "ja": "【頻出ミス：since vs. when】主節の現在完了形（have loved）に注目：",
-        "th": "[จุดพลาดบ่อย: since vs. when] สังเกต Present Perfect (have loved) ในประโยคหลัก:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I have loved music ______ I was a child.",
       "options": [
@@ -1315,11 +1315,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：although vs. after】先判斷「疲憊」和「微笑」的邏輯關係：",
-        "zh-CN": "【高危陷阱：although vs. after】先判断“疲惫”和“微笑”的逻辑关系：",
-        "en": "[Key Trap: although vs. after] Check the logical relationship between being tired and smiling:",
-        "ja": "【頻出ミス：although vs. after】「疲れていた」と「微笑んだ」の関係は？",
-        "th": "[จุดพลาดบ่อย: although vs. after] ดูความสัมพันธ์ระหว่าง \"เหนื่อย\" กับ \"ยิ้ม\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "She smiled ______ she was very tired.",
       "options": [
@@ -1373,11 +1373,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：because vs. so】不要混淆原因和結果的方向！",
-        "zh-CN": "【高危陷阱：because vs. so】不要混淆原因和结果的方向！",
-        "en": "[Key Trap: because vs. so] Watch the direction of cause and result:",
-        "ja": "【頻出ミス：because vs. so】原因と結果の向きに注意！",
-        "th": "[จุดพลาดบ่อย: because vs. so] ระวังทิศทางของเหตุและผล!"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I'm going to the bank ______ I need some money.",
       "options": [
@@ -1431,11 +1431,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：if vs. until】仔細區分「條件前提」與「時間終點」：",
-        "zh-CN": "【高危陷阱：if vs. until】仔细区分“条件前提”与“时间终点”：",
-        "en": "[Key Trap: if vs. until] Distinguish a condition from a time endpoint:",
-        "ja": "【頻出ミス：if vs. until】「条件」と「時間終点」を見分けましょう：",
-        "th": "[จุดพลาดบ่อย: if vs. until] แยกแยะ \"เงื่อนไข\" กับ \"จุดสิ้นสุดเวลา\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "You can borrow the book ______ you return it tomorrow.",
       "options": [
@@ -1489,11 +1489,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：if vs. unless】哪一項能正確表達「不完成作業就不能出去」？",
-        "zh-CN": "【高危陷阱：if vs. unless】下面哪一项最能表达“不完成作业就不能出去”的严格条件？",
-        "en": "[Key Trap: if vs. unless] Choose the word meaning 'you cannot go out if you don't finish':",
-        "ja": "【頻出ミス：if vs. unless】「宿題を終えない限り外出できない」を表すのは？",
-        "th": "[จุดพลาดบ่อย: if vs. unless] ข้อใดหมายถึง \"ห้ามออกไปถ้ายังไม่ทำการบ้านเสร็จ\"?"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "You can't go out ______ you finish your homework.",
       "options": [
@@ -1547,11 +1547,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：when vs. while】注意空格後是「瞬間打斷動作（the phone rang）」：",
-        "zh-CN": "【高危陷阱：when vs. while】注意空格后是“瞬间打断动作（the phone rang）”：",
-        "en": "[Key Trap: when vs. while] Notice the sudden interrupting action after the blank:",
-        "ja": "【頻出ミス：when vs. while】空欄の後ろが瞬間動作（the phone rang）である点に注目：",
-        "th": "[จุดพลาดบ่อย: when vs. while] สังเกตเหตุการณ์แทรกฉับพลันหลังช่องว่าง (the phone rang):"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "She was reading a book ______ the phone suddenly rang.",
       "options": [
@@ -1605,11 +1605,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：if vs. in case】注意「以防萬一（提前準備）」與「如果」的差別：",
-        "zh-CN": "【高危陷阱：if vs. in case】注意“以防万一（提前做准备）”与“如果（结果随条件发生）”的区别：",
-        "en": "[Key Trap: if vs. in case] Choose the conjunction for taking a precaution in advance:",
-        "ja": "【頻出ミス：if vs. in case】「万が一に備えて（事前準備）」を表すのは？",
-        "th": "[จุดพลาดบ่อย: if vs. in case] เลือกคำที่ใช้กับการเตรียมตัวล่วงหน้าเผื่อเหตุการณ์ในอนาคต:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Take an umbrella with you ______ it rains later.",
       "options": [
@@ -1663,11 +1663,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：條件假設】判斷天氣對出行計畫的條件關係：",
-        "zh-CN": "【高危陷阱：主句条件假设】判断天气对出行计划的条件关系：",
-        "en": "[Key Trap: Conditional Plan] Choose the conjunction expressing a weather condition:",
-        "ja": "【頻出ミス：条件の仮定】天気による予定の条件を表す接続詞は？",
-        "th": "[จุดพลาดบ่อย: ประโยคเงื่อนไข] เลือกคำสันธานบอกเงื่อนไขของแผนการปิกนิก:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "We will go out for a picnic ______ it stops raining.",
       "options": [
@@ -1721,11 +1721,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：although 不能配 but】選出語法完全正確的句子：",
-        "zh-CN": "【高危陷阱：although 不能配 but】选出语法完全正确的句子：",
-        "en": "[Key Trap: No 'although ... but'] Which sentence is grammatically correct?",
-        "ja": "【頻出ミス：although と but は併用不可】文法的に完全に正しい文はどれ？",
-        "th": "[จุดพลาดบ่อย: ห้ามใช้ although คู่กับ but] ประโยคใดถูกต้องตามไวยากรณ์ทั้งหมด?"
+        "zh-TW": "選出語法與標點完全正確的一句：",
+        "zh-CN": "选出语法与标点完全正确的一句：",
+        "en": "Choose the sentence that is completely correct in grammar and punctuation:",
+        "ja": "文法と句読点が完全に正しい文を選んでください：",
+        "th": "เลือกประโยคที่ถูกต้องทั้งไวยากรณ์และเครื่องหมายวรรคตอน:"
       },
       "contextSentence": {
         "zh-TW": "想表達「雖然他很累，但他還是完成了工作」，哪一句完全正確？",
@@ -1785,11 +1785,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：unless vs. until】區分「禮貌請求（條件）」與「時間推移」：",
-        "zh-CN": "【高危陷阱：unless vs. until】区分“礼貌请求（条件）”与“时间推移”：",
-        "en": "[Key Trap: unless vs. until] Choose the word for a required condition:",
-        "ja": "【頻出ミス：unless vs. until】「丁寧なお願い（条件）」か「時間経過」か見分けよう：",
-        "th": "[จุดพลาดบ่อย: unless vs. until] แยกแยะ \"เงื่อนไข\" กับ \"จุดเวลา\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I won't join the meeting ______ you ask me politely.",
       "options": [
@@ -1843,11 +1843,11 @@
       "moduleSlug": "error-traps",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【高危陷阱：while 引導持續背景動作】注意從句是過去進行式（were walking）：",
-        "zh-CN": "【高危陷阱：while 引导持续背景动作】注意从句是进行时态（were walking）：",
-        "en": "[Key Trap: While + Past Continuous] Notice the ongoing background action (were walking):",
-        "ja": "【頻出ミス：While ＋ 過去進行形】継続中の背景動作（were walking）に注目：",
-        "th": "[จุดพลาดบ่อย: While + Past Continuous] สังเกตเหตุการณ์ที่กำลังดำเนินอยู่ (were walking):"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ we were walking to school, she noticed something strange.",
       "options": [
@@ -1901,11 +1901,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（支援多種正確答案，大小寫皆可）：",
-        "zh-CN": "根据句意填写一个恰当的从属连词（支持多种正确答案，大小写均可）：",
-        "en": "Type an appropriate subordinating conjunction (multiple valid answers accepted):",
-        "ja": "文意に合う従属接続詞を入力しましょう（複数の正解あり・大文字小文字不問）：",
-        "th": "พิมพ์คำสันธานรองที่เหมาะสมกับบริบท (รองรับหลายคำตอบที่ถูกต้อง):"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "Dennis bought a new jacket ______ he had received one as a gift just last week.",
       "acceptedAnswers": [
@@ -1943,11 +1943,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（注意現在完成式 has worked）：",
-        "zh-CN": "根据句意填写一个恰当的从属连词（注意现在完成时 has worked）：",
-        "en": "Fill in the right conjunction (notice Present Perfect 'has worked'):",
-        "ja": "文意に合う従属接続詞を入力しましょう（現在完了形 has worked に注目）：",
-        "th": "เติมคำสันธานที่ถูกต้อง (สังเกต Present Perfect \"has worked\"):"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "She has worked at this hospital ______ she graduated from university.",
       "acceptedAnswers": [
@@ -1983,11 +1983,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的時間從屬連接詞：",
-        "zh-CN": "根据句意填写一个恰当的时间从属连词：",
-        "en": "Fill in a fitting time subordinating conjunction:",
-        "ja": "文意に合う「時間」の従属接続詞を入力しましょう：",
-        "th": "เติมคำสันธานบอกเวลาที่เหมาะสมกับประโยค:"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "I made lunch ______ I got home.",
       "acceptedAnswers": [
@@ -2025,11 +2025,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的從屬連接詞（注意句首首字母大寫習慣）：",
-        "zh-CN": "根据句意填写一个恰当的从属连词（注意句首首字母大写习惯）：",
-        "en": "Fill in the right conjunction at the start of the sentence:",
-        "ja": "文意に合う従属接続詞を文頭に入力しましょう（大文字始まりの習慣も意識）：",
-        "th": "เติมคำสันธานรองที่ต้นประโยคให้ถูกต้อง:"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "______ she finishes her homework soon, she will fail the class.",
       "acceptedAnswers": [
@@ -2065,11 +2065,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的原因從屬連接詞：",
-        "zh-CN": "根据句意填写一个恰当的原因从属连词：",
-        "en": "Fill in a fitting conjunction of reason:",
-        "ja": "文意に合う「理由」の従属接続詞を入力しましょう：",
-        "th": "เติมคำสันธานบอกเหตุผลที่เหมาะสม:"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "He decided to trust Tim ______ he was an honest man.",
       "acceptedAnswers": [
@@ -2107,11 +2107,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫一個恰當的條件從屬連接詞（留意從句已有否定 doesn't）：",
-        "zh-CN": "根据句意填写一个恰当的条件从属连词（留意从句已有否定 doesn't）：",
-        "en": "Fill in the right conditional conjunction (note that the clause already has 'doesn't'):",
-        "ja": "文意に合う「条件」の接続詞を入力しましょう（従属節に否定 doesn't がある点に注意）：",
-        "th": "เติมคำสันธานเงื่อนไขที่ถูกต้อง (สังเกตว่าในอนุประโยคมี doesn't อยู่แล้ว):"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "Ronald says there will be trouble ______ he doesn't complete the job.",
       "acceptedAnswers": [
@@ -2147,11 +2147,11 @@
       "moduleSlug": "context-and-comma",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【逗號規則拼裝】請點擊下方模組，按正確語序拼出「當蛋糕烤成棕色時，把它從烤箱裡拿出來」，並判斷是否需要逗號！",
-        "zh-CN": "【逗号规则拼装】请点击下方模块，按正确语序拼出“当蛋糕烤成棕色时，把它从烤箱里拿出来”，并判断是否需要逗号！",
-        "en": "[Comma Assembly] Click the blocks in order with the dependent clause FIRST—decide whether to include the comma!",
-        "ja": "【カンマ組み立て】従属節（When ...）を文頭に置いて文を組み立て、カンマの要否を判断しましょう！",
-        "th": "[เรียงประโยคฝึกจุลภาค] วางอนุประโยคเวลา (When ...) ไว้ต้นประโยค แล้วตัดสินใจว่าต้องใส่จุลภาคหรือไม่!"
+        "zh-TW": "請點擊下方詞塊，按正確語序拼出「當蛋糕烤成棕色時，把它從烤箱裡拿出來」（並決定是否需要逗號）：",
+        "zh-CN": "请点击下方词块，按正确语序拼出“当蛋糕烤成棕色时，把它从烤箱里拿出来”（并决定是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to tell someone to take the cake out of the oven once it turns brown, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「ケーキがきつね色に焼けたら、オーブンから取り出してください」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกด้านล่างให้เป็นประโยคที่ถูกต้อง (\"เมื่อเค้กสุกเป็นสีน้ำตาล ให้นำออกจากเตาอบ\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
         "zh-TW": "要求：把時間從句（When ...）放在句首。",
@@ -2213,18 +2213,18 @@
       "moduleSlug": "context-and-comma",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【逗號規則拼裝】請拼出「我待在室內，因為外面非常冷」——注意是否需要逗號！",
-        "zh-CN": "【逗号规则拼装】请拼出“我待在室内，因为外面非常冷”——注意是否需要逗号！",
-        "en": "[Comma Assembly] Put the main clause FIRST—decide whether the comma is needed or NOT!",
-        "ja": "【カンマ組み立て】主節（I stayed inside）を文頭に置いて組み立てましょう——カンマは必要？不要？",
-        "th": "[เรียงประโยคฝึกจุลภาค] วางประโยคหลัก (I stayed inside) ไว้ต้นประโยค — ต้องใส่จุลภาคหรือไม่?"
+        "zh-TW": "請點擊下方詞塊，拼出「我待在室內，因為外面非常冷」（並決定是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“我待在室内，因为外面非常冷”（并决定是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to say you stayed inside due to the cold, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「とても寒かったので室内にいました」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"ฉันอยู่ในบ้านเพราะข้างนอกหนาวมาก\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
-        "zh-TW": "要求：主句（I stayed inside）放在句首。（提示：不要多餘的逗號！）",
-        "zh-CN": "要求：主句（I stayed inside）放在句首。（提示：不要多余的逗号！）",
-        "en": "Requirement: Start with the main clause (I stayed inside). Careful with the comma!",
-        "ja": "条件：主節（I stayed inside）を先頭に置くこと。（余分なカンマに注意！）",
-        "th": "เงื่อนไข: ขึ้นต้นด้วยประโยคหลัก (I stayed inside) ระวังอย่าใส่จุลภาคเกิน!"
+        "zh-TW": "要求：主句（I stayed inside）放在句首。",
+        "zh-CN": "要求：主句（I stayed inside）放在句首。",
+        "en": "Requirement: Place the main clause (I stayed inside) first.",
+        "ja": "条件：主節（I stayed inside）を文頭に置いてください。",
+        "th": "เงื่อนไข: วางประโยคหลัก (I stayed inside) ไว้ต้นประโยค"
       },
       "options": [
         {
@@ -2279,11 +2279,11 @@
       "moduleSlug": "context-and-comma",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【逗號規則拼裝】請拼出「看到我的朋友時，我感到很開心」——主句在前，判斷是否需要逗號！",
-        "zh-CN": "【逗号规则拼装】请拼出“看到我的朋友时，我感到很开心”——主句在前，判断是否需要逗号！",
-        "en": "[Comma Assembly] Assemble with the main clause FIRST—decide whether to use a comma!",
-        "ja": "【カンマ組み立て】主節（I felt happy）を文頭にして、カンマの要否を判断しましょう！",
-        "th": "[เรียงประโยคฝึกจุลภาค] วางประโยคหลัก (I felt happy) ไว้ต้นประโยค แล้วดูว่าต้องใส่จุลภาคหรือไม่!"
+        "zh-TW": "請點擊下方詞塊，拼出「看到我的朋友時，我感到很開心」（並決定是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“看到我的朋友时，我感到很开心”（并决定是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to say you felt happy upon seeing your friend, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「友達に会ったとき嬉しかった」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"ฉันรู้สึกมีความสุขเมื่อเจอเพื่อน\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
         "zh-TW": "要求：主句（I felt happy）放在句首。",
@@ -2345,11 +2345,11 @@
       "moduleSlug": "context-and-comma",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【逗號規則拼裝】請拼出「因為我沒錢，所以我不能去看電影」——從句在前，判斷是否需要逗號！",
-        "zh-CN": "【逗号规则拼装】请拼出“因为我没钱，所以我不能去看电影”——从句在前，判断是否需要逗号！",
-        "en": "[Comma Assembly] Start with the reason clause (Since ...)—include the comma if needed!",
-        "ja": "【カンマ組み立て】理由節（Since ...）を文頭に置いて組み立てましょう！",
-        "th": "[เรียงประโยคฝึกจุลภาค] ขึ้นต้นด้วยอนุประโยคเหตุผล (Since ...) แล้วดูว่าต้องใส่จุลภาคหรือไม่!"
+        "zh-TW": "請點擊下方詞塊，拼出「因為我沒錢，所以我不能去看電影」（並決定是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“因为我没钱，所以我不能去看电影”（并决定是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to explain why you cannot go to the movie, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「お金がないので映画に行けません」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"เนื่องจากฉันไม่มีเงิน ฉันจึงไปดูหนังไม่ได้\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
         "zh-TW": "要求：原因從句（Since ...）放在句首。",
@@ -2411,11 +2411,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫最恰當的對比連接詞（表「然而、反之」）：",
-        "zh-CN": "根据句意填写最恰当的对比连词（表“然而、反之”）：",
-        "en": "Fill in a conjunction that shows direct contrast between two preferences:",
-        "ja": "2つの好みを直接対比する接続詞（「一方で」）を入力しましょう：",
-        "th": "เติมคำสันธานเปรียบเทียบความชอบที่ตรงข้ามกัน (\"ในขณะที่\"):"
+        "zh-TW": "根據句意，在空格中填入一個恰當的連接詞（表達「然而／反之」的對比）：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的连词（表达“然而／反之”的对比）：",
+        "en": "Fill in the blank with an appropriate conjunction to show contrast between the two preferences:",
+        "ja": "2つの好みの違いを対比させる適切な接続詞を空欄に入力してください：",
+        "th": "เติมคำสันธานที่เหมาะสมเพื่อแสดงความแตกต่างของความชอบทั้งสองอย่าง:"
       },
       "contextSentence": "My brother loves spicy food, ______ I prefer sweet desserts.",
       "acceptedAnswers": [
@@ -2452,11 +2452,11 @@
       "moduleSlug": "context-and-comma",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據句意填寫表示「無論什麼時候／每當」的時間從屬連接詞：",
-        "zh-CN": "根据句意填写表示“无论什么时候 / 每当”的时间从属连词：",
-        "en": "Fill in the time conjunction meaning 'every time that':",
-        "ja": "「〜するといつも／〜するたびに」を表す時間の従属接続詞を入力しましょう：",
-        "th": "เติมคำสันธานบอกเวลาที่แปลว่า \"เมื่อไหร่ก็ตาม / ทุกครั้งที่\":"
+        "zh-TW": "根據句意，在空格中填入一個恰當的連接詞（表達「每當／無論什麼時候」）：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的连词（表达“每当／无论什么时候”）：",
+        "en": "Fill in the blank with an appropriate conjunction meaning \"every time / at any time that\":",
+        "ja": "「〜するときはいつでも」という意味になる適切な接続詞を空欄に入力してください：",
+        "th": "เติมคำสันธานที่เหมาะสมซึ่งมีความหมายว่า \"ทุกครั้งที่ / เมื่อใดก็ตามที่\":"
       },
       "contextSentence": "______ I hear that song, I think of our summer trip.",
       "acceptedAnswers": [
@@ -2493,11 +2493,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【真實錯句診斷】下面這句話有連接詞邏輯與逗號錯誤，請選出修改後最正確的一句：",
-        "zh-CN": "【真实错句诊断】下面这句话有连词逻辑与逗号错误，请选出修改后最正确的一句：",
-        "en": "[Error Correction] Fix both the conjunction and comma mistake in the sentence below:",
-        "ja": "【誤文訂正】接続詞の論理ミスとカンマミスの両方を直した最も正しい文は？",
-        "th": "[แก้ประโยคผิด] ข้อใดแก้ทั้งคำสันธานและจุลภาคได้ถูกต้องสมบูรณ์ที่สุด?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ I won't join, until you ask me politely.",
       "options": [
@@ -2551,11 +2551,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【真實錯句診斷】下面這句話有兩個常見錯誤（時態連接詞 + 逗號），請選出完全正確的一項：",
-        "zh-CN": "【真实错句诊断】下面这句话有两个常见错误（时态连词 + 逗号），请选出完全正确的一项：",
-        "en": "[Error Correction] Fix both the tense conjunction and comma error:",
-        "ja": "【誤文訂正】時制接続詞とカンマの2つの誤りを正しく直した文はどれ？",
-        "th": "[แก้ประโยคผิด] ข้อใดแก้ทั้งคำสันธานบอกเวลาและจุลภาคได้ถูกต้องทั้งหมด?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ I have lived in this city, when I was ten years old.",
       "options": [
@@ -2609,11 +2609,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【真實錯句診斷】將原題合併為 Compound-Complex 複合複雜句，哪一項結構與語意最規範？",
-        "zh-CN": "【真实错句诊断】将原题合并为 Compound-Complex 复合复杂句，哪一项结构与语义最规范？",
-        "en": "[Unit 4 Diagnosis] Which option properly forms a Compound-Complex sentence preserving the contrast?",
-        "ja": "【Unit 4 誤文診断】対比の意味を保ちつつ正しい Compound-Complex 文に結合したのはどれ？",
-        "th": "[Unit 4 วิเคราะห์ประโยค] ข้อใดเชื่อมเป็นประโยค Compound-Complex ได้ถูกต้องและคงความหมายขัดแย้งครบถ้วน?"
+        "zh-TW": "將下方兩句合併為一個複合複雜句（Compound-Complex Sentence），哪一項結構與語意最正確？",
+        "zh-CN": "将下方两句合并为一个复合复杂句（Compound-Complex Sentence），哪一项结构与语义最正确？",
+        "en": "Which option best combines the sentences below into a grammatically accurate compound-complex sentence?",
+        "ja": "下の2文を文法的に最も自然な重複文（Compound-Complex Sentence）にまとめたものはどれですか？",
+        "th": "ข้อใดรวมประโยคด้านล่างเป็นประโยคความรวมซ้อน (Compound-Complex) ได้ถูกต้องและสละสลวยที่สุด?"
       },
       "contextSentence": "We managed to finish the exercise on time and passed the exam. However, it was very difficult.",
       "options": [
@@ -2667,11 +2667,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個完整、標點正確的複雜句：",
-        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个完整、标点正确的复杂句：",
-        "en": "[Sentence Combining] Combine the two sentences into one Complex Sentence with proper punctuation:",
-        "ja": "【文結合ライティング】適切な従属接続詞を使って2文を1つの正しい複文に結合しましょう：",
-        "th": "[ฝึกเขียนเชื่อมประโยค] เชื่อมสองประโยคนี้เป็น Complex Sentence ที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
       "contextSentence": {
         "zh-TW": "He was tired. He finished his work.  （提示：表達「雖然……還是……」）",
@@ -2720,11 +2720,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（注意不要亂加逗號！）：",
-        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意不要乱加逗号！）：",
-        "en": "[Sentence Combining] Combine into one Complex Sentence (watch the comma rule!):",
-        "ja": "【文結合ライティング】条件の従属接続詞で1つの複文に結合しましょう（カンマに注意！）：",
-        "th": "[ฝึกเขียนเชื่อมประโยค] เชื่อมเป็น Complex Sentence แสดงเงื่อนไข (ระวังกฎจุลภาค!):"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
       "contextSentence": {
         "zh-TW": "You can borrow the book. You return it tomorrow.  （提示：表達條件）",
@@ -2770,11 +2770,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（while / when 皆可，但位置不同！）：",
-        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意 while / when 都可以，但位置不同！）：",
-        "en": "[Sentence Combining] Combine into one Complex Sentence (both 'while' and 'when' work in the right position!):",
-        "ja": "【文結合ライティング】適切な従属接続詞で1つの複文に結合しましょう（while / when どちらも位置が合えば正解！）：",
-        "th": "[ฝึกเขียนเชื่อมประโยค] เชื่อมเป็น Complex Sentence (ใช้ได้ทั้ง while และ when หากวางถูกตำแหน่ง!):"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
       "contextSentence": "She was reading. The phone rang.",
       "acceptedAnswers": [
@@ -2814,11 +2814,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作】請用恰當的從屬連接詞將兩句話合併為一個複雜句（注意因果邏輯與標點）：",
-        "zh-CN": "【句子合并写作】请用恰当的从属连词将两句话合并为一个复杂句（注意因果逻辑与标点）：",
-        "en": "[Sentence Combining] Combine into one Complex Sentence showing cause and effect:",
-        "ja": "【文結合ライティング】因果関係を表す従属接続詞で1つの複文に結合しましょう：",
-        "th": "[ฝึกเขียนเชื่อมประโยค] เชื่อมเป็น Complex Sentence แสดงเหตุและผลพร้อมจุลภาคที่ถูกต้อง:"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
       "contextSentence": "He studied hard. He passed the exam.",
       "acceptedAnswers": [
@@ -2858,11 +2858,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【Unit 4 複合複雜句挑戰】將下面兩句合併為 1 個 Compound-Complex 句子（2 個獨立主句 + 1 個從句）：",
-        "zh-CN": "【Unit 4 复合复杂句挑战】将下面两句合并为 1 个 Compound-Complex 句子（2 个独立主句 + 1 个从句）：",
-        "en": "[Unit 4 Challenge] Combine into ONE Compound-Complex sentence (2 independent clauses + 1 dependent clause):",
-        "ja": "【Unit 4 重複文チャレンジ】下の2文を1つの Compound-Complex 文（独立節2＋従属節1）に結合したものは？",
-        "th": "[Unit 4 ท้าทาย] ข้อใดรวมเป็นประโยค Compound-Complex (ประโยคหลัก 2 + อนุประโยค 1) ได้ถูกต้อง?"
+        "zh-TW": "將下面兩句合併為一個複合複雜句（Compound-Complex Sentence），選出正確的一項：",
+        "zh-CN": "将下面两句合并为一个复合复杂句（Compound-Complex Sentence），选出正确的一项：",
+        "en": "Choose the option that accurately combines the sentences below into a compound-complex sentence:",
+        "ja": "下の文を正しい重複文（Compound-Complex Sentence）にまとめたものを選んでください：",
+        "th": "เลือกข้อที่รวมประโยคด้านล่างเป็นประโยคความรวมซ้อน (Compound-Complex) ได้ถูกต้อง:"
       },
       "contextSentence": "We finished our work early, so we decided to go out for a drink. We went to Allan's Pub.",
       "options": [
@@ -2916,11 +2916,11 @@
       "moduleSlug": "combine-and-mastery",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【Unit 4 複合複雜句挑戰】選出最能完整保留原意且符合 Compound-Complex 結構的合併句：",
-        "zh-CN": "【Unit 4 复合复杂句挑战】选出最能完整保留原意且符合 Compound-Complex 结构的合并句：",
-        "en": "[Unit 4 Challenge] Choose the Compound-Complex sentence that preserves the full meaning:",
-        "ja": "【Unit 4 重複文チャレンジ】元の意味を完全に保ちつつ Compound-Complex 文になっているのはどれ？",
-        "th": "[Unit 4 ท้าทาย] ข้อใดเป็น Compound-Complex ที่คงความหมายเดิมครบถ้วนที่สุด?"
+        "zh-TW": "選出能完整保留原意且結構正確的複合複雜句（Compound-Complex Sentence）：",
+        "zh-CN": "选出能完整保留原意且结构正确的复合复杂句（Compound-Complex Sentence）：",
+        "en": "Choose the compound-complex sentence that preserves the original meaning accurately:",
+        "ja": "元の意味を正確に保った重複文（Compound-Complex Sentence）を選んでください：",
+        "th": "เลือกประโยคความรวมซ้อน (Compound-Complex) ที่คงความหมายเดิมและถูกหลักไวยากรณ์:"
       },
       "contextSentence": "Sheila loves red. The Mustang is red, but she might wait a few months.",
       "options": [
@@ -2974,19 +2974,13 @@
       "moduleSlug": "combine-and-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【Unit 4 終極實戰】原句第 1 句已含條件從句（if）和關係從句（who），只需用 1 個對等連接詞把第 2 句合併成 Compound-Complex 句：",
-        "zh-CN": "【Unit 4 终极实战】原句第 1 句已包含条件从句（if）和定语从句（who），只需用 1 个并列连词把第 2 句合并成一个 Compound-Complex 句子：",
-        "en": "[Unit 4 Final Boss] Sentence 1 already has dependent clauses ('if', 'who'). Join Sentence 2 with a coordinating conjunction to form a Compound-Complex sentence:",
-        "ja": "【Unit 4 最終実践】1文目にはすでに従属節（if / who）があります。等位接続詞で2文目を結合し Compound-Complex 文を完成させましょう：",
-        "th": "[Unit 4 ด่านสุดท้าย] ประโยคแรกมีอนุประโยค (if / who) อยู่แล้ว เชื่อมประโยคที่ 2 ด้วยคำสันธานประสานเพื่อสร้าง Compound-Complex:"
+        "zh-TW": "請將下面句子合併為一個結構與標點皆正確的複合複雜句（Compound-Complex Sentence）：",
+        "zh-CN": "请将下面句子合并为一个结构与标点皆正确的复合复杂句（Compound-Complex Sentence）：",
+        "en": "Combine the sentences below into one accurate compound-complex sentence:",
+        "ja": "次の文を、構造と句読点が正しい重複文（Compound-Complex Sentence）にまとめてください：",
+        "th": "รวมประโยคด้านล่างให้เป็นประโยคความรวมซ้อน (Compound-Complex Sentence) ที่ถูกต้อง:"
       },
-      "contextSentence": {
-        "zh-TW": "He can join us if he asks the man who invited us to the party. He can also stay home.  （提示：注意用 , or 連接兩個選擇！）",
-        "zh-CN": "He can join us if he asks the man who invited us to the party. He can also stay home.  （提示：注意用 , or 连接两个选择！）",
-        "en": "He can join us if he asks the man who invited us to the party. He can also stay home.  (Hint: join the two choices with ', or'!)",
-        "ja": "He can join us if he asks the man who invited us to the party. He can also stay home.  （ヒント：, or で2つの選択肢をつなぐ！）",
-        "th": "He can join us if he asks the man who invited us to the party. He can also stay home.  (คำใบ้: เชื่อมสองทางเลือกด้วย \", or\")"
-      },
+      "contextSentence": "He can join us if he asks the man who invited us to the party. He can also stay home.",
       "acceptedAnswers": [
         "He can join us if he asks the man who invited us to the party, or he can stay home.",
         "He can join us if he asks the man who invited us to the party, or he can also stay home.",
@@ -3022,11 +3016,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · for 表原因】在較正式的並列句中，選出可替代 because 並接在逗號後表示原因的對等連接詞：",
-        "zh-CN": "【FANBOYS · for 表原因】在较正式的并列句中，选出可替代 because 并接在逗号后表示原因的并列连词：",
-        "en": "[FANBOYS · for] Choose the coordinating conjunction after the comma that explains the reason:",
-        "ja": "【FANBOYS · 理由の for】カンマの後に置いて理由を表す等位接続詞を選びましょう：",
-        "th": "[FANBOYS · for] เลือกคำสันธานประสานหลังจุลภาคที่บอกเหตุผล:"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "We decided to cancel the hike, ______ a severe thunderstorm was approaching.",
       "options": [
@@ -3080,11 +3074,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · nor 否定並列與倒裝】注意後半句出現助動詞倒裝（did she answer）：",
-        "zh-CN": "【FANBOYS · nor 否定并列与倒装】注意后半句出现助动词倒装（did she answer）：",
-        "en": "[FANBOYS · nor] Notice the negative first clause and the inverted second clause (did she answer):",
-        "ja": "【FANBOYS · 否定の nor と倒置】前半の否定と後半の倒置（did she answer）に注目しましょう：",
-        "th": "[FANBOYS · nor] สังเกตประโยคปฏิเสธด้านหน้าและการกลับคำด้านหลัง (did she answer):"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "He did not call me back, ______ did he reply to my message.",
       "options": [
@@ -3138,11 +3132,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · yet 強烈意外轉折】選出最能凸顯「努力很久卻依然失敗（出乎意料）」的對等連接詞：",
-        "zh-CN": "【FANBOYS · yet 强烈意外转折】选出最能凸显“努力很久却依然失败（出乎意料）”的并列连词：",
-        "en": "[FANBOYS · yet] Choose the coordinating conjunction emphasizing a surprising contrast:",
-        "ja": "【FANBOYS · 意外な対比の yet】「何ヶ月も練習したのに、それでも緊張した」を表す等位接続詞は？",
-        "th": "[FANBOYS · yet] เลือกคำสันธานประสานที่เน้นความขัดแย้งแบบน่าประหลาดใจ:"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "She practiced her speech for weeks, ______ she still felt nervous on stage.",
       "options": [
@@ -3196,11 +3190,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · or 表警告／否則】選出能表達「快點，否則就會錯過火車」的連接詞：",
-        "zh-CN": "【FANBOYS · or 表警告/否则】选出能表达“快点，否则就会错过火车”的连词：",
-        "en": "[FANBOYS · or] Choose the conjunction expressing a warning (\"otherwise\"):",
-        "ja": "【FANBOYS · 警告の or】「急がないと終電を逃すよ」を表す等位接続詞を選びましょう：",
-        "th": "[FANBOYS · or] เลือกคำสันธานที่ใช้เตือนว่า \"มิฉะนั้น...\":"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "We need to leave right now, ______ we will miss the last train.",
       "options": [
@@ -3254,11 +3248,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · so 表結果 vs. for 表原因】看清前後因果方向：",
-        "zh-CN": "【FANBOYS · so 表结果 vs. for 表原因】看清前后因果方向：",
-        "en": "[FANBOYS · so vs. for] Check which clause is the cause and which is the result:",
-        "ja": "【FANBOYS · 結果の so vs 理由の for】原因と結果の向きを確認しましょう：",
-        "th": "[FANBOYS · so vs. for] ตรวจสอบว่าประโยคไหนเป็นเหตุและประโยคไหนเป็นผล:"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "The museum was closed for renovations, ______ we visited the botanical garden instead.",
       "options": [
@@ -3312,11 +3306,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【FANBOYS · but vs. and】選出符合語意的對等連接詞：",
-        "zh-CN": "【FANBOYS · but vs. and】选出符合语义的并列连词：",
-        "en": "[FANBOYS · but vs. and] Choose the coordinating conjunction that fits the meaning:",
-        "ja": "【FANBOYS · but vs. and】文意に合う等位接続詞を選びましょう：",
-        "th": "[FANBOYS · but vs. and] เลือกคำสันธานประสานที่ตรงกับความหมาย:"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "The laptop is lightweight and fast, ______ its battery life is quite short.",
       "options": [
@@ -3370,11 +3364,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句：逗號拼接錯誤 Comma Splice】下面這句只用逗號連接兩個完整獨立主句是錯的！請選出修正後正確的並列句：",
-        "zh-CN": "【高危错句：逗号拼接错误 Comma Splice】下面这句只用逗号连接两个完整独立主句是错的！请选出修正后正确的并列句：",
-        "en": "[Comma Splice Fix] Joining two independent clauses with ONLY a comma is an error. Pick the correct fix:",
-        "ja": "【頻出ミス：カンマ・スプライス】2つの独立節をカンマだけでつなぐのは誤りです。正しく直した文を選びましょう：",
-        "th": "[แก้ Comma Splice] การเชื่อมประโยคหลัก 2 ประโยคด้วยจุลภาคอย่างเดียวผิดไวยากรณ์ ข้อใดแก้ถูกต้อง?"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ The rain stopped suddenly, the sun came out over the hills.",
       "options": [
@@ -3428,13 +3422,13 @@
       "moduleSlug": "compound-fanboys",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【分號（;）正確用法】當兩個獨立主句語意緊密相關且不用 FANBOYS 時，哪一句的分號標點完全正確？",
-        "zh-CN": "【分号（;）正确用法】当两个独立主句语义紧密相关且不用 FANBOYS 时，哪一句的分号标点完全正确？",
-        "en": "[Semicolon Rule] Which sentence uses a semicolon (;) correctly to form a Compound Sentence?",
-        "ja": "【セミコロン（;）の正しい使い方】セミコロンが文法的に正しく使われている重文はどれ？",
-        "th": "[การใช้เครื่องหมาย ;] ประโยคใดใช้เครื่องหมายอัฒภาค (;) สร้างประโยค Compound ได้ถูกต้อง?"
+        "zh-TW": "選出語法與標點完全正確的一句：",
+        "zh-CN": "选出语法与标点完全正确的一句：",
+        "en": "Choose the sentence that is completely correct in grammar and punctuation:",
+        "ja": "文法と句読点が完全に正しい文を選んでください：",
+        "th": "เลือกประโยคที่ถูกต้องทั้งไวยากรณ์และเครื่องหมายวรรคตอน:"
       },
-      "contextSentence": "Check carefully: both sides of a semicolon must be complete independent clauses!",
+      "contextSentence": "",
       "options": [
         {
           "value": "A",
@@ -3486,11 +3480,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【FANBOYS 語境填空】填寫一個最恰當的對等連接詞（注意逗號後表示結果）：",
-        "zh-CN": "【FANBOYS 语境填空】填写一个最恰当的并列连词（注意逗号后表示结果）：",
-        "en": "[FANBOYS Fill-in] Type the coordinating conjunction that introduces the result:",
-        "ja": "【FANBOYS 穴埋め】結果を表す適切な等位接続詞を入力しましょう：",
-        "th": "[เติมคำ FANBOYS] พิมพ์คำสันธานประสานที่นำหน้าผลลัพธ์:"
+        "zh-TW": "根據句意，在空格中填入一個恰當的對等連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的并列连词：",
+        "en": "Fill in the blank with an appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な等位接続詞を入力してください：",
+        "th": "เติมคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมลงในช่องว่างตามความหมาย:"
       },
       "contextSentence": "The traffic was completely jammed, ______ we arrived twenty minutes late.",
       "acceptedAnswers": [
@@ -3526,11 +3520,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【FANBOYS 語境填空】注意後半句倒裝（does she drink tea），填入對應的否定對等連接詞：",
-        "zh-CN": "【FANBOYS 语境填空】注意后半句倒装（does she drink tea），填入对应的否定并列连词：",
-        "en": "[FANBOYS Fill-in] Fill in the negative coordinating conjunction before the inverted clause:",
-        "ja": "【FANBOYS 穴埋め】後半の倒置（does she drink tea）に合う否定の等位接続詞を入力しましょう：",
-        "th": "[เติมคำ FANBOYS] เติมคำสันธานประสานเชิงปฏิเสธหน้าประโยคที่กลับคำ (does she drink tea):"
+        "zh-TW": "根據句意，在空格中填入一個恰當的對等連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的并列连词：",
+        "en": "Fill in the blank with an appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な等位接続詞を入力してください：",
+        "th": "เติมคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมลงในช่องว่างตามความหมาย:"
       },
       "contextSentence": "Maya does not drink coffee, ______ does she drink tea.",
       "acceptedAnswers": [
@@ -3566,19 +3560,13 @@
       "moduleSlug": "compound-fanboys",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【並列句逗號拼裝】判斷是否需要逗號：只有 1 個主語（Tom）配兩個動詞（不是兩個獨立主句！）",
-        "zh-CN": "【并列句逗号拼装】判断是否需要逗号：只有 1 个主语（Tom）配两个动词（不是两个独立主句！）",
-        "en": "[Compound Comma Trap] Decide whether a comma is needed: only ONE subject (\"Tom\") shares two verbs!",
-        "ja": "【重文カンマの罠】主語は Tom 1人だけで動詞が2つ（2つの独立節ではない！）——カンマは必要？",
-        "th": "[กับดักจุลภาค] มีประธานแค่คนเดียว (Tom) ทำกริยา 2 อย่าง (ไม่ใช่ประโยคหลัก 2 ประโยค) ต้องใส่จุลภาคไหม?"
+        "zh-TW": "請點擊下方詞塊，拼出「Tom 煮了晚餐並洗了碗」（並判斷是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“Tom 煮了晚餐并洗了碗”（并判断是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to describe Tom's two evening chores, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「Tomは夕食を作り、皿を洗った」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"Tom ทำอาหารเย็นและล้างจาน\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
-      "contextSentence": {
-        "zh-TW": "提示：and 後面沒有主語，因此不是 Compound Sentence，不要加逗號！",
-        "zh-CN": "提示：and 后面没有主语，因此不是 Compound Sentence，不要加逗号！",
-        "en": "Hint: There is no second subject after \"and\", so this is a Simple Sentence with a compound predicate.",
-        "ja": "ヒント：and の後ろに主語がないため重文ではありません。カンマに注意！",
-        "th": "คำใบ้: หลัง and ไม่มีประธานตัวที่สอง จึงไม่ใช่ Compound Sentence ระวังอย่าใส่จุลภาค!"
-      },
+      "contextSentence": "",
       "options": [
         {
           "value": "Tom cooked dinner",
@@ -3632,11 +3620,11 @@
       "moduleSlug": "compound-fanboys",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【並列句合併寫作】用逗號 + FANBOYS（yet 或 but）將下面兩句合併為一個標準 Compound Sentence：",
-        "zh-CN": "【并列句合并写作】用逗号 + FANBOYS（yet 或 but）将下面两句合并为一个标准 Compound Sentence：",
-        "en": "[Compound Combining] Join the two sentences into ONE Compound Sentence using a comma + \"yet\" or \"but\":",
-        "ja": "【重文結合】カンマ＋ yet または but を使って、下の2文を1つの重文に結合しましょう：",
-        "th": "[ฝึกเขียนประโยคความรวม] เชื่อมสองประโยคนี้เป็น Compound Sentence ด้วยจุลภาค + yet หรือ but:"
+        "zh-TW": "請用恰當的對等連接詞與標點，將下面兩句合併為一個並列句（Compound Sentence）：",
+        "zh-CN": "请用恰当的并列连词与标点，将下面两句合并为一个并列句（Compound Sentence）：",
+        "en": "Combine the two sentences into one compound sentence with the right conjunction and punctuation:",
+        "ja": "適切な等位接続詞と句読点を使って、次の2文を重文（Compound Sentence）にまとめてください：",
+        "th": "ใช้คำสันธานและเครื่องหมายวรรคตอนที่เหมาะสมรวมสองประโยคนี้เป็นประโยคความรวม (Compound Sentence):"
       },
       "contextSentence": "The test was difficult. She passed with a high score.",
       "acceptedAnswers": [
@@ -3673,11 +3661,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【精細辨析：as soon as vs. until】注意動作是「一聽到消息立刻打電話」，不是持續等待：",
-        "zh-CN": "【精细辨析：as soon as vs. until】注意动作是“一听到消息立刻打电话”，不是持续等待：",
-        "en": "[Nuance: as soon as vs. until] Choose the conjunction meaning \"immediately after\":",
-        "ja": "【使い分け：as soon as vs. until】「ニュースを聞いたらすぐ電話する」を表す接続詞は？",
-        "th": "[แยกแยะ: as soon as vs. until] เลือกคำที่หมายถึง \"ทันทีที่ได้รับข่าว\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Please text me ______ you land at the airport.",
       "options": [
@@ -3731,11 +3719,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【精細辨析：whenever vs. until】表達「每當下雨時，這條路就會積水（重複發生）」：",
-        "zh-CN": "【精细辨析：whenever vs. until】表达“每当下雨时，这条路就会积水（重复发生）”：",
-        "en": "[Nuance: whenever] Choose the conjunction emphasizing \"every single time\":",
-        "ja": "【使い分け：whenever】「大雨が降るたびに毎回」を表す接続詞を選びましょう：",
-        "th": "[แยกแยะ: whenever] เลือกคำที่เน้นความหมาย \"ทุกครั้งที่เกิดเหตุการณ์นี้ซ้ำๆ\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ it rains heavily, the street near the bridge floods.",
       "options": [
@@ -3789,11 +3777,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【精細辨析：before vs. after】看清現實生活中的動作先後順序！",
-        "zh-CN": "【精细辨析：before vs. after】看清现实生活中的动作先后顺序！",
-        "en": "[Nuance: before vs. after] Check the logical order of the two actions:",
-        "ja": "【使い分け：before vs. after】2つの動作の自然な順番を見極めましょう：",
-        "th": "[แยกแยะ: before vs. after] ดูลำดับเหตุการณ์ที่สมเหตุสมผลตามความจริง:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Always back up your important files ______ you update your computer system.",
       "options": [
@@ -3847,11 +3835,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【精細辨析：after vs. before】再做一題反方向順序檢驗：",
-        "zh-CN": "【精细辨析：after vs. before】再做一题反方向顺序检验：",
-        "en": "[Nuance: after vs. before] Check the reverse sequence carefully:",
-        "ja": "【使い分け：after vs. before】逆の順番も正確に判断しましょう：",
-        "th": "[แยกแยะ: after vs. before] ทดสอบลำดับเหตุการณ์ในทิศทางกลับกัน:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "The audience burst into applause ______ the violinist finished her solo.",
       "options": [
@@ -3905,11 +3893,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【精細辨析：while 同時進行 vs. until】兩件持續動作「同時發生」要用哪一個？",
-        "zh-CN": "【精细辨析：while 同时进行 vs. until】两件持续动作“同时发生”要用哪一个？",
-        "en": "[Nuance: while for two simultaneous ongoing actions] Choose the right conjunction:",
-        "ja": "【使い分け：同時進行の while】2つの進行中の動作が同時に起きているときは？",
-        "th": "[แยกแยะ: while สำหรับสองเหตุการณ์ที่กำลังดำเนินพร้อมกัน] เลือกคำสันธานที่ถูกต้อง:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I was chopping vegetables ______ my partner was boiling the pasta.",
       "options": [
@@ -3963,11 +3951,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【一詞多義辨析：since】判斷本句中的 “since” 是表「時間（自從）」還是「原因（既然／因為）」？",
-        "zh-CN": "【一词多义辨析：since】判断本句中的 “since” 是表“时间（自从）”还是“原因（既然/因为）”？",
-        "en": "[Dual-meaning: since] In this sentence, does \"since\" express Time or Reason?",
-        "ja": "【多義語：since の見分け】この文の “since” は「時間（〜以来）」と「理由（〜なので）」のどちら？",
-        "th": "[คำหลายความหมาย: since] ในประโยคนี้ \"since\" บอกเวลา (Time) หรือเหตุผล (Reason)?"
+        "zh-TW": "判斷本句中的 “since” 屬於哪一種語意關係？",
+        "zh-CN": "判断本句中的 “since” 属于哪一种语义关系？",
+        "en": "Which logical relationship does “since” express in this sentence?",
+        "ja": "この文の “since” はどの論理関係を表していますか？",
+        "th": "คำว่า “since” ในประโยคนี้แสดงความสัมพันธ์แบบใด?"
       },
       "contextSentence": "We have known each other since we were in primary school.",
       "options": [
@@ -4045,11 +4033,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【原因連接詞：as / since 引出已知背景原因】選出最適合放在句首引出溫和背景原因的連接詞：",
-        "zh-CN": "【原因连词：as / since 引出已知背景原因】选出最适合放在句首引出温和背景原因的连词：",
-        "en": "[Reason: as] Choose the subordinating conjunction that smoothly introduces a background reason at the start:",
-        "ja": "【理由の as】文頭で自然な背景理由を導く従属接続詞を選びましょう：",
-        "th": "[เหตุผล: as] เลือกคำสันธานที่วางต้นประโยคเพื่อบอกเหตุผลเบื้องหลังอย่างนุ่มนวล:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ everyone is here now, let us begin the presentation.",
       "options": [
@@ -4103,11 +4091,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高危錯句：Because 不能配 so！】和 although/but 一樣，英文絕不能同時用 because 和 so！請選出正確修改：",
-        "zh-CN": "【高危错句：Because 不能配 so！】和 although/but 一样，英文绝不能同时用 because 和 so！请选出正确修改：",
-        "en": "[Double-Conjunction Trap] Never use 'Because' and 'so' in the same sentence! Pick the correct version:",
-        "ja": "【頻出ミス：Because と so の併用禁止】日本語の「〜だから、だから…」の癖に注意！正しい英文を選びましょう：",
-        "th": "[จุดพลาดบ่อย: ห้ามใช้ Because คู่กับ so!] เลือกประโยคที่แก้ไขถูกต้อง:"
+        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
+        "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดทางไวยากรณ์หรือเครื่องหมายวรรคตอน จงเลือกประโยคที่แก้ไขถูกต้องที่สุด:"
       },
       "contextSentence": "❌ Because the flight was delayed, so we waited at the gate for three hours.",
       "options": [
@@ -4161,11 +4149,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · until】填入表示動作持續到「老闆批准之前都不發送」的時間連接詞：",
-        "zh-CN": "【语境填空 · until】填入表示动作持续到“老板批准之前都不发送”的时间连词：",
-        "en": "[Fill-in · until] Fill in the time conjunction meaning \"up to the point when\":",
-        "ja": "【穴埋め · until】「上司が承認するまで送らないで」を表す時間接続詞を入力しましょう：",
-        "th": "[เติมคำ · until] เติมคำสันธานบอกเวลาที่แปลว่า \"จนกว่าจะ...\":"
+        "zh-TW": "根據句意，在空格中填入一個恰當的從屬連接詞：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的从属连词：",
+        "en": "Fill in the blank with an appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に合わせて、空欄に適切な従属接続詞を入力してください：",
+        "th": "เติมคำสันธานรองที่เหมาะสมลงในช่องว่างตามความหมายของประโยค:"
       },
       "contextSentence": "Do not send the email ______ the manager approves the final draft.",
       "acceptedAnswers": [
@@ -4202,11 +4190,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · as soon as】填入表示「一聽到鬧鐘響就立刻起床」的時間連接詞片語：",
-        "zh-CN": "【语境填空 · as soon as】填入表示“一听到闹钟响就立刻起床”的时间连词短语：",
-        "en": "[Fill-in · as soon as] Type the time conjunction phrase meaning \"the moment that\":",
-        "ja": "【穴埋め · as soon as】「目覚ましが鳴るとすぐに起きる」を表す表現を入力しましょう：",
-        "th": "[เติมคำ · as soon as] พิมพ์วลีเชื่อมเวลาที่หมายถึง \"ทันทีที่...\":"
+        "zh-TW": "根據句意，在空格中填入一個恰當的時間連接詞或片語（表達「一……就立刻……」）：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的时间连词或短语（表达“一……就立刻……”）：",
+        "en": "Fill in the blank with an appropriate time conjunction or phrase meaning \"the moment / right after\":",
+        "ja": "「〜するとすぐに」という意味になる適切な接続詞または語句を空欄に入力してください：",
+        "th": "เติมคำสันธานหรือวลีแสดงเวลาที่มีความหมายว่า \"ทันทีที่\" ลงในช่องว่าง:"
       },
       "contextSentence": "He jumps out of bed ______ his alarm rings.",
       "acceptedAnswers": [
@@ -4244,11 +4232,11 @@
       "moduleSlug": "time-reason-nuances",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【語序與逗號拼裝】把 As 引導的原因從句放句首，判斷是否需要逗號：",
-        "zh-CN": "【语序与逗号拼装】把 As 引导的原因从句放句首，判断是否需要逗号：",
-        "en": "[Comma Assembly] Place the \"As\" reason clause first—include the comma if needed!",
-        "ja": "【カンマ組み立て】As の理由節を文頭に置いて組み立てましょう！",
-        "th": "[เรียงประโยคฝึกจุลภาค] วางอนุประโยคเหตุผล (As ...) ไว้ต้นประโยค แล้วตัดสินใจเรื่องจุลภาค!"
+        "zh-TW": "請點擊下方詞塊，拼出「因為天色漸暗，我們便動身返回營地」（並判斷是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“因为天色渐暗，我们便动身返回营地”（并判断是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to say your group returned to camp as night fell, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「暗くなってきたので、私たちはキャンプへ戻った」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"เนื่องจากฟ้าเริ่มมืด พวกเราจึงมุ่งหน้ากลับแคมป์\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
         "zh-TW": "要求：從句（As it was getting dark）放句首。",
@@ -4310,18 +4298,18 @@
       "moduleSlug": "time-reason-nuances",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作 · since + 完成式】把兩句合併為複雜句（注意使用 since 且不要亂加逗號）：",
-        "zh-CN": "【句子合并写作 · since + 完成时】把两句合并为复杂句（注意使用 since 且不要乱加逗号）：",
-        "en": "[Sentence Combining · since] Combine into ONE Complex Sentence (watch Present Perfect & comma rule!):",
-        "ja": "【文結合 · since＋現在完了】2文を1つの複文に結合しましょう（since の選択とカンマに注意！）：",
-        "th": "[เขียนเชื่อมประโยค · since] รวมสองประโยคเป็น Complex Sentence (ระวัง since และกฎจุลภาค!):"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
       "contextSentence": {
-        "zh-TW": "She has played the piano. She was six years old.  （提示：自從她六歲起……）",
-        "zh-CN": "She has played the piano. She was six years old.  （提示：自从她六岁起……）",
-        "en": "She has played the piano. She was six years old.  (Hint: ever since age six)",
-        "ja": "She has played the piano. She was six years old.  （ヒント：6歳の頃からずっと）",
-        "th": "She has played the piano. She was six years old.  (คำใบ้: ตั้งแต่อายุ 6 ขวบ)"
+        "zh-TW": "She has played the piano. She was six years old.  （句意：自從她六歲起就一直在彈鋼琴）",
+        "zh-CN": "She has played the piano. She was six years old.  （句意：自从她六岁起就一直在弹钢琴）",
+        "en": "She has played the piano. She was six years old.",
+        "ja": "She has played the piano. She was six years old.",
+        "th": "She has played the piano. She was six years old."
       },
       "acceptedAnswers": [
         "She has played the piano since she was six years old.",
@@ -4357,11 +4345,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【深度區分：even if（假設）vs. even though（已發生的事實）】句中「正在下大雨」是眼前真實發生的事，應該選哪一個？",
-        "zh-CN": "【深度区分：even if（假设）vs. even though（已发生的事实）】句中“正在下大雨”是眼前真实发生的事，应该选哪一个？",
-        "en": "[Nuance: even if vs. even though] It IS already raining heavily right now (a real fact). Which fits best?",
-        "ja": "【徹底区別：even if（仮定）vs. even though（事実）】今まさに大雨が降っている（事実）場合、どちらが正確？",
-        "th": "[แยกแยะ: even if (สมมติ) vs. even though (ความจริง)] ตอนนี้ฝนกำลังตกหนักอยู่จริงๆ (ข้อเท็จจริง) ควรเลือกคำใด?"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ it is pouring right now, the football match is still continuing.",
       "options": [
@@ -4415,11 +4403,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【深度區分：even if（假設）vs. even though（事實）】這次是對「明天萬一遲到」的極端假設：",
-        "zh-CN": "【深度区分：even if（假设）vs. even though（事实）】这次是对“明天万一迟到”的极端假设：",
-        "en": "[Nuance: even if vs. even though] Now test a purely hypothetical future situation:",
-        "ja": "【徹底区別：even if vs. even though】今度は「たとえ明日安くても（仮定）」です：",
-        "th": "[แยกแยะ: even if vs. even though] ข้อนี้เป็นสถานการณ์สมมติในอนาคต:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I would not buy that house ______ the price dropped by half tomorrow.",
       "options": [
@@ -4473,11 +4461,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【深度區分：in case（提前防範）vs. if（發生了才做）】注意「現在就先寫下地址，以防忘記」：",
-        "zh-CN": "【深度区分：in case（提前防范）vs. if（发生了才做）】注意“现在就先写下地址，以防忘记”：",
-        "en": "[Nuance: in case vs. if] You write the address NOW as a precaution before you forget:",
-        "ja": "【徹底区別：in case（事前準備）vs. if（起きたら行動）】忘れる前に「今メモしておく」場合は？",
-        "th": "[แยกแยะ: in case (กันไว้ก่อน) vs. if (เกิดแล้วค่อยทำ)] จดที่อยู่ไว้ตอนนี้เผื่อลืม:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Write down the hotel address now ______ your phone battery dies later.",
       "options": [
@@ -4531,11 +4519,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【深度區分：if（發生後才行動）vs. in case】看清楚：這句是「只有在發現錯誤時才回報」，不是提前回報！",
-        "zh-CN": "【深度区分：if（发生后才行动）vs. in case】看清楚：这句是“只有在发现错误时才汇报”，不是提前汇报！",
-        "en": "[Nuance: if vs. in case] You should ONLY contact support when an error actually happens:",
-        "ja": "【徹底区別：if vs. in case】エラーが「実際に起きたときにだけ」連絡する場合は？",
-        "th": "[แยกแยะ: if vs. in case] ติดต่อฝ่ายสนับสนุนเฉพาะเมื่อเกิดข้อผิดพลาดขึ้นจริงเท่านั้น:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "Please contact customer support ______ you notice any billing errors on your statement.",
       "options": [
@@ -4589,11 +4577,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【條件連接詞：providing（只要／在……條件下）】選出與 \"on the condition that\" 同義的詞：",
-        "zh-CN": "【条件连词：providing（只要/在……条件下）】选出与 \"on the condition that\" 同义的词：",
-        "en": "[Condition: providing] Choose the conjunction meaning \"only on the condition that\":",
-        "ja": "【条件の providing】「〜という条件付きで（〜しさえすれば）」を表す接続詞は？",
-        "th": "[เงื่อนไข: providing] เลือกคำสันธานที่หมายถึง \"โดยมีเงื่อนไขว่า / ตราบใดที่\":"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "You may use the conference room, ______ you leave it clean afterward.",
       "options": [
@@ -4647,11 +4635,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【深度區分：whereas（並列對比兩事物）vs. although（同一事物的意外讓步）】這裡是在對比「北半球」和「南半球」相反的季節：",
-        "zh-CN": "【深度区分：whereas（并列对比两事物）vs. although（同一事物的意外让步）】这里是在对比“北半球”和“南半球”相反的季节：",
-        "en": "[Nuance: whereas vs. although] Here we compare two opposite facts side-by-side (northern vs. southern hemisphere):",
-        "ja": "【徹底区別：whereas（対照比較）vs. although（意外な譲歩）】2つの相反する事実を並べて比べるときは？",
-        "th": "[แยกแยะ: whereas (เปรียบเทียบสองฝั่ง) vs. although (ขัดแย้งคาดไม่ถึง)] เปรียบเทียบซีกโลกเหนือกับซีกโลกใต้ตรงๆ:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "July is hot in the northern hemisphere, ______ it is winter in Australia.",
       "options": [
@@ -4705,11 +4693,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【一詞多義辨析：while】判斷本句中的 “While” 是表「時間（當……期間）」還是「對比／轉折（雖然／然而）」？",
-        "zh-CN": "【一词多义辨析：while】判断本句中的 “While” 是表“时间（当……期间）”还是“对比/转折（虽然/然而）”？",
-        "en": "[Dual-meaning: while] In this sentence, does \"While\" express Time or Contrast?",
-        "ja": "【多義語：while の見分け】この文の “While” は「時間（〜の間）」と「対比・譲歩（〜だが）」のどちら？",
-        "th": "[คำหลายความหมาย: while] ในประโยคนี้ \"While\" บอกเวลา (Time) หรือความขัดแย้ง (Contrast)?"
+        "zh-TW": "判斷本句中的 “While” 屬於哪一種語意關係？",
+        "zh-CN": "判断本句中的 “While” 属于哪一种语义关系？",
+        "en": "Which logical relationship does “While” express in this sentence?",
+        "ja": "この文の “While” はどの論理関係を表していますか？",
+        "th": "คำว่า “While” ในประโยคนี้แสดงความสัมพันธ์แบบใด?"
       },
       "contextSentence": "While I respect his opinion, I cannot agree with his final decision.",
       "options": [
@@ -4787,11 +4775,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【轉折連接詞：though / although】選出最適合句意的轉折從屬連接詞：",
-        "zh-CN": "【转折连词：though / although】选出最适合句意的转折从属连词：",
-        "en": "[Contrast: though] Choose the subordinating conjunction showing concession:",
-        "ja": "【譲歩の though】文意に最も合う接続詞を選びましょう：",
-        "th": "[ความขัดแย้ง: though] เลือกคำสันธานแสดงการยอมรับ/ขัดแย้งที่เหมาะสมที่สุด:"
+        "zh-TW": "根據句意，選出最恰當的連接詞：",
+        "zh-CN": "根据句意，选出最恰当的连词：",
+        "en": "Choose the most appropriate conjunction based on the meaning of the sentence:",
+        "ja": "文脈に最も適した接続詞を選んでください：",
+        "th": "เลือกคำสันธานที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "______ the restaurant looked tiny from the outside, the food was unforgettable.",
       "options": [
@@ -4845,11 +4833,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · in case】填入表示「提前備好備用鑰匙，以防把自己鎖在門外」的兩字連接詞：",
-        "zh-CN": "【语境填空 · in case】填入表示“提前备好备用钥匙，以防把自己锁在门外”的两字连词：",
-        "en": "[Fill-in · in case] Fill in the 2-word precautionary conjunction:",
-        "ja": "【穴埋め · in case】「締め出された場合に備えて予備鍵を預ける」を表す2語を入力しましょう：",
-        "th": "[เติมคำ · in case] พิมพ์คำสันธาน 2 คำที่แปลว่า \"เผื่อไว้ก่อนว่า...\":"
+        "zh-TW": "根據句意，在空格中填入恰當的兩字連接詞片語（表達「以防萬一」）：",
+        "zh-CN": "根据句意，在空格中填入恰当的两字连词短语（表达“以防万一”）：",
+        "en": "Fill in the blank with an appropriate two-word conjunction phrase expressing precaution (\"just so you are prepared if...\"):",
+        "ja": "万一に備える意味（「〜するといけないから」）を表す2語の接続表現を入力してください：",
+        "th": "เติมวลีสันธาน 2 คำที่แสดงการเตรียมพร้อมเผื่อไว้ล่วงหน้าลงในช่องว่าง:"
       },
       "contextSentence": "I left a spare key with my neighbor ______ I lock myself out.",
       "acceptedAnswers": [
@@ -4885,11 +4873,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "【語境填空 · providing】填入表示「只要你在週五前付清餘款，就能保留預約」的條件連接詞：",
-        "zh-CN": "【语境填空 · providing】填入表示“只要你在周五前付清余款，就能保留预约”的条件连词：",
-        "en": "[Fill-in · providing] Fill in a conditional conjunction meaning \"as long as / on condition that\":",
-        "ja": "【穴埋め · providing】「金曜までに残金を支払うことを条件に」を表す接続詞を入力しましょう：",
-        "th": "[เติมคำ · providing] เติมคำสันธานเงื่อนไขที่หมายถึง \"โดยมีเงื่อนไขว่า / หากว่า\":"
+        "zh-TW": "根據句意，在空格中填入一個恰當的條件連接詞（表達「只要／在……條件下」）：",
+        "zh-CN": "根据句意，在空格中填入一个恰当的条件连词（表达“只要／在……条件下”）：",
+        "en": "Fill in the blank with an appropriate conjunction meaning \"on the condition that\":",
+        "ja": "「〜という条件で」という意味になる適切な条件の接続詞を空欄に入力してください：",
+        "th": "เติมคำสันธานแสดงเงื่อนไขที่มีความหมายว่า \"โดยมีเงื่อนไขว่า\" ลงในช่องว่าง:"
       },
       "contextSentence": "We will hold your reservation, ______ you pay the deposit by Friday.",
       "acceptedAnswers": [
@@ -4929,11 +4917,11 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【語序與逗號拼裝】請拼出「除非你有通行證，否則無法進入實驗室」（從句放句首，判斷逗號！）：",
-        "zh-CN": "【语序与逗号拼装】请拼出“除非你有通行证，否则无法进入实验室”（从句放句首，判断逗号！）：",
-        "en": "[Comma Assembly] Start with the \"Unless\" condition clause—decide whether a comma is required!",
-        "ja": "【カンマ組み立て】Unless の条件節を文頭にして、カンマの要否を判断しましょう！",
-        "th": "[เรียงประโยคฝึกจุลภาค] ขึ้นต้นด้วยอนุประโยค Unless — ต้องใส่จุลภาคหรือไม่?"
+        "zh-TW": "請點擊下方詞塊，拼出「除非你有通行證，否則無法進入實驗室」（並判斷是否需要逗號）：",
+        "zh-CN": "请点击下方词块，拼出“除非你有通行证，否则无法进入实验室”（并判断是否需要逗号）：",
+        "en": "Arrange the blocks in the right order to state the badge requirement for entering the lab, and decide whether a comma is needed:",
+        "ja": "下のブロックを並べ替えて「入館証がない限り、実験室には入れません」という文を作り、コンマが必要かも判断してください：",
+        "th": "เรียงบล็อกให้เป็นประโยคที่ถูกต้อง (\"เว้นแต่คุณจะมีบัตรผ่าน คุณจะไม่สามารถเข้าห้องแล็บได้\") และตัดสินใจว่าต้องใส่เครื่องหมายจุลภาคหรือไม่:"
       },
       "contextSentence": {
         "zh-TW": "要求：條件從句（Unless ...）放在句首。",
@@ -4995,19 +4983,13 @@
       "moduleSlug": "condition-contrast-nuances",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【句子合併寫作 · whereas】用對比連接詞 whereas（或 while）合併兩句，對比兩人的不同習慣：",
-        "zh-CN": "【句子合并写作 · whereas】用对比连词 whereas（或 while）合并两句，对比两人的不同习惯：",
-        "en": "[Sentence Combining · whereas] Combine the two sentences using \"whereas\" (or \"while\") to contrast two people:",
-        "ja": "【文結合 · whereas】whereas（または while）を使って2人の対照的な習慣を1文にまとめましょう：",
-        "th": "[เขียนเชื่อมประโยค · whereas] รวมสองประโยคด้วย whereas (หรือ while) เพื่อเปรียบเทียบสองคน:"
+        "zh-TW": "請用恰當的從屬連接詞，將下面兩句合併為一個完整且標點正確的複雜句：",
+        "zh-CN": "请用恰当的从属连词，将下面两句合并为一个完整且标点正确的复杂句：",
+        "en": "Combine the two sentences into one complex sentence with the right conjunction and punctuation:",
+        "ja": "適切な従属接続詞を使って、次の2文を句読点まで正しい複文にまとめてください：",
+        "th": "ใช้คำสันธานรองที่เหมาะสมรวมสองประโยคนี้ให้เป็นประโยคซ้อนที่ถูกต้องพร้อมเครื่องหมายวรรคตอน:"
       },
-      "contextSentence": {
-        "zh-TW": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （提示：對比關係，whereas 前可加逗號）",
-        "zh-CN": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （提示：对比关系，whereas 前可加逗号）",
-        "en": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  (Hint: direct contrast with \", whereas\")",
-        "ja": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （ヒント：対比の「, whereas」を使う）",
-        "th": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  (คำใบ้: เปรียบเทียบด้วย \", whereas\")"
-      },
+      "contextSentence": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.",
       "acceptedAnswers": [
         "Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.",
         "Leo wakes up at 6 a.m. whereas Mia prefers sleeping until noon.",
@@ -5045,11 +5027,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【四大句型鑑別】仔細數一數「主句 (IC)」與「從句 (DC)」的數量——這句屬於哪種句型？（小心陷阱！）",
-        "zh-CN": "【四大句型鉴别】仔细数一数“主句 (IC)”与“从句 (DC)”的数量——这句属于哪种句型？（小心陷阱！）",
-        "en": "[Sentence Type Trap] Count the Independent Clauses (IC) and Dependent Clauses (DC) carefully!",
-        "ja": "【4文型判別】独立節（IC）と従属節（DC）の数を慎重に数えましょう（ひっかけ注意！）：",
-        "th": "[แยกประเภทประโยค] นับจำนวนประโยคหลัก (IC) และอนุประโยค (DC) ให้ดี (ระวังกับดัก!):"
+        "zh-TW": "判斷下面這個句子的結構類型：",
+        "zh-CN": "判断下面这个句子的结构类型：",
+        "en": "Identify the structural type of the sentence below:",
+        "ja": "次の文の構造タイプを選んでください：",
+        "th": "ระบุประเภทโครงสร้างของประโยคด้านล่าง:"
       },
       "contextSentence": "Sara packed her suitcase and booked a taxi to the airport.",
       "options": [
@@ -5127,11 +5109,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【四大句型鑑別】判斷下面這個句子的結構類型：",
-        "zh-CN": "【四大句型鉴别】判断下面这个句子的结构类型：",
-        "en": "[Sentence Type] Identify the structure of this sentence:",
-        "ja": "【4文型判別】下の文はどの文型ですか？",
-        "th": "[แยกประเภทประโยค] ประโยคด้านล่างเป็นประโยคประเภทใด?"
+        "zh-TW": "判斷下面這個句子的結構類型：",
+        "zh-CN": "判断下面这个句子的结构类型：",
+        "en": "Identify the structural type of the sentence below:",
+        "ja": "次の文の構造タイプを選んでください：",
+        "th": "ระบุประเภทโครงสร้างของประโยคด้านล่าง:"
       },
       "contextSentence": "The alarm rang at six, yet nobody in the house woke up.",
       "options": [
@@ -5209,11 +5191,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【四大句型鑑別】判斷下面這個句子的結構類型（注意有分號和 until！）：",
-        "zh-CN": "【四大句型鉴别】判断下面这个句子的结构类型（注意有分号和 until！）：",
-        "en": "[Sentence Type] Identify the sentence type (notice BOTH the semicolon and \"until\"!):",
-        "ja": "【4文型判別】セミコロン（;）と until の両方に注目して文型を判別しましょう：",
-        "th": "[แยกประเภทประโยค] สังเกตทั้งเครื่องหมาย ; และคำว่า until แล้วระบุประเภทประโยค:"
+        "zh-TW": "判斷下面這個句子的結構類型：",
+        "zh-CN": "判断下面这个句子的结构类型：",
+        "en": "Identify the structural type of the sentence below:",
+        "ja": "次の文の構造タイプを選んでください：",
+        "th": "ระบุประเภทโครงสร้างของประโยคด้านล่าง:"
       },
       "contextSentence": "The ferry stopped running; passengers waited in the terminal until the fog cleared.",
       "options": [
@@ -5291,11 +5273,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "category_match",
       "prompt": {
-        "zh-TW": "【四大句型鑑別】仔細看這句有關係從句（who...）+ `, and` + 第二個獨立主句：",
-        "zh-CN": "【四大句型鉴别】仔细看这句有定语从句（who...）+ `, and` + 第二个独立主句：",
-        "en": "[Sentence Type] Notice the relative clause (\"who...\") plus \", and\" with a second independent clause:",
-        "ja": "【4文型判別】関係代名詞節（who...）と「, and＋独立節」の組み合わせに注目：",
-        "th": "[แยกประเภทประโยค] สังเกตอนุประโยค who... คู่กับ \", and\" + ประโยคหลักที่สอง:"
+        "zh-TW": "判斷下面這個句子的結構類型：",
+        "zh-CN": "判断下面这个句子的结构类型：",
+        "en": "Identify the structural type of the sentence below:",
+        "ja": "次の文の構造タイプを選んでください：",
+        "th": "ระบุประเภทโครงสร้างของประโยคด้านล่าง:"
       },
       "contextSentence": "The chef who won the contest opened a bakery, and customers line up every morning.",
       "options": [
@@ -5373,11 +5355,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【Unit 4 複合複雜句填空】句首已有條件從句（If），選出能讓前後構成合理邏輯的對等連接詞：",
-        "zh-CN": "【Unit 4 复合复杂句填空】句首已有条件从句（If），选出能让前后构成合理逻辑的并列连词：",
-        "en": "[Unit 4 Compound-Complex] Choose the coordinating conjunction that logically links the two main clauses:",
-        "ja": "【Unit 4 重複文】2つの主節を論理的につなぐ等位接続詞を選びましょう：",
-        "th": "[Unit 4 Compound-Complex] เลือกคำสันธานประสานที่เชื่อมประโยคหลักทั้งสองได้สมเหตุสมผลที่สุด:"
+        "zh-TW": "根據句意，選出最恰當的對等連接詞：",
+        "zh-CN": "根据句意，选出最恰当的并列连词：",
+        "en": "Choose the most appropriate coordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した等位接続詞を選んでください：",
+        "th": "เลือกคำสันธานเชื่อมความเท่าเทียมที่เหมาะสมที่สุดตามความหมาย:"
       },
       "contextSentence": "If the package arrives before noon, I will sign for it, ______ I will leave it on your desk.",
       "options": [
@@ -5431,11 +5413,11 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "【Unit 4 句中從句型 Compound-Complex】選出空格處最適合的從屬連接詞（注意後面已有 `, so` 連接第二主句）：",
-        "zh-CN": "【Unit 4 句中从句型 Compound-Complex】选出空格处最适合的从属连词（注意后面已有 `, so` 连接第二主句）：",
-        "en": "[Unit 4 Pattern 2: Middle DC] Choose the subordinating conjunction that fits the middle dependent clause:",
-        "ja": "【Unit 4 パターン2：文中の従属節】文中の空欄に最も合う従属接続詞を選びましょう：",
-        "th": "[Unit 4 รูปแบบที่ 2: อนุประโยคกลางประโยค] เลือกคำสันธานรองที่เหมาะกับช่องว่างตรงกลาง:"
+        "zh-TW": "根據句意，選出最恰當的從屬連接詞：",
+        "zh-CN": "根据句意，选出最恰当的从属连词：",
+        "en": "Choose the most appropriate subordinating conjunction based on the meaning:",
+        "ja": "文脈に最も適した従属接続詞を選んでください：",
+        "th": "เลือกคำสันธานรองที่เหมาะสมที่สุดตามความหมายของประโยค:"
       },
       "contextSentence": "I stayed late at the office ______ the report had several errors, so I missed the evening yoga class.",
       "options": [
@@ -5489,13 +5471,13 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "【高階標點與連接詞綜合診斷】下面哪一句 Compound-Complex 的連接詞與逗號標點 100% 正確？",
-        "zh-CN": "【高阶标点与连词综合诊断】下面哪一句 Compound-Complex 的连词与逗号标点 100% 正确？",
-        "en": "[Mastery Diagnosis] Which Compound-Complex sentence has 100% accurate conjunctions AND punctuation?",
-        "ja": "【総合診断】接続詞もカンマも 100% 正しい Compound-Complex 文はどれ？",
-        "th": "[วิเคราะห์ขั้นสูง] ประโยค Compound-Complex ข้อใดใช้ทั้งคำสันธานและเครื่องหมายจุลภาคถูกต้อง 100%?"
+        "zh-TW": "選出語法與標點完全正確的一句：",
+        "zh-CN": "选出语法与标点完全正确的一句：",
+        "en": "Choose the sentence that is completely correct in grammar and punctuation:",
+        "ja": "文法と句読点が完全に正しい文を選んでください：",
+        "th": "เลือกประโยคที่ถูกต้องทั้งไวยากรณ์และเครื่องหมายวรรคตอน:"
       },
-      "contextSentence": "Inspect comma placement carefully in all 4 choices!",
+      "contextSentence": "",
       "options": [
         {
           "value": "A",
@@ -5547,18 +5529,18 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "【高階拼句 · Compound-Complex】將 3 個分句與正確的逗號拼裝成完整的複合複雜句！",
-        "zh-CN": "【高阶拼句 · Compound-Complex】将 3 个分句与正确的逗号拼装成完整的复合复杂句！",
-        "en": "[Mastery Assembly] Assemble all 3 clauses with the comma into a proper Compound-Complex sentence:",
-        "ja": "【総合組み立て · Compound-Complex】3つの節とカンマを正しい順番に組み立てましょう：",
-        "th": "[เรียงประโยคขั้นสูง · Compound-Complex] ประกอบ 3 อนุประโยคพร้อมจุลภาคให้เป็นประโยคที่สมบูรณ์:"
+        "zh-TW": "請點擊下方詞塊，按正確語序與標點拼出「鈴聲響起時，學生們合上課本並趕緊走出教室」：",
+        "zh-CN": "请点击下方词块，按正确语序与标点拼出“铃声响起时，学生们合上课本并赶紧走出教室”：",
+        "en": "Arrange the blocks and punctuation into a complete compound-complex sentence about what the students did when the bell rang:",
+        "ja": "下のブロックと句読点を並べ替えて「ベルが鳴ったとき、生徒たちは本を閉じ、急いで外へ出た」という重複文を完成させてください：",
+        "th": "เรียงบล็อกและเครื่องหมายวรรคตอนให้เป็นประโยคที่ถูกต้อง (\"เมื่อเสียงกริ่งดัง นักเรียนปิดหนังสือและรีบออกไปข้างนอก\"):"
       },
       "contextSentence": {
-        "zh-TW": "提示：先從時間從句（When the bell rang）開始，後面連接兩個獨立主句！",
-        "zh-CN": "提示：先从时间从句（When the bell rang）开始，后面连接两个独立主句！",
-        "en": "Hint: Start with \"When the bell rang\", then join the two independent clauses!",
-        "ja": "ヒント：「When the bell rang」から始めて2つの独立節をつなぎましょう！",
-        "th": "คำใบ้: ขึ้นต้นด้วย \"When the bell rang\" แล้วเชื่อมประโยคหลักทั้งสอง!"
+        "zh-TW": "要求：將時間從句（When the bell rang）放在句首。",
+        "zh-CN": "要求：将时间从句（When the bell rang）放在句首。",
+        "en": "Requirement: Place \"When the bell rang\" at the beginning.",
+        "ja": "条件：「When the bell rang」を文頭に置いてください。",
+        "th": "เงื่อนไข: วาง \"When the bell rang\" ไว้ต้นประโยค"
       },
       "options": [
         {
@@ -5617,19 +5599,13 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【高階合併寫作】把下面三句合併為 1 個流暢的 Compound-Complex 句子（使用 Because / Although 等 + `, so / , and / , but`）：",
-        "zh-CN": "【高阶合并写作】把下面三句合并为 1 个流畅的 Compound-Complex 句子（使用 Because / Although 等 + `, so / , and / , but`）：",
-        "en": "[Mastery Combining] Combine these 3 short sentences into ONE smooth Compound-Complex sentence:",
-        "ja": "【総合ライティング】下の3文を1つの自然な Compound-Complex 文に結合しましょう：",
-        "th": "[เขียนเชื่อมประโยคขั้นสูง] รวม 3 ประโยคสั้นๆ นี้เป็นประโยค Compound-Complex ที่ลื่นไหล 1 ประโยค:"
+        "zh-TW": "請將下面句子合併為一個結構與標點皆正確的複合複雜句（Compound-Complex Sentence）：",
+        "zh-CN": "请将下面句子合并为一个结构与标点皆正确的复合复杂句（Compound-Complex Sentence）：",
+        "en": "Combine the sentences below into one accurate compound-complex sentence:",
+        "ja": "次の文を、構造と句読点が正しい重複文（Compound-Complex Sentence）にまとめてください：",
+        "th": "รวมประโยคด้านล่างให้เป็นประโยคความรวมซ้อน (Compound-Complex Sentence) ที่ถูกต้อง:"
       },
-      "contextSentence": {
-        "zh-TW": "It was snowing heavily. The school closed early. All the students went home.  （提示：用 Because ... 放句首，後面用 , and 連接！）",
-        "zh-CN": "It was snowing heavily. The school closed early. All the students went home.  （提示：用 Because ... 放句首，后面用 , and 连接！）",
-        "en": "It was snowing heavily. The school closed early. All the students went home.  (Hint: Start with \"Because...\", then join the two results with \", and\"!)",
-        "ja": "It was snowing heavily. The school closed early. All the students went home.  （ヒント：Because…で始め、後ろ2文を「, and」でつなぐ）",
-        "th": "It was snowing heavily. The school closed early. All the students went home.  (คำใบ้: ขึ้นต้นด้วย Because... แล้วเชื่อมสองประโยคหลังด้วย \", and\")"
-      },
+      "contextSentence": "It was snowing heavily. The school closed early. All the students went home.",
       "acceptedAnswers": [
         "Because it was snowing heavily, the school closed early, and all the students went home.",
         "Since it was snowing heavily, the school closed early, and all the students went home.",
@@ -5667,19 +5643,13 @@
       "moduleSlug": "sentence-types-compound-complex",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "【終極通關挑戰】把下面兩句合併為 1 個 Compound-Complex 句（保留條件從句 unless，並用 `, or` 連接第二個獨立主句）：",
-        "zh-CN": "【终极通关挑战】把下面两句合并为 1 个 Compound-Complex 句（保留条件从句 unless，并用 `, or` 连接第二个独立主句）：",
-        "en": "[Final Boss] Combine into ONE Compound-Complex sentence keeping \"unless\" and joining the second clause with \", or\":",
-        "ja": "【最終ボス】unless を残したまま「, or」で2つ目の独立節をつなぎ、Compound-Complex 文を完成させましょう：",
-        "th": "[ด่านบอสสุดท้าย] รวมเป็น Compound-Complex โดยคง \"unless\" ไว้และเชื่อมประโยคที่ 2 ด้วย \", or\":"
+        "zh-TW": "請將下面句子合併為一個結構與標點皆正確的複合複雜句（Compound-Complex Sentence）：",
+        "zh-CN": "请将下面句子合并为一个结构与标点皆正确的复合复杂句（Compound-Complex Sentence）：",
+        "en": "Combine the sentences below into one accurate compound-complex sentence:",
+        "ja": "次の文を、構造と句読点が正しい重複文（Compound-Complex Sentence）にまとめてください：",
+        "th": "รวมประโยคด้านล่างให้เป็นประโยคความรวมซ้อน (Compound-Complex Sentence) ที่ถูกต้อง:"
       },
-      "contextSentence": {
-        "zh-TW": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （提示：在句尾用 , or 連接第二個選擇！）",
-        "zh-CN": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （提示：在句尾用 , or 连接第二个选择！）",
-        "en": "Unless we leave now, we will miss the bus. We will have to take a taxi.  (Hint: join the second sentence with \", or\" or \", and\"!)",
-        "ja": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （ヒント：後半を「, or」または「, and」でつなぐ！）",
-        "th": "Unless we leave now, we will miss the bus. We will have to take a taxi.  (คำใบ้: เชื่อมประโยคหลังด้วย \", or\" หรือ \", and\")"
-      },
+      "contextSentence": "Unless we leave now, we will miss the bus. We will have to take a taxi.",
       "acceptedAnswers": [
         "Unless we leave now, we will miss the bus, or we will have to take a taxi.",
         "Unless we leave now, we will miss the bus, and we will have to take a taxi.",

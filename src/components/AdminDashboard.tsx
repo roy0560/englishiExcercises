@@ -37,42 +37,55 @@ function formatUtc(utcStr: string, locale: Locale) {
   });
 }
 
+// In-memory cache so re-entering /admin while already logged in shows dashboard instantly without login flash
+let cachedAdminOverview: AdminOverviewData | null = null;
+
 export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   onBack,
   onInspectSession,
   onContentSynced,
 }) => {
   const { locale, t, pickField } = useI18n();
-  const [password, setPassword] = useState(() => sessionStorage.getItem('grammarflow_admin_pwd') || '');
+  const initialPwd = sessionStorage.getItem('grammarflow_admin_pwd') || '';
+  const [password, setPassword] = useState(initialPwd);
   const [inputPwd, setInputPwd] = useState('');
-  const [authed, setAuthed] = useState(false);
+  const [authed, setAuthed] = useState(() => Boolean(initialPwd && cachedAdminOverview));
+  const [checkingSavedAuth, setCheckingSavedAuth] = useState(
+    () => Boolean(initialPwd && !cachedAdminOverview)
+  );
   const [authError, setAuthError] = useState('');
   const [loading, setLoading] = useState(false);
-  const [data, setData] = useState<AdminOverviewData | null>(null);
+  const [data, setData] = useState<AdminOverviewData | null>(() =>
+    initialPwd ? cachedAdminOverview : null
+  );
   const [syncing, setSyncing] = useState(false);
   const [syncMessage, setSyncMessage] = useState('');
 
-  async function fetchOverview(pwd: string) {
-    setLoading(true);
+  async function fetchOverview(pwd: string, silent = false) {
+    if (!silent) setLoading(true);
     setAuthError('');
     try {
       const overview = await api.adminOverview(pwd);
+      cachedAdminOverview = overview;
       setData(overview);
       setAuthed(true);
       sessionStorage.setItem('grammarflow_admin_pwd', pwd);
       setPassword(pwd);
     } catch {
+      cachedAdminOverview = null;
       setAuthed(false);
+      setData(null);
       sessionStorage.removeItem('grammarflow_admin_pwd');
       setAuthError(t.adminAuthFailed);
     } finally {
       setLoading(false);
+      setCheckingSavedAuth(false);
     }
   }
 
   useEffect(() => {
     if (password) {
-      fetchOverview(password);
+      fetchOverview(password, Boolean(cachedAdminOverview));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -110,11 +123,27 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
   }
 
   function handleLogout() {
+    cachedAdminOverview = null;
     sessionStorage.removeItem('grammarflow_admin_pwd');
     setPassword('');
     setInputPwd('');
     setAuthed(false);
+    setCheckingSavedAuth(false);
     setData(null);
+  }
+
+  if (checkingSavedAuth) {
+    return (
+      <div className="space-y-4 animate-fade-in">
+        <div className="h-14 rounded-2xl bg-white border border-slate-200 animate-pulse" />
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          {Array.from({ length: 4 }).map((_, i) => (
+            <div key={i} className="h-28 rounded-2xl bg-white border border-slate-200 animate-pulse" />
+          ))}
+        </div>
+        <div className="h-64 rounded-2xl bg-white border border-slate-200 animate-pulse" />
+      </div>
+    );
   }
 
   if (!authed) {
