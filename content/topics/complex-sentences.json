@@ -191,6 +191,37 @@
           "I'm going to the bank because I need some money.",
           "Since I have no money, I can't go to the movie."
         ]
+      },
+      {
+        "name": {
+          "zh-TW": "FANBOYS 並列連接詞 (Compound)",
+          "zh-CN": "FANBOYS 并列连词 (Compound)",
+          "en": "FANBOYS Coordinating (Compound)",
+          "ja": "FANBOYS 等位接続詞（重文）",
+          "th": "FANBOYS คำสันธานประสาน (Compound)"
+        },
+        "color": "violet",
+        "words": [
+          "for",
+          "and",
+          "nor",
+          "but",
+          "or",
+          "yet",
+          "so",
+          ";"
+        ],
+        "summary": {
+          "zh-TW": "連接兩個地位平等的獨立主句（IC1 + , + FANBOYS + IC2，或用分號 IC1; IC2）。切勿只用逗號隔開兩主句！",
+          "zh-CN": "连接两个地位平等的独立主句（IC1 + , + FANBOYS + IC2，或用分号 IC1; IC2）。切勿只用逗号隔开两主句！",
+          "en": "Joins two equal Independent Clauses (IC1 + , + FANBOYS + IC2, or IC1; IC2). Never join two ICs with only a comma!",
+          "ja": "対等な2つの独立節をつなぎます（IC1, FANBOYS IC2 または IC1; IC2）。カンマだけでつなぐのはNG！",
+          "th": "เชื่อมประโยคหลักที่เท่าเทียมกัน 2 ประโยค (IC1, FANBOYS IC2 หรือ IC1; IC2) ห้ามเชื่อมด้วยจุลภาคอย่างเดียว!"
+        },
+        "examples": [
+          "She practiced for weeks, yet she still felt nervous.",
+          "He did not call, nor did he reply to my message."
+        ]
       }
     ],
     "keyTraps": [
@@ -273,6 +304,38 @@
           "ja": "2つ以上の独立節（, and/but/so/or やセミコロン ; で接続）＋1つ以上の従属節で構成されます。例：Although I was tired, I finished my homework, and I watched a movie afterward.",
           "th": "ประกอบด้วยประโยคหลักอย่างน้อย 2 ประโยค (เชื่อมด้วย , and/but/so/or หรือ ;) + อนุประโยคอย่างน้อย 1 ประโยค เช่น Although I was tired, I finished my homework, and I watched a movie afterward."
         }
+      },
+      {
+        "title": {
+          "zh-TW": "even if（假設）vs. even though（事實）",
+          "zh-CN": "even if（假设）vs. even though（事实）",
+          "en": "even if (Hypothetical) vs. even though (Fact)",
+          "ja": "even if（仮定）vs. even though（事実）",
+          "th": "even if (สมมติ) vs. even though (ความจริง)"
+        },
+        "detail": {
+          "zh-TW": "已經發生的真實情況用 even though（Even though it is raining now...）；還沒發生的假設用 even if（Even if it rains tomorrow...）。",
+          "zh-CN": "已经发生的真实情况用 even though（Even though it is raining now...）；还没发生的假设用 even if（Even if it rains tomorrow...）。",
+          "en": "Use \"even though\" for real facts (\"Even though it is raining now...\") and \"even if\" for hypothetical situations (\"Even if it rains tomorrow...\").",
+          "ja": "実際に起きている事実には even though、まだ起きていない仮定には even if を使います。",
+          "th": "เรื่องที่เกิดขึ้นจริงใช้ even though ส่วนเรื่องสมมติในอนาคตใช้ even if"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "in case（提前防範）vs. if（發生才做）",
+          "zh-CN": "in case（提前防范）vs. if（发生才做）",
+          "en": "in case (Precaution) vs. if (Reaction)",
+          "ja": "in case（事前の備え）vs. if（起きてから行動）",
+          "th": "in case (กันไว้ก่อน) vs. if (เกิดแล้วค่อยทำ)"
+        },
+        "detail": {
+          "zh-TW": "事情發生前先預備（帶傘、留備用鑰匙）用 in case；等條件真的發生才採取行動用 if！",
+          "zh-CN": "事情发生前先预备（带伞、留备用钥匙）用 in case；等条件真的发生才采取行动用 if！",
+          "en": "Act BEFORE to prepare (umbrella, spare key) = in case; act ONLY AFTER it happens = if.",
+          "ja": "起きる前に備える（傘・予備鍵）＝ in case ／ 起きた後に行動する ＝ if！",
+          "th": "ทำล่วงหน้าเผื่อไว้ก่อน (พกร่ม ฝากกุญแจ) = in case; รอเกิดก่อนแล้วค่อยทำ = if"
+        }
       }
     ]
   },
@@ -352,6 +415,82 @@
       },
       "difficulty": 4,
       "sortOrder": 4
+    },
+    {
+      "slug": "compound-fanboys",
+      "title": {
+        "zh-TW": "Level 5 · 並列句與 FANBOYS 全連接詞精練",
+        "zh-CN": "Level 5 · 并列句与 FANBOYS 全连词精练",
+        "en": "Level 5 · Compound Sentences & All 7 FANBOYS",
+        "ja": "Level 5 · 重文と FANBOYS 7大等位接続詞マスター",
+        "th": "Level 5 · ประโยคความรวมและ FANBOYS ครบทั้ง 7 คำ"
+      },
+      "description": {
+        "zh-TW": "徹底掌握 Compound Sentences 的七大對等連接詞（for, and, nor, but, or, yet, so）與分號（;），精準避開逗號拼接錯誤與 nor 倒裝陷阱。",
+        "zh-CN": "彻底掌握 Compound Sentences 的七大并列连词（for, and, nor, but, or, yet, so）与分号（;），精准避开逗号拼接错误与 nor 倒装陷阱。",
+        "en": "Master all 7 coordinating conjunctions (for, and, nor, but, or, yet, so) and semicolons (;), including nor-inversion and fixing comma splices.",
+        "ja": "重文の7大等位接続詞（for, and, nor, but, or, yet, so）とセミコロン（;）を完全網羅。nor の倒置やカンマ・スプライスも攻略します。",
+        "th": "ฝึกใช้คำสันธานประสานทั้ง 7 คำ (for, and, nor, but, or, yet, so) และอัฒภาค (;) พร้อมกฎการกลับคำของ nor และวิธีแก้ comma splice"
+      },
+      "difficulty": 2,
+      "sortOrder": 5
+    },
+    {
+      "slug": "time-reason-nuances",
+      "title": {
+        "zh-TW": "Level 6 · 時間與原因連接詞精細辨析",
+        "zh-CN": "Level 6 · 时间与原因连词精细辨析",
+        "en": "Level 6 · Fine Nuances: Time & Reason Conjunctions",
+        "ja": "Level 6 · 時間・理由の従属接続詞 精密使い分け",
+        "th": "Level 6 · แยกแยะความต่างละเอียด: คำสันธานเวลาและเหตุผล"
+      },
+      "description": {
+        "zh-TW": "逐一對比 before/after/until/as soon as、when/while/whenever、since(時間vs原因) 與 because/as/since/for/so，徹底杜絕混淆與雙重連接詞。",
+        "zh-CN": "逐一对比 before/after/until/as soon as、when/while/whenever、since(时间vs原因) 与 because/as/since/for/so，彻底杜绝混淆与双重连词。",
+        "en": "Contrast before/after/until/as soon as, when/while/whenever, since (time vs. reason), and because/as/since/for/so with precision.",
+        "ja": "before/after/until/as soon as、when/while/whenever、since（時間vs理由）、because/as/since/for/so の微妙な違いを徹底比較します。",
+        "th": "เปรียบเทียบความต่างของ before/after/until/as soon as, when/while/whenever, since (เวลา vs เหตุผล) และ because/as/since/for/so อย่างแม่นยำ"
+      },
+      "difficulty": 3,
+      "sortOrder": 6
+    },
+    {
+      "slug": "condition-contrast-nuances",
+      "title": {
+        "zh-TW": "Level 7 · 條件與轉折連接詞深度區分",
+        "zh-CN": "Level 7 · 条件与转折连词深度区分",
+        "en": "Level 7 · Deep Distinctions: Condition & Contrast",
+        "ja": "Level 7 · 条件・対比の従属接続詞 徹底区別",
+        "th": "Level 7 · แยกแยะเชิงลึก: คำสันธานเงื่อนไขและความขัดแย้ง"
+      },
+      "description": {
+        "zh-TW": "精準分辨 in case vs. if、even if vs. even though、providing vs. unless、although/though vs. whereas，以及 while 表時間與表對比的雙重用法。",
+        "zh-CN": "精准分辨 in case vs. if、even if vs. even though、providing vs. unless、although/though vs. whereas，以及 while 表时间与表对比的双重用法。",
+        "en": "Master the trickiest contrasts: in case vs. if, even if vs. even though, providing vs. unless, although/though vs. whereas, and dual-meaning while.",
+        "ja": "in case vs. if、even if vs. even though、providing vs. unless、although/though vs. whereas、while の時間vs対比を正確に使い分けます。",
+        "th": "แยกแยะความต่างระดับลึก: in case vs. if, even if vs. even though, providing vs. unless, although/though vs. whereas และ while สองความหมาย"
+      },
+      "difficulty": 3,
+      "sortOrder": 7
+    },
+    {
+      "slug": "sentence-types-compound-complex",
+      "title": {
+        "zh-TW": "Level 8 · 句型鑑別與複合複雜句高階綜合",
+        "zh-CN": "Level 8 · 句型鉴别与复合复杂句高阶综合",
+        "en": "Level 8 · Sentence Types & Compound-Complex Mastery",
+        "ja": "Level 8 · 文型判別と重複文（Compound-Complex）総仕上げ",
+        "th": "Level 8 · แยกประเภทประโยคและพิชิต Compound-Complex ขั้นสูง"
+      },
+      "description": {
+        "zh-TW": "精準區分 Simple / Compound / Complex / Compound-Complex 四大句型，並實戰 Unit 4 全部 4 種複合複雜句結構（句首從句、句中從句、分號、關係從句）。",
+        "zh-CN": "精准区分 Simple / Compound / Complex / Compound-Complex 四大句型，并实战 Unit 4 全部 4 种复合复杂句结构（句首从句、句中从句、分号、定语从句）。",
+        "en": "Identify Simple, Compound, Complex, and Compound-Complex sentences accurately and build all 4 Unit 4 Compound-Complex patterns.",
+        "ja": "単文・重文・複文・重複文の4文型を正確に見分け、Unit 4 の全4パターンの Compound-Complex 文を自在に組み立てます。",
+        "th": "แยกแยะ Simple, Compound, Complex และ Compound-Complex อย่างแม่นยำ พร้อมฝึกสร้างประโยค Compound-Complex ครบทั้ง 4 รูปแบบจาก Unit 4"
+      },
+      "difficulty": 4,
+      "sortOrder": 8
     }
   ],
   "questions": [
@@ -2877,6 +3016,2700 @@
       "difficulty": 4,
       "sortOrder": 10,
       "sourceTag": "Unit 4 Ex.1 Q5"
+    },
+    {
+      "id": "cs-m5-01",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · for 表原因】在較正式的並列句中，選出可替代 because 並接在逗號後表示原因的對等連接詞：",
+        "zh-CN": "【FANBOYS · for 表原因】在较正式的并列句中，选出可替代 because 并接在逗号后表示原因的并列连词：",
+        "en": "[FANBOYS · for] Choose the coordinating conjunction after the comma that explains the reason:",
+        "ja": "【FANBOYS · 理由の for】カンマの後に置いて理由を表す等位接続詞を選びましょう：",
+        "th": "[FANBOYS · for] เลือกคำสันธานประสานหลังจุลภาคที่บอกเหตุผล:"
+      },
+      "contextSentence": "We decided to cancel the hike, ______ a severe thunderstorm was approaching.",
+      "options": [
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "yet",
+          "label": "yet"
+        },
+        {
+          "value": "nor",
+          "label": "nor"
+        }
+      ],
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": {
+        "zh-TW": "FANBOYS 中的 for 意為「因為」，用於連接兩個獨立主句，且前面加逗號（, for）。注意：for 引出原因，不能放在句首；而 so 引出結果，邏輯方向相反。",
+        "zh-CN": "FANBOYS 中的 for 意为“因为”，用于连接两个独立主句，且前面加逗号（, for）。注意：for 引出原因，不能放在句首；而 so 引出结果，逻辑方向相反。",
+        "en": "In FANBOYS, 'for' means 'because' and joins two independent clauses after a comma. Unlike 'because', 'for' cannot start a sentence, and 'so' shows a result instead of a cause.",
+        "ja": "FANBOYS の for は「〜というのも…だから」という理由を表す等位接続詞で、前にカンマを置きます（文頭には置けません）。so は結果なので向きが逆です。",
+        "th": "for ใน FANBOYS แปลว่า \"เพราะว่า\" ใช้เชื่อมประโยคหลัก 2 ประโยคหลังจุลภาค (วางต้นประโยคไม่ได้) ส่วน so ใช้บอกผลลัพธ์"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (for)",
+        "zh-CN": "Compound · FANBOYS (for)",
+        "en": "Compound · FANBOYS (for)",
+        "ja": "Compound · FANBOYS (for)",
+        "th": "Compound · FANBOYS (for)"
+      },
+      "tip": {
+        "zh-TW": "FANBOYS 的 F = for（因為），後面一定接「原因」且前面配逗號。",
+        "zh-CN": "FANBOYS 的 F = for（因为），后面一定接“原因”且前面配逗号。",
+        "en": "F in FANBOYS = for (because): always mid-sentence after a comma.",
+        "ja": "FANBOYS の F ＝ for（理由）。必ず文中でカンマの直後に使います。",
+        "th": "F ใน FANBOYS = for (เพราะว่า) อยู่กลางประโยคหลังจุลภาคเสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-02",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · nor 否定並列與倒裝】注意後半句出現助動詞倒裝（did she answer）：",
+        "zh-CN": "【FANBOYS · nor 否定并列与倒装】注意后半句出现助动词倒装（did she answer）：",
+        "en": "[FANBOYS · nor] Notice the negative first clause and the inverted second clause (did she answer):",
+        "ja": "【FANBOYS · 否定の nor と倒置】前半の否定と後半の倒置（did she answer）に注目しましょう：",
+        "th": "[FANBOYS · nor] สังเกตประโยคปฏิเสธด้านหน้าและการกลับคำด้านหลัง (did she answer):"
+      },
+      "contextSentence": "He did not call me back, ______ did he reply to my message.",
+      "options": [
+        {
+          "value": "nor",
+          "label": "nor"
+        },
+        {
+          "value": "or",
+          "label": "or"
+        },
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        }
+      ],
+      "acceptedAnswers": [
+        "nor"
+      ],
+      "explanation": {
+        "zh-TW": "nor 意為「也不」，用來連接兩個並列的否定獨立主句，且 nor 後面的獨立主句必須【倒裝】（助動詞提前：nor did he reply，不能寫 nor he replied）。",
+        "zh-CN": "nor 意为“也不”，用来连接两个并列的否定独立主句，且 nor 后面的独立主句必须【倒装】（助动词提前：nor did he reply，不能写 nor he replied）。",
+        "en": "'nor' means 'and not either' and joins two negative independent clauses. The clause after 'nor' MUST invert subject and auxiliary verb ('nor did he reply').",
+        "ja": "nor は「〜もしない」と2つの否定節をつなぎ、後ろは必ず【倒置】（nor did he reply）になります。",
+        "th": "nor แปลว่า \"และไม่...เช่นกัน\" ใช้เชื่อมประโยคปฏิเสธ 2 ประโยค และประโยคหลัง nor ต้องกลับกริยาช่วยมาหน้าประธาน (nor did he reply)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (nor + 倒裝)",
+        "zh-CN": "Compound · FANBOYS (nor + 倒装)",
+        "en": "Compound · FANBOYS (nor + Inversion)",
+        "ja": "Compound · FANBOYS (nor ＋ 倒置)",
+        "th": "Compound · FANBOYS (nor + Inversion)"
+      },
+      "tip": {
+        "zh-TW": "公式：否定主句 + , nor + 助動詞 (do/does/did/will/can) + 主語 + 原形動詞。",
+        "zh-CN": "公式：否定主句 + , nor + 助动词 (do/does/did/will/can) + 主语 + 原形动词。",
+        "en": "Formula: Negative IC + , nor + auxiliary (do/did/can/will) + subject + base verb.",
+        "ja": "公式：否定節 ＋ , nor ＋ 助動詞 ＋ 主語 ＋ 動詞の原形。",
+        "th": "สูตร: ประโยคปฏิเสธ + , nor + กริยาช่วย + ประธาน + กริยาช่อง 1"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-03",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · yet 強烈意外轉折】選出最能凸顯「努力很久卻依然失敗（出乎意料）」的對等連接詞：",
+        "zh-CN": "【FANBOYS · yet 强烈意外转折】选出最能凸显“努力很久却依然失败（出乎意料）”的并列连词：",
+        "en": "[FANBOYS · yet] Choose the coordinating conjunction emphasizing a surprising contrast:",
+        "ja": "【FANBOYS · 意外な対比の yet】「何ヶ月も練習したのに、それでも緊張した」を表す等位接続詞は？",
+        "th": "[FANBOYS · yet] เลือกคำสันธานประสานที่เน้นความขัดแย้งแบบน่าประหลาดใจ:"
+      },
+      "contextSentence": "She practiced her speech for weeks, ______ she still felt nervous on stage.",
+      "options": [
+        {
+          "value": "yet",
+          "label": "yet"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "or",
+          "label": "or"
+        }
+      ],
+      "acceptedAnswers": [
+        "yet"
+      ],
+      "explanation": {
+        "zh-TW": "yet 在 FANBOYS 中意為「然而、卻（= but surprisingly）」，語氣比 but 更強調結果出乎意料，常與 still 搭配使用。",
+        "zh-CN": "yet 在 FANBOYS 中意为“然而、却（= but surprisingly）”，语气比 but 更强调结果出乎意料，常与 still 搭配使用。",
+        "en": "'yet' works like 'but' with a stronger sense of surprise ('and yet / nevertheless'), often paired with 'still'.",
+        "ja": "yet は but よりも「それにもかかわらず（意外にも）」というニュアンスが強く、still とよく相性抜群です。",
+        "th": "yet คล้าย but แต่เน้นความคาดไม่ถึงมากกว่า (\"แต่ทว่า / กระนั้นก็ยัง\") มักใช้คู่กับ still"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (yet)",
+        "zh-CN": "Compound · FANBOYS (yet)",
+        "en": "Compound · FANBOYS (yet)",
+        "ja": "Compound · FANBOYS (yet)",
+        "th": "Compound · FANBOYS (yet)"
+      },
+      "tip": {
+        "zh-TW": "but 表一般轉折；yet 表「儘管如此卻依然……」的意外轉折！",
+        "zh-CN": "but 表一般转折；yet 表“尽管如此却依然……”的意外转折！",
+        "en": "but = simple contrast; yet = surprising contrast (often with \"still\").",
+        "ja": "but ＝ 単純な対比 ／ yet ＝ 意外性の高い逆接（still と相性◎）。",
+        "th": "but = ขัดแย้งทั่วไป; yet = ขัดแย้งแบบน่าประหลาดใจ (มักมี still)"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-04",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · or 表警告／否則】選出能表達「快點，否則就會錯過火車」的連接詞：",
+        "zh-CN": "【FANBOYS · or 表警告/否则】选出能表达“快点，否则就会错过火车”的连词：",
+        "en": "[FANBOYS · or] Choose the conjunction expressing a warning (\"otherwise\"):",
+        "ja": "【FANBOYS · 警告の or】「急がないと終電を逃すよ」を表す等位接続詞を選びましょう：",
+        "th": "[FANBOYS · or] เลือกคำสันธานที่ใช้เตือนว่า \"มิฉะนั้น...\":"
+      },
+      "contextSentence": "We need to leave right now, ______ we will miss the last train.",
+      "options": [
+        {
+          "value": "or",
+          "label": "or"
+        },
+        {
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "yet",
+          "label": "yet"
+        }
+      ],
+      "acceptedAnswers": [
+        "or"
+      ],
+      "explanation": {
+        "zh-TW": "or 除了表示「或者（選擇）」之外，在祈使句或建議句後常表「否則、不然的話（otherwise）」。",
+        "zh-CN": "or 除了表示“或者（选择）”之外，在祈使句或建议句后常表“否则、不然的话（otherwise）”。",
+        "en": "Besides offering a choice, 'or' often means 'otherwise' to warn of a negative consequence.",
+        "ja": "or は「または（選択）」のほかに、「さもないと（警告）」の意味でも頻繁に使われます。",
+        "th": "นอกจากแปลว่า \"หรือ\" แล้ว or ยังแปลว่า \"มิฉะนั้น\" เพื่อเตือนถึงผลเสียที่จะตามมา"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (or 警告)",
+        "zh-CN": "Compound · FANBOYS (or 警告)",
+        "en": "Compound · FANBOYS (or = otherwise)",
+        "ja": "Compound · FANBOYS (or ＝ さもないと)",
+        "th": "Compound · FANBOYS (or = มิฉะนั้น)"
+      },
+      "tip": {
+        "zh-TW": "「動作 + , or + 不良後果」是高頻警告句型。",
+        "zh-CN": "“动作 + , or + 不良后果”是高频警告句型。",
+        "en": "Action + , or + negative consequence = warning.",
+        "ja": "「行動 ＋ , or ＋ 悪い結果」で「〜しないと…になるよ」。",
+        "th": "การกระทำ + , or + ผลเสีย = ประโยคเตือน"
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-05",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · so 表結果 vs. for 表原因】看清前後因果方向：",
+        "zh-CN": "【FANBOYS · so 表结果 vs. for 表原因】看清前后因果方向：",
+        "en": "[FANBOYS · so vs. for] Check which clause is the cause and which is the result:",
+        "ja": "【FANBOYS · 結果の so vs 理由の for】原因と結果の向きを確認しましょう：",
+        "th": "[FANBOYS · so vs. for] ตรวจสอบว่าประโยคไหนเป็นเหตุและประโยคไหนเป็นผล:"
+      },
+      "contextSentence": "The museum was closed for renovations, ______ we visited the botanical garden instead.",
+      "options": [
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "nor",
+          "label": "nor"
+        },
+        {
+          "value": "but",
+          "label": "but"
+        }
+      ],
+      "acceptedAnswers": [
+        "so"
+      ],
+      "explanation": {
+        "zh-TW": "前半句是原因（博物館整修關閉），後半句是結果（我們改去植物園），因此必須用 , so 引出結果。",
+        "zh-CN": "前半句是原因（博物馆整修关闭），后半句是结果（我们改去植物园），因此必须用 , so 引出结果。",
+        "en": "The museum closure is the cause and visiting the garden is the result, so ', so' is required.",
+        "ja": "前半が原因（休館）、後半が結果（植物園に行った）なので、結果を導く so が正解です。",
+        "th": "ครึ่งแรกคือสาเหตุ (พิพิธภัณฑ์ปิดปรับปรุง) ครึ่งหลังคือผลลัพธ์ (ไปสวนพฤกษศาสตร์แทน) จึงใช้ so"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (so)",
+        "zh-CN": "Compound · FANBOYS (so)",
+        "en": "Compound · FANBOYS (so)",
+        "ja": "Compound · FANBOYS (so)",
+        "th": "Compound · FANBOYS (so)"
+      },
+      "tip": {
+        "zh-TW": "原因在前、結果在後 → 用 , so；結果在前、原因在後 → 用 , for 或 because。",
+        "zh-CN": "原因在前、结果在后 → 用 , so；结果在前、原因在后 → 用 , for 或 because。",
+        "en": "Cause + , so + Result  |  Result + , for / because + Cause.",
+        "ja": "原因 → , so → 結果 ／ 結果 → , for（または because）→ 原因。",
+        "th": "เหตุ + , so + ผล  |  ผล + , for / because + เหตุ"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-06",
+      "moduleSlug": "compound-fanboys",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【FANBOYS · but vs. and】選出符合語意的對等連接詞：",
+        "zh-CN": "【FANBOYS · but vs. and】选出符合语义的并列连词：",
+        "en": "[FANBOYS · but vs. and] Choose the coordinating conjunction that fits the meaning:",
+        "ja": "【FANBOYS · but vs. and】文意に合う等位接続詞を選びましょう：",
+        "th": "[FANBOYS · but vs. and] เลือกคำสันธานประสานที่ตรงกับความหมาย:"
+      },
+      "contextSentence": "The laptop is lightweight and fast, ______ its battery life is quite short.",
+      "options": [
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "or",
+          "label": "or"
+        }
+      ],
+      "acceptedAnswers": [
+        "but"
+      ],
+      "explanation": {
+        "zh-TW": "前半句講優點（輕巧又快），後半句講缺點（續航力很短），兩者形成對比，用 , but 連接兩個獨立主句。",
+        "zh-CN": "前半句讲优点（轻巧又快），后半句讲缺点（续航力很短），两者形成对比，用 , but 连接两个独立主句。",
+        "en": "The first clause gives pros and the second gives a con, so ', but' joins the two independent clauses.",
+        "ja": "前半が長所、後半が短所の対比なので but が最適です。",
+        "th": "ครึ่งแรกบอกข้อดี ครึ่งหลังบอกข้อเสีย จึงใช้ , but เชื่อมความขัดแย้ง"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · FANBOYS (but)",
+        "zh-CN": "Compound · FANBOYS (but)",
+        "en": "Compound · FANBOYS (but)",
+        "ja": "Compound · FANBOYS (but)",
+        "th": "Compound · FANBOYS (but)"
+      },
+      "tip": {
+        "zh-TW": "優點 + , but + 缺點，兩個都有主語與動詞，逗號不可少！",
+        "zh-CN": "优点 + , but + 缺点，两个都有主语与动词，逗号不可少！",
+        "en": "Two full independent clauses joined by \"but\" need a comma before \"but\".",
+        "ja": "独立節同士を but でつなぐときは、but の前にカンマを入れます。",
+        "th": "เชื่อมประโยคหลักสองประโยคด้วย but ต้องใส่จุลภาคหน้า but"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-07",
+      "moduleSlug": "compound-fanboys",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句：逗號拼接錯誤 Comma Splice】下面這句只用逗號連接兩個完整獨立主句是錯的！請選出修正後正確的並列句：",
+        "zh-CN": "【高危错句：逗号拼接错误 Comma Splice】下面这句只用逗号连接两个完整独立主句是错的！请选出修正后正确的并列句：",
+        "en": "[Comma Splice Fix] Joining two independent clauses with ONLY a comma is an error. Pick the correct fix:",
+        "ja": "【頻出ミス：カンマ・スプライス】2つの独立節をカンマだけでつなぐのは誤りです。正しく直した文を選びましょう：",
+        "th": "[แก้ Comma Splice] การเชื่อมประโยคหลัก 2 ประโยคด้วยจุลภาคอย่างเดียวผิดไวยากรณ์ ข้อใดแก้ถูกต้อง?"
+      },
+      "contextSentence": "❌ The rain stopped suddenly, the sun came out over the hills.",
+      "options": [
+        {
+          "value": "A",
+          "label": "The rain stopped suddenly, and the sun came out over the hills."
+        },
+        {
+          "value": "B",
+          "label": "The rain stopped suddenly the sun came out over the hills."
+        },
+        {
+          "value": "C",
+          "label": "The rain stopped suddenly, because the sun came out over the hills."
+        },
+        {
+          "value": "D",
+          "label": "The rain stopped suddenly; and the sun came out over the hills."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "兩個完整獨立主句不能只用逗號隔開（Comma Splice），也不能什麼都不加（B 項 Run-on 連寫句）。修正方法：\n1. 逗號 + FANBOYS（A 項：`, and`）✅\n2. 只用分號（`;`），但分號後面不加 FANBOYS（所以 D 項 `; and` 不規範）。",
+        "zh-CN": "两个完整独立主句不能只用逗号隔开（Comma Splice），也不能什么都不加（B 项 Run-on 连写句）。修正方法：\n1. 逗号 + FANBOYS（A 项：`, and`）✅\n2. 只用分号（`;`），但分号后面不加 FANBOYS（所以 D 项 `; and` 不规范）。",
+        "en": "Never join two independent clauses with only a comma (comma splice) or nothing (run-on, B). Fix it with ', and' (A) OR a standalone semicolon ';' (without 'and', unlike D).",
+        "ja": "2つの独立節はカンマだけではつなげません（Bはランオン文で誤り）。「, and」（A）または単独のセミコロン「;」（Dのように ; and は不可）で修正します。",
+        "th": "ห้ามเชื่อมประโยคหลัก 2 ประโยคด้วยจุลภาคเฉยๆ หรือไม่ใส่อะไรเลย (ข้อ B) ต้องแก้ด้วย \", and\" (ข้อ A) หรือใช้ \";\" เดี่ยวๆ (ไม่ใช้ \"; and\" แบบข้อ D)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · 修正 Comma Splice",
+        "zh-CN": "Compound · 修正 Comma Splice",
+        "en": "Compound · Fixing Comma Splices",
+        "ja": "Compound · カンマ・スプライス修正",
+        "th": "Compound · แก้ไข Comma Splice"
+      },
+      "tip": {
+        "zh-TW": "連接兩獨立主句只有三種合法標點：① 句號 `.` ② `, + FANBOYS` ③ 單獨分號 `;`。",
+        "zh-CN": "连接两独立主句只有三种合法标点：① 句号 `.` ② `, + FANBOYS` ③ 单独分号 `;`。",
+        "en": "3 legal ways to join two ICs: period (.) | comma + FANBOYS | semicolon (;).",
+        "ja": "2つの独立節をつなぐ合法な3択：① ピリオド ② , ＋ FANBOYS ③ セミコロン ;",
+        "th": "3 วิธีเชื่อมประโยคหลัก 2 ประโยคอย่างถูกต้อง: จุด (.) | จุลภาค + FANBOYS | อัฒภาค (;)"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Compound Punctuation"
+    },
+    {
+      "id": "cs-m5-08",
+      "moduleSlug": "compound-fanboys",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【分號（;）正確用法】當兩個獨立主句語意緊密相關且不用 FANBOYS 時，哪一句的分號標點完全正確？",
+        "zh-CN": "【分号（;）正确用法】当两个独立主句语义紧密相关且不用 FANBOYS 时，哪一句的分号标点完全正确？",
+        "en": "[Semicolon Rule] Which sentence uses a semicolon (;) correctly to form a Compound Sentence?",
+        "ja": "【セミコロン（;）の正しい使い方】セミコロンが文法的に正しく使われている重文はどれ？",
+        "th": "[การใช้เครื่องหมาย ;] ประโยคใดใช้เครื่องหมายอัฒภาค (;) สร้างประโยค Compound ได้ถูกต้อง?"
+      },
+      "contextSentence": "Check carefully: both sides of a semicolon must be complete independent clauses!",
+      "options": [
+        {
+          "value": "A",
+          "label": "The power went out; everyone lit candles immediately."
+        },
+        {
+          "value": "B",
+          "label": "Because the power went out; everyone lit candles."
+        },
+        {
+          "value": "C",
+          "label": "The power went out; and everyone lit candles."
+        },
+        {
+          "value": "D",
+          "label": "We bought candles; batteries; and bottled water."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "分號（;）的兩邊都必須是【完整獨立主句】：\n• A 項左右皆是完整主句 ✅\n• B 項左邊是從句（Because...），不可用分號；\n• C 項分號後不應再加 and；\n• D 項只是名詞並列清單，應用逗號。",
+        "zh-CN": "分号（;）的两边都必须是【完整独立主句】：\n• A 项左右皆是完整主句 ✅\n• B 项左边是从句（Because...），不可用分号；\n• C 项分号后不应再加 and；\n• D 项只是名词并列清单，应用逗号。",
+        "en": "A semicolon must have a complete independent clause on BOTH sides (A). In B, the left side is a dependent clause; C wrongly adds 'and'; D is just a simple list.",
+        "ja": "セミコロンの左右はどちらも完全な独立節でなければなりません（A）。Bは左側が従属節、Cは and が余計、Dは単なる名詞の列挙です。",
+        "th": "ทั้งสองฝั่งของ ; ต้องเป็นประโยคหลักที่สมบูรณ์ (ข้อ A) ส่วน B ด้านซ้ายเป็นอนุประโยค C มี and เกินมา และ D เป็นแค่รายการคำนาม"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · 分號 (;) 規則",
+        "zh-CN": "Compound · 分号 (;) 规则",
+        "en": "Compound · Semicolon (;) Rule",
+        "ja": "Compound · セミコロン (;) の規則",
+        "th": "Compound · กฎเครื่องหมายอัฒภาค (;)"
+      },
+      "tip": {
+        "zh-TW": "分號口訣：左邊能獨立成句 + `;` + 右邊能獨立成句，不加 FANBOYS！",
+        "zh-CN": "分号口诀：左边能独立成句 + `;` + 右边能独立成句，不加 FANBOYS！",
+        "en": "IC + ; + IC (no FANBOYS after a semicolon!).",
+        "ja": "完全な文 ＋ ; ＋ 完全な文（セミコロンの後に FANBOYS は置かない）。",
+        "th": "ประโยคสมบูรณ์ + ; + ประโยคสมบูรณ์ (ไม่ต้องเติม FANBOYS หลัง ;)"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 4 Semicolon"
+    },
+    {
+      "id": "cs-m5-09",
+      "moduleSlug": "compound-fanboys",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【FANBOYS 語境填空】填寫一個最恰當的對等連接詞（注意逗號後表示結果）：",
+        "zh-CN": "【FANBOYS 语境填空】填写一个最恰当的并列连词（注意逗号后表示结果）：",
+        "en": "[FANBOYS Fill-in] Type the coordinating conjunction that introduces the result:",
+        "ja": "【FANBOYS 穴埋め】結果を表す適切な等位接続詞を入力しましょう：",
+        "th": "[เติมคำ FANBOYS] พิมพ์คำสันธานประสานที่นำหน้าผลลัพธ์:"
+      },
+      "contextSentence": "The traffic was completely jammed, ______ we arrived twenty minutes late.",
+      "acceptedAnswers": [
+        "so"
+      ],
+      "explanation": {
+        "zh-TW": "交通完全堵死（原因）→ 我們遲到二十分鐘（結果），兩個獨立主句之間用逗號 + `so` 連接。",
+        "zh-CN": "交通完全堵死（原因）→ 我们迟到二十分钟（结果），两个独立主句之间用逗号 + `so` 连接。",
+        "en": "Heavy traffic caused the late arrival, so 'so' introduces the result after the comma.",
+        "ja": "渋滞（原因）→ 20分遅刻（結果）なので so が正解です。",
+        "th": "รถติดมาก (สาเหตุ) → ไปสาย 20 นาที (ผลลัพธ์) จึงเติม so"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · 填空 (so)",
+        "zh-CN": "Compound · 填空 (so)",
+        "en": "Compound · Fill-in (so)",
+        "ja": "Compound · 穴埋め (so)",
+        "th": "Compound · เติมคำ (so)"
+      },
+      "tip": {
+        "zh-TW": "看到前因後果且有逗號，秒填 so。",
+        "zh-CN": "看到前因后果且有逗号，秒填 so。",
+        "en": "Cause, so Result.",
+        "ja": "原因 , so 結果。",
+        "th": "เหตุ , so ผล"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-10",
+      "moduleSlug": "compound-fanboys",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【FANBOYS 語境填空】注意後半句倒裝（does she drink tea），填入對應的否定對等連接詞：",
+        "zh-CN": "【FANBOYS 语境填空】注意后半句倒装（does she drink tea），填入对应的否定并列连词：",
+        "en": "[FANBOYS Fill-in] Fill in the negative coordinating conjunction before the inverted clause:",
+        "ja": "【FANBOYS 穴埋め】後半の倒置（does she drink tea）に合う否定の等位接続詞を入力しましょう：",
+        "th": "[เติมคำ FANBOYS] เติมคำสันธานประสานเชิงปฏิเสธหน้าประโยคที่กลับคำ (does she drink tea):"
+      },
+      "contextSentence": "Maya does not drink coffee, ______ does she drink tea.",
+      "acceptedAnswers": [
+        "nor"
+      ],
+      "explanation": {
+        "zh-TW": "Maya 不喝咖啡，也不喝茶。後半句出現 `does she drink` 倒裝結構，前面必須填 `nor`！",
+        "zh-CN": "Maya 不喝咖啡，也不喝茶。后半句出现 `does she drink` 倒装结构，前面必须填 `nor`！",
+        "en": "The negative first clause plus inversion ('does she drink') uniquely signals 'nor'.",
+        "ja": "否定節の後に倒置（does she drink）が来ているので、答えは nor のみです！",
+        "th": "ประโยคปฏิเสธคู่กับการกลับคำ (does she drink) เป็นสัญญาณชัดเจนของ nor"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · 填空 (nor)",
+        "zh-CN": "Compound · 填空 (nor)",
+        "en": "Compound · Fill-in (nor)",
+        "ja": "Compound · 穴埋め (nor)",
+        "th": "Compound · เติมคำ (nor)"
+      },
+      "tip": {
+        "zh-TW": "逗號後緊接 `does/did/do/will/can + 主語` → 一定是 nor！",
+        "zh-CN": "逗号后紧接 `does/did/do/will/can + 主语` → 一定是 nor！",
+        "en": "Comma + ______ + auxiliary + subject → always \"nor\"!",
+        "ja": "カンマの後に「助動詞＋主語」が見えたら即 nor！",
+        "th": "หลังจุลภาคตามด้วย กริยาช่วย + ประธาน → เติม nor แน่นอน!"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m5-11",
+      "moduleSlug": "compound-fanboys",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【並列句逗號拼裝】判斷是否需要逗號：只有 1 個主語（Tom）配兩個動詞（不是兩個獨立主句！）",
+        "zh-CN": "【并列句逗号拼装】判断是否需要逗号：只有 1 个主语（Tom）配两个动词（不是两个独立主句！）",
+        "en": "[Compound Comma Trap] Decide whether a comma is needed: only ONE subject (\"Tom\") shares two verbs!",
+        "ja": "【重文カンマの罠】主語は Tom 1人だけで動詞が2つ（2つの独立節ではない！）——カンマは必要？",
+        "th": "[กับดักจุลภาค] มีประธานแค่คนเดียว (Tom) ทำกริยา 2 อย่าง (ไม่ใช่ประโยคหลัก 2 ประโยค) ต้องใส่จุลภาคไหม?"
+      },
+      "contextSentence": {
+        "zh-TW": "提示：and 後面沒有主語，因此不是 Compound Sentence，不要加逗號！",
+        "zh-CN": "提示：and 后面没有主语，因此不是 Compound Sentence，不要加逗号！",
+        "en": "Hint: There is no second subject after \"and\", so this is a Simple Sentence with a compound predicate.",
+        "ja": "ヒント：and の後ろに主語がないため重文ではありません。カンマに注意！",
+        "th": "คำใบ้: หลัง and ไม่มีประธานตัวที่สอง จึงไม่ใช่ Compound Sentence ระวังอย่าใส่จุลภาค!"
+      },
+      "options": [
+        {
+          "value": "Tom cooked dinner",
+          "label": "Tom cooked dinner"
+        },
+        {
+          "value": ",",
+          "label": {
+            "zh-TW": ", (逗號)",
+            "zh-CN": ", (逗号)",
+            "en": ", (comma)",
+            "ja": ", (カンマ)",
+            "th": ", (จุลภาค)"
+          }
+        },
+        {
+          "value": "and washed the dishes.",
+          "label": "and washed the dishes."
+        }
+      ],
+      "acceptedAnswers": [
+        "Tom cooked dinner and washed the dishes."
+      ],
+      "explanation": {
+        "zh-TW": "只有「兩個完整獨立主句」（各自有主語和動詞）用 and 連接時才加逗號（Tom cooked dinner, and HE washed the dishes.）。本句 and 後沒有主語，只是單句的並列謂語，不加逗號！",
+        "zh-CN": "只有“两个完整独立主句”（各自有主语和动词）用 and 连接时才加逗号（Tom cooked dinner, and HE washed the dishes.）。本句 and 后没有主语，只是单句的并列谓语，不加逗号！",
+        "en": "Only put a comma before 'and' when it joins TWO full independent clauses ('Tom cooked dinner, and he washed...'). Here 'washed' shares the subject 'Tom', so NO comma!",
+        "ja": "and の前にカンマを置くのは、後ろにも主語がある独立節のときだけ（Tom cooked dinner, and he washed...）。ここでは主語が1人なのでカンマ不要です！",
+        "th": "ใส่จุลภาคหน้า and เฉพาะเมื่อเชื่อมประโยคหลัก 2 ประโยคที่มีประธานทั้งคู่ (and he washed...) ประโยคนี้ไม่มีประธานหลัง and จึงไม่ใส่จุลภาค!"
+      },
+      "grammarPoint": {
+        "zh-TW": "標點陷阱 · 並列謂語不加逗號",
+        "zh-CN": "标点陷阱 · 并列谓语不加逗号",
+        "en": "Punctuation · Compound Predicate (No Comma)",
+        "ja": "句読点の罠 · 並列述語にカンマ不要",
+        "th": "จุดระวังจุลภาค · กริยาคู่ไม่ใส่จุลภาค"
+      },
+      "tip": {
+        "zh-TW": "檢查 and/but 後面有沒有【新主語】：有主語才加逗號，沒主語不加逗號！",
+        "zh-CN": "检查 and/but 后面有没有【新主语】：有主语才加逗号，没主语不加逗号！",
+        "en": "Subject after and/but? Add comma. No subject? No comma.",
+        "ja": "and/but の後ろに主語あり→カンマあり／主語なし→カンマなし！",
+        "th": "หลัง and/but มีประธานใหม่ → ใส่จุลภาค / ไม่มีประธาน → ไม่ใส่จุลภาค"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Compound Punctuation"
+    },
+    {
+      "id": "cs-m5-12",
+      "moduleSlug": "compound-fanboys",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【並列句合併寫作】用逗號 + FANBOYS（yet 或 but）將下面兩句合併為一個標準 Compound Sentence：",
+        "zh-CN": "【并列句合并写作】用逗号 + FANBOYS（yet 或 but）将下面两句合并为一个标准 Compound Sentence：",
+        "en": "[Compound Combining] Join the two sentences into ONE Compound Sentence using a comma + \"yet\" or \"but\":",
+        "ja": "【重文結合】カンマ＋ yet または but を使って、下の2文を1つの重文に結合しましょう：",
+        "th": "[ฝึกเขียนประโยคความรวม] เชื่อมสองประโยคนี้เป็น Compound Sentence ด้วยจุลภาค + yet หรือ but:"
+      },
+      "contextSentence": "The test was difficult. She passed with a high score.",
+      "acceptedAnswers": [
+        "The test was difficult, yet she passed with a high score.",
+        "The test was difficult, but she passed with a high score."
+      ],
+      "explanation": {
+        "zh-TW": "兩個獨立主句表轉折，用 `, yet` 或 `, but` 連接（記得連接詞前加逗號，且 she 改為小寫）：\n• The test was difficult, yet she passed with a high score.\n• The test was difficult, but she passed with a high score.",
+        "zh-CN": "两个独立主句表转折，用 `, yet` 或 `, but` 连接（记得连词前加逗号，且 she 改为小写）：\n• The test was difficult, yet she passed with a high score.\n• The test was difficult, but she passed with a high score.",
+        "en": "Join the two independent clauses with ', yet' or ', but' (lowercase 'she'): 'The test was difficult, yet she passed with a high score.'",
+        "ja": "2つの独立節を「, yet」または「, but」でつなぎ、she を小文字にします。",
+        "th": "เชื่อมประโยคหลักสองประโยคด้วย \", yet\" หรือ \", but\" (เปลี่ยน She เป็นตัวเล็ก she)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Compound · 合併寫作 (, yet / , but)",
+        "zh-CN": "Compound · 合并写作 (, yet / , but)",
+        "en": "Compound · Combining (, yet / , but)",
+        "ja": "Compound · 文結合 (, yet / , but)",
+        "th": "Compound · เชื่อมประโยค (, yet / , but)"
+      },
+      "tip": {
+        "zh-TW": "並列句公式：IC1 + `, yet / , but` + IC2.",
+        "zh-CN": "并列句公式：IC1 + `, yet / , but` + IC2.",
+        "en": "Formula: IC1 + , yet / , but + IC2.",
+        "ja": "公式：独立節1 ＋ , yet / , but ＋ 独立節2。",
+        "th": "สูตร: ประโยคหลัก 1 + , yet / , but + ประโยคหลัก 2"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "FANBOYS Drill"
+    },
+    {
+      "id": "cs-m6-01",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【精細辨析：as soon as vs. until】注意動作是「一聽到消息立刻打電話」，不是持續等待：",
+        "zh-CN": "【精细辨析：as soon as vs. until】注意动作是“一听到消息立刻打电话”，不是持续等待：",
+        "en": "[Nuance: as soon as vs. until] Choose the conjunction meaning \"immediately after\":",
+        "ja": "【使い分け：as soon as vs. until】「ニュースを聞いたらすぐ電話する」を表す接続詞は？",
+        "th": "[แยกแยะ: as soon as vs. until] เลือกคำที่หมายถึง \"ทันทีที่ได้รับข่าว\":"
+      },
+      "contextSentence": "Please text me ______ you land at the airport.",
+      "options": [
+        {
+          "value": "as soon as",
+          "label": "as soon as"
+        },
+        {
+          "value": "until",
+          "label": "until"
+        },
+        {
+          "value": "before",
+          "label": "before"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "as soon as"
+      ],
+      "explanation": {
+        "zh-TW": "as soon as 強調「一落地就立刻發訊息」（兩個動作零延遲銜接）；until 表示持續做到某時點（不能一直傳訊息直到落地）；before 落地前手機通常不能發訊。",
+        "zh-CN": "as soon as 强调“一落地就立刻发消息”（两个动作零延迟衔接）；until 表示持续做到某时点；before 落地前逻辑不符。",
+        "en": "'as soon as' expresses an immediate reaction right after landing. 'until' requires a continuous action up to a point.",
+        "ja": "as soon as は「着陸したらすぐ」という即時性を表します。until（〜までずっと）は継続動作に使うため不自然です。",
+        "th": "as soon as เน้นความทันทีทันใด (ทันทีที่เครื่องลงจอด) ส่วน until ใช้กับการกระทำที่ทำต่อเนื่องจนถึงจุดเวลาหนึ่ง"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 精析 · as soon as vs. until",
+        "zh-CN": "Time 精析 · as soon as vs. until",
+        "en": "Time Nuance · as soon as vs. until",
+        "ja": "Time 使い分け · as soon as vs. until",
+        "th": "Time เชิงลึก · as soon as vs. until"
+      },
+      "tip": {
+        "zh-TW": "瞬間反應「一……就……」用 as soon as；持續等到某刻用 until。",
+        "zh-CN": "瞬间反应“一……就……”用 as soon as；持续等到某刻用 until。",
+        "en": "Immediate trigger = as soon as; ongoing duration up to a point = until.",
+        "ja": "即座の反応＝as soon as ／ ずっと続ける＝until。",
+        "th": "เกิดทันทีหลังอีกอย่าง = as soon as; ทำต่อเนื่องจนถึงจุดหนึ่ง = until"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-02",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【精細辨析：whenever vs. until】表達「每當下雨時，這條路就會積水（重複發生）」：",
+        "zh-CN": "【精细辨析：whenever vs. until】表达“每当下雨时，这条路就会积水（重复发生）”：",
+        "en": "[Nuance: whenever] Choose the conjunction emphasizing \"every single time\":",
+        "ja": "【使い分け：whenever】「大雨が降るたびに毎回」を表す接続詞を選びましょう：",
+        "th": "[แยกแยะ: whenever] เลือกคำที่เน้นความหมาย \"ทุกครั้งที่เกิดเหตุการณ์นี้ซ้ำๆ\":"
+      },
+      "contextSentence": "______ it rains heavily, the street near the bridge floods.",
+      "options": [
+        {
+          "value": "Whenever",
+          "label": "Whenever"
+        },
+        {
+          "value": "Until",
+          "label": "Until"
+        },
+        {
+          "value": "Before",
+          "label": "Before"
+        },
+        {
+          "value": "Unless",
+          "label": "Unless"
+        }
+      ],
+      "acceptedAnswers": [
+        "Whenever"
+      ],
+      "explanation": {
+        "zh-TW": "Whenever 意為「每當、無論何時（every time that）」，最適合用來表達反覆發生的規律或習慣。",
+        "zh-CN": "Whenever 意为“每当、无论何时（every time that）”，最适合用来表达反复发生的规律或习惯。",
+        "en": "'Whenever' means 'every time that' and highlights a recurring pattern.",
+        "ja": "Whenever は「〜するたびにいつも」という繰り返しの法則・習慣に最適です。",
+        "th": "Whenever แปลว่า \"ทุกครั้งที่ / เมื่อใดก็ตามที่\" เหมาะกับเหตุการณ์ที่เกิดซ้ำเป็นประจำ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 精析 · whenever 重複規律",
+        "zh-CN": "Time 精析 · whenever 重复规律",
+        "en": "Time Nuance · whenever (Recurring)",
+        "ja": "Time 使い分け · whenever（反復）",
+        "th": "Time เชิงลึก · whenever (เกิดซ้ำ)"
+      },
+      "tip": {
+        "zh-TW": "想強調「每一次都不例外」，用 whenever 比 when 更精準！",
+        "zh-CN": "想强调“每一次都不例外”，用 whenever 比 when 更精准！",
+        "en": "Use \"whenever\" to emphasize \"every single time without exception\".",
+        "ja": "「毎回必ず」を強調したいときは when より whenever！",
+        "th": "ถ้าเน้นว่า \"ทุกครั้งไม่มีข้อยกเว้น\" ใช้ whenever ชัดกว่า when"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-03",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【精細辨析：before vs. after】看清現實生活中的動作先後順序！",
+        "zh-CN": "【精细辨析：before vs. after】看清现实生活中的动作先后顺序！",
+        "en": "[Nuance: before vs. after] Check the logical order of the two actions:",
+        "ja": "【使い分け：before vs. after】2つの動作の自然な順番を見極めましょう：",
+        "th": "[แยกแยะ: before vs. after] ดูลำดับเหตุการณ์ที่สมเหตุสมผลตามความจริง:"
+      },
+      "contextSentence": "Always back up your important files ______ you update your computer system.",
+      "options": [
+        {
+          "value": "before",
+          "label": "before"
+        },
+        {
+          "value": "after",
+          "label": "after"
+        },
+        {
+          "value": "until",
+          "label": "until"
+        },
+        {
+          "value": "since",
+          "label": "since"
+        }
+      ],
+      "acceptedAnswers": [
+        "before"
+      ],
+      "explanation": {
+        "zh-TW": "必須「在更新系統之前」先備份檔案，才能防止更新失敗造成資料遺失，因此用 before。",
+        "zh-CN": "必须“在更新系统之前”先备份文件，才能防止更新失败造成数据丢失，因此用 before。",
+        "en": "Backing up files must happen earlier than updating the system, so 'before' is the logical choice.",
+        "ja": "システム更新の「前に」バックアップを取る必要があるので before が正解です。",
+        "th": "ต้องสำรองไฟล์ \"ก่อน\" อัปเดตระบบ จึงต้องใช้ before"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 精析 · before vs. after",
+        "zh-CN": "Time 精析 · before vs. after",
+        "en": "Time Nuance · before vs. after",
+        "ja": "Time 使い分け · before vs. after",
+        "th": "Time เชิงลึก · before vs. after"
+      },
+      "tip": {
+        "zh-TW": "先發生的動作放 before 前面；後發生的動作放 after 前面。",
+        "zh-CN": "先发生的动作放 before 前面；后发生的动作放 after 前面。",
+        "en": "Earlier action + before + Later action  |  Later action + after + Earlier action.",
+        "ja": "先の動作 before 後の動作 ／ 後の動作 after 先の動作。",
+        "th": "เกิดก่อน + before + เกิดทีหลัง  |  เกิดทีหลัง + after + เกิดก่อน"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-04",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【精細辨析：after vs. before】再做一題反方向順序檢驗：",
+        "zh-CN": "【精细辨析：after vs. before】再做一题反方向顺序检验：",
+        "en": "[Nuance: after vs. before] Check the reverse sequence carefully:",
+        "ja": "【使い分け：after vs. before】逆の順番も正確に判断しましょう：",
+        "th": "[แยกแยะ: after vs. before] ทดสอบลำดับเหตุการณ์ในทิศทางกลับกัน:"
+      },
+      "contextSentence": "The audience burst into applause ______ the violinist finished her solo.",
+      "options": [
+        {
+          "value": "after",
+          "label": "after"
+        },
+        {
+          "value": "before",
+          "label": "before"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "after"
+      ],
+      "explanation": {
+        "zh-TW": "小提琴手先完成獨奏，觀眾才爆出掌聲（掌聲在完成之後），因此用 after（或 as soon as / when）。",
+        "zh-CN": "小提琴手先完成独奏，观众才爆出掌声（掌声在完成之后），因此用 after（或 as soon as / when）。",
+        "en": "The applause happens following the end of the solo, so 'after' fits the sequence.",
+        "ja": "独奏が終わった「後に」拍手が起きるので after が正解です。",
+        "th": "ผู้ชมปรบมือ \"หลังจาก\" นักไวโอลินเล่นเดี่ยวจบ จึงใช้ after"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 精析 · after",
+        "zh-CN": "Time 精析 · after",
+        "en": "Time Nuance · after",
+        "ja": "Time 使い分け · after",
+        "th": "Time เชิงลึก · after"
+      },
+      "tip": {
+        "zh-TW": "做完題把句子翻譯成「在……之後／之前」默唸一遍最不容易看反。",
+        "zh-CN": "做完题把句子翻译成“在……之后/之前”默念一遍最不容易看反。",
+        "en": "Mentally timeline both events (1st → 2nd) to avoid flipping before/after.",
+        "ja": "2つの出来事に①②と番号を振ると before / after の取り違えがなくなります。",
+        "th": "เรียงลำดับเหตุการณ์ 1 → 2 ในใจ จะไม่มีทางสลับ before/after ผิด"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-05",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【精細辨析：while 同時進行 vs. until】兩件持續動作「同時發生」要用哪一個？",
+        "zh-CN": "【精细辨析：while 同时进行 vs. until】两件持续动作“同时发生”要用哪一个？",
+        "en": "[Nuance: while for two simultaneous ongoing actions] Choose the right conjunction:",
+        "ja": "【使い分け：同時進行の while】2つの進行中の動作が同時に起きているときは？",
+        "th": "[แยกแยะ: while สำหรับสองเหตุการณ์ที่กำลังดำเนินพร้อมกัน] เลือกคำสันธานที่ถูกต้อง:"
+      },
+      "contextSentence": "I was chopping vegetables ______ my partner was boiling the pasta.",
+      "options": [
+        {
+          "value": "while",
+          "label": "while"
+        },
+        {
+          "value": "until",
+          "label": "until"
+        },
+        {
+          "value": "before",
+          "label": "before"
+        },
+        {
+          "value": "since",
+          "label": "since"
+        }
+      ],
+      "acceptedAnswers": [
+        "while"
+      ],
+      "explanation": {
+        "zh-TW": "當兩個持續動作同時進行（was chopping ... was boiling ...），最標準的連接詞就是 while！",
+        "zh-CN": "当两个持续动作同时进行（was chopping ... was boiling ...），最标准的连词就是 while！",
+        "en": "Two simultaneous ongoing actions (Past Continuous + Past Continuous) take 'while'.",
+        "ja": "2つの過去進行形（was chopping / was boiling）が同時進行するときは while が定番です！",
+        "th": "เมื่อเหตุการณ์ที่กำลังดำเนินอยู่ 2 อย่างเกิดขึ้นพร้อมกัน (Past Continuous ทั้งคู่) ใช้ while"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 精析 · while 雙進行式",
+        "zh-CN": "Time 精析 · while 双进行时",
+        "en": "Time Nuance · while (Parallel Actions)",
+        "ja": "Time 使い分け · while（同時進行）",
+        "th": "Time เชิงลึก · while (ทำพร้อมกัน)"
+      },
+      "tip": {
+        "zh-TW": "口訣：兩邊都是 was/were doing（各做各的同時進行）→ 用 while！",
+        "zh-CN": "口诀：两边都是 was/were doing（各做各的同时进行）→ 用 while！",
+        "en": "was/were -ing + while + was/were -ing.",
+        "ja": "過去進行形 ＋ while ＋ 過去進行形 ＝ 同時進行！",
+        "th": "was/were + V.ing + while + was/were + V.ing"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-06",
+      "moduleSlug": "time-reason-nuances",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【一詞多義辨析：since】判斷本句中的 “since” 是表「時間（自從）」還是「原因（既然／因為）」？",
+        "zh-CN": "【一词多义辨析：since】判断本句中的 “since” 是表“时间（自从）”还是“原因（既然/因为）”？",
+        "en": "[Dual-meaning: since] In this sentence, does \"since\" express Time or Reason?",
+        "ja": "【多義語：since の見分け】この文の “since” は「時間（〜以来）」と「理由（〜なので）」のどちら？",
+        "th": "[คำหลายความหมาย: since] ในประโยคนี้ \"since\" บอกเวลา (Time) หรือเหตุผล (Reason)?"
+      },
+      "contextSentence": "We have known each other since we were in primary school.",
+      "options": [
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間：自從……以來）",
+            "zh-CN": "Time（时间：自从……以来）",
+            "en": "Time (from that point until now)",
+            "ja": "Time（時間：〜以来ずっと）",
+            "th": "Time (เวลา: ตั้งแต่...จนถึงตอนนี้)"
+          }
+        },
+        {
+          "value": "Reason",
+          "label": {
+            "zh-TW": "Reason（原因：因為／既然）",
+            "zh-CN": "Reason（原因：因为/既然）",
+            "en": "Reason (because / given that)",
+            "ja": "Reason（理由：〜なので）",
+            "th": "Reason (เหตุผล: เนื่องจาก/เพราะว่า)"
+          }
+        },
+        {
+          "value": "Condition",
+          "label": {
+            "zh-TW": "Condition（條件）",
+            "zh-CN": "Condition（条件）",
+            "en": "Condition",
+            "ja": "Condition（条件）",
+            "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Contrast",
+          "label": {
+            "zh-TW": "Contrast（轉折）",
+            "zh-CN": "Contrast（转折）",
+            "en": "Contrast",
+            "ja": "Contrast（対比・譲歩）",
+            "th": "Contrast (ขัดแย้ง)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Time"
+      ],
+      "explanation": {
+        "zh-TW": "主句是現在完成式（have known），從句是過去時間點（were in primary school），這裡 since 表【時間（自從小學起就認識至今）】。",
+        "zh-CN": "主句是现在完成时（have known），从句是过去时间点（were in primary school），这里 since 表【时间（自从小学起就认识至今）】。",
+        "en": "Present Perfect ('have known') + past point ('were in primary school') signals Time ('ever since primary school').",
+        "ja": "主節が現在完了形（have known）＋過去の起点なので、時間「小学校の頃からずっと」の since です。",
+        "th": "มี Present Perfect (have known) + จุดเวลาในอดีต จึงเป็น since บอกเวลา (ตั้งแต่สมัยประถม)"
+      },
+      "grammarPoint": {
+        "zh-TW": "一詞多義 · since (時間 vs 原因)",
+        "zh-CN": "一词多义 · since (时间 vs 原因)",
+        "en": "Dual Meaning · since (Time vs. Reason)",
+        "ja": "多義語 · since（時間 vs 理由）",
+        "th": "คำหลายความหมาย · since (เวลา vs เหตุผล)"
+      },
+      "tip": {
+        "zh-TW": "判斷 since 意思看主句時態：有 have/has done 多半表「時間」；非完成式常放句首表「既然（原因）」。",
+        "zh-CN": "判断 since 意思看主句时态：有 have/has done 多半表“时间”；非完成时常放句首表“既然（原因）”。",
+        "en": "Check tense: have/has done + since = Time; non-perfect Since..., = Reason.",
+        "ja": "主節が現在完了形なら「時間（〜以来）」、そうでなければ「理由（〜なので）」！",
+        "th": "เช็ก tense: ถ้ามี have/has + V.3 มักเป็นเวลา ถ้าไม่ใช่และอยู่ต้นประโยคมักเป็นเหตุผล"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Dual-Meaning Nuance"
+    },
+    {
+      "id": "cs-m6-07",
+      "moduleSlug": "time-reason-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【原因連接詞：as / since 引出已知背景原因】選出最適合放在句首引出溫和背景原因的連接詞：",
+        "zh-CN": "【原因连词：as / since 引出已知背景原因】选出最适合放在句首引出温和背景原因的连词：",
+        "en": "[Reason: as] Choose the subordinating conjunction that smoothly introduces a background reason at the start:",
+        "ja": "【理由の as】文頭で自然な背景理由を導く従属接続詞を選びましょう：",
+        "th": "[เหตุผล: as] เลือกคำสันธานที่วางต้นประโยคเพื่อบอกเหตุผลเบื้องหลังอย่างนุ่มนวล:"
+      },
+      "contextSentence": "______ everyone is here now, let us begin the presentation.",
+      "options": [
+        {
+          "value": "As",
+          "label": "As"
+        },
+        {
+          "value": "Until",
+          "label": "Until"
+        },
+        {
+          "value": "Unless",
+          "label": "Unless"
+        },
+        {
+          "value": "Whereas",
+          "label": "Whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "As"
+      ],
+      "explanation": {
+        "zh-TW": "as（或 since）非常適合放在句首引出「雙方都已知道的背景原因」（既然大家都到齊了，我們開始簡報吧），語氣比 because 更柔和自然。",
+        "zh-CN": "as（或 since）非常适合放在句首引出“双方都已知道的背景原因”（既然大家都到齐了，我们开始汇报吧），语气比 because 更柔和自然。",
+        "en": "'As' (like 'since') is ideal at the start of a sentence for a reason that is already obvious to the listener.",
+        "ja": "As（または Since）は「みんな揃ったので（既知の理由）」を文頭で柔らかく示すのにぴったりです。",
+        "th": "As (คล้าย Since) เหมาะมากสำหรับวางต้นประโยคเมื่อพูดถึงเหตุผลที่ทุกคนรู้อยู่แล้ว"
+      },
+      "grammarPoint": {
+        "zh-TW": "Reason 精析 · as 引出背景原因",
+        "zh-CN": "Reason 精析 · as 引出背景原因",
+        "en": "Reason Nuance · as (Known Reason)",
+        "ja": "Reason 使い分け · 背景理由の as",
+        "th": "Reason เชิงลึก · as (เหตุผลที่รู้กันอยู่แล้ว)"
+      },
+      "tip": {
+        "zh-TW": "原因三兄弟比較：because（重點新原因，常放句中）｜since / as（已知背景原因，常放句首）。",
+        "zh-CN": "原因三兄弟比较：because（重点新原因，常放句中）｜since / as（已知背景原因，常放句首）。",
+        "en": "because = main/new reason (often mid-sentence); since/as = known background reason (often at start).",
+        "ja": "because＝重要な新理由（文中向き）／ since・as＝既知の背景理由（文頭向き）。",
+        "th": "because = เหตุผลหลัก (มักอยู่กลางประโยค) | since/as = เหตุผลที่ทราบอยู่แล้ว (มักอยู่ต้นประโยค)"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Reason Nuances"
+    },
+    {
+      "id": "cs-m6-08",
+      "moduleSlug": "time-reason-nuances",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句：Because 不能配 so！】和 although/but 一樣，英文絕不能同時用 because 和 so！請選出正確修改：",
+        "zh-CN": "【高危错句：Because 不能配 so！】和 although/but 一样，英文绝不能同时用 because 和 so！请选出正确修改：",
+        "en": "[Double-Conjunction Trap] Never use 'Because' and 'so' in the same sentence! Pick the correct version:",
+        "ja": "【頻出ミス：Because と so の併用禁止】日本語の「〜だから、だから…」の癖に注意！正しい英文を選びましょう：",
+        "th": "[จุดพลาดบ่อย: ห้ามใช้ Because คู่กับ so!] เลือกประโยคที่แก้ไขถูกต้อง:"
+      },
+      "contextSentence": "❌ Because the flight was delayed, so we waited at the gate for three hours.",
+      "options": [
+        {
+          "value": "A",
+          "label": "Because the flight was delayed, we waited at the gate for three hours."
+        },
+        {
+          "value": "B",
+          "label": "Because the flight was delayed; so we waited at the gate for three hours."
+        },
+        {
+          "value": "C",
+          "label": "Since the flight was delayed, so we waited at the gate for three hours."
+        },
+        {
+          "value": "D",
+          "label": "The flight was delayed because we waited at the gate for three hours."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "英語因果句只能保留一個連接詞：要麼用 Complex 句 `Because A, B.`（A 項），要麼用 Compound 句 `A, so B.`。B、C 都犯了雙重連接詞錯誤，D 把因果倒置了！",
+        "zh-CN": "英语因果句只能保留一个连词：要么用 Complex 句 `Because A, B.`（A 项），要么用 Compound 句 `A, so B.`。B、C 都犯了双重连词错误，D 把因果倒置了！",
+        "en": "Keep ONE causal connector only: 'Because A, B.' (Complex, A) OR 'A, so B.' (Compound). B and C repeat both; D reverses cause and effect!",
+        "ja": "英語では「Because A, B.」か「A, so B.」のどちらか1つだけ使います。B・Cは二重接続詞、Dは因果が逆です。",
+        "th": "ภาษาอังกฤษต้องเลือกคำเชื่อมเพียงคำเดียว: \"Because A, B.\" (ข้อ A) หรือ \"A, so B.\" ข้อ B/C ซ้ำซ้อน และข้อ D สลับเหตุผลผิดทิศ"
+      },
+      "grammarPoint": {
+        "zh-TW": "高頻陷阱 · Because 不與 so 連用",
+        "zh-CN": "高频陷阱 · Because 不与 so 连用",
+        "en": "Trap · Never 'Because ... so'",
+        "ja": "頻出ミス · Because と so の併用禁止",
+        "th": "จุดพลาดบ่อย · ห้ามใช้ Because คู่กับ so"
+      },
+      "tip": {
+        "zh-TW": "雙禁口訣：① 沒有 although...but；② 沒有 because...so！",
+        "zh-CN": "双禁口诀：① 没有 although...but；② 没有 because...so！",
+        "en": "Two golden \"Nevers\": Never \"although...but\" AND never \"because...so\"!",
+        "ja": "二大禁止ルール：① although…but 禁止 ② because…so 禁止！",
+        "th": "กฎเหล็ก 2 ข้อห้าม: ห้าม although...but และห้าม because...so!"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Reason Nuances"
+    },
+    {
+      "id": "cs-m6-09",
+      "moduleSlug": "time-reason-nuances",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · until】填入表示動作持續到「老闆批准之前都不發送」的時間連接詞：",
+        "zh-CN": "【语境填空 · until】填入表示动作持续到“老板批准之前都不发送”的时间连词：",
+        "en": "[Fill-in · until] Fill in the time conjunction meaning \"up to the point when\":",
+        "ja": "【穴埋め · until】「上司が承認するまで送らないで」を表す時間接続詞を入力しましょう：",
+        "th": "[เติมคำ · until] เติมคำสันธานบอกเวลาที่แปลว่า \"จนกว่าจะ...\":"
+      },
+      "contextSentence": "Do not send the email ______ the manager approves the final draft.",
+      "acceptedAnswers": [
+        "until",
+        "before"
+      ],
+      "explanation": {
+        "zh-TW": "「在經理批准之前都不要發送／直到經理批准才發送」，最地道是 `until`（`before` 在語意上亦可接受）。",
+        "zh-CN": "“在经理批准之前都不要发送 / 直到经理批准才发送”，最地道是 `until`（`before` 在语义上亦可接受）。",
+        "en": "'not ... until' ('wait until the manager approves') is the classic pattern here; 'before' is also grammatically acceptable.",
+        "ja": "「承認するまで送らない（not ... until）」が定番表現です（before も文意が通ります）。",
+        "th": "not ... until (\"อย่าส่งจนกว่าผู้จัดการจะอนุมัติ\") เป็นโครงสร้างที่พบบ่อยมาก (before ก็ใช้ได้เช่นกัน)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 填空 · not ... until",
+        "zh-CN": "Time 填空 · not ... until",
+        "en": "Time Fill-in · not ... until",
+        "ja": "Time 穴埋め · not ... until",
+        "th": "Time เติมคำ · not ... until"
+      },
+      "tip": {
+        "zh-TW": "not ... until 意為「直到……才……」，是英文極高頻句型。",
+        "zh-CN": "not ... until 意为“直到……才……”，是英文极高频句型。",
+        "en": "not ... until = waiting up to a required moment.",
+        "ja": "not ... until ＝「〜して初めて…する／〜するまで…しない」。",
+        "th": "not ... until = จะไม่ทำ...จนกว่าจะ..."
+      },
+      "difficulty": 3,
+      "sortOrder": 9,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-10",
+      "moduleSlug": "time-reason-nuances",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · as soon as】填入表示「一聽到鬧鐘響就立刻起床」的時間連接詞片語：",
+        "zh-CN": "【语境填空 · as soon as】填入表示“一听到闹钟响就立刻起床”的时间连词短语：",
+        "en": "[Fill-in · as soon as] Type the time conjunction phrase meaning \"the moment that\":",
+        "ja": "【穴埋め · as soon as】「目覚ましが鳴るとすぐに起きる」を表す表現を入力しましょう：",
+        "th": "[เติมคำ · as soon as] พิมพ์วลีเชื่อมเวลาที่หมายถึง \"ทันทีที่...\":"
+      },
+      "contextSentence": "He jumps out of bed ______ his alarm rings.",
+      "acceptedAnswers": [
+        "as soon as",
+        "when",
+        "whenever"
+      ],
+      "explanation": {
+        "zh-TW": "表達「鬧鐘一響就立刻跳下床」，首選 `as soon as`（`when` / `whenever` 亦符合語法）。",
+        "zh-CN": "表达“闹钟一响就立刻跳下床”，首选 `as soon as`（`when` / `whenever` 亦符合语法）。",
+        "en": "'as soon as' best captures the instant jump out of bed ('when' and 'whenever' also work).",
+        "ja": "即座の行動を強調する as soon as がベストです（when / whenever も可）。",
+        "th": "as soon as สื่อความรวดเร็วทันทีได้ดีที่สุด (when / whenever ก็ถูกไวยากรณ์)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 填空 · as soon as",
+        "zh-CN": "Time 填空 · as soon as",
+        "en": "Time Fill-in · as soon as",
+        "ja": "Time 穴埋め · as soon as",
+        "th": "Time เติมคำ · as soon as"
+      },
+      "tip": {
+        "zh-TW": "記住完整三字片語：as soon as（不要漏掉第二個 as！）。",
+        "zh-CN": "记住完整三字短语：as soon as（不要漏掉第二个 as！）。",
+        "en": "Spell all three words: as soon as.",
+        "ja": "2つ目の as を落とさないように：as soon as。",
+        "th": "จำให้ครบ 3 คำ: as soon as (อย่าลืม as ตัวที่สอง)"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m6-11",
+      "moduleSlug": "time-reason-nuances",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【語序與逗號拼裝】把 As 引導的原因從句放句首，判斷是否需要逗號：",
+        "zh-CN": "【语序与逗号拼装】把 As 引导的原因从句放句首，判断是否需要逗号：",
+        "en": "[Comma Assembly] Place the \"As\" reason clause first—include the comma if needed!",
+        "ja": "【カンマ組み立て】As の理由節を文頭に置いて組み立てましょう！",
+        "th": "[เรียงประโยคฝึกจุลภาค] วางอนุประโยคเหตุผล (As ...) ไว้ต้นประโยค แล้วตัดสินใจเรื่องจุลภาค!"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：從句（As it was getting dark）放句首。",
+        "zh-CN": "要求：从句（As it was getting dark）放句首。",
+        "en": "Requirement: Start with the dependent clause (As it was getting dark).",
+        "ja": "条件：従属節（As it was getting dark）を先頭に置くこと。",
+        "th": "เงื่อนไข: ขึ้นต้นด้วยอนุประโยค (As it was getting dark)"
+      },
+      "options": [
+        {
+          "value": "As it was getting dark",
+          "label": "As it was getting dark"
+        },
+        {
+          "value": ",",
+          "label": {
+            "zh-TW": ", (逗號)",
+            "zh-CN": ", (逗号)",
+            "en": ", (comma)",
+            "ja": ", (カンマ)",
+            "th": ", (จุลภาค)"
+          }
+        },
+        {
+          "value": "we headed back to camp.",
+          "label": "we headed back to camp."
+        }
+      ],
+      "acceptedAnswers": [
+        "As it was getting dark, we headed back to camp."
+      ],
+      "explanation": {
+        "zh-TW": "原因從句 As it was getting dark 位於句首，必須加逗號隔開主句：As it was getting dark, we headed back to camp.",
+        "zh-CN": "原因从句 As it was getting dark 位于句首，必须加逗号隔开主句：As it was getting dark, we headed back to camp.",
+        "en": "The dependent clause 'As it was getting dark' comes first, so a comma is mandatory before the main clause.",
+        "ja": "従属節が文頭に来ているため、主節との間にカンマが必須です！",
+        "th": "อนุประโยค As it was getting dark อยู่หน้าประโยคหลัก จึงต้องใส่จุลภาคคั่นเสมอ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Reason + 逗號 · As 從句在前",
+        "zh-CN": "Reason + 逗号 · As 从句在前",
+        "en": "Reason + Comma · Front As-Clause",
+        "ja": "Reason ＋ カンマ · 文頭の As 節",
+        "th": "Reason + จุลภาค · As อยู่ต้นประโยค"
+      },
+      "tip": {
+        "zh-TW": "As / Since / Because 放句首 → 從句結束後一定加逗號！",
+        "zh-CN": "As / Since / Because 放句首 → 从句结束后一定加逗号！",
+        "en": "Front As/Since/Because clause → always followed by a comma.",
+        "ja": "文頭の As / Since / Because 節の直後には必ずカンマ！",
+        "th": "As/Since/Because ขึ้นต้นประโยค → ใส่จุลภาคหลังจบอนุประโยคเสมอ"
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Reason Nuances"
+    },
+    {
+      "id": "cs-m6-12",
+      "moduleSlug": "time-reason-nuances",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作 · since + 完成式】把兩句合併為複雜句（注意使用 since 且不要亂加逗號）：",
+        "zh-CN": "【句子合并写作 · since + 完成时】把两句合并为复杂句（注意使用 since 且不要乱加逗号）：",
+        "en": "[Sentence Combining · since] Combine into ONE Complex Sentence (watch Present Perfect & comma rule!):",
+        "ja": "【文結合 · since＋現在完了】2文を1つの複文に結合しましょう（since の選択とカンマに注意！）：",
+        "th": "[เขียนเชื่อมประโยค · since] รวมสองประโยคเป็น Complex Sentence (ระวัง since และกฎจุลภาค!):"
+      },
+      "contextSentence": {
+        "zh-TW": "She has played the piano. She was six years old.  （提示：自從她六歲起……）",
+        "zh-CN": "She has played the piano. She was six years old.  （提示：自从她六岁起……）",
+        "en": "She has played the piano. She was six years old.  (Hint: ever since age six)",
+        "ja": "She has played the piano. She was six years old.  （ヒント：6歳の頃からずっと）",
+        "th": "She has played the piano. She was six years old.  (คำใบ้: ตั้งแต่อายุ 6 ขวบ)"
+      },
+      "acceptedAnswers": [
+        "She has played the piano since she was six years old.",
+        "Since she was six years old, she has played the piano."
+      ],
+      "explanation": {
+        "zh-TW": "主句為現在完成式（has played），用時間連接詞 since 連接過去起點：\n• 主句在前：She has played the piano since she was six years old.（since 前不加逗號！）\n• 從句在前：Since she was six years old, she has played the piano.（從句後加逗號！）",
+        "zh-CN": "主句为现在完成时（has played），用时间连词 since 连接过去起点：\n• 主句在前：She has played the piano since she was six years old.（since 前不加逗号！）\n• 从句在前：Since she was six years old, she has played the piano.（从句后加逗号！）",
+        "en": "Use 'since' with Present Perfect: 'She has played the piano since she was six years old.' (no comma) or 'Since she was six years old, she has played the piano.' (with comma).",
+        "ja": "現在完了形＋過去の起点なので since を使用。主節が先ならカンマなし、従属節が先ならカンマあり！",
+        "th": "ใช้ since กับ Present Perfect: ประโยคหลักขึ้นก่อนไม่ใส่จุลภาค หรือถ้าขึ้นต้นด้วย Since ให้ใส่จุลภาคคั่น"
+      },
+      "grammarPoint": {
+        "zh-TW": "Time 合併 · since + 完成式",
+        "zh-CN": "Time 合并 · since + 完成时",
+        "en": "Time Combining · since + Present Perfect",
+        "ja": "Time 文結合 · since ＋ 現在完了",
+        "th": "Time เชื่อมประโยค · since + Present Perfect"
+      },
+      "tip": {
+        "zh-TW": "記得把第二句的 She 改為小寫 she，並檢查逗號！",
+        "zh-CN": "记得把第二句的 She 改为小写 she，并检查逗号！",
+        "en": "Lowercase \"she\" in the middle of the sentence and double-check the comma.",
+        "ja": "文中の she を小文字にし、カンマの有無も確認！",
+        "th": "เปลี่ยน She กลางประโยคเป็นตัวเล็ก she และตรวจจุลภาค"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Time Nuances"
+    },
+    {
+      "id": "cs-m7-01",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【深度區分：even if（假設）vs. even though（已發生的事實）】句中「正在下大雨」是眼前真實發生的事，應該選哪一個？",
+        "zh-CN": "【深度区分：even if（假设）vs. even though（已发生的事实）】句中“正在下大雨”是眼前真实发生的事，应该选哪一个？",
+        "en": "[Nuance: even if vs. even though] It IS already raining heavily right now (a real fact). Which fits best?",
+        "ja": "【徹底区別：even if（仮定）vs. even though（事実）】今まさに大雨が降っている（事実）場合、どちらが正確？",
+        "th": "[แยกแยะ: even if (สมมติ) vs. even though (ความจริง)] ตอนนี้ฝนกำลังตกหนักอยู่จริงๆ (ข้อเท็จจริง) ควรเลือกคำใด?"
+      },
+      "contextSentence": "______ it is pouring right now, the football match is still continuing.",
+      "options": [
+        {
+          "value": "Even though",
+          "label": "Even though"
+        },
+        {
+          "value": "Even if",
+          "label": "Even if"
+        },
+        {
+          "value": "Unless",
+          "label": "Unless"
+        },
+        {
+          "value": "In case",
+          "label": "In case"
+        }
+      ],
+      "acceptedAnswers": [
+        "Even though"
+      ],
+      "explanation": {
+        "zh-TW": "核心區別：\n• **Even though** = 儘管（後面是【已經發生的真實事實】：現在正在下傾盆大雨）；\n• **Even if** = 即使／就算（後面是【尚未發生的假設】：Even if it rains tomorrow, we will play.）。",
+        "zh-CN": "核心区别：\n• **Even though** = 尽管（后面是【已经发生的真实事实】：现在正在下倾盆大雨）；\n• **Even if** = 即使 / 就算（后面是【尚未发生的假设】：Even if it rains tomorrow, we will play.）。",
+        "en": "Key difference:\n• 'Even though' introduces a REAL fact ('it is pouring right now').\n• 'Even if' introduces a HYPOTHETICAL condition ('Even if it rains tomorrow...').",
+        "ja": "核心の違い：\n• Even though ＝ 事実に対する譲歩（今実際に土砂降りなのに）\n• Even if ＝ 仮定の条件（たとえ明日雨が降っても）。",
+        "th": "ความต่างสำคัญ:\n• Even though = ข้อเท็จจริงที่เกิดขึ้นจริง (ตอนนี้ฝนตกหนักจริงๆ)\n• Even if = เงื่อนไขสมมติ (ถึงแม้พรุ่งนี้ฝนจะตก...)"
+      },
+      "grammarPoint": {
+        "zh-TW": "深度辨析 · even though vs. even if",
+        "zh-CN": "深度辨析 · even though vs. even if",
+        "en": "Nuance · even though vs. even if",
+        "ja": "徹底区別 · even though vs. even if",
+        "th": "แยกแยะเชิงลึก · even though vs. even if"
+      },
+      "tip": {
+        "zh-TW": "口訣：事實用 even though（真發生）；假設用 even if（還沒發生）！",
+        "zh-CN": "口诀：事实用 even though（真发生）；假设用 even if（还没发生）！",
+        "en": "Real fact = even though | Hypothetical \"what if\" = even if.",
+        "ja": "事実＝even though ／ 仮定＝even if！",
+        "th": "เรื่องจริง = even though | เรื่องสมมติ = even if"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Condition vs Contrast"
+    },
+    {
+      "id": "cs-m7-02",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【深度區分：even if（假設）vs. even though（事實）】這次是對「明天萬一遲到」的極端假設：",
+        "zh-CN": "【深度区分：even if（假设）vs. even though（事实）】这次是对“明天万一迟到”的极端假设：",
+        "en": "[Nuance: even if vs. even though] Now test a purely hypothetical future situation:",
+        "ja": "【徹底区別：even if vs. even though】今度は「たとえ明日安くても（仮定）」です：",
+        "th": "[แยกแยะ: even if vs. even though] ข้อนี้เป็นสถานการณ์สมมติในอนาคต:"
+      },
+      "contextSentence": "I would not buy that house ______ the price dropped by half tomorrow.",
+      "options": [
+        {
+          "value": "even if",
+          "label": "even if"
+        },
+        {
+          "value": "even though",
+          "label": "even though"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "since",
+          "label": "since"
+        }
+      ],
+      "acceptedAnswers": [
+        "even if"
+      ],
+      "explanation": {
+        "zh-TW": "「明天價格砍半」並未發生，屬於純粹假設（配合 would not buy + 過去式 dropped 假設語氣），因此必須用 `even if`（就算……也不會）。",
+        "zh-CN": "“明天价格砍半”并未发生，属于纯粹假设（配合 would not buy + 过去式 dropped 虚拟语气），因此必须用 `even if`（就算……也不会）。",
+        "en": "The price has NOT dropped—it is a hypothetical scenario ('would not buy ... dropped'), so 'even if' is required.",
+        "ja": "値下がりはまだ起きていない仮定（would not buy＋過去形 dropped）なので even if が正解です！",
+        "th": "ราคายังไม่ได้ลดลงจริง เป็นเพียงเรื่องสมมติ (would not buy + dropped) จึงต้องใช้ even if"
+      },
+      "grammarPoint": {
+        "zh-TW": "深度辨析 · even if 假設條件",
+        "zh-CN": "深度辨析 · even if 假设条件",
+        "en": "Nuance · even if (Hypothetical)",
+        "ja": "徹底区別 · 仮定の even if",
+        "th": "แยกแยะเชิงลึก · even if (สมมติ)"
+      },
+      "tip": {
+        "zh-TW": "看到假設語氣（would / dropped / tomorrow），選 even if 準沒錯！",
+        "zh-CN": "看到假设语气（would / dropped / tomorrow），选 even if 准没错！",
+        "en": "Hypothetical signals (would / future possibility) → even if.",
+        "ja": "仮定のサイン（would / 未来のもしも）→ even if！",
+        "th": "เห็นสัญญาณสมมติ (would / อนาคต) → ใช้ even if"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Condition vs Contrast"
+    },
+    {
+      "id": "cs-m7-03",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【深度區分：in case（提前防範）vs. if（發生了才做）】注意「現在就先寫下地址，以防忘記」：",
+        "zh-CN": "【深度区分：in case（提前防范）vs. if（发生了才做）】注意“现在就先写下地址，以防忘记”：",
+        "en": "[Nuance: in case vs. if] You write the address NOW as a precaution before you forget:",
+        "ja": "【徹底区別：in case（事前準備）vs. if（起きたら行動）】忘れる前に「今メモしておく」場合は？",
+        "th": "[แยกแยะ: in case (กันไว้ก่อน) vs. if (เกิดแล้วค่อยทำ)] จดที่อยู่ไว้ตอนนี้เผื่อลืม:"
+      },
+      "contextSentence": "Write down the hotel address now ______ your phone battery dies later.",
+      "options": [
+        {
+          "value": "in case",
+          "label": "in case"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "although",
+          "label": "although"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "in case"
+      ],
+      "explanation": {
+        "zh-TW": "對比神例：\n• Write it down now **in case** your phone dies.（現在就記下來，以防手機之後沒電——提前準備！）\n• Call me **if** your phone dies.（手機沒電之後再打給我——條件發生後才行動！）",
+        "zh-CN": "对比神例：\n• Write it down now **in case** your phone dies.（现在就记下来，以防手机之后没电——提前准备！）\n• Call me **if** your phone dies.（手机没电之后再打给我——条件发生后才行动！）",
+        "en": "Compare:\n• 'Write it down now IN CASE your phone dies' = act BEFORE to be prepared.\n• 'Ask for directions IF your phone dies' = act ONLY AFTER it happens.",
+        "ja": "比較：\n• in case ＝ 起きる【前】に備える（今メモしておく）\n• if ＝ 起きた【後】に行動する（切れたら道を尋ねる）。",
+        "th": "เปรียบเทียบ:\n• in case = ทำล่วงหน้าเผื่อไว้ก่อน (จดตอนนี้เลยเผื่อแบตหมด)\n• if = รอให้เกิดขึ้นก่อนแล้วค่อยทำ"
+      },
+      "grammarPoint": {
+        "zh-TW": "深度辨析 · in case vs. if",
+        "zh-CN": "深度辨析 · in case vs. if",
+        "en": "Nuance · in case vs. if",
+        "ja": "徹底区別 · in case vs. if",
+        "th": "แยกแยะเชิงลึก · in case vs. if"
+      },
+      "tip": {
+        "zh-TW": "先準備（帶傘、備份、存錢、寫筆記）→ in case；發生後再反應 → if！",
+        "zh-CN": "先准备（带伞、备份、存钱、写笔记）→ in case；发生后再反应 → if！",
+        "en": "Prepare BEFORE = in case | React AFTER = if.",
+        "ja": "事前の備え＝in case ／ 起きてから対処＝if！",
+        "th": "เตรียมก่อน = in case | เกิดแล้วค่อยทำ = if"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Condition Nuances"
+    },
+    {
+      "id": "cs-m7-04",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【深度區分：if（發生後才行動）vs. in case】看清楚：這句是「只有在發現錯誤時才回報」，不是提前回報！",
+        "zh-CN": "【深度区分：if（发生后才行动）vs. in case】看清楚：这句是“只有在发现错误时才汇报”，不是提前汇报！",
+        "en": "[Nuance: if vs. in case] You should ONLY contact support when an error actually happens:",
+        "ja": "【徹底区別：if vs. in case】エラーが「実際に起きたときにだけ」連絡する場合は？",
+        "th": "[แยกแยะ: if vs. in case] ติดต่อฝ่ายสนับสนุนเฉพาะเมื่อเกิดข้อผิดพลาดขึ้นจริงเท่านั้น:"
+      },
+      "contextSentence": "Please contact customer support ______ you notice any billing errors on your statement.",
+      "options": [
+        {
+          "value": "if",
+          "label": "if"
+        },
+        {
+          "value": "in case",
+          "label": "in case"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "if"
+      ],
+      "explanation": {
+        "zh-TW": "你不會「以防將來有帳單錯誤」就先打客服電話，而是「如果真的發現錯誤」才聯絡！因此這題用 `if` 才準確，不能用 `in case`。",
+        "zh-CN": "你不会“以防将来有账单错误”就先打客服电话，而是“如果真的发现错误”才联系！因此这题用 `if` 才准确，不能用 `in case`。",
+        "en": "You do not call support in advance just in case—you call ONLY IF you notice an error! So 'if' is exact here.",
+        "ja": "エラーが起きる前に予防で連絡するわけではないので in case ではなく if が正解です！",
+        "th": "คุณจะไม่โทรหาฝ่ายบริการล่วงหน้ากันไว้ก่อน แต่จะโทร \"ถ้า\" เจอข้อผิดพลาดจริง จึงต้องใช้ if ไม่ใช่ in case"
+      },
+      "grammarPoint": {
+        "zh-TW": "深度辨析 · if（反應）vs. in case（預防）",
+        "zh-CN": "深度辨析 · if（反应）vs. in case（预防）",
+        "en": "Nuance · if (Reaction) vs. in case",
+        "ja": "徹底区別 · 反応の if vs 予防の in case",
+        "th": "แยกแยะเชิงลึก · if (เมื่อเกิดจริง) vs. in case"
+      },
+      "tip": {
+        "zh-TW": "問自己：現在就要先做嗎？是 → in case；等事情發生才做 → if！",
+        "zh-CN": "问自己：现在就要先做吗？是 → in case；等事情发生才做 → if！",
+        "en": "Do it now in advance? → in case. Do it only when it happens? → if.",
+        "ja": "今すぐ備える？→ in case ／ 起きてから動く？→ if！",
+        "th": "ทำล่วงหน้าตอนนี้เลย? → in case | รอเกิดก่อนค่อยทำ? → if"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Condition Nuances"
+    },
+    {
+      "id": "cs-m7-05",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【條件連接詞：providing（只要／在……條件下）】選出與 \"on the condition that\" 同義的詞：",
+        "zh-CN": "【条件连词：providing（只要/在……条件下）】选出与 \"on the condition that\" 同义的词：",
+        "en": "[Condition: providing] Choose the conjunction meaning \"only on the condition that\":",
+        "ja": "【条件の providing】「〜という条件付きで（〜しさえすれば）」を表す接続詞は？",
+        "th": "[เงื่อนไข: providing] เลือกคำสันธานที่หมายถึง \"โดยมีเงื่อนไขว่า / ตราบใดที่\":"
+      },
+      "contextSentence": "You may use the conference room, ______ you leave it clean afterward.",
+      "options": [
+        {
+          "value": "providing",
+          "label": "providing"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "although",
+          "label": "although"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        }
+      ],
+      "acceptedAnswers": [
+        "providing"
+      ],
+      "explanation": {
+        "zh-TW": "providing (that)（也常見 provided that）強調「必須滿足的明確前提條件」——「只要你用完保持整潔，就可以使用會議室」。",
+        "zh-CN": "providing (that)（也常见 provided that）强调“必须满足的明确前提条件”——“只要你用完保持整洁，就可以使用会议室”。",
+        "en": "'providing' sets a clear required condition ('on the condition that you leave it clean').",
+        "ja": "providing (that) は「〜することを条件に」という明確な前提条件を示します。",
+        "th": "providing (that) ใช้ตั้งข้อตกลงหรือเงื่อนไขที่ต้องปฏิบัติตาม (\"โดยมีเงื่อนไขว่าต้องเก็บให้สะอาด\")"
+      },
+      "grammarPoint": {
+        "zh-TW": "Condition · providing (that)",
+        "zh-CN": "Condition · providing (that)",
+        "en": "Condition · providing (that)",
+        "ja": "Condition · providing (that)",
+        "th": "Condition · providing (that)"
+      },
+      "tip": {
+        "zh-TW": "providing = 帶有明確條款或約定的 if！",
+        "zh-CN": "providing = 带有明确条款或约定的 if！",
+        "en": "providing = a stricter, agreement-style \"if\".",
+        "ja": "providing ＝ 明確な約束・条件つきの if！",
+        "th": "providing = if ที่เน้นข้อตกลงหรือเงื่อนไขชัดเจน"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Unit 3 Table"
+    },
+    {
+      "id": "cs-m7-06",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【深度區分：whereas（並列對比兩事物）vs. although（同一事物的意外讓步）】這裡是在對比「北半球」和「南半球」相反的季節：",
+        "zh-CN": "【深度区分：whereas（并列对比两事物）vs. although（同一事物的意外让步）】这里是在对比“北半球”和“南半球”相反的季节：",
+        "en": "[Nuance: whereas vs. although] Here we compare two opposite facts side-by-side (northern vs. southern hemisphere):",
+        "ja": "【徹底区別：whereas（対照比較）vs. although（意外な譲歩）】2つの相反する事実を並べて比べるときは？",
+        "th": "[แยกแยะ: whereas (เปรียบเทียบสองฝั่ง) vs. although (ขัดแย้งคาดไม่ถึง)] เปรียบเทียบซีกโลกเหนือกับซีกโลกใต้ตรงๆ:"
+      },
+      "contextSentence": "July is hot in the northern hemisphere, ______ it is winter in Australia.",
+      "options": [
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "because",
+          "label": "because"
+        },
+        {
+          "value": "in case",
+          "label": "in case"
+        }
+      ],
+      "acceptedAnswers": [
+        "whereas"
+      ],
+      "explanation": {
+        "zh-TW": "whereas（或對比用法的 while）專門用來把【兩個不同對象的相反特徵】並列對比（北半球七月炎熱，而澳洲正值冬天），前面通常加逗號！",
+        "zh-CN": "whereas（或对比用法的 while）专门用来把【两个不同对象的相反特征】并列对比（北半球七月炎热，而澳洲正值冬天），前面通常加逗号！",
+        "en": "'whereas' contrasts two different subjects or facts directly side by side (usually with a comma before 'whereas').",
+        "ja": "whereas は2つの異なる対象を並べて対比するときに使います（通常は前にカンマを置きます）。",
+        "th": "whereas ใช้เปรียบเทียบสองสิ่งที่ตรงข้ามกันเคียงข้างกันโดยตรง (ปกติมีจุลภาคหน้า whereas)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Contrast · whereas 對照比較",
+        "zh-CN": "Contrast · whereas 对照比较",
+        "en": "Contrast · whereas (Side-by-Side)",
+        "ja": "Contrast · 対比の whereas",
+        "th": "Contrast · whereas (เปรียบเทียบตรงข้าม)"
+      },
+      "tip": {
+        "zh-TW": "A 很 X，而 B 很 Y（兩個對象比對）→ 用 `, whereas`！",
+        "zh-CN": "A 很 X，而 B 很 Y（两个对象比对）→ 用 `, whereas`！",
+        "en": "Subject A is X, whereas Subject B is Y.",
+        "ja": "AはXだが、一方BはY → 「, whereas」！",
+        "th": "A เป็น X ในขณะที่ B เป็น Y → ใช้ \", whereas\"!"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Contrast Nuances"
+    },
+    {
+      "id": "cs-m7-07",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【一詞多義辨析：while】判斷本句中的 “While” 是表「時間（當……期間）」還是「對比／轉折（雖然／然而）」？",
+        "zh-CN": "【一词多义辨析：while】判断本句中的 “While” 是表“时间（当……期间）”还是“对比/转折（虽然/然而）”？",
+        "en": "[Dual-meaning: while] In this sentence, does \"While\" express Time or Contrast?",
+        "ja": "【多義語：while の見分け】この文の “While” は「時間（〜の間）」と「対比・譲歩（〜だが）」のどちら？",
+        "th": "[คำหลายความหมาย: while] ในประโยคนี้ \"While\" บอกเวลา (Time) หรือความขัดแย้ง (Contrast)?"
+      },
+      "contextSentence": "While I respect his opinion, I cannot agree with his final decision.",
+      "options": [
+        {
+          "value": "Contrast",
+          "label": {
+            "zh-TW": "Contrast（轉折／讓步：雖然……但是）",
+            "zh-CN": "Contrast（转折/让步：虽然……但是）",
+            "en": "Contrast (although / whereas)",
+            "ja": "Contrast（対比・譲歩：〜だが一方で）",
+            "th": "Contrast (ขัดแย้ง: แม้ว่า...แต่)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間：在……期間）",
+            "zh-CN": "Time（时间：在……期间）",
+            "en": "Time (during the time that)",
+            "ja": "Time（時間：〜している間に）",
+            "th": "Time (เวลา: ในขณะที่กำลัง...)"
+          }
+        },
+        {
+          "value": "Condition",
+          "label": {
+            "zh-TW": "Condition（條件）",
+            "zh-CN": "Condition（条件）",
+            "en": "Condition",
+            "ja": "Condition（条件）",
+            "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Reason",
+          "label": {
+            "zh-TW": "Reason（原因）",
+            "zh-CN": "Reason（原因）",
+            "en": "Reason",
+            "ja": "Reason（理由）",
+            "th": "Reason (เหตุผล)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Contrast"
+      ],
+      "explanation": {
+        "zh-TW": "句意是「雖然我尊重他的意見，但我無法同意他的最終決定」。這裡的 While 等同於 Although，屬於【Contrast（轉折／讓步）】，而非時間！",
+        "zh-CN": "句意是“虽然我尊重他的意见，但我无法同意他的最终决定”。这里的 While 等同于 Although，属于【Contrast（转折/让步）】，而非时间！",
+        "en": "Here 'While' means 'Although' ('Although I respect his opinion, I cannot agree...'), expressing Contrast—not time!",
+        "ja": "「彼の意見は尊重するが、最終決定には同意できない」という譲歩・対比（= Although）の While です！",
+        "th": "ในประโยคนี้ While แปลว่า \"แม้ว่า\" (แม้ฉันจะเคารพความเห็นเขา แต่เห็นด้วยกับการตัดสินใจไม่ได้) จึงเป็น Contrast ไม่ใช่ Time"
+      },
+      "grammarPoint": {
+        "zh-TW": "一詞多義 · while (時間 vs 轉折)",
+        "zh-CN": "一词多义 · while (时间 vs 转折)",
+        "en": "Dual Meaning · while (Time vs. Contrast)",
+        "ja": "多義語 · while（時間 vs 対比）",
+        "th": "คำหลายความหมาย · while (เวลา vs ขัดแย้ง)"
+      },
+      "tip": {
+        "zh-TW": "while 後接進行動作（was walking）→ 時間；接態度／觀點／兩者對比 → 轉折！",
+        "zh-CN": "while 后接进行动作（was walking）→ 时间；接态度/观点/两者对比 → 转折！",
+        "en": "while + ongoing action = Time | while + opposing ideas = Contrast.",
+        "ja": "while＋進行動作＝時間 ／ while＋対立する意見・事実＝対比・譲歩！",
+        "th": "while + เหตุการณ์กำลังทำ = เวลา | while + ความเห็น/ข้อเท็จจริงตรงข้าม = ขัดแย้ง"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Dual-Meaning Nuance"
+    },
+    {
+      "id": "cs-m7-08",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【轉折連接詞：though / although】選出最適合句意的轉折從屬連接詞：",
+        "zh-CN": "【转折连词：though / although】选出最适合句意的转折从属连词：",
+        "en": "[Contrast: though] Choose the subordinating conjunction showing concession:",
+        "ja": "【譲歩の though】文意に最も合う接続詞を選びましょう：",
+        "th": "[ความขัดแย้ง: though] เลือกคำสันธานแสดงการยอมรับ/ขัดแย้งที่เหมาะสมที่สุด:"
+      },
+      "contextSentence": "______ the restaurant looked tiny from the outside, the food was unforgettable.",
+      "options": [
+        {
+          "value": "Though",
+          "label": "Though"
+        },
+        {
+          "value": "Unless",
+          "label": "Unless"
+        },
+        {
+          "value": "Because",
+          "label": "Because"
+        },
+        {
+          "value": "Until",
+          "label": "Until"
+        }
+      ],
+      "acceptedAnswers": [
+        "Though"
+      ],
+      "explanation": {
+        "zh-TW": "外觀看起來很小，但食物卻令人難忘，構成轉折讓步。Though 與 Although 語法完全相同，皆可放句首或句中（Though 在口語中略為自然輕快）。",
+        "zh-CN": "外观看起来很小，但食物却令人难忘，构成转折让步。Though 与 Although 语法完全相同，皆可放句首或句中（Though 在口语中略为自然轻快）。",
+        "en": "'Though' works identically to 'Although' to show unexpected contrast, with a slightly more conversational tone.",
+        "ja": "Though は Although と文法的に同じ働きで、やや口語的な響きがあります。",
+        "th": "Though ใช้เหมือน Although ทุกประการ แค่ให้ความรู้สึกเป็นธรรมชาติกว่าเล็กน้อย"
+      },
+      "grammarPoint": {
+        "zh-TW": "Contrast · though vs. although",
+        "zh-CN": "Contrast · though vs. although",
+        "en": "Contrast · though vs. although",
+        "ja": "Contrast · though vs. although",
+        "th": "Contrast · though vs. although"
+      },
+      "tip": {
+        "zh-TW": "語氣強弱排序：though ≈ although < even though（最強調反差）。",
+        "zh-CN": "语气强弱排序：though ≈ although < even though（最强调反差）。",
+        "en": "Strength scale: though ≈ although < even though (strongest).",
+        "ja": "強さの順：though ≒ although ＜ even though（最も強い）。",
+        "th": "ระดับความเน้น: though ≈ although < even though (เน้นแรงสุด)"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Contrast Nuances"
+    },
+    {
+      "id": "cs-m7-09",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · in case】填入表示「提前備好備用鑰匙，以防把自己鎖在門外」的兩字連接詞：",
+        "zh-CN": "【语境填空 · in case】填入表示“提前备好备用钥匙，以防把自己锁在门外”的两字连词：",
+        "en": "[Fill-in · in case] Fill in the 2-word precautionary conjunction:",
+        "ja": "【穴埋め · in case】「締め出された場合に備えて予備鍵を預ける」を表す2語を入力しましょう：",
+        "th": "[เติมคำ · in case] พิมพ์คำสันธาน 2 คำที่แปลว่า \"เผื่อไว้ก่อนว่า...\":"
+      },
+      "contextSentence": "I left a spare key with my neighbor ______ I lock myself out.",
+      "acceptedAnswers": [
+        "in case"
+      ],
+      "explanation": {
+        "zh-TW": "提前把備用鑰匙寄放鄰居處，以防哪天忘帶鑰匙被鎖門外，是標準預防行為，填 `in case`！",
+        "zh-CN": "提前把备用钥匙寄放邻居处，以防哪天忘带钥匙被锁门外，是标准预防行为，填 `in case`！",
+        "en": "Leaving a spare key beforehand is a classic precaution, so 'in case' is the exact match.",
+        "ja": "あらかじめ備えておく行動なので in case がぴったりです！",
+        "th": "การฝากกุญแจสำรองไว้ล่วงหน้าคือการเตรียมป้องกัน จึงเติม in case"
+      },
+      "grammarPoint": {
+        "zh-TW": "Condition 填空 · in case",
+        "zh-CN": "Condition 填空 · in case",
+        "en": "Condition Fill-in · in case",
+        "ja": "Condition 穴埋め · in case",
+        "th": "Condition เติมคำ · in case"
+      },
+      "tip": {
+        "zh-TW": "記住：spare key / extra cash / umbrella + ______ → 秒選 in case！",
+        "zh-CN": "记住：spare key / extra cash / umbrella + ______ → 秒选 in case！",
+        "en": "spare key / extra cash / umbrella → think \"in case\"!",
+        "ja": "予備の鍵・予備の現金・傘 → ほぼ確実に in case！",
+        "th": "กุญแจสำรอง / เงินสำรอง / ร่ม → นึกถึง in case ทันที!"
+      },
+      "difficulty": 3,
+      "sortOrder": 9,
+      "sourceTag": "Condition Nuances"
+    },
+    {
+      "id": "cs-m7-10",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · providing】填入表示「只要你在週五前付清餘款，就能保留預約」的條件連接詞：",
+        "zh-CN": "【语境填空 · providing】填入表示“只要你在周五前付清余款，就能保留预约”的条件连词：",
+        "en": "[Fill-in · providing] Fill in a conditional conjunction meaning \"as long as / on condition that\":",
+        "ja": "【穴埋め · providing】「金曜までに残金を支払うことを条件に」を表す接続詞を入力しましょう：",
+        "th": "[เติมคำ · providing] เติมคำสันธานเงื่อนไขที่หมายถึง \"โดยมีเงื่อนไขว่า / หากว่า\":"
+      },
+      "contextSentence": "We will hold your reservation, ______ you pay the deposit by Friday.",
+      "acceptedAnswers": [
+        "providing",
+        "provided",
+        "provided that",
+        "providing that",
+        "if"
+      ],
+      "explanation": {
+        "zh-TW": "逗號後強調「只要滿足週五前付訂金的條件」，最地道為 `providing` / `provided (that)`（也接受 `if`）。",
+        "zh-CN": "逗号后强调“只要满足周五前付定金的条件”，最地道为 `providing` / `provided (that)`（也接受 `if`）。",
+        "en": "'providing' or 'provided (that)' fits the formal agreement tone cleanly ('if' is also accepted).",
+        "ja": "正式な予約条件には providing / provided (that) が最適です（if も可）。",
+        "th": "providing / provided (that) เหมาะกับเงื่อนไขการจองที่เป็นทางการมาก (if ก็ยอมรับได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Condition 填空 · providing",
+        "zh-CN": "Condition 填空 · providing",
+        "en": "Condition Fill-in · providing",
+        "ja": "Condition 穴埋め · providing",
+        "th": "Condition เติมคำ · providing"
+      },
+      "tip": {
+        "zh-TW": "providing 與 provided 皆可作「只要／條件是」連接詞，後面的 that 常可省略。",
+        "zh-CN": "providing 与 provided 皆可作“只要/条件是”连词，后面的 that 常可省略。",
+        "en": "Both \"providing (that)\" and \"provided (that)\" work as conditional conjunctions.",
+        "ja": "providing (that) / provided (that) はどちらも同じ条件接続詞です。",
+        "th": "ใช้ได้ทั้ง providing (that) และ provided (that)"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Condition Nuances"
+    },
+    {
+      "id": "cs-m7-11",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【語序與逗號拼裝】請拼出「除非你有通行證，否則無法進入實驗室」（從句放句首，判斷逗號！）：",
+        "zh-CN": "【语序与逗号拼装】请拼出“除非你有通行证，否则无法进入实验室”（从句放句首，判断逗号！）：",
+        "en": "[Comma Assembly] Start with the \"Unless\" condition clause—decide whether a comma is required!",
+        "ja": "【カンマ組み立て】Unless の条件節を文頭にして、カンマの要否を判断しましょう！",
+        "th": "[เรียงประโยคฝึกจุลภาค] ขึ้นต้นด้วยอนุประโยค Unless — ต้องใส่จุลภาคหรือไม่?"
+      },
+      "contextSentence": {
+        "zh-TW": "要求：條件從句（Unless ...）放在句首。",
+        "zh-CN": "要求：条件从句（Unless ...）放在句首。",
+        "en": "Requirement: Put the \"Unless\" clause first.",
+        "ja": "条件：条件節（Unless ...）を先頭に置くこと。",
+        "th": "เงื่อนไข: วางอนุประโยค Unless ไว้ต้นประโยค"
+      },
+      "options": [
+        {
+          "value": "Unless you have a badge",
+          "label": "Unless you have a badge"
+        },
+        {
+          "value": ",",
+          "label": {
+            "zh-TW": ", (逗號)",
+            "zh-CN": ", (逗号)",
+            "en": ", (comma)",
+            "ja": ", (カンマ)",
+            "th": ", (จุลภาค)"
+          }
+        },
+        {
+          "value": "you cannot enter the lab.",
+          "label": "you cannot enter the lab."
+        }
+      ],
+      "acceptedAnswers": [
+        "Unless you have a badge, you cannot enter the lab."
+      ],
+      "explanation": {
+        "zh-TW": "Unless 引導的條件從句放在主句前面，中間必須加逗號隔開：Unless you have a badge, you cannot enter the lab.",
+        "zh-CN": "Unless 引导的条件从句放在主句前面，中间必须加逗号隔开：Unless you have a badge, you cannot enter the lab.",
+        "en": "The dependent clause 'Unless you have a badge' comes before the main clause, so a comma is required.",
+        "ja": "Unless 節が文頭に来るため、主節との間にカンマが必要です！",
+        "th": "อนุประโยค Unless อยู่ข้างหน้าประโยคหลัก จึงต้องใส่จุลภาคคั่นเสมอ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Condition + 逗號 · Unless 在前",
+        "zh-CN": "Condition + 逗号 · Unless 在前",
+        "en": "Condition + Comma · Front Unless-Clause",
+        "ja": "Condition ＋ カンマ · 文頭の Unless 節",
+        "th": "Condition + จุลภาค · Unless อยู่ต้นประโยค"
+      },
+      "tip": {
+        "zh-TW": "從句在前 + 逗號 + 主句；若寫成主句在前則不加逗號（You cannot enter the lab unless you have a badge.）。",
+        "zh-CN": "从句在前 + 逗号 + 主句；若写成主句在前则不加逗号（You cannot enter the lab unless you have a badge.）。",
+        "en": "Unless..., IC. (comma)  vs.  IC unless... . (no comma)",
+        "ja": "Unless…, 主節（カンマあり） ／ 主節 unless…（カンマなし）。",
+        "th": "Unless..., ประโยคหลัก (มีจุลภาค) vs. ประโยคหลัก unless... (ไม่มีจุลภาค)"
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Condition Nuances"
+    },
+    {
+      "id": "cs-m7-12",
+      "moduleSlug": "condition-contrast-nuances",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【句子合併寫作 · whereas】用對比連接詞 whereas（或 while）合併兩句，對比兩人的不同習慣：",
+        "zh-CN": "【句子合并写作 · whereas】用对比连词 whereas（或 while）合并两句，对比两人的不同习惯：",
+        "en": "[Sentence Combining · whereas] Combine the two sentences using \"whereas\" (or \"while\") to contrast two people:",
+        "ja": "【文結合 · whereas】whereas（または while）を使って2人の対照的な習慣を1文にまとめましょう：",
+        "th": "[เขียนเชื่อมประโยค · whereas] รวมสองประโยคด้วย whereas (หรือ while) เพื่อเปรียบเทียบสองคน:"
+      },
+      "contextSentence": {
+        "zh-TW": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （提示：對比關係，whereas 前可加逗號）",
+        "zh-CN": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （提示：对比关系，whereas 前可加逗号）",
+        "en": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  (Hint: direct contrast with \", whereas\")",
+        "ja": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  （ヒント：対比の「, whereas」を使う）",
+        "th": "Leo wakes up at 6 a.m. Mia prefers sleeping until noon.  (คำใบ้: เปรียบเทียบด้วย \", whereas\")"
+      },
+      "acceptedAnswers": [
+        "Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.",
+        "Leo wakes up at 6 a.m. whereas Mia prefers sleeping until noon.",
+        "Leo wakes up at 6 a.m., while Mia prefers sleeping until noon.",
+        "Whereas Leo wakes up at 6 a.m., Mia prefers sleeping until noon.",
+        "While Leo wakes up at 6 a.m., Mia prefers sleeping until noon."
+      ],
+      "explanation": {
+        "zh-TW": "對比兩個不同對象（Leo vs. Mia）的相反習慣，最標準寫法：\n• Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.\n（使用 whereas / while 放句中表直接對比時，前面習慣加逗號；放句首時中間亦加逗號。）",
+        "zh-CN": "对比两个不同对象（Leo vs. Mia）的相反习惯，最标准写法：\n• Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.\n（使用 whereas / while 放句中表直接对比时，前面习惯加逗号；放句首时中间亦加逗号。）",
+        "en": "Standard form: 'Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.' (Using 'while' or putting 'Whereas...' at the start also works!)",
+        "ja": "2人の対比なので「Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon.」が最も自然です（while も可）。",
+        "th": "รูปแบบมาตรฐาน: Leo wakes up at 6 a.m., whereas Mia prefers sleeping until noon. (ใช้ while หรือวางต้นประโยคก็ได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Contrast 合併 · whereas",
+        "zh-CN": "Contrast 合并 · whereas",
+        "en": "Contrast Combining · whereas",
+        "ja": "Contrast 文結合 · whereas",
+        "th": "Contrast เชื่อมประโยค · whereas"
+      },
+      "tip": {
+        "zh-TW": "注意專有名詞 Mia 放在句中依然要大寫！",
+        "zh-CN": "注意专有名词 Mia 放在句中依然要大写！",
+        "en": "Remember to keep proper names like \"Mia\" capitalized.",
+        "ja": "人名（Mia）は文中になっても大文字のまま！",
+        "th": "ชื่อเฉพาะอย่าง Mia ต้องขึ้นต้นตัวพิมพ์ใหญ่เสมอแม้จะอยู่กลางประโยค"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Contrast Nuances"
+    },
+    {
+      "id": "cs-m8-01",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【四大句型鑑別】仔細數一數「主句 (IC)」與「從句 (DC)」的數量——這句屬於哪種句型？（小心陷阱！）",
+        "zh-CN": "【四大句型鉴别】仔细数一数“主句 (IC)”与“从句 (DC)”的数量——这句属于哪种句型？（小心陷阱！）",
+        "en": "[Sentence Type Trap] Count the Independent Clauses (IC) and Dependent Clauses (DC) carefully!",
+        "ja": "【4文型判別】独立節（IC）と従属節（DC）の数を慎重に数えましょう（ひっかけ注意！）：",
+        "th": "[แยกประเภทประโยค] นับจำนวนประโยคหลัก (IC) และอนุประโยค (DC) ให้ดี (ระวังกับดัก!):"
+      },
+      "contextSentence": "Sara packed her suitcase and booked a taxi to the airport.",
+      "options": [
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句：1 主句）",
+            "zh-CN": "Simple Sentence（简单句：1 主句）",
+            "en": "Simple Sentence (1 IC)",
+            "ja": "Simple Sentence（単文：IC 1つ）",
+            "th": "Simple Sentence (ประโยคความเดียว: 1 IC)"
+          }
+        },
+        {
+          "value": "Compound",
+          "label": {
+            "zh-TW": "Compound Sentence（並列句：2+ 主句）",
+            "zh-CN": "Compound Sentence（并列句：2+ 主句）",
+            "en": "Compound Sentence (2+ ICs)",
+            "ja": "Compound Sentence（重文：IC 2つ以上）",
+            "th": "Compound Sentence (ประโยคความรวม: 2+ IC)"
+          }
+        },
+        {
+          "value": "Complex",
+          "label": {
+            "zh-TW": "Complex Sentence（複雜句：1 主句 + 1+ 從句）",
+            "zh-CN": "Complex Sentence（复杂句：1 主句 + 1+ 从句）",
+            "en": "Complex Sentence (1 IC + 1+ DC)",
+            "ja": "Complex Sentence（複文：IC 1 + DC 1以上）",
+            "th": "Complex Sentence (ประโยคความซ้อน: 1 IC + 1+ DC)"
+          }
+        },
+        {
+          "value": "Compound-Complex",
+          "label": {
+            "zh-TW": "Compound-Complex（複合複雜句：2+ 主句 + 1+ 從句）",
+            "zh-CN": "Compound-Complex（复合复杂句：2+ 主句 + 1+ 从句）",
+            "en": "Compound-Complex (2+ ICs + 1+ DC)",
+            "ja": "Compound-Complex（重複文：IC 2以上 + DC 1以上）",
+            "th": "Compound-Complex (2+ IC + 1+ DC)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Simple"
+      ],
+      "explanation": {
+        "zh-TW": "這是一道經典陷阱！雖然有 `and`，但後面沒有第二個主語（只有一個主語 Sara 共用 packed 和 booked 兩個動詞），因此只有 **1 個獨立主句** → **Simple Sentence**！如果寫成 `Sara packed her suitcase, and she booked a taxi.` 才是 Compound Sentence。",
+        "zh-CN": "这是一道经典陷阱！虽然有 `and`，但后面没有第二个主语（只有一个主语 Sara 共用 packed 和 booked 两个动词），因此只有 **1 个独立主句** → **Simple Sentence**！如果写成 `Sara packed her suitcase, and she booked a taxi.` 才是 Compound Sentence。",
+        "en": "Classic trap! Even though there is an 'and', there is only ONE subject ('Sara') sharing two verbs ('packed' and 'booked'). That's 1 IC = Simple Sentence!",
+        "ja": "定番のひっかけ！and はありますが主語は Sara 1人だけ（packed と booked の並列述語）なので独立節は1つ＝Simple Sentence です。",
+        "th": "กับดักยอดฮิต! แม้มี and แต่มีประธานแค่คนเดียว (Sara) ใช้กริยาสองตัว จึงนับเป็น 1 ประโยคหลักเท่านั้น = Simple Sentence!"
+      },
+      "grammarPoint": {
+        "zh-TW": "句型鑑別 · Simple (並列謂語陷阱)",
+        "zh-CN": "句型鉴别 · Simple (并列谓语陷阱)",
+        "en": "Sentence Type · Simple vs. Compound Trap",
+        "ja": "文型判別 · 単文（並列述語の罠）",
+        "th": "แยกประเภทประโยค · กับดัก Simple vs. Compound"
+      },
+      "tip": {
+        "zh-TW": "判斷是否為 Compound：看 FANBOYS 兩邊是否「各自都有主語 + 動詞」！",
+        "zh-CN": "判断是否为 Compound：看 FANBOYS 两边是否“各自都有主语 + 动词”！",
+        "en": "Compound test: Do BOTH sides of FANBOYS have their own Subject + Verb?",
+        "ja": "重文チェック：FANBOYS の両側にそれぞれ「主語＋動詞」があるか確認！",
+        "th": "เช็ก Compound: ทั้งสองฝั่งของ FANBOYS ต้องมี ประธาน + กริยา ของตัวเองครบ!"
+      },
+      "difficulty": 4,
+      "sortOrder": 1,
+      "sourceTag": "Sentence Types"
+    },
+    {
+      "id": "cs-m8-02",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【四大句型鑑別】判斷下面這個句子的結構類型：",
+        "zh-CN": "【四大句型鉴别】判断下面这个句子的结构类型：",
+        "en": "[Sentence Type] Identify the structure of this sentence:",
+        "ja": "【4文型判別】下の文はどの文型ですか？",
+        "th": "[แยกประเภทประโยค] ประโยคด้านล่างเป็นประโยคประเภทใด?"
+      },
+      "contextSentence": "The alarm rang at six, yet nobody in the house woke up.",
+      "options": [
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
+          }
+        },
+        {
+          "value": "Compound",
+          "label": {
+            "zh-TW": "Compound Sentence（並列句）",
+            "zh-CN": "Compound Sentence（并列句）",
+            "en": "Compound Sentence",
+            "ja": "Compound Sentence（重文）",
+            "th": "Compound Sentence (ประโยคความรวม)"
+          }
+        },
+        {
+          "value": "Complex",
+          "label": {
+            "zh-TW": "Complex Sentence（複雜句）",
+            "zh-CN": "Complex Sentence（复杂句）",
+            "en": "Complex Sentence",
+            "ja": "Complex Sentence（複文）",
+            "th": "Complex Sentence (ประโยคความซ้อน)"
+          }
+        },
+        {
+          "value": "Compound-Complex",
+          "label": {
+            "zh-TW": "Compound-Complex（複合複雜句）",
+            "zh-CN": "Compound-Complex（复合复杂句）",
+            "en": "Compound-Complex",
+            "ja": "Compound-Complex（重複文）",
+            "th": "Compound-Complex"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Compound"
+      ],
+      "explanation": {
+        "zh-TW": "IC1（The alarm rang at six）+ `, yet`（FANBOYS）+ IC2（nobody in the house woke up），共有 2 個獨立主句、0 個從句 → **Compound Sentence（並列句）**。",
+        "zh-CN": "IC1（The alarm rang at six）+ `, yet`（FANBOYS）+ IC2（nobody in the house woke up），共有 2 个独立主句、0 个从句 → **Compound Sentence（并列句）**。",
+        "en": "Two independent clauses ('The alarm rang...' and 'nobody... woke up') joined by FANBOYS ', yet', with 0 dependent clauses = Compound Sentence.",
+        "ja": "独立節2つを等位接続詞「, yet」でつなぎ、従属節は0個 → Compound Sentence（重文）です。",
+        "th": "มีประโยคหลัก 2 ประโยคเชื่อมด้วย \", yet\" และไม่มีอนุประโยค = Compound Sentence"
+      },
+      "grammarPoint": {
+        "zh-TW": "句型鑑別 · Compound",
+        "zh-CN": "句型鉴别 · Compound",
+        "en": "Sentence Type · Compound",
+        "ja": "文型判別 · Compound（重文）",
+        "th": "แยกประเภทประโยค · Compound"
+      },
+      "tip": {
+        "zh-TW": "2 個獨立主句 + FANBOYS（或分號）+ 沒有從句 = Compound！",
+        "zh-CN": "2 个独立主句 + FANBOYS（或分号）+ 没有从句 = Compound！",
+        "en": "2 ICs + FANBOYS/semicolon + 0 DCs = Compound.",
+        "ja": "独立節2つ ＋ FANBOYS（または ;）＋ 従属節0 ＝ Compound！",
+        "th": "2 IC + FANBOYS (หรือ ;) + 0 DC = Compound"
+      },
+      "difficulty": 4,
+      "sortOrder": 2,
+      "sourceTag": "Sentence Types"
+    },
+    {
+      "id": "cs-m8-03",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【四大句型鑑別】判斷下面這個句子的結構類型（注意有分號和 until！）：",
+        "zh-CN": "【四大句型鉴别】判断下面这个句子的结构类型（注意有分号和 until！）：",
+        "en": "[Sentence Type] Identify the sentence type (notice BOTH the semicolon and \"until\"!):",
+        "ja": "【4文型判別】セミコロン（;）と until の両方に注目して文型を判別しましょう：",
+        "th": "[แยกประเภทประโยค] สังเกตทั้งเครื่องหมาย ; และคำว่า until แล้วระบุประเภทประโยค:"
+      },
+      "contextSentence": "The ferry stopped running; passengers waited in the terminal until the fog cleared.",
+      "options": [
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
+          }
+        },
+        {
+          "value": "Compound",
+          "label": {
+            "zh-TW": "Compound Sentence（並列句）",
+            "zh-CN": "Compound Sentence（并列句）",
+            "en": "Compound Sentence",
+            "ja": "Compound Sentence（重文）",
+            "th": "Compound Sentence (ประโยคความรวม)"
+          }
+        },
+        {
+          "value": "Complex",
+          "label": {
+            "zh-TW": "Complex Sentence（複雜句）",
+            "zh-CN": "Complex Sentence（复杂句）",
+            "en": "Complex Sentence",
+            "ja": "Complex Sentence（複文）",
+            "th": "Complex Sentence (ประโยคความซ้อน)"
+          }
+        },
+        {
+          "value": "Compound-Complex",
+          "label": {
+            "zh-TW": "Compound-Complex（複合複雜句）",
+            "zh-CN": "Compound-Complex（复合复杂句）",
+            "en": "Compound-Complex",
+            "ja": "Compound-Complex（重複文）",
+            "th": "Compound-Complex"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Compound-Complex"
+      ],
+      "explanation": {
+        "zh-TW": "拆解結構（Unit 4 課本第 3 種句型）：\n• IC1：The ferry stopped running\n• 分號 `;` + IC2：passengers waited in the terminal\n• DC：until the fog cleared\n共有 **2 個獨立主句 + 1 個從句** → **Compound-Complex**！",
+        "zh-CN": "拆解结构（Unit 4 课本第 3 种句型）：\n• IC1：The ferry stopped running\n• 分号 `;` + IC2：passengers waited in the terminal\n• DC：until the fog cleared\n共有 **2 个独立主句 + 1 个从句** → **Compound-Complex**！",
+        "en": "Breakdown (Unit 4 Pattern 3):\n• IC1: The ferry stopped running\n• ; + IC2: passengers waited in the terminal\n• DC: until the fog cleared\n2 ICs + 1 DC = Compound-Complex!",
+        "ja": "分解（Unit 4 パターン3）：IC1（The ferry…）＋ ; ＋ IC2（passengers waited…）＋ DC（until the fog cleared）→ Compound-Complex！",
+        "th": "แยกโครงสร้าง (รูปแบบที่ 3 ของ Unit 4): IC1 + ; + IC2 + DC (until...) = ประโยคหลัก 2 + อนุประโยค 1 = Compound-Complex!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 分號型 Compound-Complex",
+        "zh-CN": "Unit 4 · 分号型 Compound-Complex",
+        "en": "Unit 4 · Semicolon Compound-Complex",
+        "ja": "Unit 4 · セミコロン型 Compound-Complex",
+        "th": "Unit 4 · Compound-Complex แบบใช้อัฒภาค"
+      },
+      "tip": {
+        "zh-TW": "看到分號（;）連接兩主句 + 還有從屬連接詞（until/when/because...）→ 必是 Compound-Complex！",
+        "zh-CN": "看到分号（;）连接两主句 + 还有从属连词（until/when/because...）→ 必是 Compound-Complex！",
+        "en": "IC ; IC + subordinating clause = Compound-Complex!",
+        "ja": "独立節 ; 独立節 ＋ 従属節 ＝ Compound-Complex！",
+        "th": "IC ; IC + อนุประโยค = Compound-Complex!"
+      },
+      "difficulty": 4,
+      "sortOrder": 3,
+      "sourceTag": "Unit 4 Pattern 3"
+    },
+    {
+      "id": "cs-m8-04",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "【四大句型鑑別】仔細看這句有關係從句（who...）+ `, and` + 第二個獨立主句：",
+        "zh-CN": "【四大句型鉴别】仔细看这句有定语从句（who...）+ `, and` + 第二个独立主句：",
+        "en": "[Sentence Type] Notice the relative clause (\"who...\") plus \", and\" with a second independent clause:",
+        "ja": "【4文型判別】関係代名詞節（who...）と「, and＋独立節」の組み合わせに注目：",
+        "th": "[แยกประเภทประโยค] สังเกตอนุประโยค who... คู่กับ \", and\" + ประโยคหลักที่สอง:"
+      },
+      "contextSentence": "The chef who won the contest opened a bakery, and customers line up every morning.",
+      "options": [
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
+          }
+        },
+        {
+          "value": "Compound",
+          "label": {
+            "zh-TW": "Compound Sentence（並列句）",
+            "zh-CN": "Compound Sentence（并列句）",
+            "en": "Compound Sentence",
+            "ja": "Compound Sentence（重文）",
+            "th": "Compound Sentence (ประโยคความรวม)"
+          }
+        },
+        {
+          "value": "Complex",
+          "label": {
+            "zh-TW": "Complex Sentence（複雜句）",
+            "zh-CN": "Complex Sentence（复杂句）",
+            "en": "Complex Sentence",
+            "ja": "Complex Sentence（複文）",
+            "th": "Complex Sentence (ประโยคความซ้อน)"
+          }
+        },
+        {
+          "value": "Compound-Complex",
+          "label": {
+            "zh-TW": "Compound-Complex（複合複雜句）",
+            "zh-CN": "Compound-Complex（复合复杂句）",
+            "en": "Compound-Complex",
+            "ja": "Compound-Complex（重複文）",
+            "th": "Compound-Complex"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Compound-Complex"
+      ],
+      "explanation": {
+        "zh-TW": "拆解（Unit 4 課本第 4 種句型）：\n• IC1：The chef opened a bakery\n• DC（關係從句）：who won the contest\n• `, and` + IC2：customers line up every morning\n2 個獨立主句 + 1 個關係從句 → **Compound-Complex**！",
+        "zh-CN": "拆解（Unit 4 课本第 4 种句型）：\n• IC1：The chef opened a bakery\n• DC（定语从句）：who won the contest\n• `, and` + IC2：customers line up every morning\n2 个独立主句 + 1 个定语从句 → **Compound-Complex**！",
+        "en": "Breakdown (Unit 4 Pattern 4): IC1 ('The chef opened a bakery') + relative DC ('who won the contest') + ', and' + IC2 ('customers line up...') = Compound-Complex!",
+        "ja": "分解（Unit 4 パターン4）：IC1（The chef opened a bakery）＋関係節 DC（who won the contest）＋ , and ＋ IC2（customers line up…）→ Compound-Complex！",
+        "th": "แยกโครงสร้าง (รูปแบบที่ 4 ของ Unit 4): IC1 + อนุประโยค who... + , and + IC2 = Compound-Complex!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 關係從句型 Compound-Complex",
+        "zh-CN": "Unit 4 · 定语从句型 Compound-Complex",
+        "en": "Unit 4 · Relative Clause Compound-Complex",
+        "ja": "Unit 4 · 関係節型 Compound-Complex",
+        "th": "Unit 4 · Compound-Complex ที่มี Relative Clause"
+      },
+      "tip": {
+        "zh-TW": "關係從句（who / which / that）也是 Dependent Clause（從句）！",
+        "zh-CN": "定语从句（who / which / that）也是 Dependent Clause（从句）！",
+        "en": "Relative clauses (who / which / that) count as Dependent Clauses!",
+        "ja": "関係節（who / which / that）も従属節（DC）にカウントされます！",
+        "th": "อนุประโยค who / which / that ก็นับเป็น Dependent Clause เช่นกัน!"
+      },
+      "difficulty": 4,
+      "sortOrder": 4,
+      "sourceTag": "Unit 4 Pattern 4"
+    },
+    {
+      "id": "cs-m8-05",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【Unit 4 複合複雜句填空】句首已有條件從句（If），選出能讓前後構成合理邏輯的對等連接詞：",
+        "zh-CN": "【Unit 4 复合复杂句填空】句首已有条件从句（If），选出能让前后构成合理逻辑的并列连词：",
+        "en": "[Unit 4 Compound-Complex] Choose the coordinating conjunction that logically links the two main clauses:",
+        "ja": "【Unit 4 重複文】2つの主節を論理的につなぐ等位接続詞を選びましょう：",
+        "th": "[Unit 4 Compound-Complex] เลือกคำสันธานประสานที่เชื่อมประโยคหลักทั้งสองได้สมเหตุสมผลที่สุด:"
+      },
+      "contextSentence": "If the package arrives before noon, I will sign for it, ______ I will leave it on your desk.",
+      "options": [
+        {
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "nor",
+          "label": "nor"
+        },
+        {
+          "value": "yet",
+          "label": "yet"
+        }
+      ],
+      "acceptedAnswers": [
+        "and"
+      ],
+      "explanation": {
+        "zh-TW": "兩個獨立主句是順接動作：「我會幫忙簽收，並且放到你桌上」，因此用 `, and` 連接構成 Compound-Complex 句。",
+        "zh-CN": "两个独立主句是顺接动作：“我会帮忙签收，并且放到你桌上”，因此用 `, and` 连接构成 Compound-Complex 句。",
+        "en": "Signing for the package and putting it on the desk are two sequential supportive actions, so ', and' links IC1 and IC2 cleanly.",
+        "ja": "「受け取りにサインして、そして机の上に置いておく」という順接なので and が正解です。",
+        "th": "การเซ็นรับและวางไว้บนโต๊ะเป็นเหตุการณ์ต่อเนื่องไปในทางเดียวกัน จึงใช้ , and"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 句首從句型 Compound-Complex",
+        "zh-CN": "Unit 4 · 句首从句型 Compound-Complex",
+        "en": "Unit 4 · Front-DC Compound-Complex",
+        "ja": "Unit 4 · 文頭従属節型 Compound-Complex",
+        "th": "Unit 4 · Compound-Complex อนุประโยคขึ้นต้น"
+      },
+      "tip": {
+        "zh-TW": "句型模板：If/Although/When DC, IC1, and/but/so IC2.",
+        "zh-CN": "句型模板：If/Although/When DC, IC1, and/but/so IC2.",
+        "en": "Template: DC, IC1, and/but/so IC2.",
+        "ja": "型：従属節, 独立節1, and/but/so 独立節2。",
+        "th": "โครงสร้าง: DC, IC1, and/but/so IC2."
+      },
+      "difficulty": 4,
+      "sortOrder": 5,
+      "sourceTag": "Unit 4 Pattern 1"
+    },
+    {
+      "id": "cs-m8-06",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【Unit 4 句中從句型 Compound-Complex】選出空格處最適合的從屬連接詞（注意後面已有 `, so` 連接第二主句）：",
+        "zh-CN": "【Unit 4 句中从句型 Compound-Complex】选出空格处最适合的从属连词（注意后面已有 `, so` 连接第二主句）：",
+        "en": "[Unit 4 Pattern 2: Middle DC] Choose the subordinating conjunction that fits the middle dependent clause:",
+        "ja": "【Unit 4 パターン2：文中の従属節】文中の空欄に最も合う従属接続詞を選びましょう：",
+        "th": "[Unit 4 รูปแบบที่ 2: อนุประโยคกลางประโยค] เลือกคำสันธานรองที่เหมาะกับช่องว่างตรงกลาง:"
+      },
+      "contextSentence": "I stayed late at the office ______ the report had several errors, so I missed the evening yoga class.",
+      "options": [
+        {
+          "value": "because",
+          "label": "because"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "even if",
+          "label": "even if"
+        }
+      ],
+      "acceptedAnswers": [
+        "because"
+      ],
+      "explanation": {
+        "zh-TW": "結構（Unit 4 第 2 種句型）：IC1（I stayed late at the office）+ DC（because the report had several errors）+ `, so` + IC2（I missed the evening yoga class）。這裡 `because` 引出加班原因，`, so` 引出結果（錯過瑜伽課），邏輯層層相扣！",
+        "zh-CN": "结构（Unit 4 第 2 种句型）：IC1（I stayed late at the office）+ DC（because the report had several errors）+ `, so` + IC2（I missed the evening yoga class）。这里 `because` 引出加班原因，`, so` 引出结果（错过瑜伽课），逻辑层层相扣！",
+        "en": "Unit 4 Pattern 2: IC1 ('I stayed late') + middle DC ('because the report had errors') + ', so' + IC2 ('I missed yoga'). Notice 'because' and 'so' connect DIFFERENT clause pairs here, so it is 100% grammatical!",
+        "ja": "Unit 4 パターン2：IC1（残業した）＋ DC（because 報告書に誤りがあった）＋ , so ＋ IC2（ヨガを逃した）。別々の因果ペアをつないでいるため完璧な文です！",
+        "th": "รูปแบบที่ 2: IC1 (อยู่ดึก) + DC (because รายงานมีจุดผิด) + , so + IC2 (เลยพลาดคลาสโยคะ) ทั้ง because และ so เชื่อมคนละคู่กันจึงถูกต้องสมบูรณ์!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 句中從句型 Compound-Complex",
+        "zh-CN": "Unit 4 · 句中从句型 Compound-Complex",
+        "en": "Unit 4 · Middle-DC Compound-Complex",
+        "ja": "Unit 4 · 文中従属節型 Compound-Complex",
+        "th": "Unit 4 · Compound-Complex อนุประโยคกลางประโยค"
+      },
+      "tip": {
+        "zh-TW": "注意：只要 because 和 so 連接的是「不同組因果」（A 因為 B，所以導致 C），在複合複雜句中完全合法！",
+        "zh-CN": "注意：只要 because 和 so 连接的是“不同组因果”（A 因为 B，所以导致 C），在复合复杂句中完全合法！",
+        "en": "IC1 because DC, so IC2 is valid because \"because\" explains IC1 while \"so\" gives the consequence of IC1!",
+        "ja": "「A（理由 because B）、その結果 so C」のように3節をつなぐ重複文なら because と so は共存可能！",
+        "th": "IC1 because DC, so IC2 ใช้ได้เพราะเชื่อมความสัมพันธ์คนละคู่ (A เพราะ B ดังนั้นจึงเกิด C)!"
+      },
+      "difficulty": 4,
+      "sortOrder": 6,
+      "sourceTag": "Unit 4 Pattern 2"
+    },
+    {
+      "id": "cs-m8-07",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高階標點與連接詞綜合診斷】下面哪一句 Compound-Complex 的連接詞與逗號標點 100% 正確？",
+        "zh-CN": "【高阶标点与连词综合诊断】下面哪一句 Compound-Complex 的连词与逗号标点 100% 正确？",
+        "en": "[Mastery Diagnosis] Which Compound-Complex sentence has 100% accurate conjunctions AND punctuation?",
+        "ja": "【総合診断】接続詞もカンマも 100% 正しい Compound-Complex 文はどれ？",
+        "th": "[วิเคราะห์ขั้นสูง] ประโยค Compound-Complex ข้อใดใช้ทั้งคำสันธานและเครื่องหมายจุลภาคถูกต้อง 100%?"
+      },
+      "contextSentence": "Inspect comma placement carefully in all 4 choices!",
+      "options": [
+        {
+          "value": "A",
+          "label": "Although the road was icy, we drove carefully, and we reached the cabin safely."
+        },
+        {
+          "value": "B",
+          "label": "Although the road was icy we drove carefully, and we reached the cabin safely."
+        },
+        {
+          "value": "C",
+          "label": "Although the road was icy, but we drove carefully, and we reached the cabin safely."
+        },
+        {
+          "value": "D",
+          "label": "Although the road was icy, we drove carefully, we reached the cabin safely."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "逐項排查：\n• **A 項**：從句在前有逗號（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• B 項：從句 `Although the road was icy` 後面漏了逗號 ❌\n• C 項：犯了 `Although ... but` 雙重轉折錯誤 ❌\n• D 項：兩個主句之間只用逗號（Comma Splice）少了 `and` ❌",
+        "zh-CN": "逐项排查：\n• **A 项**：从句在前有逗号（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• B 项：从句 `Although the road was icy` 后面漏了逗号 ❌\n• C 项：犯了 `Although ... but` 双重转折错误 ❌\n• D 项：两个主句之间只用逗号（Comma Splice）少了 `and` ❌",
+        "en": "• A: Front DC + comma + IC1 + ', and' + IC2 → 100% correct!\n• B: Missing comma after front DC.\n• C: Double contrast ('Although ... but').\n• D: Comma splice between IC1 and IC2.",
+        "ja": "• A：文頭従属節＋カンマ＋IC1＋, and＋IC2 → 完璧！\n• B：従属節の後にカンマ抜け\n• C：Although…but の二重ミス\n• D：2主節間がカンマ・スプライス。",
+        "th": "• A: อนุประโยคหน้า + จุลภาค + IC1 + , and + IC2 ถูกต้อง 100%!\n• B: ลืมจุลภาคหลัง icy\n• C: ใช้ Although คู่ but\n• D: เป็น Comma Splice ขาด and"
+      },
+      "grammarPoint": {
+        "zh-TW": "高階診斷 · 複合複雜句全標點",
+        "zh-CN": "高阶诊断 · 复合复杂句全标点",
+        "en": "Mastery · Full Punctuation Diagnosis",
+        "ja": "総合診断 · 重複文の句読点",
+        "th": "วิเคราะห์ขั้นสูง · กฎจุลภาคและคำสันธานครบชุด"
+      },
+      "tip": {
+        "zh-TW": "讀長句時按「從句檢查逗號 → 主句間檢查 FANBOYS/分號 → 排除雙重連接詞」三步秒殺！",
+        "zh-CN": "读长句时按“从句检查逗号 → 主句间检查 FANBOYS/分号 → 排除双重连词”三步秒杀！",
+        "en": "3-step audit: Front DC comma → IC-to-IC connector → No duplicate conjunctions.",
+        "ja": "3段階チェック：①文頭従属節のカンマ ②主節間の接続 ③二重接続詞なし。",
+        "th": "ตรวจ 3 ขั้น: จุลภาคหลังอนุประโยคหน้า → ตัวเชื่อมระหว่าง IC → ไม่มีคำเชื่อมซ้ำซ้อน"
+      },
+      "difficulty": 4,
+      "sortOrder": 7,
+      "sourceTag": "Mastery Diagnosis"
+    },
+    {
+      "id": "cs-m8-08",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【高階拼句 · Compound-Complex】將 3 個分句與正確的逗號拼裝成完整的複合複雜句！",
+        "zh-CN": "【高阶拼句 · Compound-Complex】将 3 个分句与正确的逗号拼装成完整的复合复杂句！",
+        "en": "[Mastery Assembly] Assemble all 3 clauses with the comma into a proper Compound-Complex sentence:",
+        "ja": "【総合組み立て · Compound-Complex】3つの節とカンマを正しい順番に組み立てましょう：",
+        "th": "[เรียงประโยคขั้นสูง · Compound-Complex] ประกอบ 3 อนุประโยคพร้อมจุลภาคให้เป็นประโยคที่สมบูรณ์:"
+      },
+      "contextSentence": {
+        "zh-TW": "提示：先從時間從句（When the bell rang）開始，後面連接兩個獨立主句！",
+        "zh-CN": "提示：先从时间从句（When the bell rang）开始，后面连接两个独立主句！",
+        "en": "Hint: Start with \"When the bell rang\", then join the two independent clauses!",
+        "ja": "ヒント：「When the bell rang」から始めて2つの独立節をつなぎましょう！",
+        "th": "คำใบ้: ขึ้นต้นด้วย \"When the bell rang\" แล้วเชื่อมประโยคหลักทั้งสอง!"
+      },
+      "options": [
+        {
+          "value": "When the bell rang",
+          "label": "When the bell rang"
+        },
+        {
+          "value": ",",
+          "label": {
+            "zh-TW": ", (逗號)",
+            "zh-CN": ", (逗号)",
+            "en": ", (comma)",
+            "ja": ", (カンマ)",
+            "th": ", (จุลภาค)"
+          }
+        },
+        {
+          "value": "the students closed their books",
+          "label": "the students closed their books"
+        },
+        {
+          "value": ", and they hurried outside.",
+          "label": ", and they hurried outside."
+        }
+      ],
+      "acceptedAnswers": [
+        "When the bell rang, the students closed their books, and they hurried outside."
+      ],
+      "explanation": {
+        "zh-TW": "結構分析：`When the bell rang`（DC）+ `,` + `the students closed their books`（IC1）+ `, and they hurried outside.`（, and + IC2），兩個逗號缺一不可！",
+        "zh-CN": "结构分析：`When the bell rang`（DC）+ `,` + `the students closed their books`（IC1）+ `, and they hurried outside.`（, and + IC2），两个逗号缺一不可！",
+        "en": "Structure: 'When the bell rang,' (front DC + comma) + 'the students closed their books' (IC1) + ', and they hurried outside.' (FANBOYS + IC2).",
+        "ja": "構造：When the bell rang,（文頭DC＋カンマ）＋ the students closed their books（IC1）＋ , and they hurried outside.（, and＋IC2）。",
+        "th": "โครงสร้าง: When the bell rang, (DC หน้า + จุลภาค) + IC1 + , and they hurried outside. (FANBOYS + IC2)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · Compound-Complex 拼裝",
+        "zh-CN": "Unit 4 · Compound-Complex 拼装",
+        "en": "Unit 4 · Compound-Complex Assembly",
+        "ja": "Unit 4 · Compound-Complex 組み立て",
+        "th": "Unit 4 · ประกอบประโยค Compound-Complex"
+      },
+      "tip": {
+        "zh-TW": "這種句型固定會有兩個逗號：第一個在句首從句後，第二個在 FANBOYS 前！",
+        "zh-CN": "这种句型固定会有两个逗号：第一个在句首从句后，第二个在 FANBOYS 前！",
+        "en": "Two commas in this pattern: one after the front DC, one before FANBOYS!",
+        "ja": "この型ではカンマが2か所（文頭従属節の後＆FANBOYSの前）に入ります！",
+        "th": "รูปแบบนี้มีจุลภาค 2 จุดเสมอ: หลังอนุประโยคหน้า และหน้า FANBOYS!"
+      },
+      "difficulty": 4,
+      "sortOrder": 8,
+      "sourceTag": "Unit 4 Pattern 1"
+    },
+    {
+      "id": "cs-m8-09",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【高階合併寫作】把下面三句合併為 1 個流暢的 Compound-Complex 句子（使用 Because / Although 等 + `, so / , and / , but`）：",
+        "zh-CN": "【高阶合并写作】把下面三句合并为 1 个流畅的 Compound-Complex 句子（使用 Because / Although 等 + `, so / , and / , but`）：",
+        "en": "[Mastery Combining] Combine these 3 short sentences into ONE smooth Compound-Complex sentence:",
+        "ja": "【総合ライティング】下の3文を1つの自然な Compound-Complex 文に結合しましょう：",
+        "th": "[เขียนเชื่อมประโยคขั้นสูง] รวม 3 ประโยคสั้นๆ นี้เป็นประโยค Compound-Complex ที่ลื่นไหล 1 ประโยค:"
+      },
+      "contextSentence": {
+        "zh-TW": "It was snowing heavily. The school closed early. All the students went home.  （提示：用 Because ... 放句首，後面用 , and 連接！）",
+        "zh-CN": "It was snowing heavily. The school closed early. All the students went home.  （提示：用 Because ... 放句首，后面用 , and 连接！）",
+        "en": "It was snowing heavily. The school closed early. All the students went home.  (Hint: Start with \"Because...\", then join the two results with \", and\"!)",
+        "ja": "It was snowing heavily. The school closed early. All the students went home.  （ヒント：Because…で始め、後ろ2文を「, and」でつなぐ）",
+        "th": "It was snowing heavily. The school closed early. All the students went home.  (คำใบ้: ขึ้นต้นด้วย Because... แล้วเชื่อมสองประโยคหลังด้วย \", and\")"
+      },
+      "acceptedAnswers": [
+        "Because it was snowing heavily, the school closed early, and all the students went home.",
+        "Since it was snowing heavily, the school closed early, and all the students went home.",
+        "As it was snowing heavily, the school closed early, and all the students went home.",
+        "The school closed early because it was snowing heavily, so all the students went home.",
+        "The school closed early because it was snowing heavily, and all the students went home."
+      ],
+      "explanation": {
+        "zh-TW": "標準 Compound-Complex 寫法（多種皆正確）：\n1. Because it was snowing heavily, the school closed early, and all the students went home.（從句在前型）\n2. The school closed early because it was snowing heavily, so all the students went home.（從句在中間型）\n（Because / Since / As 皆可！）",
+        "zh-CN": "标准 Compound-Complex 写法（多种皆正确）：\n1. Because it was snowing heavily, the school closed early, and all the students went home.（从句在前型）\n2. The school closed early because it was snowing heavily, so all the students went home.（从句在中间型）\n（Because / Since / As 皆可！）",
+        "en": "Model Compound-Complex answers:\n1. Because it was snowing heavily, the school closed early, and all the students went home.\n2. The school closed early because it was snowing heavily, so all the students went home.",
+        "ja": "解答例：\n1. Because it was snowing heavily, the school closed early, and all the students went home.\n2. The school closed early because it was snowing heavily, so all the students went home.",
+        "th": "ตัวอย่างคำตอบมาตรฐาน:\n1. Because it was snowing heavily, the school closed early, and all the students went home.\n2. The school closed early because it was snowing heavily, so all the students went home."
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 綜合寫作 (Reason + FANBOYS)",
+        "zh-CN": "Unit 4 · 综合写作 (Reason + FANBOYS)",
+        "en": "Unit 4 · Writing (Reason + FANBOYS)",
+        "ja": "Unit 4 · 総合ライティング",
+        "th": "Unit 4 · การเขียน Compound-Complex"
+      },
+      "tip": {
+        "zh-TW": "記得把合併後位於句中的 `the`、`all` 改為小寫，並核對兩個逗號位置！",
+        "zh-CN": "记得把合并后位于句中的 `the`、`all` 改为小写，并核对两个逗号位置！",
+        "en": "Lowercase words that move mid-sentence (\"the\", \"all\") and verify your commas!",
+        "ja": "文中に移る語（the / all）は小文字にし、カンマの位置を最終確認！",
+        "th": "เปลี่ยนตัวใหญ่ที่ย้ายมากลางประโยค (the, all) เป็นตัวเล็ก และตรวจจุลภาคให้ครบ!"
+      },
+      "difficulty": 4,
+      "sortOrder": 9,
+      "sourceTag": "Unit 4 Mastery"
+    },
+    {
+      "id": "cs-m8-10",
+      "moduleSlug": "sentence-types-compound-complex",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【終極通關挑戰】把下面兩句合併為 1 個 Compound-Complex 句（保留條件從句 unless，並用 `, or` 連接第二個獨立主句）：",
+        "zh-CN": "【终极通关挑战】把下面两句合并为 1 个 Compound-Complex 句（保留条件从句 unless，并用 `, or` 连接第二个独立主句）：",
+        "en": "[Final Boss] Combine into ONE Compound-Complex sentence keeping \"unless\" and joining the second clause with \", or\":",
+        "ja": "【最終ボス】unless を残したまま「, or」で2つ目の独立節をつなぎ、Compound-Complex 文を完成させましょう：",
+        "th": "[ด่านบอสสุดท้าย] รวมเป็น Compound-Complex โดยคง \"unless\" ไว้และเชื่อมประโยคที่ 2 ด้วย \", or\":"
+      },
+      "contextSentence": {
+        "zh-TW": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （提示：在句尾用 , or 連接第二個選擇！）",
+        "zh-CN": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （提示：在句尾用 , or 连接第二个选择！）",
+        "en": "Unless we leave now, we will miss the bus. We will have to take a taxi.  (Hint: join the second sentence with \", or\" or \", and\"!)",
+        "ja": "Unless we leave now, we will miss the bus. We will have to take a taxi.  （ヒント：後半を「, or」または「, and」でつなぐ！）",
+        "th": "Unless we leave now, we will miss the bus. We will have to take a taxi.  (คำใบ้: เชื่อมประโยคหลังด้วย \", or\" หรือ \", and\")"
+      },
+      "acceptedAnswers": [
+        "Unless we leave now, we will miss the bus, or we will have to take a taxi.",
+        "Unless we leave now, we will miss the bus, and we will have to take a taxi.",
+        "We will miss the bus unless we leave now, and we will have to take a taxi.",
+        "We will miss the bus unless we leave now, so we will have to take a taxi."
+      ],
+      "explanation": {
+        "zh-TW": "太棒了！標準寫法：\n• `Unless we leave now, we will miss the bus, and we will have to take a taxi.`（除非現在出發，否則我們會錯過公車，而且得搭計程車。）\n• 或 `Unless we leave now, we will miss the bus, or we will have to take a taxi.`\n包含 1 個條件從句（Unless...）+ 2 個獨立主句（we will miss... / we will have to...），完美通關全部 8 大關卡！",
+        "zh-CN": "太棒了！标准写法：\n• `Unless we leave now, we will miss the bus, and we will have to take a taxi.`（除非现在出发，否则我们会错过公交车，而且得打车。）\n• 或 `Unless we leave now, we will miss the bus, or we will have to take a taxi.`\n包含 1 个条件从句（Unless...）+ 2 个独立主句，完美通关全部 8 大关卡！",
+        "en": "Awesome! 'Unless we leave now, we will miss the bus, and/or we will have to take a taxi.' combines 1 dependent clause (Unless...) + 2 independent clauses—congratulations on mastering all 8 levels!",
+        "ja": "素晴らしい！「Unless we leave now, we will miss the bus, and/or we will have to take a taxi.」で従属節1＋独立節2の完璧な Compound-Complex 文が完成です！",
+        "th": "ยอดเยี่ยม! \"Unless we leave now, we will miss the bus, and/or we will have to take a taxi.\" ครบทั้งอนุประโยคเงื่อนไข 1 + ประโยคหลัก 2 ผ่านครบทั้ง 8 ด่านอย่างสมบูรณ์!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unit 4 · 終極綜合 (unless + FANBOYS)",
+        "zh-CN": "Unit 4 · 终极综合 (unless + FANBOYS)",
+        "en": "Unit 4 · Final Boss (unless + FANBOYS)",
+        "ja": "Unit 4 · 最終総合 (unless ＋ FANBOYS)",
+        "th": "Unit 4 · สรุปรวมขั้นสุด (unless + FANBOYS)"
+      },
+      "tip": {
+        "zh-TW": "精通四大句型＋全部並列與從屬連接詞，你的英文長句寫作與閱讀已經跨上一個新台階！",
+        "zh-CN": "精通四大句型＋全部并列与从属连词，你的英文长句写作与阅读已经跨上一个新台阶！",
+        "en": "With all coordinating and subordinating conjunctions mastered, you can write and read complex English with total confidence!",
+        "ja": "すべての等位・従属接続詞と4文型を制覇しました！自信を持って長文を読み書きしましょう！",
+        "th": "เมื่อเข้าใจคำสันธานครบทุกตัวและโครงสร้างทั้ง 4 แบบแล้ว การอ่านและเขียนประโยคภาษาอังกฤษยาวๆ จะง่ายขึ้นมาก!"
+      },
+      "difficulty": 4,
+      "sortOrder": 10,
+      "sourceTag": "Unit 4 Mastery"
     }
   ]
 }

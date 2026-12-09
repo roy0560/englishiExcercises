@@ -32,6 +32,7 @@ const badgeColors: Record<string, string> = {
   amber: 'bg-amber-50 border-amber-200 text-amber-900',
   rose: 'bg-rose-50 border-rose-200 text-rose-900',
   emerald: 'bg-emerald-50 border-emerald-200 text-emerald-900',
+  violet: 'bg-violet-50 border-violet-200 text-violet-900',
 };
 
 const pillColors: Record<string, string> = {
@@ -39,6 +40,7 @@ const pillColors: Record<string, string> = {
   amber: 'bg-amber-100 text-amber-800',
   rose: 'bg-rose-100 text-rose-800',
   emerald: 'bg-emerald-100 text-emerald-800',
+  violet: 'bg-violet-100 text-violet-800',
 };
 
 export const TopicDetail: React.FC<TopicDetailProps> = ({
