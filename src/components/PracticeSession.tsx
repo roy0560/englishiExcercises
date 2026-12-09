@@ -112,8 +112,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   const [clauseSelections, setClauseSelections] = useState<Record<string, string[]>>(() =>
     restoreClauseSelections(questions, initialAnswers)
   );
-  // Default to whole-session exam mode (交卷看解析)
-  const [feedbackMode, setFeedbackMode] = useState<'exam' | 'instant'>('exam');
+  // Default to per-question instant review mode (逐題看解析)
+  const [feedbackMode, setFeedbackMode] = useState<'exam' | 'instant'>('instant');
   const [instantChecks, setInstantChecks] = useState<Record<string, SingleCheckResult>>({});
   const [checkingSingle, setCheckingSingle] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -405,16 +405,6 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
           <div className="inline-flex rounded-xl bg-slate-200/70 p-0.5 text-xs font-semibold">
             <button
               type="button"
-              onClick={() => setFeedbackMode('exam')}
-              className={`rounded-lg px-2.5 py-1.5 transition cursor-pointer ${
-                feedbackMode === 'exam' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
-              }`}
-              title={t.modeExamTitle}
-            >
-              {t.modeExam}
-            </button>
-            <button
-              type="button"
               onClick={() => setFeedbackMode('instant')}
               className={`rounded-lg px-2.5 py-1.5 transition cursor-pointer ${
                 feedbackMode === 'instant' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
@@ -422,6 +412,16 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               title={t.modeInstantTitle}
             >
               {t.modeInstant}
+            </button>
+            <button
+              type="button"
+              onClick={() => setFeedbackMode('exam')}
+              className={`rounded-lg px-2.5 py-1.5 transition cursor-pointer ${
+                feedbackMode === 'exam' ? 'bg-white text-indigo-700 shadow-xs' : 'text-slate-600'
+              }`}
+              title={t.modeExamTitle}
+            >
+              {t.modeExam}
             </button>
           </div>
 

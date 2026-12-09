@@ -10,8 +10,8 @@ function normalizeSpaces(str) {
     .trim();
 }
 
-function stripEndPeriod(str) {
-  return str.replace(/[.]+$/, '').trim();
+function stripEndPunct(str) {
+  return str.replace(/[.?!]+$/, '').trim();
 }
 
 function msg(zhTW, zhCN, en, ja, th) {
@@ -102,23 +102,32 @@ export function gradeAnswer(question, rawUserAnswer) {
 
   if (type === 'sentence_combine') {
     const normUser = normalizeSpaces(userAnswer);
-    const normUserNoDot = stripEndPeriod(normUser).toLowerCase();
+    const normUserNoEnd = stripEndPunct(normUser).toLowerCase();
 
     const exactMatch = acceptedAnswers.some(
-      (ans) => stripEndPeriod(normalizeSpaces(ans)).toLowerCase() === normUserNoDot
+      (ans) => stripEndPunct(normalizeSpaces(ans)).toLowerCase() === normUserNoEnd
     );
     if (exactMatch) {
-      const missingDot = !normUser.endsWith('.');
+      const expectsQ = acceptedAnswers[0]?.trim().endsWith('?');
+      const missingEnd = expectsQ ? !normUser.endsWith('?') : !/[.!?]$/.test(normUser);
       return {
         isCorrect: true,
-        feedbackNote: missingDot
-          ? msg(
-              '語意與標點結構正確！（小提醒：正式寫作記得補上句尾句號 "."）',
-              '语义和标点结构正确！（小提醒：正式写作记得补上句尾句号 "."）',
-              'Great meaning and structure! (Tip: remember to end formal sentences with a period ".")',
-              '意味も文構造もバッチリです！（ポイント：文末のピリオド "." も忘れずに）',
-              'ความหมายและโครงสร้างถูกต้อง! (เคล็ดลับ: อย่าลืมใส่จุด "." ท้ายประโยคในการเขียนทางการ)'
-            )
+        feedbackNote: missingEnd
+          ? expectsQ
+            ? msg(
+                '句型與語意完全正確！（小提醒：疑問句結尾記得補上問號 "?"）',
+                '句型与语义完全正确！（小提醒：疑问句结尾记得补上问号 "?"）',
+                'Great sentence! (Tip: remember to end questions with a question mark "?")',
+                '文構造も意味も完璧です！（ポイント：疑問文の文末には "?" を忘れずに）',
+                'โครงสร้างและความหมายถูกต้อง! (เคล็ดลับ: อย่าลืมใส่เครื่องหมายคำถาม "?" ท้ายประโยคคำถาม)'
+              )
+            : msg(
+                '語意與標點結構正確！（小提醒：正式寫作記得補上句尾句號 "."）',
+                '语义和标点结构正确！（小提醒：正式写作记得补上句尾句号 "."）',
+                'Great meaning and structure! (Tip: remember to end formal sentences with a period ".")',
+                '意味も文構造もバッチリです！（ポイント：文末のピリオド "." も忘れずに）',
+                'ความหมายและโครงสร้างถูกต้อง! (เคล็ดลับ: อย่าลืมใส่จุด "." ท้ายประโยคในการเขียนทางการ)'
+              )
           : msg(
               '完全正確，結構清晰！',
               '完全正确，结构清晰！',
@@ -129,10 +138,10 @@ export function gradeAnswer(question, rawUserAnswer) {
       };
     }
 
-    const userNoComma = normUserNoDot.replace(/,/g, '').replace(/\s+/g, ' ');
+    const userNoComma = normUserNoEnd.replace(/,/g, '').replace(/\s+/g, ' ');
     const commaOnlyDiff = acceptedAnswers.some(
       (ans) =>
-        stripEndPeriod(normalizeSpaces(ans)).toLowerCase().replace(/,/g, '').replace(/\s+/g, ' ') ===
+        stripEndPunct(normalizeSpaces(ans)).toLowerCase().replace(/,/g, '').replace(/\s+/g, ' ') ===
         userNoComma
     );
     if (commaOnlyDiff) {

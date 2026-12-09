@@ -1,0 +1,3656 @@
+{
+  "slug": "pattern-english-basic",
+  "title": {
+    "zh-TW": "實用口語句型精練",
+    "zh-CN": "实用口语句型精练",
+    "en": "Pattern English Basic 3",
+    "ja": "実践英会話パターン精選 (Basic 3)",
+    "th": "ฝึกใช้รูปประโยคสนทนาพื้นฐาน (Pattern English Basic 3)"
+  },
+  "subtitle": {
+    "zh-TW": "Pattern English (Basic 3) · Patterns 1–30 情境靈活運用",
+    "zh-CN": "Pattern English (Basic 3) · Patterns 1–30 情境灵活运用",
+    "en": "Pattern English (Basic 3) · All 30 Core Spoken Patterns in Action",
+    "ja": "Pattern English (Basic 3) · 全30パターン場面別マスター",
+    "th": "Pattern English (Basic 3) · ครบทั้ง 30 รูปประโยคใช้งานจริง"
+  },
+  "description": {
+    "zh-TW": "告別死背公式套句！透過真實對話情境選型、後接語法排雷、口語詞塊拼裝、錯句診斷與地道升級改寫，徹底活用《Pattern English Basic 3》全部 30 個高頻句型。",
+    "zh-CN": "告别死背公式套句！通过真实对话情境选型、后接语法排雷、口语词块拼装、错句诊断与地道升级改写，彻底活用《Pattern English Basic 3》全部 30 个高频句型。",
+    "en": "Go beyond mechanical formula-plugging! Master all 30 spoken patterns through real-life scenarios, grammar-trap fixes, dialogue fills, chunk assembly, and natural rewrites.",
+    "ja": "丸暗記の当てはめから卒業！場面別選択・後続文法トラップ対策・語塊組み立て・誤文訂正・自然な言い換えで全30パターンを自在に使いこなします。",
+    "th": "ก้าวข้ามการท่องจำสูตรแบบเดิม! ฝึกใช้ครบทั้ง 30 รูปประโยคผ่านสถานการณ์สนทนาจริง แก้จุดพลาดไวยากรณ์ เรียงวลี และปรับประโยคให้เป็นธรรมชาติ"
+  },
+  "icon": "message-square",
+  "color": "emerald",
+  "status": "active",
+  "sortOrder": 2,
+  "grammarGuide": {
+    "overview": {
+      "zh-TW": "學好句型（Patterns）絕不只是「把詞套進空格」！真正流利運用要過三關：① 聽懂語境與語氣，選出最得體的句型；② 牢記每個句型後面該接【原形 V / to V / V-ing / 過去分詞 / 過去式 / 複數名詞】；③ 把整組高頻詞塊練到脫口而出。",
+      "zh-CN": "学好句型（Patterns）绝不只是“把词套进空格”！真正流利运用要过三关：① 听懂语境与语气，选出最得体的句型；② 牢记每个句型后面该接【原形 V / to V / V-ing / 过去分词 / 过去时 / 复数名词】；③ 把整组高频词块练到脱口而出。",
+      "en": "Mastering spoken patterns takes 3 steps beyond formula-plugging: (1) choose the right pattern for the real-life tone & situation, (2) nail the exact grammar form that follows (V / to V / V-ing / V-pp / past / plural noun), and (3) internalize full spoken chunks.",
+      "ja": "パターン英語を本当に使いこなす鍵は3つ：① 場面と丁寧さに合う型を選ぶ ② 後ろに続く形（原形 / to V / V-ing / 過去分詞 / 過去形 / 複数名詞）を正確に押さえる ③ 語塊ごと口から出るようにする。",
+      "th": "การเก่งรูปประโยคจริงต้องผ่าน 3 ขั้น: (1) เลือกรูปประโยคให้เหมาะกับสถานการณ์และน้ำเสียง (2) ใช้โครงสร้างที่ตามหลังให้ถูก (V.1 / to V / V-ing / V.3 / V.2 / นามพหูพจน์) และ (3) ฝึกพูดเป็นกลุ่มคำให้คล่อง"
+    },
+    "commaRule": {
+      "title": {
+        "zh-TW": "五大關鍵後接結構速查（最易套錯的公式！）",
+        "zh-CN": "五大关键后接结构速查（最易套错的公式！）",
+        "en": "5 Essential Follow-Up Grammar Formulas",
+        "ja": "最重要！後ろに続く5大文法パターン早見表",
+        "th": "5 โครงสร้างไวยากรณ์สำคัญที่ตามหลังรูปประโยค"
+      },
+      "rules": [
+        {
+          "pattern": {
+            "zh-TW": "接「原形動詞 V」（絕不加 to！）",
+            "zh-CN": "接“原形动词 V”（绝不加 to！）",
+            "en": "Followed by BASE VERB (NO \"to\"!)",
+            "ja": "「動詞の原形」が続く（to は不要！）",
+            "th": "ตามด้วยกริยาช่อง 1 ไม่ผัน (ห้ามใส่ to!)"
+          },
+          "example": "Would you please close the door? / Let me explain. / It makes me feel calm.",
+          "note": {
+            "zh-TW": "Would you please + V / I may never + V / Let me + V / I think you should + V / It makes me + (feel) adj 或 V。",
+            "zh-CN": "Would you please + V / I may never + V / Let me + V / I think you should + V / It makes me + (feel) adj 或 V。",
+            "en": "Never write \"Would you please to...\" or \"It makes me to feel...\"!",
+            "ja": "Would you please to… や It makes me to feel… は定番のNG！",
+            "th": "ห้ามเขียน \"Would you please to...\" หรือ \"It makes me to feel...\" เด็ดขาด!"
+          }
+        },
+        {
+          "pattern": {
+            "zh-TW": "接「to + 原形動詞 (to V)」",
+            "zh-CN": "接“to + 原形动词 (to V)”",
+            "en": "Followed by \"to + BASE VERB\"",
+            "ja": "「to ＋ 動詞の原形」が続く",
+            "th": "ตามด้วย \"to + กริยาช่อง 1\""
+          },
+          "example": "Would you like me to help? / I asked him to call back. / I fail to understand.",
+          "note": {
+            "zh-TW": "Would you like (sb) to V / Is it possible to V / Do you want sb to V / What's the best way to V / I just wanted to V / I fail to V / I asked him to V / Let's try to V / You must be crazy to V。",
+            "zh-CN": "Would you like (sb) to V / Is it possible to V / Do you want sb to V / What's the best way to V / I just wanted to V / I fail to V / I asked him to V / Let's try to V / You must be crazy to V。",
+            "en": "Remember the \"to\" after want/like/ask/try/fail/wanted/possible/crazy!",
+            "ja": "want / like / ask / try / fail / possible / crazy の後は必ず to V！",
+            "th": "อย่าลืมใส่ to หลัง want/like/ask/try/fail/possible/crazy!"
+          }
+        }
+      ]
+    },
+    "categories": [
+      {
+        "name": {
+          "zh-TW": "1. 禮貌請求與主動協助 (Patterns 1–5)",
+          "zh-CN": "1. 礼貌请求与主动协助 (Patterns 1–5)",
+          "en": "1. Polite Requests & Offers (Patterns 1–5)",
+          "ja": "1. 丁寧な依頼と申し出 (Patterns 1–5)",
+          "th": "1. การขอร้องสุภาพและเสนอความช่วยเหลือ (Patterns 1–5)"
+        },
+        "color": "sky",
+        "words": [
+          "Would you please...?",
+          "Would you like (sb) to...?",
+          "Is it possible to...?",
+          "Do you want me to...?",
+          "Do you have anything to...?"
+        ],
+        "summary": {
+          "zh-TW": "在職場、餐廳、日常中禮貌提出請求、詢問可行性，或主動提議幫忙。",
+          "zh-CN": "在职场、餐厅、日常中礼貌提出请求、询问可行性，或主动提议帮忙。",
+          "en": "Politely ask favors, check feasibility, or offer help naturally.",
+          "ja": "丁寧に頼む・可能性を尋ねる・手助けを申し出る定番表現。",
+          "th": "ใช้ขอความช่วยเหลืออย่างสุภาพ ถามความเป็นไปได้ หรือเสนอตัวช่วย"
+        },
+        "examples": [
+          "Would you please lower the volume a little?",
+          "Is it possible to reschedule our meeting to Friday?"
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "2. 提問：經歷、看法與頻率 (Patterns 6–11)",
+          "zh-CN": "2. 提问：经历、看法与频率 (Patterns 6–11)",
+          "en": "2. Asking: Experience, Opinions & Frequency (Patterns 6–11)",
+          "ja": "2. 経験・意見・頻度の質問 (Patterns 6–11)",
+          "th": "2. การถามประสบการณ์ ความเห็น และความถี่ (Patterns 6–11)"
+        },
+        "color": "amber",
+        "words": [
+          "Have you ever...?",
+          "What do you think of...?",
+          "What's the best way to...?",
+          "Who is going to...?",
+          "When was the last time...?",
+          "How often do you...?"
+        ],
+        "summary": {
+          "zh-TW": "區分「曾經做過嗎（完成式）」vs「上次是什麼時候（過去式）」vs「多久一次（現在式）」。",
+          "zh-CN": "区分“曾经做过吗（完成时）”vs“上次是什么时候（过去时）”vs“多久一次（现在时）”。",
+          "en": "Distinguish experience (Present Perfect), last time (Simple Past), and frequency (Simple Present).",
+          "ja": "経験（現在完了）・前回（過去形）・頻度（現在形）の3時制を明確に使い分け！",
+          "th": "แยกแยะถามประสบการณ์ (Present Perfect) ครั้งล่าสุด (Past Simple) และความถี่ (Present Simple)"
+        },
+        "examples": [
+          "Have you ever tried making sushi at home?",
+          "When was the last time you visited your hometown?"
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "3. 想法、委婉語氣與分享 (Patterns 12–18)",
+          "zh-CN": "3. 想法、委婉语气与分享 (Patterns 12–18)",
+          "en": "3. Opinions, Softening & Sharing (Patterns 12–18)",
+          "ja": "3. 意見・柔らかい表現・伝聞 (Patterns 12–18)",
+          "th": "3. แสดงความเห็น น้ำเสียงนุ่มนวล และบอกเล่า (Patterns 12–18)"
+        },
+        "color": "emerald",
+        "words": [
+          "I'm sure...",
+          "I think I like...",
+          "I may never...",
+          "I'm not really...",
+          "I just wanted to...",
+          "I've heard that...",
+          "I have something to..."
+        ],
+        "summary": {
+          "zh-TW": "用 I just wanted to / I'm not really 讓英語聽起來更有禮貌、不生硬；用 I've heard that 轉述資訊。",
+          "zh-CN": "用 I just wanted to / I'm not really 让英语听起来更有礼貌、不生硬；用 I've heard that 转述信息。",
+          "en": "Soften statements naturally and share thoughts, certainty, or hearsay.",
+          "ja": "I just wanted to や I'm not really で角を立てずに本音を伝える表現群。",
+          "th": "ช่วยให้น้ำเสียงภาษาอังกฤษนุ่มนวล สุภาพ และเป็นธรรมชาติมากขึ้น"
+        },
+        "examples": [
+          "I just wanted to thank you for helping me yesterday.",
+          "I'm not really into crowded places."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "4. 建議、互動與情緒表達 (Patterns 19–25)",
+          "zh-CN": "4. 建议、互动与情绪表达 (Patterns 19–25)",
+          "en": "4. Actions, Advice & Feelings (Patterns 19–25)",
+          "ja": "4. 提案・依頼報告・感情表現 (Patterns 19–25)",
+          "th": "4. คำแนะนำ การสื่อสาร และความรู้สึก (Patterns 19–25)"
+        },
+        "color": "rose",
+        "words": [
+          "I fail to...",
+          "I asked him to...",
+          "Let's try to...",
+          "Let me tell you about...",
+          "I think you should...",
+          "I'm sorry, I shouldn't be...",
+          "It makes me (feel)..."
+        ],
+        "summary": {
+          "zh-TW": "表達無法理解（fail to）、轉述要求（asked him to）、提議與道歉，以及描述事物帶來的感受。",
+          "zh-CN": "表达无法理解（fail to）、转述要求（asked him to）、提议与道歉，以及描述事物带来的感受。",
+          "en": "Express difficulty, report requests, give advice, apologize, and describe feelings.",
+          "ja": "理解できない・頼んだ・提案・謝罪・気持ちの表現を自然に使い分け。",
+          "th": "ใช้บอกความไม่เข้าใจ รายงานคำขอ แนะนำ ขอโทษ และบรรยายความรู้สึก"
+        },
+        "examples": [
+          "I fail to see why this plan would fail.",
+          "Listening to rain makes me feel relaxed."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "5. 進階強調、最高級與假設 (Patterns 26–30)",
+          "zh-CN": "5. 进阶强调、最高级与假设 (Patterns 26–30)",
+          "en": "5. Emphasis, Superlatives & Wishes (Patterns 26–30)",
+          "ja": "5. 強調・最上級・仮定法・条件 (Patterns 26–30)",
+          "th": "5. การเน้นย้ำ ขั้นสุด และประโยคปรารถนา/เงื่อนไข (Patterns 26–30)"
+        },
+        "color": "violet",
+        "words": [
+          "You must be crazy to...",
+          "The most important thing (in...) is...",
+          "It's one of the [superlative + plural] I have...",
+          "I wish I...",
+          "We'll be all right if..."
+        ],
+        "summary": {
+          "zh-TW": "全書語法含金量最高的 5 個句型：最高級配複數名詞、I wish 假設過去式、主將從現條件句！",
+          "zh-CN": "全书语法含金量最高的 5 个句型：最高级配复数名词、I wish 虚拟过去式、主将从现条件句！",
+          "en": "The 5 highest-value grammar patterns: plural noun after \"one of the\", past tense after \"I wish I\", and first conditional.",
+          "ja": "最上級＋複数名詞、I wish の仮定法過去、if節の現在形など文法重要度MAXの5表現！",
+          "th": "5 รูปประโยคไวยากรณ์เข้มข้นที่สุดของเล่ม: one of the + พหูพจน์, I wish + อดีต, และเงื่อนไข if"
+        },
+        "examples": [
+          "It's one of the best movies I have ever seen.",
+          "I wish I spoke Japanese fluently."
+        ]
+      }
+    ],
+    "keyTraps": [
+      {
+        "title": {
+          "zh-TW": "陷阱 1：Would you please 絕不加 to！",
+          "zh-CN": "陷阱 1：Would you please 绝不加 to！",
+          "en": "Trap 1: Never \"Would you please to...\"!",
+          "ja": "罠 1：Would you please の後に to は不要！",
+          "th": "กับดัก 1: ห้ามใส่ to หลัง Would you please!"
+        },
+        "detail": {
+          "zh-TW": "❌ Would you please to send me the file?  →  ✅ Would you please send me the file?（對比：Would you like me TO send it? 才有 to！）",
+          "zh-CN": "❌ Would you please to send me the file?  →  ✅ Would you please send me the file?（对比：Would you like me TO send it? 才有 to！）",
+          "en": "Would you please + BASE VERB (no \"to\"). Contrast: Would you like (sb) + TO + base verb.",
+          "ja": "Would you please ＋ 動詞原形（toなし）。一方 Would you like (sb) to ＋ 原形 は to 必須！",
+          "th": "Would you please + กริยาช่อง 1 (ไม่มี to) แต่ Would you like (sb) + to + กริยาช่อง 1 ต้องมี to"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "陷阱 2：Have you ever (V-pp) vs. When was the last time (V-ed)",
+          "zh-CN": "陷阱 2：Have you ever (V-pp) vs. When was the last time (V-ed)",
+          "en": "Trap 2: Present Perfect vs. Simple Past Questions",
+          "ja": "罠 2：Have you ever（過去分詞）vs. When was the last time（過去形）",
+          "th": "กับดัก 2: Have you ever (V.3) vs. When was the last time (V.2)"
+        },
+        "detail": {
+          "zh-TW": "Have you ever 後必須用過去分詞（eaten / been / seen）；When was the last time 後面描述過去那一次，用一般過去式（ate / went / saw）！",
+          "zh-CN": "Have you ever 后必须用过去分词（eaten / been / seen）；When was the last time 后面描述过去那一次，用一般过去时（ate / went / saw）！",
+          "en": "\"Have you ever\" takes a past participle (eaten/been/seen); \"When was the last time\" takes Simple Past (ate/went/saw).",
+          "ja": "Have you ever ＋ 過去分詞（eaten/been/seen）、When was the last time ＋ 過去形（ate/went/saw）！",
+          "th": "Have you ever ตามด้วย V.3 (eaten/been/seen) ส่วน When was the last time ตามด้วย V.2 (ate/went/saw)"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "陷阱 3：What do you think of + V-ing / 名詞",
+          "zh-CN": "陷阱 3：What do you think of + V-ing / 名词",
+          "en": "Trap 3: \"of\" Takes a Noun or V-ing (Never Base Verb)",
+          "ja": "罠 3：What do you think of の後ろは名詞か V-ing！",
+          "th": "กับดัก 3: หลัง of ต้องเป็นคำนามหรือ V-ing เท่านั้น"
+        },
+        "detail": {
+          "zh-TW": "of 是介系詞，後面如果接動作必須變成動名詞 V-ing！❌ What do you think of go camping? → ✅ What do you think of going camping?",
+          "zh-CN": "of 是介词，后面如果接动作必须变成动名词 V-ing！❌ What do you think of go camping? → ✅ What do you think of going camping?",
+          "en": "Because \"of\" is a preposition, any verb after it must be V-ing: \"What do you think of going camping?\"",
+          "ja": "前置詞 of の後に動詞を置くときは必ず動名詞（-ing）にします！",
+          "th": "of เป็นคำบุพบท กริยาที่ตามหลังต้องเติม -ing เสมอ เช่น What do you think of going camping?"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "陷阱 4：one of the + 最高級 + 複數名詞！",
+          "zh-CN": "陷阱 4：one of the + 最高级 + 复数名词！",
+          "en": "Trap 4: \"one of the\" ALWAYS Needs a Plural Noun!",
+          "ja": "罠 4：one of the ＋ 最上級 ＋ 必ず複数名詞！",
+          "th": "กับดัก 4: one of the + ขั้นสุด ต้องตามด้วยคำนามพหูพจน์เสมอ!"
+        },
+        "detail": {
+          "zh-TW": "意思是「眾多之中之一」，所以名詞一定要加 s（複數）！❌ one of the best book I have read → ✅ one of the best books I have ever read.",
+          "zh-CN": "意思是“众多之中之一”，所以名词一定要加 s（复数）！❌ one of the best book I have read → ✅ one of the best books I have ever read.",
+          "en": "\"One of the...\" means one out of MANY, so the noun MUST be plural: \"one of the best books I have ever read.\"",
+          "ja": "「多くの〜のうちの1つ」なので名詞は必ず複数形（books / movies / cities）！",
+          "th": "\"หนึ่งในบรรดา...\" คำนามต้องเป็นพหูพจน์เสมอ เช่น one of the best books I have ever read"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "陷阱 5：I wish I + 過去式 / could / were（非現在式！）",
+          "zh-CN": "陷阱 5：I wish I + 过去式 / could / were（非现在时！）",
+          "en": "Trap 5: \"I wish I...\" Uses Past Tense for Unreal Present!",
+          "ja": "罠 5：I wish I の後ろは仮定法過去（過去形 / could / were）！",
+          "th": "กับดัก 5: I wish I ตามด้วยรูปอดีต (V.2 / could / were) สำหรับสิ่งที่ตรงข้ามปัจจุบัน!"
+        },
+        "detail": {
+          "zh-TW": "表達「真希望我現在會飛／有更多時間（但現在沒有）」時，動詞要退回過去式！❌ I wish I can speak French → ✅ I wish I could speak French.",
+          "zh-CN": "表达“真希望我现在会飞/有更多时间（但现在没有）”时，动词要退回过去式！❌ I wish I can speak French → ✅ I wish I could speak French.",
+          "en": "For a present wish contrary to reality, shift the verb to past: \"I wish I had more time\" / \"I wish I could swim\" / \"I wish I were taller.\"",
+          "ja": "今の現実と逆の願望は過去形にずらします：I wish I had… / I wish I could… / I wish I were…。",
+          "th": "ความปรารถนาที่ตรงข้ามความจริงปัจจุบันต้องใช้รูปอดีต: I wish I had... / I wish I could... / I wish I were..."
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "陷阱 6：It makes me (feel) 與 Let me 都不加 to！",
+          "zh-CN": "陷阱 6：It makes me (feel) 与 Let me 都不加 to！",
+          "en": "Trap 6: No \"to\" After Causative \"make\" and \"let\"!",
+          "ja": "罠 6：使役動詞 make / let の後に to は入れない！",
+          "th": "กับดัก 6: ห้ามใส่ to หลัง make และ let!"
+        },
+        "detail": {
+          "zh-TW": "❌ It makes me to feel happy. / ❌ Let me to tell you. → ✅ It makes me (feel) happy. / ✅ Let me tell you about it.",
+          "zh-CN": "❌ It makes me to feel happy. / ❌ Let me to tell you. → ✅ It makes me (feel) happy. / ✅ Let me tell you about it.",
+          "en": "Say \"It makes me feel happy\" (or \"It makes me happy\") and \"Let me tell you\"—never insert \"to\"!",
+          "ja": "It makes me (feel) happy / Let me tell you が正解。to を挟むのは定番ミスです！",
+          "th": "ใช้ It makes me (feel) happy และ Let me tell you โดยไม่ใส่ to คั่นเด็ดขาด!"
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "slug": "requests-and-offers",
+      "title": {
+        "zh-TW": "Level 1 · 禮貌請求與主動提供協助 (P1–P5)",
+        "zh-CN": "Level 1 · 礼貌请求与主动提供协助 (P1–P5)",
+        "en": "Level 1 · Polite Requests & Offers (Patterns 1–5)",
+        "ja": "Level 1 · 丁寧な依頼と申し出 (Patterns 1–5)",
+        "th": "Level 1 · การขอร้องอย่างสุภาพและเสนอความช่วยเหลือ (P1–P5)"
+      },
+      "description": {
+        "zh-TW": "靈活運用 Would you please / Would you like (sb) to / Is it possible to / Do you want me to / Do you have anything to，在真實對話中精準拿捏禮貌與語法。",
+        "zh-CN": "灵活运用 Would you please / Would you like (sb) to / Is it possible to / Do you want me to / Do you have anything to，在真实对话中精准拿捏礼貌与语法。",
+        "en": "Master Patterns 1–5 in real conversations: polite requests, feasibility checks, and offering help with zero grammar slips.",
+        "ja": "Patterns 1–5 を使いこなし、実際の会話で丁寧な依頼・可否確認・手助けの申し出を正確に表現します。",
+        "th": "ฝึกใช้ Patterns 1–5 ในบทสนทนาจริง ทั้งการขอร้องสุภาพ ถามความเป็นไปได้ และเสนอตัวช่วยเหลืออย่างถูกไวยากรณ์"
+      },
+      "difficulty": 1,
+      "sortOrder": 1
+    },
+    {
+      "slug": "everyday-questions",
+      "title": {
+        "zh-TW": "Level 2 · 日常提問：經歷、看法、頻率與方式 (P6–P11)",
+        "zh-CN": "Level 2 · 日常提问：经历、看法、频率与方式 (P6–P11)",
+        "en": "Level 2 · Asking About Experience, Opinions & Habits (Patterns 6–11)",
+        "ja": "Level 2 · 経験・意見・頻度・方法の質問 (Patterns 6–11)",
+        "th": "Level 2 · การถามประสบการณ์ ความเห็น ความถี่ และวิธีที่ดีที่สุด (P6–P11)"
+      },
+      "description": {
+        "zh-TW": "徹底區分 Have you ever / What do you think of / What's the best way to / Who is going to / When was the last time / How often do you 的情境與時態差異。",
+        "zh-CN": "彻底区分 Have you ever / What do you think of / What's the best way to / Who is going to / When was the last time / How often do you 的情境与时态差异。",
+        "en": "Distinguish Patterns 6–11 across tenses and contexts: Present Perfect experience, Simple Past recency, habits, opinions, and best methods.",
+        "ja": "Patterns 6–11 の時制（現在完了・過去・現在）と使いどころを実践問題で確実に定着させます。",
+        "th": "แยกแยะการใช้งานและ tense ของ Patterns 6–11 ทั้งถามประสบการณ์ ครั้งล่าสุด ความถี่ ความเห็น และวิธีที่ดีที่สุด"
+      },
+      "difficulty": 2,
+      "sortOrder": 2
+    },
+    {
+      "slug": "opinions-and-softening",
+      "title": {
+        "zh-TW": "Level 3 · 觀點表達、委婉語氣與轉述分享 (P12–P18)",
+        "zh-CN": "Level 3 · 观点表达、委婉语气与转述分享 (P12–P18)",
+        "en": "Level 3 · Opinions, Softening & Sharing Info (Patterns 12–18)",
+        "ja": "Level 3 · 意見・柔らかい表現・伝聞シェア (Patterns 12–18)",
+        "th": "Level 3 · แสดงความเห็น น้ำเสียงสุภาพ และบอกเล่า (P12–P18)"
+      },
+      "description": {
+        "zh-TW": "活用 I'm sure / I think I like / I may never / I'm not really / I just wanted to / I've heard that / I have something to，讓口語自然有禮貌不生硬。",
+        "zh-CN": "活用 I'm sure / I think I like / I may never / I'm not really / I just wanted to / I've heard that / I have something to，让口语自然有礼貌不生硬。",
+        "en": "Use Patterns 12–18 to sound natural, polite, and expressive when sharing certainty, soft refusals, hearsay, or important news.",
+        "ja": "Patterns 12–18 を使い、確信・控えめな否定・丁寧な切り出し・伝聞をネイティブらしく表現します。",
+        "th": "ฝึกใช้ Patterns 12–18 เพื่อสื่อสารความมั่นใจ ปฏิเสธอย่างนุ่มนวล บอกเล่าข่าวสาร และเปิดบทสนทนาอย่างเป็นธรรมชาติ"
+      },
+      "difficulty": 2,
+      "sortOrder": 3
+    },
+    {
+      "slug": "actions-advice-feelings",
+      "title": {
+        "zh-TW": "Level 4 · 行動建議、互動溝通與情緒表達 (P19–P25)",
+        "zh-CN": "Level 4 · 行动建议、互动沟通与情绪表达 (P19–P25)",
+        "en": "Level 4 · Actions, Advice & Expressing Feelings (Patterns 19–25)",
+        "ja": "Level 4 · 行動提案・依頼報告・感情表現 (Patterns 19–25)",
+        "th": "Level 4 · คำแนะนำ การสื่อสาร และความรู้สึก (P19–P25)"
+      },
+      "description": {
+        "zh-TW": "實戰 I fail to / I asked him to / Let's try to / Let me tell you about / I think you should / I'm sorry, I shouldn't be / It makes me (feel)，精準區分加 to 與不加 to。",
+        "zh-CN": "实战 I fail to / I asked him to / Let's try to / Let me tell you about / I think you should / I'm sorry, I shouldn't be / It makes me (feel)，精准区分加 to 与不加 to。",
+        "en": "Practice Patterns 19–25 in real dialogues: reporting requests, giving advice, apologizing, and describing emotions without \"to\" errors.",
+        "ja": "Patterns 19–25 で、依頼の報告・提案・謝罪・感情表現を「to の有無」まで正確にマスターします。",
+        "th": "ฝึก Patterns 19–25 ในสถานการณ์จริง ทั้งการรายงานคำขอ แนะนำ ขอโทษ และบรรยายความรู้สึกโดยไม่พลาดเรื่อง to"
+      },
+      "difficulty": 3,
+      "sortOrder": 4
+    },
+    {
+      "slug": "advanced-emphasis-wishes",
+      "title": {
+        "zh-TW": "Level 5 · 進階強調、最高級與假設條件 (P26–P30)",
+        "zh-CN": "Level 5 · 进阶强调、最高级与假设条件 (P26–P30)",
+        "en": "Level 5 · Emphasis, Superlatives & Wishes (Patterns 26–30)",
+        "ja": "Level 5 · 強調・最上級・仮定法・条件の総仕上げ (Patterns 26–30)",
+        "th": "Level 5 · การเน้นย้ำ ขั้นสุด และประโยคปรารถนา/เงื่อนไข (P26–P30)"
+      },
+      "description": {
+        "zh-TW": "徹底攻克全書最難的 5 大高分句型：You must be crazy to / The most important thing / one of the [最高級+複數] I have / I wish I / We'll be all right if。",
+        "zh-CN": "彻底攻克全书最难的 5 大高分句型：You must be crazy to / The most important thing / one of the [最高级+复数] I have / I wish I / We'll be all right if。",
+        "en": "Conquer the 5 highest-impact grammar patterns in the book: plural nouns with superlatives, unreal-present wishes, and first conditionals.",
+        "ja": "最上級＋複数名詞・仮定法過去（I wish）・条件文など、本書で最も得点力が高い5大パターンを徹底攻略します。",
+        "th": "พิชิต 5 รูปประโยคไวยากรณ์ระดับสูงของเล่ม ทั้ง one of the + พหูพจน์, I wish + รูปอดีต และเงื่อนไข if"
+      },
+      "difficulty": 4,
+      "sortOrder": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "pe-m1-01",
+      "moduleSlug": "requests-and-offers",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P1 vs P4】辦公室冷氣太強，你想很有禮貌地請同事幫忙調高溫度，哪句最得體且語法正確？",
+        "zh-CN": "【真实情境选句 · P1 vs P4】办公室空调太冷，你想很有礼貌地请同事帮忙调高温度，哪句最得体且语法正确？",
+        "en": "[Real Scenario · P1] The office AC is freezing. Which is the most polite, grammatically accurate request?",
+        "ja": "【場面選択 · P1】オフィスの冷房が寒すぎます。同僚に丁寧に温度調整を頼む正しい表現は？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P1] แอร์ในออฟฟิศหนาวมาก ประโยคใดขอร้องเพื่อนร่วมงานได้สุภาพและถูกไวยากรณ์ที่สุด?"
+      },
+      "contextSentence": "Scenario: Asking a coworker politely to turn up the AC temperature.",
+      "options": [
+        {
+          "value": "A",
+          "label": "Would you please turn up the air conditioning a little?"
+        },
+        {
+          "value": "B",
+          "label": "Would you please to turn up the air conditioning a little?"
+        },
+        {
+          "value": "C",
+          "label": "Do you want me to turn up the air conditioning?"
+        },
+        {
+          "value": "D",
+          "label": "Do you have anything to turn up the air conditioning?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "請別人幫忙做某事最禮貌的句型是 `Would you please + 原形動詞`（A 項）✅\n• B 項錯在加了 `to`；\n• C 項（Do you want me to...）是「你想要我幫你做嗎（主動提供幫忙）」，方向反了！",
+        "zh-CN": "请别人帮忙做某事最礼貌的句型是 `Would you please + 原形动词`（A 项）✅\n• B 项错在加了 `to`；\n• C 项（Do you want me to...）是“你想要我帮你做吗（主动提供帮忙）”，方向反了！",
+        "en": "Use 'Would you please + base verb' (A) to politely ask someone else to do something. B wrongly adds 'to'; C ('Do you want me to...') is an OFFER to do it yourself!",
+        "ja": "相手に丁寧に頼むときは「Would you please ＋ 動詞原形」（A）。Bは to が余計、Cは「私がやりましょうか」という申し出なので逆です。",
+        "th": "ใช้ Would you please + กริยาช่อง 1 (ข้อ A) เพื่อขอร้องอย่างสุภาพ ข้อ B ใส่ to เกินมา ส่วนข้อ C คือการเสนอตัวทำเอง"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 1 · Would you please + V",
+        "zh-CN": "Pattern 1 · Would you please + V",
+        "en": "Pattern 1 · Would you please + V",
+        "ja": "Pattern 1 · Would you please ＋ 動詞原形",
+        "th": "Pattern 1 · Would you please + V.1"
+      },
+      "tip": {
+        "zh-TW": "死記防雷：Would you please 後面永遠直接接原形動詞，不加 to！",
+        "zh-CN": "死记防雷：Would you please 后面永远直接接原形动词，不加 to！",
+        "en": "Would you please + BASE VERB (zero \"to\").",
+        "ja": "Would you please ＋ 原形（to 禁止）！",
+        "th": "Would you please + กริยาช่อง 1 เสมอ (ห้ามมี to)"
+      },
+      "difficulty": 1,
+      "sortOrder": 1,
+      "sourceTag": "Pattern 1 (p.3)"
+    },
+    {
+      "id": "pe-m1-02",
+      "moduleSlug": "requests-and-offers",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P2】看到客戶手上拿著好幾份沉重文件，你想非常禮貌地詢問「需要我幫您提嗎？」：",
+        "zh-CN": "【真实情境选句 · P2】看到客户手上拿着好几份沉重文件，你想非常礼貌地询问“需要我帮您拿吗？”：",
+        "en": "[Real Scenario · P2] A client is carrying heavy boxes. Choose the most polite offer using Pattern 2:",
+        "ja": "【場面選択 · P2】お客様が重い荷物を抱えています。「お持ちしましょうか？」を最も丁寧に言うなら？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P2] ลูกค้าถือกล่องหนักมาก ต้องการเสนอตัวช่วยอย่างสุภาพที่สุด:"
+      },
+      "contextSentence": "Scenario: Politely offering to carry heavy boxes for a guest.",
+      "options": [
+        {
+          "value": "A",
+          "label": "Would you like me to carry those boxes for you?"
+        },
+        {
+          "value": "B",
+          "label": "Would you like me carry those boxes for you?"
+        },
+        {
+          "value": "C",
+          "label": "Would you please carry those boxes for me?"
+        },
+        {
+          "value": "D",
+          "label": "Is it possible to carry those boxes for me?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "`Would you like + 人 + to + 原形動詞` 意為「您希望某人做……嗎？」，當「人」是 `me` 時就是極具禮貌的主動提供幫助！B 項漏掉了必備的 `to`；C/D 變成叫客人幫你提。",
+        "zh-CN": "`Would you like + 人 + to + 原形动词` 意为“您希望某人做……吗？”，当“人”是 `me` 时就是极具礼貌的主动提供帮助！B 项漏掉了必备的 `to`；C/D 变成叫客人帮你提。",
+        "en": "'Would you like me TO carry...' (A) is a polished, polite offer. Never drop 'to' (unlike B)!",
+        "ja": "「Would you like me to ＋ 動詞原形」（A）はビジネスでも使える丁寧な申し出です。Bは to が抜けています。",
+        "th": "Would you like me to + V.1 (ข้อ A) เป็นการเสนอช่วยที่สุภาพมาก ข้อ B ลืมใส่ to ส่วน C/D ความหมายกลับด้าน"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 2 · Would you like (sb) to V",
+        "zh-CN": "Pattern 2 · Would you like (sb) to V",
+        "en": "Pattern 2 · Would you like (sb) to V",
+        "ja": "Pattern 2 · Would you like (sb) to V",
+        "th": "Pattern 2 · Would you like (sb) to V.1"
+      },
+      "tip": {
+        "zh-TW": "比對：Would you please + V（無 to） vs. Would you like sb + to V（必有 to）！",
+        "zh-CN": "比对：Would you please + V（无 to） vs. Would you like sb + to V（必有 to）！",
+        "en": "Compare: Would you please + V  vs.  Would you like (sb) + TO V.",
+        "ja": "比較：Would you please ＋ 原形 ／ Would you like (人) ＋ to 原形。",
+        "th": "เทียบชัดๆ: Would you please + V.1 (ไม่มี to) vs. Would you like sb + to V.1 (มี to)"
+      },
+      "difficulty": 1,
+      "sortOrder": 2,
+      "sourceTag": "Pattern 2 (p.4)"
+    },
+    {
+      "id": "pe-m1-03",
+      "moduleSlug": "requests-and-offers",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P3】你在飯店櫃檯想詢問「今天有可能延遲退房嗎？」（不確定規定允不允許）：",
+        "zh-CN": "【真实情境选句 · P3】你在酒店前台想询问“今天有可能延迟退房吗？”（不确定规定允不允许）：",
+        "en": "[Real Scenario · P3] At a hotel front desk, you want to ask if late checkout is allowed:",
+        "ja": "【場面選択 · P3】ホテルのフロントで「レイトチェックアウトは可能ですか？」と尋ねるときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P3] ที่เคาน์เตอร์โรงแรม อยากถามว่าขอเช็กเอาต์ช้าได้ไหม:"
+      },
+      "contextSentence": "A: ______ get a late checkout today?  B: Let me check availability for you.",
+      "options": [
+        {
+          "value": "Is it possible to",
+          "label": "Is it possible to"
+        },
+        {
+          "value": "Would you please",
+          "label": "Would you please"
+        },
+        {
+          "value": "Do you want me to",
+          "label": "Do you want me to"
+        },
+        {
+          "value": "Have you ever",
+          "label": "Have you ever"
+        }
+      ],
+      "acceptedAnswers": [
+        "Is it possible to"
+      ],
+      "explanation": {
+        "zh-TW": "當不確定某件事「在規定或客觀條件上可不可行」時，`Is it possible to + V...?` 是最自然、客氣又不給對方壓力的問法！",
+        "zh-CN": "当不确定某件事“在规定或客观条件上可不可行”时，`Is it possible to + V...?` 是最自然、客气又不给对方压力的问法！",
+        "en": "'Is it possible to + V...?' politely checks whether a request can be accommodated without sounding demanding.",
+        "ja": "ルールや状況的に可能か丁寧に確認するときは「Is it possible to ＋ 動詞原形?」が自然です。",
+        "th": "Is it possible to + V.1...? เหมาะสำหรับถามอย่างสุภาพว่าสามารถทำได้หรือไม่โดยไม่ดูเป็นการสั่ง"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 3 · Is it possible to V?",
+        "zh-CN": "Pattern 3 · Is it possible to V?",
+        "en": "Pattern 3 · Is it possible to V?",
+        "ja": "Pattern 3 · Is it possible to V?",
+        "th": "Pattern 3 · Is it possible to V.1?"
+      },
+      "tip": {
+        "zh-TW": "飯店、餐廳、航空櫃檯萬用救星：Is it possible to + V...?（延遲退房／換位子／改時間）！",
+        "zh-CN": "酒店、餐厅、航空柜台万用救星：Is it possible to + V...?（延迟退房/换位子/改时间）！",
+        "en": "Travel & service lifesaver: \"Is it possible to change my seat / reschedule / get a refund?\"",
+        "ja": "旅行・接客の万能フレーズ：Is it possible to change seats / reschedule?",
+        "th": "ประโยคสารพัดประโยชน์เวลาเดินทาง: Is it possible to change seats / get a late checkout?"
+      },
+      "difficulty": 1,
+      "sortOrder": 3,
+      "sourceTag": "Pattern 3 (p.5)"
+    },
+    {
+      "id": "pe-m1-04",
+      "moduleSlug": "requests-and-offers",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P4】朋友正要出門去超市，你想問他「要不要我順便幫你把包裹寄了？」（自然口語）：",
+        "zh-CN": "【真实对话 · P4】朋友正要出门去超市，你想问他“要不要我顺便帮你把包裹寄了？”（自然口语）：",
+        "en": "[Dialogue · P4] You are heading to the post office and casually offer to mail your friend's package:",
+        "ja": "【会話 · P4】友達に気軽に「荷物を出してこようか？」と尋ねるときは？",
+        "th": "[บทสนทนา · P4] คุณกำลังจะไปไปรษณีย์และเสนอตัวส่งพัสดุให้เพื่อนแบบเป็นกันเอง:"
+      },
+      "contextSentence": "I'm heading to the post office anyway. ______ drop off your package?",
+      "options": [
+        {
+          "value": "Do you want me to",
+          "label": "Do you want me to"
+        },
+        {
+          "value": "Would you please",
+          "label": "Would you please"
+        },
+        {
+          "value": "Is it possible to",
+          "label": "Is it possible to"
+        },
+        {
+          "value": "Do you have anything to",
+          "label": "Do you have anything to"
+        }
+      ],
+      "acceptedAnswers": [
+        "Do you want me to"
+      ],
+      "explanation": {
+        "zh-TW": "`Do you want me to + V...?` 是朋友、家人、熟同事之間最自然的主動提供協助句型！（對比：`Would you like me to...` 較正式客氣，`Do you want me to...` 更親切日常。）",
+        "zh-CN": "`Do you want me to + V...?` 是朋友、家人、熟同事之间最自然的主动提供协助句型！（对比：`Would you like me to...` 较正式客气，`Do you want me to...` 更亲切日常。）",
+        "en": "'Do you want me to + V...?' is the go-to casual offer among friends and coworkers (while 'Would you like me to...?' is more formal).",
+        "ja": "「Do you want me to ＋ 原形?」は友人・同僚に気軽に申し出るときの定番（Would you like me to はより丁寧）。",
+        "th": "Do you want me to + V.1...? ใช้เสนอตัวช่วยเพื่อนหรือคนสนิทอย่างเป็นกันเอง (Would you like me to สุภาพกว่า)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 4 · Do you want me/sb to V?",
+        "zh-CN": "Pattern 4 · Do you want me/sb to V?",
+        "en": "Pattern 4 · Do you want me/sb to V?",
+        "ja": "Pattern 4 · Do you want me/sb to V?",
+        "th": "Pattern 4 · Do you want me/sb to V.1?"
+      },
+      "tip": {
+        "zh-TW": "正式客人用 Would you like me to...；熟人朋友用 Do you want me to...！",
+        "zh-CN": "正式客人用 Would you like me to...；熟人朋友用 Do you want me to...！",
+        "en": "Formal offer = Would you like me to... | Casual offer = Do you want me to...",
+        "ja": "丁寧＝Would you like me to… ／ カジュアル＝Do you want me to…",
+        "th": "สุภาพทางการ = Would you like me to... | เป็นกันเอง = Do you want me to..."
+      },
+      "difficulty": 1,
+      "sortOrder": 4,
+      "sourceTag": "Pattern 4 (p.6)"
+    },
+    {
+      "id": "pe-m1-05",
+      "moduleSlug": "requests-and-offers",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P5】會議快結束時，主持人問大家「還有人有什麼要補充的嗎？」：",
+        "zh-CN": "【真实对话 · P5】会议快结束时，主持人问大家“还有人有什么要补充的吗？”：",
+        "en": "[Dialogue · P5] Wrapping up a meeting, the host asks if anyone has more points to add:",
+        "ja": "【会話 · P5】会議の終わりに「他に付け加えることはありますか？」と尋ねるときは？",
+        "th": "[บทสนทนา · P5] ช่วงท้ายการประชุม ผู้ดำเนินรายการถามว่ามีใครอยากเสริมอะไรอีกไหม:"
+      },
+      "contextSentence": "Before we wrap up the meeting, ______ add?",
+      "options": [
+        {
+          "value": "do you have anything to",
+          "label": "do you have anything to"
+        },
+        {
+          "value": "would you please to",
+          "label": "would you please to"
+        },
+        {
+          "value": "is it possible",
+          "label": "is it possible"
+        },
+        {
+          "value": "do you want me",
+          "label": "do you want me"
+        }
+      ],
+      "acceptedAnswers": [
+        "do you have anything to"
+      ],
+      "explanation": {
+        "zh-TW": "`Do you have anything to + V...?` 意為「你有什麼東西要……嗎？」，常用於會議收尾（anything to add/say）、過海關（anything to declare）、待客（anything to drink/eat）！",
+        "zh-CN": "`Do you have anything to + V...?` 意为“你有什么东西要……吗？”，常用于会议收尾（anything to add/say）、过海关（anything to declare）、待客（anything to drink/eat）！",
+        "en": "'Do you have anything to + V?' is super versatile: anything to add, anything to say, anything to declare, anything to eat!",
+        "ja": "「Do you have anything to ＋ 原形?」は会議（add/say）・税関（declare）・日常（eat/wear）まで万能です！",
+        "th": "Do you have anything to + V.1? ใช้ได้หลากหลายมาก เช่น anything to add/say/declare/drink"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 5 · Do you have anything to V?",
+        "zh-CN": "Pattern 5 · Do you have anything to V?",
+        "en": "Pattern 5 · Do you have anything to V?",
+        "ja": "Pattern 5 · Do you have anything to V?",
+        "th": "Pattern 5 · Do you have anything to V.1?"
+      },
+      "tip": {
+        "zh-TW": "記住高頻搭配：anything to add / anything to say / anything to declare / anything to drink。",
+        "zh-CN": "记住高频搭配：anything to add / anything to say / anything to declare / anything to drink。",
+        "en": "High-frequency chunks: anything to add / say / declare / eat.",
+        "ja": "定番セット：anything to add / say / declare / eat。",
+        "th": "กลุ่มคำยอดฮิต: anything to add / say / declare / eat"
+      },
+      "difficulty": 1,
+      "sortOrder": 5,
+      "sourceTag": "Pattern 5 (p.7)"
+    },
+    {
+      "id": "pe-m1-06",
+      "moduleSlug": "requests-and-offers",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【學生真實錯句診斷】下面這句是套公式最常犯的語法錯，請選出完全正確的一句：",
+        "zh-CN": "【学生真实错句诊断】下面这句是套公式最常犯的语法错，请选出完全正确的一句：",
+        "en": "[Error Fix] Spot and fix the classic infinitive mistake in this student sentence:",
+        "ja": "【誤文訂正】パターン当てはめで最も多いミスを正しく直した文はどれ？",
+        "th": "[แก้ประโยคผิด] หาจุดพลาดยอดฮิตเรื่อง to แล้วเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ Would you please to speak a bit more slowly?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Would you please speak a bit more slowly?"
+        },
+        {
+          "value": "B",
+          "label": "Would you please speaking a bit more slowly?"
+        },
+        {
+          "value": "C",
+          "label": "Would you like please speak a bit more slowly?"
+        },
+        {
+          "value": "D",
+          "label": "Is it possible speak a bit more slowly?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "Would 是情態助動詞，因此 `Would you please` 後必須直接接原形動詞 `speak`（不可加 `to` 也不可用 `speaking`）！D 項則是 `Is it possible` 漏掉了 `to`。",
+        "zh-CN": "Would 是情态助动词，因此 `Would you please` 后必须直接接原形动词 `speak`（不可加 `to` 也不可用 `speaking`）！D 项则是 `Is it possible` 漏掉了 `to`。",
+        "en": "'Would' is a modal verb, so 'Would you please' takes the bare verb 'speak' (A). D is wrong because 'Is it possible' DOES require 'to' ('Is it possible to speak...').",
+        "ja": "Would は助動詞なので直後は必ず原形 speak（A）！Dは逆に Is it possible の後に to が抜けています。",
+        "th": "Would เป็นกริยาช่วย จึงต้องตามด้วยกริยาช่อง 1 speak ทันที (ข้อ A) ส่วนข้อ D ผิดเพราะ Is it possible ต้องมี to"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · Would you please + V（無 to）",
+        "zh-CN": "排雷 · Would you please + V（无 to）",
+        "en": "Error Fix · Modal + Bare Verb",
+        "ja": "誤文訂正 · Would you please ＋ 原形",
+        "th": "แก้จุดผิด · Would you please + V.1"
+      },
+      "tip": {
+        "zh-TW": "看到 Would you please → 把 to 砍掉！看到 Is it possible → 把 to 加上！",
+        "zh-CN": "看到 Would you please → 把 to 砍掉！看到 Is it possible → 把 to 加上！",
+        "en": "Would you please + V (drop \"to\") | Is it possible + TO V (keep \"to\").",
+        "ja": "Would you please → to なし ／ Is it possible → to あり！",
+        "th": "Would you please → ไม่มี to | Is it possible → ต้องมี to"
+      },
+      "difficulty": 1,
+      "sortOrder": 6,
+      "sourceTag": "Pattern 1 & 3"
+    },
+    {
+      "id": "pe-m1-07",
+      "moduleSlug": "requests-and-offers",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【學生真實錯句診斷】想問「你希望 Tom 加入我們的專案嗎？」，哪一句完全符合 Pattern 2 / 4 的正確結構？",
+        "zh-CN": "【学生真实错句诊断】想问“你希望 Tom 加入我们的项目吗？”，哪一句完全符合 Pattern 2 / 4 的正确结构？",
+        "en": "[Error Fix] Choose the grammatically accurate sentence asking if someone wants Tom to join:",
+        "ja": "【誤文訂正】「トムにプロジェクトへ参加してほしいですか？」を文法的に正しく表した文は？",
+        "th": "[แก้ประโยคผิด] ประโยคใดถามว่า \"คุณอยากให้ Tom เข้าร่วมโปรเจกต์ไหม?\" ได้ถูกไวยากรณ์?"
+      },
+      "contextSentence": "❌ Do you want that Tom joins our project?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Do you want Tom to join our project?"
+        },
+        {
+          "value": "B",
+          "label": "Do you want Tom join our project?"
+        },
+        {
+          "value": "C",
+          "label": "Would you like that Tom joins our project?"
+        },
+        {
+          "value": "D",
+          "label": "Do you want Tom joining our project?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "英語中 `want` 與 `would like` 絕不接 `that 子句`！正確結構永遠是：`want / would like + 受詞 (Tom) + to + 原形動詞 (to join)`！",
+        "zh-CN": "英语中 `want` 与 `would like` 绝不接 `that 从句`！正确结构永远是：`want / would like + 宾语 (Tom) + to + 原形动词 (to join)`！",
+        "en": "In English, 'want' and 'would like' NEVER take a 'that'-clause! Always use: want / would like + person + TO + base verb (A).",
+        "ja": "want / would like の後ろに that 節は置けません！必ず「人 ＋ to ＋ 動詞原形」（A）を使います。",
+        "th": "want และ would like ห้ามตามด้วย that-clause เด็ดขาด! ต้องใช้โครงสร้าง want/would like + คน + to + กริยาช่อง 1 (ข้อ A)"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · want/like + sb + to V（不用 that）",
+        "zh-CN": "排雷 · want/like + sb + to V（不用 that）",
+        "en": "Error Fix · want/would like + sb + to V",
+        "ja": "誤文訂正 · want / would like ＋ 人 ＋ to V",
+        "th": "แก้จุดผิด · want/would like + คน + to V.1"
+      },
+      "tip": {
+        "zh-TW": "英文沒有 \"want that...\"！想表達「希望某人做某事」一律用 want/would like + sb + to V。",
+        "zh-CN": "英文没有 \"want that...\"！想表达“希望某人做某事”一律用 want/would like + sb + to V。",
+        "en": "Never \"want that...\" — always \"want someone to do something\"!",
+        "ja": "want that… はNG！必ず want ＋ 人 ＋ to V。",
+        "th": "ห้ามพูด want that... ต้องใช้ want + คน + to V.1 เสมอ!"
+      },
+      "difficulty": 1,
+      "sortOrder": 7,
+      "sourceTag": "Pattern 2 & 4"
+    },
+    {
+      "id": "pe-m1-08",
+      "moduleSlug": "requests-and-offers",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【對話語境填空 · P3】填入正確的詞組，詢問「是否可能用信用卡付款？」（注意別漏掉 to）：",
+        "zh-CN": "【对话语境填空 · P3】填入正确的词组，询问“是否可能用信用卡付款？”（注意别漏掉 to）：",
+        "en": "[Dialogue Fill-in · P3] Complete the polite feasibility question (don't forget \"to\"!):",
+        "ja": "【会話穴埋め · P3】「クレジットカードで支払えますか？」の空欄を完成させましょう：",
+        "th": "[เติมคำบทสนทนา · P3] เติมรูปประโยคถามความเป็นไปได้อย่างสุภาพ (อย่าลืม to!):"
+      },
+      "contextSentence": "______ pay by credit card here?",
+      "acceptedAnswers": [
+        "Is it possible to",
+        "Would it be possible to"
+      ],
+      "explanation": {
+        "zh-TW": "詢問客觀上可不可行：`Is it possible to pay by credit card here?`（也接受更委婉的 `Would it be possible to`）。",
+        "zh-CN": "询问客观上可不可行：`Is it possible to pay by credit card here?`（也接受更委婉的 `Would it be possible to`）。",
+        "en": "'Is it possible to pay by credit card here?' (or 'Would it be possible to') is polite and natural.",
+        "ja": "「Is it possible to pay by credit card here?」が自然で丁寧な表現です。",
+        "th": "Is it possible to pay by credit card here? เป็นการถามที่สุภาพและเป็นธรรมชาติมาก"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 3 · 對話填空",
+        "zh-CN": "Pattern 3 · 对话填空",
+        "en": "Pattern 3 · Dialogue Fill-in",
+        "ja": "Pattern 3 · 会話穴埋め",
+        "th": "Pattern 3 · เติมคำในบทสนทนา"
+      },
+      "tip": {
+        "zh-TW": "整塊記憶：Is-it-possible-to + 動詞原形。",
+        "zh-CN": "整块记忆：Is-it-possible-to + 动词原形。",
+        "en": "Memorize as one spoken chunk: \"Is-it-possible-to\" + V.",
+        "ja": "塊で暗記：「Is it possible to」＋ 動詞原形。",
+        "th": "จำยกชุดเป็นก้อนเดียว: Is it possible to + V.1"
+      },
+      "difficulty": 1,
+      "sortOrder": 8,
+      "sourceTag": "Pattern 3 (p.5)"
+    },
+    {
+      "id": "pe-m1-09",
+      "moduleSlug": "requests-and-offers",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語法接續填空 · P5】在對話中填入正確的不定詞短語（提示：使用 wear）：",
+        "zh-CN": "【语法接续填空 · P5】在对话中填入正确的不定式短语（提示：使用 wear）：",
+        "en": "[Grammar Fill-in · P5] Complete the question using the verb \"wear\" in the right form:",
+        "ja": "【文法穴埋め · P5】動詞 wear を適切な形にして空欄に入れましょう：",
+        "th": "[เติมคำไวยากรณ์ · P5] เติมกริยา wear ในรูปที่ถูกต้อง:"
+      },
+      "contextSentence": "It's freezing outside. Do you have anything warm ______?",
+      "acceptedAnswers": [
+        "to wear"
+      ],
+      "explanation": {
+        "zh-TW": "`anything (+ 形容詞) + to + 原形動詞`！形容詞 warm 放在 anything 後面修飾它，再接不定詞 `to wear`（保暖可穿的衣服）。",
+        "zh-CN": "`anything (+ 形容词) + to + 原形动词`！形容词 warm 放在 anything 后面修饰它，再接不定式 `to wear`（保暖可穿的衣服）。",
+        "en": "Pattern 5 structure: 'anything (+ adjective) + to + base verb' → 'anything warm to wear'.",
+        "ja": "anything ＋ 形容詞（warm）＋ to ＋ 動詞原形（to wear）の語順を押さえましょう！",
+        "th": "โครงสร้าง anything (+ คำคุณศัพท์) + to + V.1 → anything warm to wear"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 5 · anything (+ adj) + to V",
+        "zh-CN": "Pattern 5 · anything (+ adj) + to V",
+        "en": "Pattern 5 · anything (+ adj) + to V",
+        "ja": "Pattern 5 · anything (＋形容詞) ＋ to V",
+        "th": "Pattern 5 · anything (+ adj) + to V.1"
+      },
+      "tip": {
+        "zh-TW": "高頻詞塊：anything cold to drink / anything quick to eat / anything warm to wear！",
+        "zh-CN": "高频词块：anything cold to drink / anything quick to eat / anything warm to wear！",
+        "en": "Notice adjective position: anything COLD to drink, anything WARM to wear!",
+        "ja": "形容詞の位置に注意：anything cold to drink / anything warm to wear！",
+        "th": "สังเกตตำแหน่งคำคุณศัพท์: anything cold to drink / anything warm to wear!"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Pattern 5 (p.7)"
+    },
+    {
+      "id": "pe-m1-10",
+      "moduleSlug": "requests-and-offers",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【口語詞塊拼裝 · P2】將下方語塊拼成一句自然客氣的提議：「您希望我幫您叫一台計程車嗎？」",
+        "zh-CN": "【口语词块拼装 · P2】将下方语块拼成一句自然客气的提议：“您希望我帮您叫一台出租车吗？”",
+        "en": "[Spoken Chunk Assembly · P2] Assemble the blocks into a natural polite offer:",
+        "ja": "【語塊組み立て · P2】自然な丁寧表現「タクシーをお呼びしましょうか？」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำพูด · P2] เรียงกลุ่มคำให้เป็นประโยคเสนอความช่วยเหลืออย่างสุภาพ:"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：您想要我幫您叫輛計程車嗎？",
+        "zh-CN": "目标句意：您想要我帮您叫辆出租车吗？",
+        "en": "Target meaning: Politely offer to call a taxi for someone.",
+        "ja": "目標の意味：タクシーを呼びましょうか？",
+        "th": "ความหมายเป้าหมาย: เสนอตัวเรียกแท็กซี่ให้อย่างสุภาพ"
+      },
+      "options": [
+        {
+          "value": "Would you like",
+          "label": "Would you like"
+        },
+        {
+          "value": "me to call",
+          "label": "me to call"
+        },
+        {
+          "value": "a taxi for you?",
+          "label": "a taxi for you?"
+        }
+      ],
+      "acceptedAnswers": [
+        "Would you like me to call a taxi for you?"
+      ],
+      "explanation": {
+        "zh-TW": "完整語塊節奏：`Would you like` + `me to call` + `a taxi for you?` 朗讀兩遍記住整體語調！",
+        "zh-CN": "完整语块节奏：`Would you like` + `me to call` + `a taxi for you?` 朗读两遍记住整体语调！",
+        "en": "Natural spoken rhythm: 'Would you like | me to call | a taxi for you?' Play the audio and shadow it!",
+        "ja": "語塊のリズム：Would you like / me to call / a taxi for you? 音声を聞いて真似してみましょう！",
+        "th": "จังหวะการพูดที่เป็นธรรมชาติ: Would you like / me to call / a taxi for you? ลองกดฟังเสียงแล้วพูดตาม!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 2 · 口語詞塊流利度",
+        "zh-CN": "Pattern 2 · 口语词块流利度",
+        "en": "Pattern 2 · Spoken Chunk Fluency",
+        "ja": "Pattern 2 · 語塊リズム定着",
+        "th": "Pattern 2 · ความคล่องของกลุ่มคำ"
+      },
+      "tip": {
+        "zh-TW": "把 `Would you like me to` 當成一個單詞整體說出來，口語立刻變流利！",
+        "zh-CN": "把 `Would you like me to` 当成一个单词整体说出来，口语立刻变流利！",
+        "en": "Say \"Would-you-like-me-to\" as one smooth rhythm unit.",
+        "ja": "「Would you like me to」を一息のチャンクとして発音しよう！",
+        "th": "ฝึกพูด \"Would you like me to\" รวดเดียวเป็นก้อนเดียวให้ติดปาก"
+      },
+      "difficulty": 1,
+      "sortOrder": 10,
+      "sourceTag": "Pattern 2 (p.4)"
+    },
+    {
+      "id": "pe-m1-11",
+      "moduleSlug": "requests-and-offers",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【生硬句升級改寫 · P1】直接說 \"Close the window.\" 太像命令！請用 Pattern 1（Would you please...）改寫成禮貌請求：",
+        "zh-CN": "【生硬句升级改写 · P1】直接说 \"Close the window.\" 太像命令！请用 Pattern 1（Would you please...）改写成礼貌请求：",
+        "en": "[Polite Upgrade · P1] \"Close the window.\" sounds blunt. Upgrade it into a polite request using \"Would you please...\":",
+        "ja": "【丁寧な言い換え · P1】\"Close the window.\" は命令口調です。Would you please... で丁寧に言い換えましょう：",
+        "th": "[อัปเกรดประโยคให้สุภาพ · P1] \"Close the window.\" ฟังดูเหมือนสั่ง เปลี่ยนเป็นคำขอสุภาพด้วย Would you please...:"
+      },
+      "contextSentence": "Close the window.",
+      "acceptedAnswers": [
+        "Would you please close the window?",
+        "Would you please close the window"
+      ],
+      "explanation": {
+        "zh-TW": "只需在原形祈使句前加上 `Would you please` 並把結尾改為問號：`Would you please close the window?`（切記不要加 `to`！）",
+        "zh-CN": "只需在原形祈使句前加上 `Would you please` 并把结尾改为问号：`Would you please close the window?`（切记不要加 `to`！）",
+        "en": "Simply put 'Would you please' right before the base verb and end with a question mark: 'Would you please close the window?'",
+        "ja": "命令文の前に Would you please を付けて疑問符にするだけ：Would you please close the window?",
+        "th": "เติม Would you please หน้ากริยาช่อง 1 แล้วลงท้ายด้วยเครื่องหมายคำถาม: Would you please close the window?"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 1 · 禮貌升級改寫",
+        "zh-CN": "Pattern 1 · 礼貌升级改写",
+        "en": "Pattern 1 · Polite Request Upgrade",
+        "ja": "Pattern 1 · 丁寧な言い換え",
+        "th": "Pattern 1 · ปรับประโยคให้สุภาพ"
+      },
+      "tip": {
+        "zh-TW": "任何祈使句前面加 Would you please + 改問號，立刻變成高情商禮貌英語！",
+        "zh-CN": "任何祈使句前面加 Would you please + 改问号，立刻变成高情商礼貌英语！",
+        "en": "Any blunt command → add \"Would you please\" + \"?\" for instant politeness.",
+        "ja": "どんな命令文も「Would you please ＋ 原形 ＋ ?」で即・丁寧表現に！",
+        "th": "ประโยคคำสั่งใดๆ แค่เติม Would you please ข้างหน้า + ? ก็สุภาพขึ้นทันที"
+      },
+      "difficulty": 1,
+      "sortOrder": 11,
+      "sourceTag": "Pattern 1 (p.3)"
+    },
+    {
+      "id": "pe-m1-12",
+      "moduleSlug": "requests-and-offers",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【情境轉換寫作 · P4】朋友看起來很累，請用 Pattern 4（Do you want me to...）主動問「要我幫你開車嗎？」（提示：drive）：",
+        "zh-CN": "【情境转换写作 · P4】朋友看起来很累，请用 Pattern 4（Do you want me to...）主动问“要我帮你开车吗？”（提示：drive）：",
+        "en": "[Scenario Rewrite · P4] Your friend looks exhausted at the wheel. Ask casually using \"Do you want me to...\" (verb: drive):",
+        "ja": "【場面英作文 · P4】運転中の友達が疲れています。「私が運転しようか？」と Do you want me to... で言いましょう：",
+        "th": "[ฝึกเขียนตามสถานการณ์ · P4] เพื่อนขับรถดูเหนื่อยมาก ถามอย่างเป็นกันเองด้วย Do you want me to... (ใช้กริยา drive):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：主動提議幫對方開車（使用 Do you want me to + drive）。",
+        "zh-CN": "情境：主动提议帮对方开车（使用 Do you want me to + drive）。",
+        "en": "Scenario: Offer to drive using \"Do you want me to...\" + \"drive\".",
+        "ja": "場面：代わりに運転することを申し出る（Do you want me to ＋ drive）。",
+        "th": "สถานการณ์: เสนอตัวช่วยขับรถแทน (ใช้ Do you want me to + drive)"
+      },
+      "acceptedAnswers": [
+        "Do you want me to drive?",
+        "Do you want me to drive for you?",
+        "Would you like me to drive?",
+        "Would you like me to drive for you?"
+      ],
+      "explanation": {
+        "zh-TW": "地道口語越簡短越自然：`Do you want me to drive?`（或 `Do you want me to drive for you?`）。",
+        "zh-CN": "地道口语越简短越自然：`Do you want me to drive?`（或 `Do you want me to drive for you?`）。",
+        "en": "Short and super natural: 'Do you want me to drive?' (or 'Do you want me to drive for you?').",
+        "ja": "短くて超自然：「Do you want me to drive?」（for you を付けてもOK）。",
+        "th": "สั้นและเป็นธรรมชาติมาก: Do you want me to drive? (หรือเติม for you ก็ได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 4 · 主動提議寫作",
+        "zh-CN": "Pattern 4 · 主动提议写作",
+        "en": "Pattern 4 · Natural Offer Writing",
+        "ja": "Pattern 4 · 申し出の英作文",
+        "th": "Pattern 4 · เขียนประโยคเสนอช่วย"
+      },
+      "tip": {
+        "zh-TW": "不需要把句子拉得很長，日常口語裡 \"Do you want me to drive?\" 就是母語者最真實的說法！",
+        "zh-CN": "不需要把句子拉得很长，日常口语里 \"Do you want me to drive?\" 就是母语者最真实的说法！",
+        "en": "Natural English is concise—\"Do you want me to drive?\" is 100% native.",
+        "ja": "ネイティブの日常会話はシンプルが最強！",
+        "th": "ภาษาอังกฤษธรรมชาติไม่ต้องยาวเกินไป \"Do you want me to drive?\" คือแบบเจ้าของภาษาแท้ๆ"
+      },
+      "difficulty": 1,
+      "sortOrder": 12,
+      "sourceTag": "Pattern 4 (p.6)"
+    },
+    {
+      "id": "pe-m2-01",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【三大提問時態大對決 · P6 vs P10 vs P11】你想問對方「這輩子有沒有去過冰島（人生經歷）」：",
+        "zh-CN": "【三大提问时态大对决 · P6 vs P10 vs P11】你想问对方“这辈子有没有去过冰岛（人生经历）”：",
+        "en": "[Question Tenses · P6 vs P10 vs P11] You want to ask about a life experience (ever in their life):",
+        "ja": "【3大質問の使い分け · P6 vs P10 vs P11】「これまでにアイスランドへ行ったことがありますか（人生経験）」は？",
+        "th": "[แยกแยะ 3 คำถาม · P6 vs P10 vs P11] ต้องการถามประสบการณ์ชีวิตว่าเคยไปไอซ์แลนด์ไหม:"
+      },
+      "contextSentence": "______ been to Iceland?",
+      "options": [
+        {
+          "value": "Have you ever",
+          "label": "Have you ever"
+        },
+        {
+          "value": "How often do you",
+          "label": "How often do you"
+        },
+        {
+          "value": "When was the last time you",
+          "label": "When was the last time you"
+        },
+        {
+          "value": "Who is going to",
+          "label": "Who is going to"
+        }
+      ],
+      "acceptedAnswers": [
+        "Have you ever"
+      ],
+      "explanation": {
+        "zh-TW": "注意後面是過去分詞 `been`！詢問「這輩子是否曾經做過某事」必須用 Pattern 6：`Have you ever + 過去分詞 (been/eaten/seen/tried)...?`",
+        "zh-CN": "注意后面是过去分词 `been`！询问“这辈子是否曾经做过某事”必须用 Pattern 6：`Have you ever + 过去分词 (been/eaten/seen/tried)...?`",
+        "en": "Notice the past participle 'been'! Asking about life experience always uses 'Have you ever + past participle'.",
+        "ja": "後ろが過去分詞 been である点に注目！人生経験を尋ねる定番は「Have you ever ＋ 過去分詞?」です。",
+        "th": "สังเกตคำว่า been (V.3)! การถามประสบการณ์ชีวิตต้องใช้ Have you ever + V.3"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 6 · Have you ever + V-pp?",
+        "zh-CN": "Pattern 6 · Have you ever + V-pp?",
+        "en": "Pattern 6 · Have you ever + Past Participle?",
+        "ja": "Pattern 6 · Have you ever ＋ 過去分詞?",
+        "th": "Pattern 6 · Have you ever + V.3?"
+      },
+      "tip": {
+        "zh-TW": "記住「去過某地」用 been to（不是 gone to）：Have you ever been to Japan?",
+        "zh-CN": "记住“去过某地”用 been to（不是 gone to）：Have you ever been to Japan?",
+        "en": "Visited a place = \"Have you ever BEEN to...?\" (never \"gone to\").",
+        "ja": "「行ったことがある」は gone ではなく been to！",
+        "th": "\"เคยไปที่ไหนมาแล้ว\" ใช้ been to เสมอ (ไม่ใช่ gone to)"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Pattern 6 (p.8)"
+    },
+    {
+      "id": "pe-m2-02",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【語法接續 · P7】你想問朋友「你覺得週末去露營怎麼樣？」（注意介系詞 of 後的動詞形式！）：",
+        "zh-CN": "【语法接续 · P7】你想问朋友“你觉得周末去露营怎么样？”（注意介词 of 后的动词形式！）：",
+        "en": "[Grammar Follow-up · P7] Choose the right verb form after \"What do you think of...\":",
+        "ja": "【後続文法 · P7】「週末にキャンプへ行くのはどう思う？」——前置詞 of の後ろの形に注意！",
+        "th": "[ไวยากรณ์ตามหลัง · P7] \"คุณคิดยังไงกับการไปตั้งแคมป์สุดสัปดาห์นี้?\" ระวังรูปกริยาหลัง of!"
+      },
+      "contextSentence": "What do you think of ______ camping this weekend?",
+      "options": [
+        {
+          "value": "going",
+          "label": "going"
+        },
+        {
+          "value": "go",
+          "label": "go"
+        },
+        {
+          "value": "to go",
+          "label": "to go"
+        },
+        {
+          "value": "went",
+          "label": "went"
+        }
+      ],
+      "acceptedAnswers": [
+        "going"
+      ],
+      "explanation": {
+        "zh-TW": "介系詞 `of` 後面只能接【名詞】或【動名詞 V-ing】！因此必須選 `going`（What do you think of going camping?）。",
+        "zh-CN": "介词 `of` 后面只能接【名词】或【动名词 V-ing】！因此必须选 `going`（What do you think of going camping?）。",
+        "en": "Prepositions like 'of' MUST be followed by a noun or gerund (V-ing): 'What do you think of going camping?'",
+        "ja": "前置詞 of の後ろは必ず名詞か動名詞（-ing）！go や to go は置けません。",
+        "th": "หลังบุพบท of ต้องตามด้วยคำนามหรือ V-ing เท่านั้น จึงต้องใช้ going"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 7 · What do you think of + N / V-ing?",
+        "zh-CN": "Pattern 7 · What do you think of + N / V-ing?",
+        "en": "Pattern 7 · What do you think of + N / V-ing?",
+        "ja": "Pattern 7 · What do you think of ＋ 名詞 / V-ing?",
+        "th": "Pattern 7 · What do you think of + นาม / V-ing?"
+      },
+      "tip": {
+        "zh-TW": "口訣：介系詞（of / in / about / for）後面遇到動詞，99% 變 V-ing！",
+        "zh-CN": "口诀：介词（of / in / about / for）后面遇到动词，99% 变 V-ing！",
+        "en": "Preposition (of / in / about) + verb → always V-ing!",
+        "ja": "前置詞（of / in / about）の後ろの動詞は -ing！",
+        "th": "บุพบท (of / in / about) + กริยา → เติม -ing เสมอ!"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Pattern 7 (p.9)"
+    },
+    {
+      "id": "pe-m2-03",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P8】你剛到東京，想向當地人請教「去機場最快、最好的方法是什麼？」：",
+        "zh-CN": "【真实情境选句 · P8】你刚到东京，想向当地人请教“去机场最快、最好的方法是什么？”：",
+        "en": "[Real Scenario · P8] Asking a local for the smartest method to get to the airport:",
+        "ja": "【場面選択 · P8】地元の人に「空港へ行く一番いい方法は何ですか？」と尋ねるときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P8] ถามคนท้องถิ่นว่าวิธีที่ดีที่สุดในการไปสนามบินคือวิธีไหน:"
+      },
+      "contextSentence": "Excuse me, ______ get to the airport from here?",
+      "options": [
+        {
+          "value": "what's the best way to",
+          "label": "what's the best way to"
+        },
+        {
+          "value": "how often do you",
+          "label": "how often do you"
+        },
+        {
+          "value": "when was the last time to",
+          "label": "when was the last time to"
+        },
+        {
+          "value": "what do you think of",
+          "label": "what do you think of"
+        }
+      ],
+      "acceptedAnswers": [
+        "what's the best way to"
+      ],
+      "explanation": {
+        "zh-TW": "`What's the best way to + V...?` 專門用來請教「做某事最好的辦法／路線／技巧」，後面固定接 `to + 原形動詞`（get / learn / fix）。",
+        "zh-CN": "`What's the best way to + V...?` 专门用来请教“做某事最好的办法/路线/技巧”，后面固定接 `to + 原形动词`（get / learn / fix）。",
+        "en": "'What's the best way to + base verb?' asks for practical advice on the best method or route.",
+        "ja": "「What's the best way to ＋ 動詞原形?」は最適な方法・行き方・学習法を聞く定番表現です。",
+        "th": "What's the best way to + V.1? ใช้ถามหาวิธี เส้นทาง หรือเทคนิคที่ดีที่สุด"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 8 · What's the best way to V?",
+        "zh-CN": "Pattern 8 · What's the best way to V?",
+        "en": "Pattern 8 · What's the best way to V?",
+        "ja": "Pattern 8 · What's the best way to V?",
+        "th": "Pattern 8 · What's the best way to V.1?"
+      },
+      "tip": {
+        "zh-TW": "問路、問學習方法、問解決方案都能用：What's the best way to learn English / get there?",
+        "zh-CN": "问路、问学习方法、问解决方案都能用：What's the best way to learn English / get there?",
+        "en": "Great for directions AND advice: What's the best way to study / cook / get there?",
+        "ja": "道案内にも勉強法の相談にも使える万能フレーズ！",
+        "th": "ใช้ได้ทั้งถามทางและขอคำแนะนำ เช่น What's the best way to study / get there?"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Pattern 8 (p.10)"
+    },
+    {
+      "id": "pe-m2-04",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P9】部門分工會議中，你想確認「誰負責做下週的客戶簡報？」：",
+        "zh-CN": "【真实对话 · P9】部门分工会议中，你想确认“谁负责做下周的客户汇报？”：",
+        "en": "[Dialogue · P9] In a team meeting, you ask who will handle next week's client presentation:",
+        "ja": "【会話 · P9】チーム会議で「来週のプレゼンは誰が担当しますか？」と尋ねるときは？",
+        "th": "[บทสนทนา · P9] ในที่ประชุมทีม อยากถามว่าใครจะเป็นคนนำเสนองานสัปดาห์หน้า:"
+      },
+      "contextSentence": "______ give the presentation to the client next Tuesday?",
+      "options": [
+        {
+          "value": "Who is going to",
+          "label": "Who is going to"
+        },
+        {
+          "value": "How often do you",
+          "label": "How often do you"
+        },
+        {
+          "value": "Have you ever",
+          "label": "Have you ever"
+        },
+        {
+          "value": "When was the last time",
+          "label": "When was the last time"
+        }
+      ],
+      "acceptedAnswers": [
+        "Who is going to"
+      ],
+      "explanation": {
+        "zh-TW": "`Who is going to + V...?` 詢問將來的安排「誰打算／誰將會去做某事？」（注意 Who 當主語時一律配單數 `is`！）。",
+        "zh-CN": "`Who is going to + V...?` 询问将来的安排“谁打算/谁将会去做某事？”（注意 Who 当主语时一律配单数 `is`！）。",
+        "en": "'Who is going to + base verb?' asks who plans to do a future task. Notice 'Who' as subject takes singular 'is'!",
+        "ja": "未来の予定・担当を聞く「Who is going to ＋ 原形?」。Who が主語のときは常に単数 is を使います！",
+        "th": "Who is going to + V.1? ใช้ถามว่าใครจะรับผิดชอบงานในอนาคต (Who เป็นประธานใช้ is เสมอ)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 9 · Who is going to + V?",
+        "zh-CN": "Pattern 9 · Who is going to + V?",
+        "en": "Pattern 9 · Who is going to + V?",
+        "ja": "Pattern 9 · Who is going to ＋ V?",
+        "th": "Pattern 9 · Who is going to + V.1?"
+      },
+      "tip": {
+        "zh-TW": "語法細節：Who is going to...（永遠用單數 is，不用 Who are going to）！",
+        "zh-CN": "语法细节：Who is going to...（永远用单数 is，不用 Who are going to）！",
+        "en": "Always singular \"Who IS going to...\", even if multiple people might volunteer.",
+        "ja": "複数人が想定されても主語の Who には単数 is！",
+        "th": "ใช้เอกพจน์ Who IS going to... เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "Pattern 9 (p.11)"
+    },
+    {
+      "id": "pe-m2-05",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P10】看對方回答 \"About two years ago.\"（大約兩年前），反推問句該用哪個 Pattern？",
+        "zh-CN": "【真实对话 · P10】看对方回答 \"About two years ago.\"（大约两年前），反推问句该用哪个 Pattern？",
+        "en": "[Dialogue Clue · P10] Read Person B's answer (\"About two years ago.\") and pick the matching question:",
+        "ja": "【会話のヒント · P10】返答が「About two years ago.（約2年前）」なので、質問はどれ？",
+        "th": "[จับจุดจากคำตอบ · P10] คำตอบคือ \"About two years ago.\" (ประมาณ 2 ปีที่แล้ว) คำถามควรเป็นข้อใด?"
+      },
+      "contextSentence": "A: ______ you took a real vacation?  B: About two years ago.",
+      "options": [
+        {
+          "value": "When was the last time",
+          "label": "When was the last time"
+        },
+        {
+          "value": "How often do",
+          "label": "How often do"
+        },
+        {
+          "value": "Have you ever",
+          "label": "Have you ever"
+        },
+        {
+          "value": "What's the best way",
+          "label": "What's the best way"
+        }
+      ],
+      "acceptedAnswers": [
+        "When was the last time"
+      ],
+      "explanation": {
+        "zh-TW": "回答是「大約兩年前」（過去某個時間點），且問句動詞為過去式 `took`，完全對應 Pattern 10：`When was the last time (you) + 過去式`！",
+        "zh-CN": "回答是“大约两年前”（过去某个时间点），且问句动词为过去时 `took`，完全对应 Pattern 10：`When was the last time (you) + 过去时`！",
+        "en": "The answer gives a past time ('two years ago') and the clause has past tense 'took' → 'When was the last time you took...?'",
+        "ja": "返答が過去の時点（2年前）で、動詞も過去形 took なので「When was the last time」がドンピシャです！",
+        "th": "คำตอบบอกเวลาในอดีต (2 ปีที่แล้ว) และกริยาเป็นช่อง 2 (took) จึงต้องใช้ When was the last time"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 10 · When was the last time + 過去式?",
+        "zh-CN": "Pattern 10 · When was the last time + 过去时?",
+        "en": "Pattern 10 · When was the last time + Simple Past?",
+        "ja": "Pattern 10 · When was the last time ＋ 過去形?",
+        "th": "Pattern 10 · When was the last time + Past Simple?"
+      },
+      "tip": {
+        "zh-TW": "三句快分：答 Yes/No → Have you ever；答兩年前 → When was the last time；答每週三次 → How often！",
+        "zh-CN": "三句快分：答 Yes/No → Have you ever；答两年前 → When was the last time；答每周三次 → How often！",
+        "en": "Yes/No → Have you ever | \"2 years ago\" → When was the last time | \"Twice a week\" → How often.",
+        "ja": "Yes/No → Have you ever ／ 2年前 → When was the last time ／ 週2回 → How often！",
+        "th": "ตอบ Yes/No → Have you ever | 2 ปีก่อน → When was the last time | สัปดาห์ละ 2 ครั้ง → How often"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Pattern 10 (p.12)"
+    },
+    {
+      "id": "pe-m2-06",
+      "moduleSlug": "everyday-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P11】看對方回答 \"Three times a week.\"（每週三次），反推問句該用哪個 Pattern？",
+        "zh-CN": "【真实对话 · P11】看对方回答 \"Three times a week.\"（每周三次），反推问句该用哪个 Pattern？",
+        "en": "[Dialogue Clue · P11] Read Person B's answer (\"Three times a week.\") and pick the matching question:",
+        "ja": "【会話のヒント · P11】返答が「Three times a week.（週に3回）」なので、質問はどれ？",
+        "th": "[จับจุดจากคำตอบ · P11] คำตอบคือ \"Three times a week.\" (สัปดาห์ละ 3 ครั้ง) คำถามควรเป็นข้อใด?"
+      },
+      "contextSentence": "A: ______ work out at the gym?  B: Three times a week.",
+      "options": [
+        {
+          "value": "How often do you",
+          "label": "How often do you"
+        },
+        {
+          "value": "Have you ever",
+          "label": "Have you ever"
+        },
+        {
+          "value": "When was the last time you",
+          "label": "When was the last time you"
+        },
+        {
+          "value": "Who is going to",
+          "label": "Who is going to"
+        }
+      ],
+      "acceptedAnswers": [
+        "How often do you"
+      ],
+      "explanation": {
+        "zh-TW": "回答是頻率（每週三次），且後面是原形動詞 `work out`，對應 Pattern 11：`How often do you + 原形動詞...?`",
+        "zh-CN": "回答是频率（每周三次），且后面是原形动词 `work out`，对应 Pattern 11：`How often do you + 原形动词...?`",
+        "en": "'Three times a week' expresses frequency, matching 'How often do you + base verb?'",
+        "ja": "頻度（週3回）を答えているので「How often do you ＋ 原形?」が正解です。",
+        "th": "คำตอบบอกความถี่ (สัปดาห์ละ 3 ครั้ง) ตรงกับ How often do you + V.1?"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 11 · How often do you + V?",
+        "zh-CN": "Pattern 11 · How often do you + V?",
+        "en": "Pattern 11 · How often do you + V?",
+        "ja": "Pattern 11 · How often do you ＋ V?",
+        "th": "Pattern 11 · How often do you + V.1?"
+      },
+      "tip": {
+        "zh-TW": "記住頻率回答詞：every day / twice a week / once a month / rarely / never。",
+        "zh-CN": "记住频率回答词：every day / twice a week / once a month / rarely / never。",
+        "en": "Frequency answers: every day, twice a week, once a month, rarely.",
+        "ja": "頻度の返答：every day / twice a week / once a month / rarely。",
+        "th": "คำตอบบอกความถี่: every day / twice a week / once a month / rarely"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Pattern 11 (p.13)"
+    },
+    {
+      "id": "pe-m2-07",
+      "moduleSlug": "everyday-questions",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P6】下面這句問人生經歷的句子動詞形態寫錯了，請選出完全正確的一句：",
+        "zh-CN": "【高危错句诊断 · P6】下面这句问人生经历的句子动词形态写错了，请选出完全正确的一句：",
+        "en": "[Error Fix · P6] Fix the verb form mistake after \"Have you ever\":",
+        "ja": "【誤文訂正 · P6】Have you ever の後ろの動詞の形を正しく直した文はどれ？",
+        "th": "[แก้ประโยคผิด · P6] แก้รูปกริยาหลัง Have you ever ให้ถูกต้อง:"
+      },
+      "contextSentence": "❌ Have you ever ate raw oysters?",
+      "options": [
+        {
+          "value": "A",
+          "label": "Have you ever eaten raw oysters?"
+        },
+        {
+          "value": "B",
+          "label": "Have you ever eat raw oysters?"
+        },
+        {
+          "value": "C",
+          "label": "Did you ever eaten raw oysters?"
+        },
+        {
+          "value": "D",
+          "label": "Have you ever eating raw oysters?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "eat 的三態是 `eat — ate — eaten`！`Have you ever` 是現在完成式，必須用第三態過去分詞 `eaten`（不是過去式 `ate` 或原形 `eat`）！",
+        "zh-CN": "eat 的三态是 `eat — ate — eaten`！`Have you ever` 是现在完成时，必须用第三态过去分词 `eaten`（不是过去式 `ate` 或原形 `eat`）！",
+        "en": "eat — ate — eaten! 'Have you ever' requires the past participle 'eaten' (A), not simple past 'ate'.",
+        "ja": "eat–ate–eaten！Have you ever の後は必ず過去分詞 eaten（A）を使います。",
+        "th": "eat–ate–eaten! Have you ever ต้องตามด้วยกริยาช่อง 3 คือ eaten (ข้อ A) ไม่ใช่ช่อง 2 ate"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · Have you ever + 過去分詞",
+        "zh-CN": "排雷 · Have you ever + 过去分词",
+        "en": "Error Fix · Have you ever + V-pp",
+        "ja": "誤文訂正 · Have you ever ＋ 過去分詞",
+        "th": "แก้จุดผิด · Have you ever + V.3"
+      },
+      "tip": {
+        "zh-TW": "常考不規則過去分詞：eaten / seen / been / driven / spoken / ridden / written！",
+        "zh-CN": "常考不规则过去分词：eaten / seen / been / driven / spoken / ridden / written！",
+        "en": "Key past participles: eaten, seen, been, driven, spoken, written.",
+        "ja": "頻出不規則変化：eaten / seen / been / driven / spoken / written！",
+        "th": "กริยาช่อง 3 ที่ใช้บ่อย: eaten / seen / been / driven / spoken / written"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Pattern 6 (p.8)"
+    },
+    {
+      "id": "pe-m2-08",
+      "moduleSlug": "everyday-questions",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P10】檢查 `When was the last time...` 後面的時態與語序，哪一句完全正確？",
+        "zh-CN": "【高危错句诊断 · P10】检查 `When was the last time...` 后面的时态与语序，哪一句完全正确？",
+        "en": "[Error Fix · P10] Check tense and word order after \"When was the last time...\":",
+        "ja": "【誤文訂正 · P10】When was the last time の後の時制と語順が正しい文はどれ？",
+        "th": "[แก้ประโยคผิด · P10] ตรวจ tense และลำดับคำหลัง When was the last time ข้อใดถูกที่สุด?"
+      },
+      "contextSentence": "❌ When was the last time did you see your cousin?",
+      "options": [
+        {
+          "value": "A",
+          "label": "When was the last time you saw your cousin?"
+        },
+        {
+          "value": "B",
+          "label": "When was the last time you see your cousin?"
+        },
+        {
+          "value": "C",
+          "label": "When was the last time did you saw your cousin?"
+        },
+        {
+          "value": "D",
+          "label": "When is the last time you saw your cousin?"
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "前面 `When WAS` 已經完成疑問倒裝，後面的 `(that) you saw your cousin` 是修飾 time 的子句，要用【陳述語序 + 一般過去式】`you saw`，千萬別再塞一個 `did`！",
+        "zh-CN": "前面 `When WAS` 已经完成疑问倒装，后面的 `(that) you saw your cousin` 是修饰 time 的从句，要用【陈述语序 + 一般过去时】`you saw`，千万别再塞一个 `did`！",
+        "en": "'When was' is already the question! The clause that follows uses normal statement order in Simple Past: 'you saw your cousin' (no extra 'did')!",
+        "ja": "When was がすでに疑問文なので、後ろは平叙文語順＋過去形（you saw）にします。did を重ねるのはNG！",
+        "th": "When was เป็นรูปคำถามอยู่แล้ว ส่วนที่ตามหลังต้องเรียงแบบประโยคบอกเล่า + กริยาช่อง 2 (you saw) ห้ามใส่ did ซ้ำ!"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · When was the last time + 陳述過去式",
+        "zh-CN": "排雷 · When was the last time + 陈述过去时",
+        "en": "Error Fix · Statement Order After \"the last time\"",
+        "ja": "誤文訂正 · the last time の後ろは平叙語順＋過去形",
+        "th": "แก้จุดผิด · หลัง the last time ใช้บอกเล่า + V.2"
+      },
+      "tip": {
+        "zh-TW": "公式：When was the last time + 主語 + 過去式動詞（沒有 did）！",
+        "zh-CN": "公式：When was the last time + 主语 + 过去时动词（没有 did）！",
+        "en": "Formula: When was the last time + Subject + Past Verb (NO \"did\")!",
+        "ja": "公式：When was the last time ＋ 主語 ＋ 過去形（did なし）！",
+        "th": "สูตร: When was the last time + ประธาน + กริยาช่อง 2 (ไม่มี did)"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Pattern 10 (p.12)"
+    },
+    {
+      "id": "pe-m2-09",
+      "moduleSlug": "everyday-questions",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語法變形填空 · P6】填入動詞 `ride` 的正確形態（提示：ride 的過去分詞）：",
+        "zh-CN": "【语法变形填空 · P6】填入动词 `ride` 的正确形态（提示：ride 的过去分词）：",
+        "en": "[Verb Form Fill-in · P6] Type the correct form of \"ride\" in this experience question:",
+        "ja": "【動詞変化穴埋め · P6】動詞 ride を適切な形にして入力しましょう：",
+        "th": "[เติมรูปกริยา · P6] พิมพ์รูปที่ถูกต้องของคำว่า ride ในคำถามประสบการณ์:"
+      },
+      "contextSentence": "Have you ever ______ a horse on the beach?",
+      "acceptedAnswers": [
+        "ridden"
+      ],
+      "explanation": {
+        "zh-TW": "ride 的三態變化為 `ride — rode — ridden`。`Have you ever` 後接過去分詞 `ridden`！",
+        "zh-CN": "ride 的三态变化为 `ride — rode — ridden`。`Have you ever` 后接过去分词 `ridden`！",
+        "en": "ride — rode — ridden! 'Have you ever ridden a horse on the beach?'",
+        "ja": "ride–rode–ridden！Have you ever の後ろは過去分詞 ridden です。",
+        "th": "ride — rode — ridden! หลัง Have you ever ต้องใช้ช่อง 3 คือ ridden"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 6 · 不規則過去分詞 (ridden)",
+        "zh-CN": "Pattern 6 · 不规则过去分词 (ridden)",
+        "en": "Pattern 6 · Irregular Past Participle (ridden)",
+        "ja": "Pattern 6 · 不規則過去分詞 (ridden)",
+        "th": "Pattern 6 · กริยาช่อง 3 เปลี่ยนรูป (ridden)"
+      },
+      "tip": {
+        "zh-TW": "順便記住雙胞胎變化：ride–rode–ridden / write–wrote–written / drive–drove–driven！",
+        "zh-CN": "顺便记住双胞胎变化：ride–rode–ridden / write–wrote–written / drive–drove–driven！",
+        "en": "Same family: ride–rode–ridden, write–wrote–written, drive–drove–driven!",
+        "ja": "同じ仲間：ride–rode–ridden / write–wrote–written / drive–drove–driven！",
+        "th": "ตระกูลเดียวกัน: ride–rode–ridden / write–wrote–written / drive–drove–driven"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Pattern 6 (p.8)"
+    },
+    {
+      "id": "pe-m2-10",
+      "moduleSlug": "everyday-questions",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語法變形填空 · P7】填入動詞 `move` 的正確形態（留意前面是介系詞 of！）：",
+        "zh-CN": "【语法变形填空 · P7】填入动词 `move` 的正确形态（留意前面是介词 of！）：",
+        "en": "[Verb Form Fill-in · P7] Type the right form of \"move\" after the preposition \"of\":",
+        "ja": "【動詞変化穴埋め · P7】前置詞 of の後ろに合う move の形を入力しましょう：",
+        "th": "[เติมรูปกริยา · P7] พิมพ์รูปที่ถูกต้องของ move หลังบุพบท of:"
+      },
+      "contextSentence": "What do you think of ______ to a smaller town someday?",
+      "acceptedAnswers": [
+        "moving"
+      ],
+      "explanation": {
+        "zh-TW": "介系詞 `of` 後面動詞要去 e 加 ing → `moving`（What do you think of moving to a smaller town someday?）。",
+        "zh-CN": "介词 `of` 后面动词要去 e 加 ing → `moving`（What do you think of moving to a smaller town someday?）。",
+        "en": "After 'of', change 'move' to gerund 'moving' (drop silent 'e' + 'ing').",
+        "ja": "前置詞 of の後ろなので move の e を取って -ing → moving！",
+        "th": "หลัง of ต้องเปลี่ยน move เป็น moving (ตัด e แล้วเติม ing)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 7 · of + V-ing",
+        "zh-CN": "Pattern 7 · of + V-ing",
+        "en": "Pattern 7 · of + V-ing",
+        "ja": "Pattern 7 · of ＋ V-ing",
+        "th": "Pattern 7 · of + V-ing"
+      },
+      "tip": {
+        "zh-TW": "去不發音的 e 再加 ing：move→moving, live→living, take→taking。",
+        "zh-CN": "去不发音的 e 再加 ing：move→moving, live→living, take→taking。",
+        "en": "Drop silent -e before -ing: move→moving, live→living.",
+        "ja": "語末の e を落として -ing：move→moving / live→living。",
+        "th": "ตัด e ที่ไม่ออกเสียงก่อนเติม ing: move→moving, live→living"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Pattern 7 (p.9)"
+    },
+    {
+      "id": "pe-m2-11",
+      "moduleSlug": "everyday-questions",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【口語詞塊拼裝 · P8】拼出自然口語問句：「記住新英文單字最好的方法是什麼？」",
+        "zh-CN": "【口语词块拼装 · P8】拼出自然口语问句：“记住新英文单词最好的方法是什么？”",
+        "en": "[Chunk Assembly · P8] Assemble the natural question asking for the best vocabulary method:",
+        "ja": "【語塊組み立て · P8】「新しい英単語を覚える一番いい方法は何ですか？」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำ · P8] เรียงประโยคคำถาม \"วิธีที่ดีที่สุดในการจำคำศัพท์ใหม่คืออะไร?\":"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：記憶新單字最好的方法是什麼？",
+        "zh-CN": "目标句意：记忆新单词最好的方法是什么？",
+        "en": "Target meaning: Ask for the best way to remember new words.",
+        "ja": "目標の意味：新単語を覚える最良の方法を尋ねる。",
+        "th": "ความหมายเป้าหมาย: ถามวิธีที่ดีที่สุดในการจำคำศัพท์ใหม่"
+      },
+      "options": [
+        {
+          "value": "What's the best way",
+          "label": "What's the best way"
+        },
+        {
+          "value": "to remember",
+          "label": "to remember"
+        },
+        {
+          "value": "new English words?",
+          "label": "new English words?"
+        }
+      ],
+      "acceptedAnswers": [
+        "What's the best way to remember new English words?"
+      ],
+      "explanation": {
+        "zh-TW": "標準口語順序：`What's the best way` + `to remember` + `new English words?`",
+        "zh-CN": "标准口语顺序：`What's the best way` + `to remember` + `new English words?`",
+        "en": "Natural flow: \"What's the best way | to remember | new English words?\"",
+        "ja": "語順：What's the best way / to remember / new English words?",
+        "th": "ลำดับที่ถูกต้อง: What's the best way / to remember / new English words?"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 8 · 口語詞塊拼裝",
+        "zh-CN": "Pattern 8 · 口语词块拼装",
+        "en": "Pattern 8 · Spoken Chunk Assembly",
+        "ja": "Pattern 8 · 語塊組み立て",
+        "th": "Pattern 8 · เรียงกลุ่มคำพูด"
+      },
+      "tip": {
+        "zh-TW": "把 What's-the-best-way-to 當作固定起手式，後面隨意替換動詞！",
+        "zh-CN": "把 What's-the-best-way-to 当作固定起手式，后面随意替换动词！",
+        "en": "Swap any base verb after \"What's the best way to...\"!",
+        "ja": "「What's the best way to」の後ろに好きな動詞原形を入れるだけ！",
+        "th": "จำ \"What's the best way to\" เป็นชุดแล้วเปลี่ยนกริยาช่อง 1 ด้านหลังได้เลย"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Pattern 8 (p.10)"
+    },
+    {
+      "id": "pe-m2-12",
+      "moduleSlug": "everyday-questions",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【情境轉換寫作 · P10】請用 Pattern 10（When was the last time...）詢問朋友「你上次看醫生是什麼時候？」（提示：saw a doctor）：",
+        "zh-CN": "【情境转换写作 · P10】请用 Pattern 10（When was the last time...）询问朋友“你上次看医生是什么时候？”（提示：saw a doctor）：",
+        "en": "[Scenario Rewrite · P10] Ask a friend using \"When was the last time...\" + \"saw a doctor\":",
+        "ja": "【場面英作文 · P10】When was the last time... と saw a doctor を使って「最後に医者に行ったのはいつ？」と書きましょう：",
+        "th": "[ฝึกเขียนตามสถานการณ์ · P10] ถามเพื่อนด้วย When was the last time... + saw a doctor:"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：詢問對方上次看醫生的時間（記住不要加 did！）。",
+        "zh-CN": "情境：询问对方上次看医生的时间（记住不要加 did！）。",
+        "en": "Scenario: Ask when they last saw a doctor (remember: NO \"did\"!).",
+        "ja": "場面：最後に病院へ行った時期を尋ねる（did は入れない！）。",
+        "th": "สถานการณ์: ถามว่าไปหาหมอครั้งล่าสุดเมื่อไหร่ (ห้ามใส่ did!)"
+      },
+      "acceptedAnswers": [
+        "When was the last time you saw a doctor?",
+        "When was the last time that you saw a doctor?",
+        "When was the last time you went to a doctor?"
+      ],
+      "explanation": {
+        "zh-TW": "最自然道地寫法：`When was the last time you saw a doctor?`（省略 that 最常見，動詞用過去式 saw，絕不加 did！）。",
+        "zh-CN": "最自然地道写法：`When was the last time you saw a doctor?`（省略 that 最常见，动词用过去式 saw，绝不加 did！）。",
+        "en": "Natural native form: 'When was the last time you saw a doctor?' (No 'did', past tense 'saw'!).",
+        "ja": "自然な表現：「When was the last time you saw a doctor?」（did なし、過去形 saw！）。",
+        "th": "ประโยคที่ถูกต้องและเป็นธรรมชาติ: When was the last time you saw a doctor?"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 10 · 情境造句實戰",
+        "zh-CN": "Pattern 10 · 情境造句实战",
+        "en": "Pattern 10 · Real-Life Question Writing",
+        "ja": "Pattern 10 · 実践英作文",
+        "th": "Pattern 10 · ฝึกเขียนคำถามใช้งานจริง"
+      },
+      "tip": {
+        "zh-TW": "檢查兩點：有沒有誤加 did？動詞是不是過去式 saw？",
+        "zh-CN": "检查两点：有没有误加 did？动词是不是过去式 saw？",
+        "en": "2-point check: No \"did\" + past verb \"saw\".",
+        "ja": "チェック2点：did が入っていないか？過去形 saw になっているか？",
+        "th": "เช็ก 2 จุด: ไม่มี did และใช้กริยาช่อง 2 saw"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Pattern 10 (p.12)"
+    },
+    {
+      "id": "pe-m3-01",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P12】朋友面試前超緊張，你想很有把握地鼓勵他「我敢肯定你會表現得很棒！」：",
+        "zh-CN": "【真实情境选句 · P12】朋友面试前超紧张，你想很有把握地鼓励他“我敢肯定你会表现得很棒！”：",
+        "en": "[Real Scenario · P12] Your friend is nervous before an interview. Express warm confidence:",
+        "ja": "【場面選択 · P12】面接前で緊張する友達に「絶対にうまくいくよ！」と励ます表現は？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P12] เพื่อนตื่นเต้นก่อนสัมภาษณ์งาน อยากให้กำลังใจอย่างมั่นใจ:"
+      },
+      "contextSentence": "Don't worry about the interview. ______ you'll do great!",
+      "options": [
+        {
+          "value": "I'm sure",
+          "label": "I'm sure"
+        },
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        },
+        {
+          "value": "I fail to",
+          "label": "I fail to"
+        }
+      ],
+      "acceptedAnswers": [
+        "I'm sure"
+      ],
+      "explanation": {
+        "zh-TW": "`I'm sure (that) + 完整子句` 用來表達高度把握與肯定鼓勵（口語中常省略 that）！",
+        "zh-CN": "`I'm sure (that) + 完整从句` 用来表达高度把握与肯定鼓励（口语中常省略 that）！",
+        "en": "\"I'm sure (that) + clause\" expresses warm certainty and reassurance ('that' is usually dropped in speech).",
+        "ja": "「I'm sure (that) ＋ 文」は強い確信や安心感を与える定番フレーズです（that はよく省略）。",
+        "th": "I'm sure (that) + ประโยค ใช้แสดงความมั่นใจและให้กำลังใจอย่างอบอุ่น (มักละ that ในภาษาพูด)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 12 · I'm sure + 子句",
+        "zh-CN": "Pattern 12 · I'm sure + 从句",
+        "en": "Pattern 12 · I'm sure + Clause",
+        "ja": "Pattern 12 · I'm sure ＋ 文",
+        "th": "Pattern 12 · I'm sure + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "鼓勵別人必備：I'm sure everything will work out / I'm sure you'll love it!",
+        "zh-CN": "鼓励别人必备：I'm sure everything will work out / I'm sure you'll love it!",
+        "en": "Great reassurance: \"I'm sure everything will work out!\"",
+        "ja": "励ましの定番：I'm sure everything will work out!",
+        "th": "ประโยคให้กำลังใจยอดฮิต: I'm sure everything will work out!"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Pattern 12 (p.14)"
+    },
+    {
+      "id": "pe-m3-02",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P13】第一次嚐到抹茶拿鐵，覺得意外地合胃口，想自然地說「我想我還挺喜歡這個的」：",
+        "zh-CN": "【真实情境选句 · P13】第一次尝到抹茶拿铁，觉得意外地合胃口，想自然地说“我想我还挺喜欢这个的”：",
+        "en": "[Real Scenario · P13] Tasting matcha latte for the first time and pleasantly realizing you enjoy it:",
+        "ja": "【場面選択 · P13】初めて飲んだ抹茶ラテが意外と美味しくて「これ気に入ったかも」と言うときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P13] เพิ่งลองชิมมัทฉะลาเต้ครั้งแรกแล้วรู้สึกว่าชอบมากกว่าที่คิด:"
+      },
+      "contextSentence": "Hmm, that's surprisingly smooth! ______ this drink.",
+      "options": [
+        {
+          "value": "I think I like",
+          "label": "I think I like"
+        },
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
+        },
+        {
+          "value": "I have something to",
+          "label": "I have something to"
+        }
+      ],
+      "acceptedAnswers": [
+        "I think I like"
+      ],
+      "explanation": {
+        "zh-TW": "`I think I like + N / V-ing` 表達「（剛接觸／正在體會）我想我挺喜歡……」的語氣，比生硬的 \"I like it.\" 更生動真實！",
+        "zh-CN": "`I think I like + N / V-ing` 表达“（刚接触/正在体会）我想我挺喜欢……”的语气，比生硬的 \"I like it.\" 更生动真实！",
+        "en": "'I think I like...' captures that fresh moment of discovering you enjoy something—much more natural than a flat 'I like it.'",
+        "ja": "「I think I like…」は、初めて試して「あ、これ好きかも」と気づいた瞬間の自然なニュアンスを出せます！",
+        "th": "I think I like... สื่ออารมณ์ตอนเพิ่งลองแล้วรู้สึกว่า \"เออ ฉันว่าฉันชอบนะ\" ได้เป็นธรรมชาติมาก"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 13 · I think I like...",
+        "zh-CN": "Pattern 13 · I think I like...",
+        "en": "Pattern 13 · I think I like...",
+        "ja": "Pattern 13 · I think I like...",
+        "th": "Pattern 13 · I think I like..."
+      },
+      "tip": {
+        "zh-TW": "加個 \"I think\" 立刻增加「剛發覺、真誠體會」的口語感！",
+        "zh-CN": "加个 \"I think\" 立刻增加“刚发觉、真诚体会”的口语感！",
+        "en": "Adding \"I think\" gives a genuine, thoughtful spoken tone.",
+        "ja": "I think を添えるだけで会話らしい柔らかさが出ます。",
+        "th": "เติม I think นำหน้าช่วยให้ฟังดูเป็นธรรมชาติและจริงใจขึ้น"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Pattern 13 (p.15)"
+    },
+    {
+      "id": "pe-m3-03",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P14】面對一場千載難逢的極光之旅，你感嘆「這輩子我可能再也不會看到這麼美的景色了」：",
+        "zh-CN": "【真实情境选句 · P14】面对一场千载难逢的极光之旅，你感叹“这辈子我可能再也不会看到这么美的景色了”：",
+        "en": "[Real Scenario · P14] Watching the Northern Lights, you feel this may be a once-in-a-lifetime sight:",
+        "ja": "【場面選択 · P14】オーロラを見て「こんな絶景は二度と見られないかもしれない」と感動するときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P14] ชมแสงเหนือแล้วรู้สึกว่าทั้งชีวิตนี้อาจไม่มีโอกาสเห็นภาพสวยแบบนี้อีก:"
+      },
+      "contextSentence": "Take plenty of photos! ______ see a sky this beautiful again.",
+      "options": [
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I'm sure to",
+          "label": "I'm sure to"
+        },
+        {
+          "value": "I just wanted to",
+          "label": "I just wanted to"
+        },
+        {
+          "value": "I have something to",
+          "label": "I have something to"
+        }
+      ],
+      "acceptedAnswers": [
+        "I may never"
+      ],
+      "explanation": {
+        "zh-TW": "`I may never + 原形動詞` 意為「我可能永遠不會／再也不會……」，常用來表達把握當下（I may never get another chance）或坦承某事極難做到（I may never understand...）。",
+        "zh-CN": "`I may never + 原形动词` 意为“我可能永远不会/再也不会……”，常用来表达把握当下（I may never get another chance）或坦承某事极难做到（I may never understand...）。",
+        "en": "'I may never + base verb' expresses a rare once-in-a-lifetime moment or something unlikely to happen again.",
+        "ja": "「I may never ＋ 動詞原形」は「二度と〜できないかもしれない（貴重な機会）」を表す感情豊かな表現です。",
+        "th": "I may never + V.1 แปลว่า \"ฉันอาจจะไม่มีวัน...อีกเลย\" ใช้เน้นโอกาสหายากหรือสิ่งที่อาจไม่เกิดขึ้นอีก"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 14 · I may never + V",
+        "zh-CN": "Pattern 14 · I may never + V",
+        "en": "Pattern 14 · I may never + V",
+        "ja": "Pattern 14 · I may never ＋ 原形",
+        "th": "Pattern 14 · I may never + V.1"
+      },
+      "tip": {
+        "zh-TW": "高頻句：I may never get another chance like this!（注意 may 後接原形動詞！）",
+        "zh-CN": "高频句：I may never get another chance like this!（注意 may 后接原形动词！）",
+        "en": "Classic line: \"I may never get another chance like this!\" (modal \"may\" + base verb)",
+        "ja": "定番：I may never get another chance!（may＋原形）",
+        "th": "ประโยคยอดฮิต: I may never get another chance like this! (may + V.1)"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Pattern 14 (p.16)"
+    },
+    {
+      "id": "pe-m3-04",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高情商委婉拒絕 · P15】同事邀你去看恐怖片，但你其實不太喜歡——比起直接說 \"I hate horror movies\"，哪句更委婉得體？",
+        "zh-CN": "【高情商委婉拒绝 · P15】同事邀你去看恐怖片，但你其实不太喜欢——比起直接说 \"I hate horror movies\"，哪句更委婉得体？",
+        "en": "[Polite Softening · P15] A coworker invites you to a horror movie, which isn't your thing. Which sounds polite and natural?",
+        "ja": "【柔らかい断り方 · P15】ホラー映画に誘われましたが苦手です。角を立てずに伝えるなら？",
+        "th": "[ปฏิเสธอย่างนุ่มนวล · P15] เพื่อนชวนดูหนังสยองขวัญแต่คุณไม่ค่อยชอบ ข้อใดฟังดูสุภาพและเป็นธรรมชาติที่สุด?"
+      },
+      "contextSentence": "Thanks for asking, though ______ into horror movies.",
+      "options": [
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        },
+        {
+          "value": "I'm sure",
+          "label": "I'm sure"
+        },
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
+        },
+        {
+          "value": "I just wanted to",
+          "label": "I just wanted to"
+        }
+      ],
+      "acceptedAnswers": [
+        "I'm not really"
+      ],
+      "explanation": {
+        "zh-TW": "`I'm not really + 形容詞 / into + N`（「我不太……／不太感興趣」）是英語母語者最常用的委婉軟化語氣！比直接說 `I don't like` 或 `I hate` 禮貌得多。",
+        "zh-CN": "`I'm not really + 形容词 / into + N`（“我不太……/不太感兴趣”）是英语母语者最常用的委婉软化语气！比直接说 `I don't like` 或 `I hate` 礼貌得多。",
+        "en": "\"I'm not really + adj / into + N\" softens a refusal gracefully—much friendlier than bluntly saying 'I hate it.'",
+        "ja": "「I'm not really (into … / hungry / sure)」は直接的な否定を和らげるネイティブ必須のクッション表現です！",
+        "th": "I'm not really (+ adj / into + N) ช่วยลดความแข็งกระด้างเวลาปฏิเสธ ฟังดูสุภาพกว่า I hate / I don't like มาก"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 15 · I'm not really...",
+        "zh-CN": "Pattern 15 · I'm not really...",
+        "en": "Pattern 15 · I'm not really... (Softening)",
+        "ja": "Pattern 15 · I'm not really...（緩和）",
+        "th": "Pattern 15 · I'm not really... (นุ่มนวล)"
+      },
+      "tip": {
+        "zh-TW": "萬用委婉表達：I'm not really hungry / I'm not really sure / I'm not really into spicy food.",
+        "zh-CN": "万用委婉表达：I'm not really hungry / I'm not really sure / I'm not really into spicy food.",
+        "en": "Everyday softeners: not really hungry / not really sure / not really into...",
+        "ja": "定番：not really hungry / sure / into…",
+        "th": "ใช้ได้บ่อยมาก: not really hungry / sure / into..."
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "Pattern 15 (p.17)"
+    },
+    {
+      "id": "pe-m3-05",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【高情商開場白 · P16】你打電話給老師，只是想簡單確認明天的上課教室，不想顯得太突兀，哪個開場最自然？",
+        "zh-CN": "【高情商开场白 · P16】你打电话给老师，只是想简单确认明天的上课教室，不想显得太突兀，哪个开场最自然？",
+        "en": "[Polite Opener · P16] You call someone briefly just to double-check tomorrow's meeting room:",
+        "ja": "【丁寧な切り出し · P16】電話で「明日の教室を確認したかっただけなのですが」と控えめに切り出すときは？",
+        "th": "[เปิดบทสนทนาอย่างสุภาพ · P16] โทรไปแค่เพื่อเช็กห้องเรียนพรุ่งนี้ อยากเกริ่นอย่างนุ่มนวลไม่ให้ดูรบกวน:"
+      },
+      "contextSentence": "Hi Ms. Lin, ______ check which room tomorrow's class is in.",
+      "options": [
+        {
+          "value": "I just wanted to",
+          "label": "I just wanted to"
+        },
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        },
+        {
+          "value": "I think I like",
+          "label": "I think I like"
+        }
+      ],
+      "acceptedAnswers": [
+        "I just wanted to"
+      ],
+      "explanation": {
+        "zh-TW": "`I just wanted to + V` 使用過去式 `wanted` 並不是指過去，而是英語中極重要的【委婉禮貌語氣】（我只是想簡單……一下），常用於打電話、發郵件、道謝或提醒！",
+        "zh-CN": "`I just wanted to + V` 使用过去式 `wanted` 并不是指过去，而是英语中极重要的【委婉礼貌语气】（我只是想简单……一下），常用于打电话、发邮件、道谢或提醒！",
+        "en": "In 'I just wanted to + V', past tense 'wanted' is a politeness softener—not past time! Ideal for calls, emails, quick checks, and thank-yous.",
+        "ja": "「I just wanted to ＋ 原形」の過去形 wanted は丁寧さのクッション！電話・メール・お礼の切り出しに超頻出です。",
+        "th": "I just wanted to + V.1 ใช้รูปอดีต wanted เพื่อทำให้น้ำเสียงสุภาพและถ่อมตัว (ไม่ใช่เรื่องอดีต) เหมาะมากเวลาโทรหรือส่งอีเมล"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 16 · I just wanted to + V",
+        "zh-CN": "Pattern 16 · I just wanted to + V",
+        "en": "Pattern 16 · I just wanted to + V",
+        "ja": "Pattern 16 · I just wanted to ＋ V",
+        "th": "Pattern 16 · I just wanted to + V.1"
+      },
+      "tip": {
+        "zh-TW": "發訊息／打電話黃金開頭：I just wanted to say thank you / check / remind you!",
+        "zh-CN": "发消息/打电话黄金开头：I just wanted to say thank you / check / remind you!",
+        "en": "Golden opener for emails & calls: \"I just wanted to check / say thanks / let you know...\"",
+        "ja": "メール・電話の黄金フレーズ：I just wanted to check / say thank you!",
+        "th": "ประโยคเปิดอีเมล/โทรศัพท์ชั้นเยี่ยม: I just wanted to check / say thank you!"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Pattern 16 (p.18)"
+    },
+    {
+      "id": "pe-m3-06",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P17】你聽朋友說那家新開的拉麵店超好吃，但自己還沒去吃過，想聊這個話題：",
+        "zh-CN": "【真实对话 · P17】你听朋友说那家新开的拉面店超好吃，但自己还没去吃过，想聊这个话题：",
+        "en": "[Dialogue · P17] You haven't tried the new ramen shop yet, but friends say it's amazing:",
+        "ja": "【会話 · P17】自分はまだ行っていませんが「新しいラーメン屋が美味しいって聞いたよ」と伝えるときは？",
+        "th": "[บทสนทนา · P17] ยังไม่เคยไปกินร้านราเมนเปิดใหม่เอง แต่ได้ยินมาว่าอร่อยมาก:"
+      },
+      "contextSentence": "______ the new ramen shop on Main Street has amazing broth. Let's try it!",
+      "options": [
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
+        },
+        {
+          "value": "I have something to",
+          "label": "I have something to"
+        },
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        }
+      ],
+      "acceptedAnswers": [
+        "I've heard that"
+      ],
+      "explanation": {
+        "zh-TW": "`I've heard that + 完整子句`（我聽說……）用於引出自己從別人或新聞聽來的資訊，既自然又能開啟新話題！",
+        "zh-CN": "`I've heard that + 完整从句`（我听说……）用于引出自己从别人或新闻听来的信息，既自然又能开启新话题！",
+        "en": "\"I've heard that + clause\" naturally introduces news, recommendations, or things you learned from others.",
+        "ja": "「I've heard that ＋ 文」は人から聞いた話や評判を話題に出すときの自然な表現です。",
+        "th": "I've heard that + ประโยค แปลว่า \"ฉันได้ยินมาว่า...\" ใช้เปิดประเด็นเล่าข่าวหรือรีวิวที่ได้ยินมา"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 17 · I've heard that + 子句",
+        "zh-CN": "Pattern 17 · I've heard that + 从句",
+        "en": "Pattern 17 · I've heard that + Clause",
+        "ja": "Pattern 17 · I've heard that ＋ 文",
+        "th": "Pattern 17 · I've heard that + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "注意是完成式 I've heard（= I have heard，聽到並且現在仍記得），比 I hear 更地道！",
+        "zh-CN": "注意是完成时 I've heard（= I have heard，听到并且现在仍记得），比 I hear 更地道！",
+        "en": "I've heard (= I have heard) sounds more natural for news you've come across.",
+        "ja": "I've heard（＝I have heard）で「〜と聞いているよ」。",
+        "th": "I've heard (= I have heard) ฟังดูเป็นธรรมชาติมากเวลาเล่าเรื่องที่ได้ยินมา"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Pattern 17 (p.19)"
+    },
+    {
+      "id": "pe-m3-07",
+      "moduleSlug": "opinions-and-softening",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實對話 · P18】你有一個重要消息要告訴家人，先吸引大家注意：「我有一件重要的事要告訴你們」：",
+        "zh-CN": "【真实对话 · P18】你有一个重要消息要告诉家人，先吸引大家注意：“我有一件重要的事要告诉你们”：",
+        "en": "[Dialogue · P18] You have exciting news to share with your family and want their attention:",
+        "ja": "【会話 · P18】家族に大事なニュースがあるとき「みんなに言いたいことがあるんだ」と言うなら？",
+        "th": "[บทสนทนา · P18] มีข่าวสำคัญจะบอกครอบครัว อยากเกริ่นให้ทุกคนตั้งใจฟัง:"
+      },
+      "contextSentence": "Hey everyone, ______ tell you—I got accepted into the program!",
+      "options": [
+        {
+          "value": "I have something to",
+          "label": "I have something to"
+        },
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
+        },
+        {
+          "value": "I may never",
+          "label": "I may never"
+        },
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        }
+      ],
+      "acceptedAnswers": [
+        "I have something to"
+      ],
+      "explanation": {
+        "zh-TW": "`I have something (+ 形容詞) to + V` 常用來鄭重或興奮地引出下文：something to tell you / show you / ask you / share with you！",
+        "zh-CN": "`I have something (+ 形容词) to + V` 常用来郑重或兴奋地引出下文：something to tell you / show you / ask you / share with you！",
+        "en": "'I have something to + V' introduces news or a topic smoothly: something to tell/show/ask/share!",
+        "ja": "「I have something to ＋ 動詞原形」は「言いたいこと・見せたいもの・聞きたいことがある」の定番表現！",
+        "th": "I have something to + V.1 ใช้เกริ่นก่อนบอกข่าวหรือถาม เช่น something to tell/show/ask you"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 18 · I have something to + V",
+        "zh-CN": "Pattern 18 · I have something to + V",
+        "en": "Pattern 18 · I have something to + V",
+        "ja": "Pattern 18 · I have something to ＋ V",
+        "th": "Pattern 18 · I have something to + V.1"
+      },
+      "tip": {
+        "zh-TW": "對比：疑問句用 anything（Pattern 5: Do you have anything to...?），肯定句用 something（Pattern 18: I have something to...）！",
+        "zh-CN": "对比：疑问句用 anything（Pattern 5: Do you have anything to...?），肯定句用 something（Pattern 18: I have something to...）！",
+        "en": "Question = anything (P5) | Statement = something (P18)!",
+        "ja": "疑問文＝anything（P5）／ 肯定文＝something（P18）！",
+        "th": "คำถาม = anything (P5) | บอกเล่า = something (P18)!"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Pattern 18 (p.20)"
+    },
+    {
+      "id": "pe-m3-08",
+      "moduleSlug": "opinions-and-softening",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P18】形容詞修飾 something 時應該放在前面還是後面？選出語序完全正確的一句：",
+        "zh-CN": "【高危错句诊断 · P18】形容词修饰 something 时应该放在前面还是后面？选出语序完全正确的一句：",
+        "en": "[Error Fix · P18] Where does the adjective \"important\" go with \"something\"? Pick the right sentence:",
+        "ja": "【誤文訂正 · P18】something を形容詞 important で修飾するときの正しい語順は？",
+        "th": "[แก้ประโยคผิด · P18] คำคุณศัพท์ important ต้องวางไว้ตรงไหนเมื่อขยาย something?"
+      },
+      "contextSentence": "❌ I have important something to discuss with you.",
+      "options": [
+        {
+          "value": "A",
+          "label": "I have something important to discuss with you."
+        },
+        {
+          "value": "B",
+          "label": "I have an important something to discuss with you."
+        },
+        {
+          "value": "C",
+          "label": "I have something important discussing with you."
+        },
+        {
+          "value": "D",
+          "label": "I have something to important discuss with you."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "不定代名詞（something / anything / nothing）被形容詞修飾時，**形容詞永遠放在後面** → `something important` + `to discuss`（A 項）！",
+        "zh-CN": "不定代词（something / anything / nothing）被形容词修饰时，**形容词永远放在后面** → `something important` + `to discuss`（A 项）！",
+        "en": "Adjectives ALWAYS come AFTER indefinite pronouns (something/anything/nothing): 'something important to discuss' (A).",
+        "ja": "something / anything / nothing を修飾する形容詞は必ず【後ろ】に置きます：something important to discuss（A）！",
+        "th": "คำคุณศัพท์ที่ขยาย something/anything/nothing ต้องวางไว้ข้างหลังเสมอ: something important to discuss (ข้อ A)"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · something + adj + to V",
+        "zh-CN": "排雷 · something + adj + to V",
+        "en": "Error Fix · something + adj + to V",
+        "ja": "誤文訂正 · something ＋ 形容詞 ＋ to V",
+        "th": "แก้จุดผิด · something + adj + to V.1"
+      },
+      "tip": {
+        "zh-TW": "順口溜：something / anything 站前面，形容詞跟後面，to V 放最後！",
+        "zh-CN": "顺口溜：something / anything 站前面，形容词跟后面，to V 放最后！",
+        "en": "Order: something + ADJECTIVE + to VERB.",
+        "ja": "語順：something ＋ 形容詞 ＋ to 原形。",
+        "th": "ลำดับ: something + คำคุณศัพท์ + to + V.1"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Pattern 18 (p.20)"
+    },
+    {
+      "id": "pe-m3-09",
+      "moduleSlug": "opinions-and-softening",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【對話填空 · P16】填入委婉開場詞塊，向朋友表達「我只是想打個電話祝你生日快樂」：",
+        "zh-CN": "【对话填空 · P16】填入委婉开场词块，向朋友表达“我只是想打个电话祝你生日快乐”：",
+        "en": "[Dialogue Fill-in · P16] Complete this warm, polite call opener:",
+        "ja": "【会話穴埋め · P16】「お誕生日おめでとうと言いたくて電話しただけだよ」の空欄を埋めましょう：",
+        "th": "[เติมคำบทสนทนา · P16] เติมประโยคเกริ่นอย่างอบอุ่นเวลาโทรไปอวยพรวันเกิด:"
+      },
+      "contextSentence": "Hey Bella, ______ call and wish you a happy birthday!",
+      "acceptedAnswers": [
+        "I just wanted to"
+      ],
+      "explanation": {
+        "zh-TW": "`I just wanted to call and wish you a happy birthday!` 是最親切自然的英文祝福開場！",
+        "zh-CN": "`I just wanted to call and wish you a happy birthday!` 是最亲切自然的英文祝福开场！",
+        "en": "'I just wanted to call and wish you a happy birthday!' is warm, concise, and completely natural.",
+        "ja": "「I just wanted to call and wish you a happy birthday!」で温かく自然な呼びかけになります。",
+        "th": "I just wanted to call and wish you a happy birthday! เป็นประโยคเปิดที่อบอุ่นและเป็นธรรมชาติมาก"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 16 · 對話填空",
+        "zh-CN": "Pattern 16 · 对话填空",
+        "en": "Pattern 16 · Dialogue Fill-in",
+        "ja": "Pattern 16 · 会話穴埋め",
+        "th": "Pattern 16 · เติมคำบทสนทนา"
+      },
+      "tip": {
+        "zh-TW": "記住用過去式 wanted（不是 want），語氣才柔和！",
+        "zh-CN": "记住用过去式 wanted（不是 want），语气才柔和！",
+        "en": "Past tense \"wanted\" makes it sound warm and polite.",
+        "ja": "wanted（過去形）を使うのが柔らかさのポイント！",
+        "th": "ใช้ wanted (รูปอดีต) เพื่อให้น้ำเสียงอ่อนโยน"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Pattern 16 (p.18)"
+    },
+    {
+      "id": "pe-m3-10",
+      "moduleSlug": "opinions-and-softening",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · P17】填入轉述資訊的固定詞塊（我聽說……）：",
+        "zh-CN": "【语境填空 · P17】填入转述信息的固定词块（我听说……）：",
+        "en": "[Fill-in · P17] Fill in the pattern meaning \"People say / I have been told that...\":",
+        "ja": "【穴埋め · P17】「〜だと聞いているよ」を表すパターンを入力しましょう：",
+        "th": "[เติมคำ · P17] เติมรูปประโยคที่แปลว่า \"ฉันได้ยินมาว่า...\":"
+      },
+      "contextSentence": "______ it snows a lot in Hokkaido during January.",
+      "acceptedAnswers": [
+        "I've heard that",
+        "I have heard that",
+        "I've heard",
+        "I have heard"
+      ],
+      "explanation": {
+        "zh-TW": "`I've heard that it snows a lot in Hokkaido during January.`（縮寫 `I've heard that` 或完整 `I have heard that` 皆正確！）",
+        "zh-CN": "`I've heard that it snows a lot in Hokkaido during January.`（缩写 `I've heard that` 或完整 `I have heard that` 皆正确！）",
+        "en": "\"I've heard that...\" (or \"I have heard that...\") smoothly shares information you heard from others.",
+        "ja": "I've heard that（または I have heard that）が正解です！",
+        "th": "I've heard that (หรือ I have heard that) ใช้บอกเล่าเรื่องที่ได้ยินมาได้อย่างเป็นธรรมชาติ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 17 · I've heard that",
+        "zh-CN": "Pattern 17 · I've heard that",
+        "en": "Pattern 17 · I've heard that",
+        "ja": "Pattern 17 · I've heard that",
+        "th": "Pattern 17 · I've heard that"
+      },
+      "tip": {
+        "zh-TW": "口語中常把 I have 縮讀成 I've，聽讀音多跟讀幾遍！",
+        "zh-CN": "口语中常把 I have 缩读成 I've，听读音多跟读几遍！",
+        "en": "Practice saying \"I've heard that\" smoothly as one rhythm.",
+        "ja": "「I've heard that」をなめらかに繋げて発音しよう！",
+        "th": "ฝึกออกเสียง I've heard that ให้ลื่นไหลเป็นชุดเดียว"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Pattern 17 (p.19)"
+    },
+    {
+      "id": "pe-m3-11",
+      "moduleSlug": "opinions-and-softening",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【口語詞塊拼裝 · P15】拼出自然委婉的一句話：「老實說，我不太喜歡太甜的甜點。」",
+        "zh-CN": "【口语词块拼装 · P15】拼出自然委婉的一句话：“老实说，我不太喜欢太甜的甜点。”",
+        "en": "[Chunk Assembly · P15] Assemble a polite way to say you are not a fan of overly sweet desserts:",
+        "ja": "【語塊組み立て · P15】「甘すぎるデザートはあまり得意ではないんです」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำ · P15] เรียงประโยคบอกอย่างสุภาพว่าไม่ค่อยชอบขนมหวานจัด:"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：我其實不太喜歡非常甜的甜點。",
+        "zh-CN": "目标句意：我其实不太喜欢非常甜的甜点。",
+        "en": "Target meaning: Softly express you are not fond of very sweet desserts.",
+        "ja": "目標の意味：とても甘いデザートはあまり好きではない。",
+        "th": "ความหมายเป้าหมาย: บอกอย่างนุ่มนวลว่าไม่ค่อยชอบขนมที่หวานมาก"
+      },
+      "options": [
+        {
+          "value": "I'm not really",
+          "label": "I'm not really"
+        },
+        {
+          "value": "a fan of",
+          "label": "a fan of"
+        },
+        {
+          "value": "very sweet desserts.",
+          "label": "very sweet desserts."
+        }
+      ],
+      "acceptedAnswers": [
+        "I'm not really a fan of very sweet desserts."
+      ],
+      "explanation": {
+        "zh-TW": "母語者超愛的委婉組合：`I'm not really` + `a fan of` + 名詞（或者 `I'm not really into...`）！",
+        "zh-CN": "母语者超爱的委婉组合：`I'm not really` + `a fan of` + 名词（或者 `I'm not really into...`）！",
+        "en": "\"I'm not really a fan of...\" is one of the most natural ways in English to express a mild dislike.",
+        "ja": "「I'm not really a fan of …」は「〜はあまり好みではなくて」というネイティブ超定番表現！",
+        "th": "I'm not really a fan of... เป็นสำนวนที่เจ้าของภาษาใช้บ่อยมากเวลาบอกว่าไม่ค่อยชอบแบบสุภาพ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 15 · I'm not really a fan of...",
+        "zh-CN": "Pattern 15 · I'm not really a fan of...",
+        "en": "Pattern 15 · I'm not really a fan of...",
+        "ja": "Pattern 15 · I'm not really a fan of...",
+        "th": "Pattern 15 · I'm not really a fan of..."
+      },
+      "tip": {
+        "zh-TW": "把 \"I don't like X\" 升級成 \"I'm not really a fan of X\"，英文立刻高級十倍！",
+        "zh-CN": "把 \"I don't like X\" 升级成 \"I'm not really a fan of X\"，英文立刻高级十倍！",
+        "en": "Upgrade \"I don't like X\" → \"I'm not really a fan of X\"!",
+        "ja": "「I don't like」を「I'm not really a fan of」に言い換えよう！",
+        "th": "อัปเกรดจาก I don't like เป็น I'm not really a fan of จะฟังดูสุภาพขึ้นมาก!"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Pattern 15 (p.17)"
+    },
+    {
+      "id": "pe-m3-12",
+      "moduleSlug": "opinions-and-softening",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【情境升級改寫 · P12】把生硬的 \"You will pass the exam. I believe it.\" 用 Pattern 12（I'm sure...）改寫成一句自然流暢的鼓勵：",
+        "zh-CN": "【情境升级改写 · P12】把生硬的 \"You will pass the exam. I believe it.\" 用 Pattern 12（I'm sure...）改写成一句自然流畅的鼓励：",
+        "en": "[Natural Upgrade · P12] Combine \"You will pass the exam. I believe it.\" smoothly using \"I'm sure...\":",
+        "ja": "【自然な言い換え · P12】\"You will pass the exam. I believe it.\" を I'm sure... で1文にまとめましょう：",
+        "th": "[อัปเกรดประโยค · P12] รวม \"You will pass the exam. I believe it.\" เป็นประโยคเดียวด้วย I'm sure...:"
+      },
+      "contextSentence": "You will pass the exam. I believe it.",
+      "acceptedAnswers": [
+        "I'm sure you will pass the exam.",
+        "I'm sure that you will pass the exam.",
+        "I'm sure you'll pass the exam.",
+        "I'm sure that you'll pass the exam.",
+        "I am sure you will pass the exam.",
+        "I am sure that you will pass the exam."
+      ],
+      "explanation": {
+        "zh-TW": "把 \"I'm sure\" 放句首直接接完整子句即可：`I'm sure you will pass the exam.`（或 `I'm sure you'll pass the exam.`）。",
+        "zh-CN": "把 \"I'm sure\" 放句首直接接完整从句即可：`I'm sure you will pass the exam.`（或 `I'm sure you'll pass the exam.`）。",
+        "en": "Natural spoken version: \"I'm sure you will pass the exam.\" (or \"I'm sure you'll pass the exam.\")",
+        "ja": "「I'm sure you will pass the exam.」（that はあってもなくてもOK）。",
+        "th": "ประโยคที่เป็นธรรมชาติ: I'm sure you will pass the exam. (ใส่หรือละ that ก็ได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 12 · 合併升級",
+        "zh-CN": "Pattern 12 · 合并升级",
+        "en": "Pattern 12 · Natural Combining",
+        "ja": "Pattern 12 · 言い換え実践",
+        "th": "Pattern 12 · ปรับประโยคให้ลื่นไหล"
+      },
+      "tip": {
+        "zh-TW": "記得第二句開頭的 You 放到句中後要改小寫 you！",
+        "zh-CN": "记得第二句开头的 You 放到句中后要改小写 you！",
+        "en": "Lowercase 'you' after \"I'm sure\".",
+        "ja": "I'm sure の後の you は小文字に！",
+        "th": "เปลี่ยน You เป็นตัวเล็ก you หลัง I'm sure"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Pattern 12 (p.14)"
+    },
+    {
+      "id": "pe-m4-01",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【正式表態 · P19】開會時你想禮貌但堅定地表達「我實在看不出這個方案哪裡有問題／我無法理解為什麼要取消」：",
+        "zh-CN": "【正式表态 · P19】开会时你想礼貌但坚定地表达“我实在看不出这个方案哪里有问题/我无法理解为什么要取消”：",
+        "en": "[Real Scenario · P19] In a meeting, politely but firmly say you do not understand why the plan was canceled:",
+        "ja": "【場面選択 · P19】会議で「なぜ計画を中止するのか理解できません」と丁寧に主張するときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P19] ในที่ประชุม อยากพูดอย่างสุภาพแต่หนักแน่นว่า \"ฉันไม่เข้าใจเลยว่าทำไมถึงยกเลิกแผน\":"
+      },
+      "contextSentence": "______ see why we should cancel a project that is already profitable.",
+      "options": [
+        {
+          "value": "I fail to",
+          "label": "I fail to"
+        },
+        {
+          "value": "Let's try to",
+          "label": "Let's try to"
+        },
+        {
+          "value": "I asked him to",
+          "label": "I asked him to"
+        },
+        {
+          "value": "Let me tell you about",
+          "label": "Let me tell you about"
+        }
+      ],
+      "acceptedAnswers": [
+        "I fail to"
+      ],
+      "explanation": {
+        "zh-TW": "`I fail to + V`（常配 `understand / see`）不是「考試不及格」，而是極具水準的表達：「我無法理解……／我看不出……（其實暗含不認同）」。",
+        "zh-CN": "`I fail to + V`（常配 `understand / see`）不是“考试不及格”，而是极具水准的表达：“我无法理解……/我看不出……（其实暗含不认同）”。",
+        "en": "'I fail to see/understand...' is an articulate, polite way to say 'I really cannot understand...' (often expressing polite disagreement).",
+        "ja": "「I fail to understand / see…」は「どうしても理解できない・納得できない」という知的な表現です！",
+        "th": "I fail to see/understand... ไม่ได้แปลว่าสอบตก แต่เป็นสำนวนสุภาพระดับสูงแปลว่า \"ฉันไม่เข้าใจ/มองไม่เห็นเหตุผลเลยว่า...\""
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 19 · I fail to + V",
+        "zh-CN": "Pattern 19 · I fail to + V",
+        "en": "Pattern 19 · I fail to + V",
+        "ja": "Pattern 19 · I fail to ＋ V",
+        "th": "Pattern 19 · I fail to + V.1"
+      },
+      "tip": {
+        "zh-TW": "黃金搭配：I fail to understand why... / I fail to see the point of...",
+        "zh-CN": "黄金搭配：I fail to understand why... / I fail to see the point of...",
+        "en": "Power chunks: \"I fail to understand why...\" / \"I fail to see the point.\"",
+        "ja": "最強セット：I fail to understand / I fail to see why…",
+        "th": "คู่คำสุดปัง: I fail to understand why... / I fail to see the point"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Pattern 19 (p.21)"
+    },
+    {
+      "id": "pe-m4-02",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【轉述請求 · P20】你要跟主管匯報「我已經請他今天下午前把報告寄來了」，哪個結構完全正確？",
+        "zh-CN": "【转述请求 · P20】你要跟主管汇报“我已经请他今天下午前把报告寄来了”，哪个结构完全正确？",
+        "en": "[Reporting Requests · P20] Report to your boss that you requested him to send the report:",
+        "ja": "【依頼の報告 · P20】「彼に午後までにレポートを送るよう頼みました」の正しい文は？",
+        "th": "[รายงานคำขอ · P20] รายงานหัวหน้าว่า \"ฉันขอให้เขาส่งรายงานก่อนบ่ายนี้แล้ว\" ข้อใดถูกไวยากรณ์?"
+      },
+      "contextSentence": "Don't worry about the numbers. ______ send the report before 3 p.m.",
+      "options": [
+        {
+          "value": "I asked him to",
+          "label": "I asked him to"
+        },
+        {
+          "value": "I asked him",
+          "label": "I asked him"
+        },
+        {
+          "value": "I asked to him",
+          "label": "I asked to him"
+        },
+        {
+          "value": "I asked that he",
+          "label": "I asked that he"
+        }
+      ],
+      "acceptedAnswers": [
+        "I asked him to"
+      ],
+      "explanation": {
+        "zh-TW": "「請某人做某事」結構固定為：`ask + 人 (him/her/them) + to + 原形動詞`！注意沒有 `ask to him`，也不省略後面的 `to`！",
+        "zh-CN": "“请某人做某事”结构固定为：`ask + 人 (him/her/them) + to + 原形动词`！注意没有 `ask to him`，也不省略后面的 `to`！",
+        "en": "Always 'ask + person + TO + base verb': 'I asked him to send...' (never 'ask to him' and never drop 'to').",
+        "ja": "「人に〜するよう頼む」は必ず「ask ＋ 人 ＋ to ＋ 原形」！ask to him は間違いです。",
+        "th": "โครงสร้างบังคับ: ask + คน + to + V.1 → I asked him to send... (ห้ามใช้ ask to him และห้ามตัด to)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 20 · I asked him to + V",
+        "zh-CN": "Pattern 20 · I asked him to + V",
+        "en": "Pattern 20 · ask + sb + to V",
+        "ja": "Pattern 20 · ask ＋ 人 ＋ to V",
+        "th": "Pattern 20 · ask + คน + to V.1"
+      },
+      "tip": {
+        "zh-TW": "記住同一家族：ask / tell / want + 人 + to V！",
+        "zh-CN": "记住同一家族：ask / tell / want + 人 + to V！",
+        "en": "Same family: ask / tell / want + person + to V!",
+        "ja": "同じ仲間：ask / tell / want ＋ 人 ＋ to V！",
+        "th": "ตระกูลเดียวกัน: ask / tell / want + คน + to V.1"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Pattern 20 (p.22)"
+    },
+    {
+      "id": "pe-m4-03",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【共同提議 · P21】團隊卡關時，你想正向提議「我們試著在午餐前把這部分搞定吧！」：",
+        "zh-CN": "【共同提议 · P21】团队卡关时，你想正向提议“我们试着在午饭前把这部分搞定吧！”：",
+        "en": "[Team Suggestion · P21] Motivate your team to aim at finishing before lunch:",
+        "ja": "【前向きな提案 · P21】「ランチ前にこの部分を終わらせるようにしよう！」と提案するときは？",
+        "th": "[ชวนกันทำ · P21] กระตุ้นทีมให้ลองช่วยกันทำส่วนนี้ให้เสร็จก่อนพักเที่ยง:"
+      },
+      "contextSentence": "We are making good progress. ______ finish this section before lunch!",
+      "options": [
+        {
+          "value": "Let's try to",
+          "label": "Let's try to"
+        },
+        {
+          "value": "Let me tell you about",
+          "label": "Let me tell you about"
+        },
+        {
+          "value": "I fail to",
+          "label": "I fail to"
+        },
+        {
+          "value": "I'm sorry, I shouldn't be",
+          "label": "I'm sorry, I shouldn't be"
+        }
+      ],
+      "acceptedAnswers": [
+        "Let's try to"
+      ],
+      "explanation": {
+        "zh-TW": "`Let's try to + V`（我們試著一起……吧！）語氣充滿鼓勵與合作感，比單純命令 \"Let's finish\" 更柔和且務實！",
+        "zh-CN": "`Let's try to + V`（我们试着一起……吧！）语气充满鼓励与合作感，比单纯命令 \"Let's finish\" 更柔和且务实！",
+        "en": "\"Let's try to + base verb\" is encouraging, realistic, and collaborative—great for teamwork.",
+        "ja": "「Let's try to ＋ 原形」は「〜するよう一緒に頑張ろう」という協力的で前向きな提案です。",
+        "th": "Let's try to + V.1 ('ลองพยายาม...กันเถอะ') ให้ความรู้สึกชวนร่วมมือและให้กำลังใจ"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 21 · Let's try to + V",
+        "zh-CN": "Pattern 21 · Let's try to + V",
+        "en": "Pattern 21 · Let's try to + V",
+        "ja": "Pattern 21 · Let's try to ＋ V",
+        "th": "Pattern 21 · Let's try to + V.1"
+      },
+      "tip": {
+        "zh-TW": "Let's = Let us，後面直接接原形 try，再接 to V！",
+        "zh-CN": "Let's = Let us，后面直接接原形 try，再接 to V！",
+        "en": "Let's + try + TO + verb.",
+        "ja": "Let's ＋ try ＋ to ＋ 動詞原形。",
+        "th": "Let's + try + to + กริยาช่อง 1"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Pattern 21 (p.23)"
+    },
+    {
+      "id": "pe-m4-04",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【展開故事／介紹 · P22】朋友問起你剛結束的京都之旅，你想熱情地展開分享「讓我跟你說說我們住的那家溫泉旅館！」：",
+        "zh-CN": "【展开故事/介绍 · P22】朋友问起你刚结束的京都之旅，你想热情地展开分享“让我跟你说说我们住的那家温泉旅馆！”：",
+        "en": "[Storytelling Opener · P22] Excitedly launch into sharing a highlight from your Kyoto trip:",
+        "ja": "【話題の切り出し · P22】「京都で泊まった素敵な旅館について話させて！」とワクワク切り出すときは？",
+        "th": "[เริ่มเล่าเรื่อง · P22] อยากเล่าเรื่องเรียวกังสุดประทับใจที่เกียวโตให้เพื่อนฟังอย่างตื่นเต้น:"
+      },
+      "contextSentence": "You would have loved Kyoto! ______ the cozy inn we stayed at.",
+      "options": [
+        {
+          "value": "Let me tell you about",
+          "label": "Let me tell you about"
+        },
+        {
+          "value": "I think you should",
+          "label": "I think you should"
+        },
+        {
+          "value": "I asked him to",
+          "label": "I asked him to"
+        },
+        {
+          "value": "I fail to",
+          "label": "I fail to"
+        }
+      ],
+      "acceptedAnswers": [
+        "Let me tell you about"
+      ],
+      "explanation": {
+        "zh-TW": "`Let me tell you about + N / V-ing` 是極具畫面感的口語開場白！注意 `Let me` 後面接原形 `tell`（不可加 `to`），且介紹某個主題要帶 `about`！",
+        "zh-CN": "`Let me tell you about + N / V-ing` 是极具画面感的口语开场白！注意 `Let me` 后面接原形 `tell`（不可加 `to`），且介绍某个主题要带 `about`！",
+        "en": "'Let me tell you about + noun' launches a story or explanation engagingly! Remember: 'Let me tell' (no 'to') + 'about'.",
+        "ja": "「Let me tell you about ＋ 名詞」で生き生きと話を切り出せます！（Let me to tell はNG）。",
+        "th": "Let me tell you about + คำนาม ใช้เปิดเรื่องเล่าได้น่าฟังมาก (ห้ามใส่ to หลัง Let me!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 22 · Let me tell you about...",
+        "zh-CN": "Pattern 22 · Let me tell you about...",
+        "en": "Pattern 22 · Let me tell you about...",
+        "ja": "Pattern 22 · Let me tell you about...",
+        "th": "Pattern 22 · Let me tell you about..."
+      },
+      "tip": {
+        "zh-TW": "簡報開場與日常聊天都超好用：Let me tell you about my experience / our new plan!",
+        "zh-CN": "汇报开场与日常聊天都超好用：Let me tell you about my experience / our new plan!",
+        "en": "Works in presentations AND casual chats!",
+        "ja": "プレゼン導入にも雑談にも大活躍！",
+        "th": "ใช้ได้ทั้งเปิดพรีเซนต์งานและเม้าท์กับเพื่อน!"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Pattern 22 (p.24)"
+    },
+    {
+      "id": "pe-m4-05",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【貼心建議 · P23】朋友連續熬夜三天開始頭暈，你想關心並給出溫和建議「我覺得你應該早點睡」：",
+        "zh-CN": "【贴心建议 · P23】朋友连续熬夜三天开始头晕，你想关心并给出温和建议“我觉得你应该早点睡”：",
+        "en": "[Friendly Advice · P23] Your friend stayed up late 3 nights in a row. Give caring, gentle advice:",
+        "ja": "【優しいアドバイス · P23】徹夜続きの友達に「今夜は早く寝た方がいいと思うよ」と助言するときは？",
+        "th": "[ให้คำแนะนำอย่างห่วงใย · P23] เพื่อนนอนดึกติดกัน 3 คืนจนเวียนหัว อยากแนะนำอย่างนุ่มนวล:"
+      },
+      "contextSentence": "You look exhausted. ______ get some rest tonight.",
+      "options": [
+        {
+          "value": "I think you should",
+          "label": "I think you should"
+        },
+        {
+          "value": "I'm sorry, I shouldn't be",
+          "label": "I'm sorry, I shouldn't be"
+        },
+        {
+          "value": "You must be crazy to",
+          "label": "You must be crazy to"
+        },
+        {
+          "value": "I fail to",
+          "label": "I fail to"
+        }
+      ],
+      "acceptedAnswers": [
+        "I think you should"
+      ],
+      "explanation": {
+        "zh-TW": "直接說 \"You should...\" 有點像說教，前面加上 `I think`（`I think you should + 原形動詞`）會立刻變得誠懇、友善又容易讓人接受！",
+        "zh-CN": "直接说 \"You should...\" 有点像说教，前面加上 `I think`（`I think you should + 原形动词`）会立刻变得诚恳、友善又容易让人接受！",
+        "en": "Adding 'I think' before 'you should + base verb' turns bossy advice into caring, respectful guidance.",
+        "ja": "You should… だけだと説教っぽくなりますが、I think を付けると親切で受け入れやすい助言になります！",
+        "th": "การเติม I think หน้า you should + V.1 ทำให้คำแนะนำฟังดูอบอุ่นและห่วงใย ไม่เหมือนสั่งสอน"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 23 · I think you should + V",
+        "zh-CN": "Pattern 23 · I think you should + V",
+        "en": "Pattern 23 · I think you should + V",
+        "ja": "Pattern 23 · I think you should ＋ V",
+        "th": "Pattern 23 · I think you should + V.1"
+      },
+      "tip": {
+        "zh-TW": "記住 should 後面直接接原形動詞（不加 to）：I think you should talk to her.",
+        "zh-CN": "记住 should 后面直接接原形动词（不加 to）：I think you should talk to her.",
+        "en": "should + BASE VERB (never \"should to\").",
+        "ja": "should ＋ 動詞原形（to なし）。",
+        "th": "should + กริยาช่อง 1 เสมอ (ห้ามใส่ to)"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Pattern 23 (p.25)"
+    },
+    {
+      "id": "pe-m4-06",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真誠反省道歉 · P24】你發現自己不該對對方發脾氣／在開會時一直看手機，想真誠道歉並自我反省：",
+        "zh-CN": "【真诚反省道歉 · P24】你发现自己不该对对方发脾气/在开会时一直看手机，想真诚道歉并自我反省：",
+        "en": "[Apology & Self-Reflection · P24] Apologize sincerely for checking your phone during a conversation:",
+        "ja": "【誠実な謝罪 · P24】会話中にスマホばかり見ていたことを素直に謝るときは？",
+        "th": "[ขอโทษอย่างจริงใจ · P24] รู้สึกผิดที่มัวแต่เล่นมือถือระหว่างคุยกับเพื่อน ต้องการขอโทษ:"
+      },
+      "contextSentence": "______ checking my phone while you are talking to me.",
+      "options": [
+        {
+          "value": "I'm sorry, I shouldn't be",
+          "label": "I'm sorry, I shouldn't be"
+        },
+        {
+          "value": "I think you should",
+          "label": "I think you should"
+        },
+        {
+          "value": "Let's try to",
+          "label": "Let's try to"
+        },
+        {
+          "value": "It makes me feel",
+          "label": "It makes me feel"
+        }
+      ],
+      "acceptedAnswers": [
+        "I'm sorry, I shouldn't be"
+      ],
+      "explanation": {
+        "zh-TW": "`I'm sorry, I shouldn't be + V-ing / 形容詞 / 地方`（對不起，我不應該正在……／不該這麼……）專門用來為【當下正在發生或持續中的不妥行為】致歉！",
+        "zh-CN": "`I'm sorry, I shouldn't be + V-ing / 形容词 / 地方`（对不起，我不应该正在……/不该这么……）专门用来为【当下正在发生或持续中的不妥行为】致歉！",
+        "en": "\"I'm sorry, I shouldn't be + V-ing / adj\" apologizes for something inappropriate you are doing right now (e.g., complaining, checking your phone, being so impatient).",
+        "ja": "「I'm sorry, I shouldn't be ＋ V-ing / 形容詞」は今まさにしている良くない言動を素直に謝る表現です！",
+        "th": "I'm sorry, I shouldn't be + V-ing / adj ใช้ขอโทษสำหรับการกระทำที่ไม่เหมาะสมที่กำลังทำอยู่ตอนนี้"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 24 · I'm sorry, I shouldn't be...",
+        "zh-CN": "Pattern 24 · I'm sorry, I shouldn't be...",
+        "en": "Pattern 24 · I'm sorry, I shouldn't be...",
+        "ja": "Pattern 24 · I'm sorry, I shouldn't be...",
+        "th": "Pattern 24 · I'm sorry, I shouldn't be..."
+      },
+      "tip": {
+        "zh-TW": "後面常見三種接法：be + V-ing（complaining）/ be + adj（so grumpy）/ be + 介詞片語（here）。",
+        "zh-CN": "后面常见三种接法：be + V-ing（complaining）/ be + adj（so grumpy）/ be + 介词短语（here）。",
+        "en": "Follows with: V-ing (complaining), adj (so rude), or place (here).",
+        "ja": "後ろは V-ing / 形容詞 / 場所（here）の3パターン！",
+        "th": "ตามหลังได้ 3 แบบ: V-ing / คำคุณศัพท์ / สถานที่ (here)"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Pattern 24 (p.26)"
+    },
+    {
+      "id": "pe-m4-07",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P25】「這首歌讓我感覺很平靜」，哪一句的使役動詞 `make` 語法完全正確？",
+        "zh-CN": "【高危错句诊断 · P25】“这首歌让我感觉很平静”，哪一句的使役动词 `make` 语法完全正确？",
+        "en": "[Error Fix · P25] Fix the classic causative \"make\" mistake:",
+        "ja": "【誤文訂正 · P25】使役動詞 make の定番ミスを直した正しい文はどれ？",
+        "th": "[แก้ประโยคผิด · P25] แก้ข้อผิดพลาดยอดฮิตของคำว่า make ให้ถูกต้อง:"
+      },
+      "contextSentence": "❌ This song makes me to feel peaceful.",
+      "options": [
+        {
+          "value": "A",
+          "label": "This song makes me feel peaceful."
+        },
+        {
+          "value": "B",
+          "label": "This song makes me feeling peaceful."
+        },
+        {
+          "value": "C",
+          "label": "This song makes me to peaceful."
+        },
+        {
+          "value": "D",
+          "label": "This song make me feel peaceful."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "使役動詞 `make` 的結構是：`It makes me + (feel) + 形容詞` 或 `make me + 原形動詞`，**絕不加 to**，也不用 `feeling`！同時注意單數主語 This song 要配三單 `makes`（所以 D 錯）。",
+        "zh-CN": "使役动词 `make` 的结构是：`It makes me + (feel) + 形容词` 或 `make me + 原形动词`，**绝不加 to**，也不用 `feeling`！同时注意单数主语 This song 要配三单 `makes`（所以 D 错）。",
+        "en": "Causative 'make' takes a bare verb or adjective directly—NEVER 'to feel' and NEVER 'feeling'! Also singular 'This song' requires 'makes' (A).",
+        "ja": "make ＋ 人 ＋ 動詞原形（feel）または形容詞！to も -ing も不要。単数主語なので makes（A）！",
+        "th": "make + คน + กริยาช่อง 1 (feel) หรือคำคุณศัพท์ได้เลย ห้ามใส่ to และห้ามใช้ feeling ประธานเอกพจน์ต้องเติม s เป็น makes (ข้อ A)"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · It makes me (feel) + adj（無 to）",
+        "zh-CN": "排雷 · It makes me (feel) + adj（无 to）",
+        "en": "Error Fix · make + sb + (feel) + adj",
+        "ja": "誤文訂正 · make ＋ 人 ＋ (feel) ＋ 形容詞",
+        "th": "แก้จุดผิด · make + คน + (feel) + adj"
+      },
+      "tip": {
+        "zh-TW": "兩句都正確：It makes me feel peaceful. / It makes me peaceful.（但絕沒有 to！）",
+        "zh-CN": "两句都正确：It makes me feel peaceful. / It makes me peaceful.（但绝没有 to！）",
+        "en": "Both work: \"It makes me feel calm\" / \"It makes me calm\" (zero \"to\").",
+        "ja": "It makes me feel happy / It makes me happy どちらも正解！",
+        "th": "ถูกทั้งคู่: It makes me feel calm / It makes me calm (ไม่มี to!)"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Pattern 25 (p.27)"
+    },
+    {
+      "id": "pe-m4-08",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P22】檢查 `Let me` 後面是否誤加了 `to`，選出唯一正確的一句：",
+        "zh-CN": "【高危错句诊断 · P22】检查 `Let me` 后面是否误加了 `to`，选出唯一正确的一句：",
+        "en": "[Error Fix · P22] Fix the mistake after \"Let me\":",
+        "ja": "【誤文訂正 · P22】Let me の後ろの誤りを正しく直した文は？",
+        "th": "[แก้ประโยคผิด · P22] แก้ข้อผิดพลาดหลังคำว่า Let me:"
+      },
+      "contextSentence": "❌ Let me to tell you about my new hobby.",
+      "options": [
+        {
+          "value": "A",
+          "label": "Let me tell you about my new hobby."
+        },
+        {
+          "value": "B",
+          "label": "Let me telling you about my new hobby."
+        },
+        {
+          "value": "C",
+          "label": "Let me tell about my new hobby to you."
+        },
+        {
+          "value": "D",
+          "label": "Let I tell you about my new hobby."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "使役動詞 `let` 後接【受格 `me` + 原形動詞 `tell`】，絕不加 `to`、不用 `telling`、也不用主格 `I`！",
+        "zh-CN": "使役动词 `let` 后接【宾格 `me` + 原形动词 `tell`】，绝不加 `to`、不用 `telling`、也不用主格 `I`！",
+        "en": "'Let' takes object pronoun 'me' + bare verb 'tell' (NO 'to', NO '-ing', NO 'I'): 'Let me tell you about my new hobby.'",
+        "ja": "let ＋ 目的格 me ＋ 動詞原形 tell（to なし）が唯一の正解（A）です！",
+        "th": "Let + กรรม (me) + กริยาช่อง 1 (tell) ห้ามใส่ to และห้ามใช้ I (ข้อ A)"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · Let me + V（無 to）",
+        "zh-CN": "排雷 · Let me + V（无 to）",
+        "en": "Error Fix · Let me + Bare Verb",
+        "ja": "誤文訂正 · Let me ＋ 原形",
+        "th": "แก้จุดผิด · Let me + V.1"
+      },
+      "tip": {
+        "zh-TW": "三大無 to 使役動詞：make / let / have + 人 + 原形動詞！",
+        "zh-CN": "三大无 to 使役动词：make / let / have + 人 + 原形动词！",
+        "en": "Zero-\"to\" causatives: make / let / have + person + base verb!",
+        "ja": "to 不要の3大使役動詞：make / let / have ＋ 人 ＋ 原形！",
+        "th": "กริยาไม่ใส่ to 3 ตัวจำขึ้นใจ: make / let / have + คน + V.1"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Pattern 22 (p.24)"
+    },
+    {
+      "id": "pe-m4-09",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【對話填空 · P25】填入讓句意完整的短語（提示：使用 make 與 feel，注意單數主語 It！）：",
+        "zh-CN": "【对话填空 · P25】填入让句意完整的短语（提示：使用 make 与 feel，注意单数主语 It！）：",
+        "en": "[Fill-in · P25] Complete the feeling expression (watch 3rd-person singular \"It\"!):",
+        "ja": "【穴埋め · P25】「それは私をとても誇らしい気持ちにさせる」の空欄を埋めましょう（三単現の s に注意！）：",
+        "th": "[เติมคำ · P25] เติมสำนวนบอกความรู้สึกให้สมบูรณ์ (ระวังประธานเอกพจน์ It!):"
+      },
+      "contextSentence": "Seeing my students improve so fast—it ______ so proud!",
+      "acceptedAnswers": [
+        "makes me feel",
+        "makes me"
+      ],
+      "explanation": {
+        "zh-TW": "單數主語 `it` 配三單動詞 `makes`，接 `me feel`（或省略 feel 直接接 `me`）：`it makes me feel so proud!`",
+        "zh-CN": "单数主语 `it` 配三单动词 `makes`，接 `me feel`（或省略 feel 直接接 `me`）：`it makes me feel so proud!`",
+        "en": "Singular 'it' takes 'makes' → 'it makes me feel so proud!' (or 'it makes me so proud!').",
+        "ja": "主語が it なので三単現の makes → makes me feel（または makes me）！",
+        "th": "ประธาน it ต้องเติม s เป็น makes → makes me feel (หรือ makes me)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 25 · It makes me (feel)...",
+        "zh-CN": "Pattern 25 · It makes me (feel)...",
+        "en": "Pattern 25 · It makes me (feel)...",
+        "ja": "Pattern 25 · It makes me (feel)...",
+        "th": "Pattern 25 · It makes me (feel)..."
+      },
+      "tip": {
+        "zh-TW": "別忘記三單 s：It make ❌ → It makes ✅！",
+        "zh-CN": "别忘记三单 s：It make ❌ → It makes ✅！",
+        "en": "Never forget the -s on \"It makeS me...\"!",
+        "ja": "三単現の s を忘れずに：It makes me…！",
+        "th": "อย่าลืมเติม s: It makes me..."
+      },
+      "difficulty": 3,
+      "sortOrder": 9,
+      "sourceTag": "Pattern 25 (p.27)"
+    },
+    {
+      "id": "pe-m4-10",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · P20】填入正確形式補全轉述句（提示：動詞 pick）：",
+        "zh-CN": "【语境填空 · P20】填入正确形式补全转述句（提示：动词 pick）：",
+        "en": "[Fill-in · P20] Fill in the correct form of \"pick\" after \"I asked him\":",
+        "ja": "【穴埋め · P20】I asked him の後に続く pick の正しい形を入力しましょう：",
+        "th": "[เติมคำ · P20] เติมรูปที่ถูกต้องของ pick หลัง I asked him:"
+      },
+      "contextSentence": "I was stuck in traffic, so I asked him ______ up the kids from school.",
+      "acceptedAnswers": [
+        "to pick"
+      ],
+      "explanation": {
+        "zh-TW": "`ask + 人 + to + 原形動詞` → `I asked him to pick up the kids from school.`（別漏掉 `to`！）",
+        "zh-CN": "`ask + 人 + to + 原形动词` → `I asked him to pick up the kids from school.`（别漏掉 `to`！）",
+        "en": "'ask + person + to + verb' → 'I asked him to pick up the kids'.",
+        "ja": "ask ＋ 人 ＋ to ＋ 原形 → to pick！",
+        "th": "ask + คน + to + V.1 → to pick"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 20 · ask sb + to V",
+        "zh-CN": "Pattern 20 · ask sb + to V",
+        "en": "Pattern 20 · ask sb + to V",
+        "ja": "Pattern 20 · ask 人 ＋ to V",
+        "th": "Pattern 20 · ask คน + to V.1"
+      },
+      "tip": {
+        "zh-TW": "pick up 接送人：pick up the kids / pick me up at the station。",
+        "zh-CN": "pick up 接送人：pick up the kids / pick me up at the station。",
+        "en": "Everyday phrasal verb: pick up the kids / pick me up.",
+        "ja": "日常句動詞：pick up（車で迎えに行く）。",
+        "th": "กริยาวลีใช้บ่อย: pick up (ไปรับ)"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Pattern 20 (p.22)"
+    },
+    {
+      "id": "pe-m4-11",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【口語詞塊拼裝 · P24】拼出一句真誠的道歉：「對不起，我不應該對你這麼沒耐心的。」",
+        "zh-CN": "【口语词块拼装 · P24】拼出一句真诚的道歉：“对不起，我不应该对你这么没耐心的。”",
+        "en": "[Chunk Assembly · P24] Assemble a sincere apology for being impatient:",
+        "ja": "【語塊組み立て · P24】「ごめん、そんなにイライラするべきじゃなかったね」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำ · P24] เรียงประโยคขอโทษอย่างจริงใจที่ใจร้อนใส่เพื่อน:"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：對不起，我不應該這麼沒耐心。",
+        "zh-CN": "目标句意：对不起，我不应该这么没耐心。",
+        "en": "Target meaning: Apologize for being so impatient.",
+        "ja": "目標の意味：そんなにせっかちになるべきではなかったと謝る。",
+        "th": "ความหมายเป้าหมาย: ขอโทษที่ใจร้อนเกินไป"
+      },
+      "options": [
+        {
+          "value": "I'm sorry,",
+          "label": "I'm sorry,"
+        },
+        {
+          "value": "I shouldn't be",
+          "label": "I shouldn't be"
+        },
+        {
+          "value": "so impatient with you.",
+          "label": "so impatient with you."
+        }
+      ],
+      "acceptedAnswers": [
+        "I'm sorry, I shouldn't be so impatient with you."
+      ],
+      "explanation": {
+        "zh-TW": "完整自然句：`I'm sorry, I shouldn't be so impatient with you.`（注意 `shouldn't be` 後直接接形容詞 `so impatient`！）",
+        "zh-CN": "完整自然句：`I'm sorry, I shouldn't be so impatient with you.`（注意 `shouldn't be` 后直接接形容词 `so impatient`！）",
+        "en": "Natural apology: \"I'm sorry, I shouldn't be so impatient with you.\"",
+        "ja": "「I'm sorry, I shouldn't be so impatient with you.」",
+        "th": "ประโยคขอโทษที่เป็นธรรมชาติ: I'm sorry, I shouldn't be so impatient with you."
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 24 · I'm sorry, I shouldn't be + adj",
+        "zh-CN": "Pattern 24 · I'm sorry, I shouldn't be + adj",
+        "en": "Pattern 24 · Apology Chunk Assembly",
+        "ja": "Pattern 24 · 謝罪語塊組み立て",
+        "th": "Pattern 24 · เรียงประโยคขอโทษ"
+      },
+      "tip": {
+        "zh-TW": "先說 I'm sorry, 再補上具體反省 I shouldn't be...，溝通更有溫度！",
+        "zh-CN": "先说 I'm sorry, 再补上具体反省 I shouldn't be...，沟通更有温度！",
+        "en": "Specific apologies build trust instantly.",
+        "ja": "理由を添える謝罪は誠実さが伝わります！",
+        "th": "ขอโทษพร้อมระบุสิ่งที่ทำพลาดช่วยให้จริงใจขึ้นมาก"
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Pattern 24 (p.26)"
+    },
+    {
+      "id": "pe-m4-12",
+      "moduleSlug": "actions-advice-feelings",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【情境升級改寫 · P23】直接說 \"See a doctor.\" 太生硬！請用 Pattern 23（I think you should...）改寫成友善建議：",
+        "zh-CN": "【情境升级改写 · P23】直接说 \"See a doctor.\" 太生硬！请用 Pattern 23（I think you should...）改写成友善建议：",
+        "en": "[Friendly Upgrade · P23] \"See a doctor.\" sounds abrupt. Soften it into caring advice with \"I think you should...\":",
+        "ja": "【丁寧な言い換え · P23】\"See a doctor.\" を I think you should... で優しいアドバイスに変えましょう：",
+        "th": "[อัปเกรดคำแนะนำ · P23] \"See a doctor.\" ฟังดูห้วนไป ปรับให้นุ่มนวลด้วย I think you should...:"
+      },
+      "contextSentence": "See a doctor.",
+      "acceptedAnswers": [
+        "I think you should see a doctor.",
+        "I think that you should see a doctor."
+      ],
+      "explanation": {
+        "zh-TW": "`I think you should see a doctor.`（should 後接原形動詞 `see`，記得小寫 `see` 與句號！）",
+        "zh-CN": "`I think you should see a doctor.`（should 后接原形动词 `see`，记得小写 `see` 与句号！）",
+        "en": "Natural caring advice: 'I think you should see a doctor.'",
+        "ja": "「I think you should see a doctor.」（should＋原形 see）。",
+        "th": "ประโยคแนะนำที่สุภาพ: I think you should see a doctor."
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 23 · 建議升級寫作",
+        "zh-CN": "Pattern 23 · 建议升级写作",
+        "en": "Pattern 23 · Softening Advice",
+        "ja": "Pattern 23 · 助言の言い換え",
+        "th": "Pattern 23 · ปรับคำแนะนำให้นุ่มนวล"
+      },
+      "tip": {
+        "zh-TW": "把所有命令式建議（Take a break / Save money / Apologize）都套進 I think you should... 試試！",
+        "zh-CN": "把所有命令式建议（Take a break / Save money / Apologize）都套进 I think you should... 试试！",
+        "en": "Try upgrading commands: \"I think you should take a break / talk to him.\"",
+        "ja": "I think you should take a break / save money にも応用！",
+        "th": "ลองประยุกต์ใช้กับคำแนะนำอื่น: I think you should take a break!"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Pattern 23 (p.25)"
+    },
+    {
+      "id": "pe-m5-01",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【真實情境選句 · P26】朋友竟然想在颱風天騎單車上山，你震驚地勸阻「你一定是瘋了才會這麼做！」：",
+        "zh-CN": "【真实情境选句 · P26】朋友竟然想在台风天骑单车上山，你震惊地劝阻“你一定是疯了才会这么做！”：",
+        "en": "[Real Scenario · P26] Your friend plans to bike up a mountain during a typhoon! Express shock:",
+        "ja": "【場面選択 · P26】台風の日に自転車で山へ行くと言う友達に「そんなの正気じゃないよ！」と言うときは？",
+        "th": "[เลือกประโยคตามสถานการณ์ · P26] เพื่อนจะปั่นจักรยานขึ้นเขาตอนพายุเข้า! แสดงความตกใจว่าทำแบบนั้นไม่ได้นะ:"
+      },
+      "contextSentence": "______ ride a bike up the mountain during a typhoon!",
+      "options": [
+        {
+          "value": "You must be crazy to",
+          "label": "You must be crazy to"
+        },
+        {
+          "value": "The most important thing is to",
+          "label": "The most important thing is to"
+        },
+        {
+          "value": "We'll be all right if you",
+          "label": "We'll be all right if you"
+        },
+        {
+          "value": "I wish I could",
+          "label": "I wish I could"
+        }
+      ],
+      "acceptedAnswers": [
+        "You must be crazy to"
+      ],
+      "explanation": {
+        "zh-TW": "`You must be crazy to + V`（你一定是瘋了才會……）用於口語中表達強烈驚訝、難以置信或半開玩笑的吐槽，後面固定接 `to + 原形動詞`！",
+        "zh-CN": "`You must be crazy to + V`（你一定是疯了才会……）用于口语中表达强烈惊讶、难以置信或半开玩笑的吐槽，后面固定接 `to + 原形动词`！",
+        "en": "'You must be crazy to + base verb' vividly expresses shock or disbelief at a risky or unbelievable choice!",
+        "ja": "「You must be crazy to ＋ 動詞原形」は驚きや呆れを生き生きと伝える口語表現です！",
+        "th": "You must be crazy to + V.1 ใช้แสดงความตกใจหรือไม่อยากเชื่อต่อการตัดสินใจที่เสี่ยงหรือบ้าบิ่น"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 26 · You must be crazy to + V",
+        "zh-CN": "Pattern 26 · You must be crazy to + V",
+        "en": "Pattern 26 · You must be crazy to + V",
+        "ja": "Pattern 26 · You must be crazy to ＋ V",
+        "th": "Pattern 26 · You must be crazy to + V.1"
+      },
+      "tip": {
+        "zh-TW": "這裡的 must 不是「必須」，而是強烈推測「一定（是瘋了）」！",
+        "zh-CN": "这里的 must 不是“必须”，而是强烈推测“一定（是疯了）”！",
+        "en": "Here \"must be\" means strong certainty (\"you surely are\"), not obligation!",
+        "ja": "この must be は「〜に違いない（強い確信）」！",
+        "th": "must be ในที่นี้แปลว่า \"ต้องเป็น...แน่ๆ\" (คาดเดาอย่างมั่นใจ)"
+      },
+      "difficulty": 4,
+      "sortOrder": 1,
+      "sourceTag": "Pattern 26 (p.28)"
+    },
+    {
+      "id": "pe-m5-02",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【語法接續 · P27】注意介系詞 `in` 後面必須接【名詞】或【動名詞 V-ing】：",
+        "zh-CN": "【语法接续 · P27】注意介词 `in` 后面必须接【名词】或【动名词 V-ing】：",
+        "en": "[Grammar Follow-up · P27] Choose the right form after \"The most important thing in...\":",
+        "ja": "【後続文法 · P27】The most important thing in の後ろに来る正しい形は？",
+        "th": "[ไวยากรณ์ตามหลัง · P27] เลือกรูปคำที่ถูกต้องหลัง The most important thing in...:"
+      },
+      "contextSentence": "The most important thing in ______ a new language is practicing every day.",
+      "options": [
+        {
+          "value": "learning",
+          "label": "learning"
+        },
+        {
+          "value": "learn",
+          "label": "learn"
+        },
+        {
+          "value": "to learn",
+          "label": "to learn"
+        },
+        {
+          "value": "learned",
+          "label": "learned"
+        }
+      ],
+      "acceptedAnswers": [
+        "learning"
+      ],
+      "explanation": {
+        "zh-TW": "Pattern 27 完整公式：`The most important thing (in + 名詞 / V-ing) is ...`！介系詞 `in` 後面接動詞必須用動名詞 `learning`！",
+        "zh-CN": "Pattern 27 完整公式：`The most important thing (in + 名词 / V-ing) is ...`！介词 `in` 后面接动词必须用动名词 `learning`！",
+        "en": "Pattern 27: 'The most important thing in + N / V-ing is ...'. Because 'in' is a preposition, 'learn' must become 'learning'.",
+        "ja": "前置詞 in の後ろなので動名詞 learning が唯一の正解です！",
+        "th": "หลังบุพบท in ต้องเป็นคำนามหรือ V-ing เท่านั้น จึงต้องใช้ learning"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 27 · The most important thing in + V-ing is...",
+        "zh-CN": "Pattern 27 · The most important thing in + V-ing is...",
+        "en": "Pattern 27 · in + V-ing / Noun",
+        "ja": "Pattern 27 · in ＋ V-ing / 名詞",
+        "th": "Pattern 27 · in + V-ing / คำนาม"
+      },
+      "tip": {
+        "zh-TW": "主詞是單數 thing，所以後面的 be 動詞永遠用單數 `is`！",
+        "zh-CN": "主语是单数 thing，所以后面的 be 动词永远用单数 `is`！",
+        "en": "Subject is singular \"thing\" → verb is always \"is\"!",
+        "ja": "主語は単数 thing なので動詞は必ず is！",
+        "th": "ประธานคือ thing (เอกพจน์) ดังนั้นกริยาต้องใช้ is เสมอ!"
+      },
+      "difficulty": 4,
+      "sortOrder": 2,
+      "sourceTag": "Pattern 27 (p.29)"
+    },
+    {
+      "id": "pe-m5-03",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【全書頭號高危陷阱 · P28】`one of the + 最高級 + 複數名詞 + I have ever + 過去分詞`！下面哪一句 100% 沒有任何漏洞？",
+        "zh-CN": "【全书头号高危陷阱 · P28】`one of the + 最高级 + 复数名词 + I have ever + 过去分词`！下面哪一句 100% 没有任何漏洞？",
+        "en": "[Top Grammar Trap · P28] Spot the ONLY sentence that gets plural noun + superlative + Present Perfect 100% right:",
+        "ja": "【最重要トラップ · P28】最上級＋複数名詞＋現在完了の3条件すべてが完璧な文はどれ？",
+        "th": "[กับดักอันดับหนึ่ง · P28] ประโยคใดใช้ ขั้นสุด + คำนามพหูพจน์ + Present Perfect ถูกต้องครบ 100%?"
+      },
+      "contextSentence": "❌ It's one of the best movie I have ever saw.",
+      "options": [
+        {
+          "value": "A",
+          "label": "It's one of the best movies I have ever seen."
+        },
+        {
+          "value": "B",
+          "label": "It's one of the best movie I have ever seen."
+        },
+        {
+          "value": "C",
+          "label": "It's one of the best movies I have ever saw."
+        },
+        {
+          "value": "D",
+          "label": "It's one of best movies I have ever seen."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "四大要素缺一不可：\n1. 最高級前要有 `the`（D 漏了 the ❌）\n2. 名詞必須是【複數】`movies`（B 用單數 movie ❌）\n3. `I have ever` 後必須用【過去分詞】`seen`（C 用過去式 saw ❌）\n只有 **A 項**全部命中 ✅！",
+        "zh-CN": "四大要素缺一不可：\n1. 最高级前要有 `the`（D 漏了 the ❌）\n2. 名词必须是【复数】`movies`（B 用单数 movie ❌）\n3. `I have ever` 后必须用【过去分词】`seen`（C 用过去式 saw ❌）\n只有 **A 项**全部命中 ✅！",
+        "en": "3 mandatory checks:\n1) 'the' before superlative (D misses 'the')\n2) PLURAL noun 'movies' (B uses singular)\n3) Past participle 'seen' after 'have ever' (C uses 'saw').\nOnly A passes all 3!",
+        "ja": "3大チェック：①最上級に the（Dは×） ②複数名詞 movies（Bは×） ③過去分詞 seen（Cは×）→ A のみ完璧！",
+        "th": "เช็ก 3 จุดบังคับ: (1) มี the หน้าขั้นสุด (D ผิด) (2) นามพหูพจน์ movies (B ผิด) (3) กริยาช่อง 3 seen (C ผิด) → มีแค่ข้อ A ที่ถูกทั้งหมด!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 28 · one of the + 最高級 + 複數 + V-pp",
+        "zh-CN": "Pattern 28 · one of the + 最高级 + 复数 + V-pp",
+        "en": "Pattern 28 · Superlative + Plural + V-pp",
+        "ja": "Pattern 28 · 最上級＋複数名詞＋過去分詞",
+        "th": "Pattern 28 · one of the + ขั้นสุด + พหูพจน์ + V.3"
+      },
+      "tip": {
+        "zh-TW": "三檢口訣：the + 最高級 + 複數 s + have ever + V-pp！",
+        "zh-CN": "三检口诀：the + 最高级 + 复数 s + have ever + V-pp！",
+        "en": "Checklist: THE + superlative + PLURAL -s + have ever + V-pp!",
+        "ja": "チェック：the ＋ 最上級 ＋ 複数s ＋ have ever ＋ 過去分詞！",
+        "th": "เช็กลิสต์: the + ขั้นสุด + พหูพจน์ -s + have ever + V.3!"
+      },
+      "difficulty": 4,
+      "sortOrder": 3,
+      "sourceTag": "Pattern 28 (p.30)"
+    },
+    {
+      "id": "pe-m5-04",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【假設語氣 · P29】現實中你不會彈吉他，想感嘆「真希望我會彈吉他啊！」（注意 I wish I 後的時態！）：",
+        "zh-CN": "【虚拟语气 · P29】现实中你不会弹吉他，想感叹“真希望我会弹吉他啊！”（注意 I wish I 后的时态！）：",
+        "en": "[Unreal Present Wish · P29] You cannot play the guitar now. Express this wish accurately:",
+        "ja": "【仮定法過去 · P29】今はギターが弾けません。「弾けたらいいのになあ」の正しい時制は？",
+        "th": "[ประโยคปรารถนาตรงข้ามความจริง · P29] ตอนนี้คุณเล่นกีตาร์ไม่เป็น อยากบอกว่า \"ฉันหวังว่าฉันจะเล่นกีตาร์เป็น\":"
+      },
+      "contextSentence": "I love acoustic music. I wish I ______ play the guitar.",
+      "options": [
+        {
+          "value": "could",
+          "label": "could"
+        },
+        {
+          "value": "can",
+          "label": "can"
+        },
+        {
+          "value": "will",
+          "label": "will"
+        },
+        {
+          "value": "am able to",
+          "label": "am able to"
+        }
+      ],
+      "acceptedAnswers": [
+        "could"
+      ],
+      "explanation": {
+        "zh-TW": "`I wish I + 過去式` 用來表達【與現在事實相反的遺憾／願望】！can 要退一格變過去式 `could`（`I wish I could play the guitar.`）！",
+        "zh-CN": "`I wish I + 过去式` 用来表达【与现在事实相反的遗憾/愿望】！can 要退一格变过去式 `could`（`I wish I could play the guitar.`）！",
+        "en": "For a wish contrary to present reality, shift the verb to past tense: 'can' → 'could' ('I wish I could play the guitar').",
+        "ja": "現在の事実と反対の願望（仮定法過去）なので、can は過去形 could にします！",
+        "th": "ความปรารถนาที่ตรงข้ามความจริงปัจจุบันต้องถอยรูปเป็นอดีต: can → could (I wish I could play the guitar.)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 29 · I wish I + could / 過去式",
+        "zh-CN": "Pattern 29 · I wish I + could / 过去式",
+        "en": "Pattern 29 · I wish I + Past Tense",
+        "ja": "Pattern 29 · I wish I ＋ 仮定法過去",
+        "th": "Pattern 29 · I wish I + รูปอดีต"
+      },
+      "tip": {
+        "zh-TW": "與現在相反願望：I wish I had (more time) / I wish I could (fly) / I wish I were (rich)！",
+        "zh-CN": "与现在相反愿望：I wish I had (more time) / I wish I could (fly) / I wish I were (rich)！",
+        "en": "Unreal present trio: I wish I had... / I wish I could... / I wish I were...",
+        "ja": "定番3種：I wish I had… / I wish I could… / I wish I were…！",
+        "th": "3 ตัวหลัก: I wish I had... / I wish I could... / I wish I were..."
+      },
+      "difficulty": 4,
+      "sortOrder": 4,
+      "sourceTag": "Pattern 29 (p.31)"
+    },
+    {
+      "id": "pe-m5-05",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "【條件句主將從現 · P30】搭火車快遲到了，你安撫同行夥伴「只要我們搭上九點的班次，就沒問題的！」（留意 if 從句時態！）：",
+        "zh-CN": "【条件句主将从现 · P30】搭火车快迟到了，你安抚同行伙伴“只要我们赶上九点的班次，就没问题的！”（留意 if 从句时态！）：",
+        "en": "[First Conditional · P30] Reassure your travel buddy (watch the verb tense inside the if-clause!):",
+        "ja": "【条件文の現在形 · P30】「9時の電車に間に合えば大丈夫だよ！」——if 節の時制に注意！",
+        "th": "[ประโยคเงื่อนไข · P30] ปลอบเพื่อนว่า \"เราจะไม่เป็นไรถ้าขึ้นรถไฟรอบ 9 โมงทัน\" (ระวัง tense ในประโยค if!):"
+      },
+      "contextSentence": "Don't panic! We'll be all right if we ______ the 9 o'clock train.",
+      "options": [
+        {
+          "value": "catch",
+          "label": "catch"
+        },
+        {
+          "value": "will catch",
+          "label": "will catch"
+        },
+        {
+          "value": "caught",
+          "label": "caught"
+        },
+        {
+          "value": "catching",
+          "label": "catching"
+        }
+      ],
+      "acceptedAnswers": [
+        "catch"
+      ],
+      "explanation": {
+        "zh-TW": "主句 `We'll be all right` 是將來式（主將），`if` 引導的條件從句必須用【一般現在式】`catch` 表示將來（從現）！絕不寫 `if we will catch`！",
+        "zh-CN": "主句 `We'll be all right` 是将来时（主将），`if` 引导的条件从句必须用【一般现在时】`catch` 表示将来（从现）！绝不写 `if we will catch`！",
+        "en": "First Conditional rule: Main clause uses 'will' (We'll be all right), and the if-clause MUST use Simple Present ('catch'), NEVER 'will catch'!",
+        "ja": "条件の if 節では未来のことでも現在形（catch）を使います！will catch は定番の誤りです。",
+        "th": "ประโยคเงื่อนไขแบบที่ 1: ประโยคหลักใช้ will แต่ในอนุประโยค if ต้องใช้ Present Simple (catch) ห้ามใช้ will catch!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 30 · We'll be all right if + 現在式",
+        "zh-CN": "Pattern 30 · We'll be all right if + 现在时",
+        "en": "Pattern 30 · First Conditional (if + Present)",
+        "ja": "Pattern 30 · if 節の現在形",
+        "th": "Pattern 30 · We'll be all right if + Present"
+      },
+      "tip": {
+        "zh-TW": "口訣：主句有 will，if 後面不准再出現 will！",
+        "zh-CN": "口诀：主句有 will，if 后面不准再出现 will！",
+        "en": "Rule: Never put \"will\" right after \"if\" in a conditional!",
+        "ja": "if の後ろに will を置かない（現在形にする）！",
+        "th": "ห้ามใส่ will ในประโยคหลัง if (ใช้รูปปัจจุบันแทน)!"
+      },
+      "difficulty": 4,
+      "sortOrder": 5,
+      "sourceTag": "Pattern 30 (p.32)"
+    },
+    {
+      "id": "pe-m5-06",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "【高危錯句診斷 · P29】想表達「真希望我現在有更多空閒時間（但現在超忙）」，選出語法完全正確的一句：",
+        "zh-CN": "【高危错句诊断 · P29】想表达“真希望我现在有更多空闲时间（但现在超忙）”，选出语法完全正确的一句：",
+        "en": "[Error Fix · P29] Fix the unreal-present tense error after \"I wish I\":",
+        "ja": "【誤文訂正 · P29】「もっと自由時間があればいいのに」を仮定法過去で正しく表した文は？",
+        "th": "[แก้ประโยคผิด · P29] แก้ tense หลัง I wish I เพื่อบอกว่า \"อยากมีเวลาว่างมากกว่านี้จัง\":"
+      },
+      "contextSentence": "❌ I wish I have more free time to travel.",
+      "options": [
+        {
+          "value": "A",
+          "label": "I wish I had more free time to travel."
+        },
+        {
+          "value": "B",
+          "label": "I wish I will have more free time to travel."
+        },
+        {
+          "value": "C",
+          "label": "I wish I am having more free time to travel."
+        },
+        {
+          "value": "D",
+          "label": "I wish I to have more free time to travel."
+        }
+      ],
+      "acceptedAnswers": [
+        "A"
+      ],
+      "explanation": {
+        "zh-TW": "與現在事實相反的願望，動詞 `have` 必須改為過去式 `had` → `I wish I had more free time to travel.`（A 項）！",
+        "zh-CN": "与现在事实相反的愿望，动词 `have` 必须改为过去式 `had` → `I wish I had more free time to travel.`（A 项）！",
+        "en": "Shift 'have' to past tense 'had' for an unreal present wish: 'I wish I had more free time to travel.' (A).",
+        "ja": "現実と反対の願望なので have → 過去形 had（A）にします！",
+        "th": "เปลี่ยน have เป็นรูปอดีต had เพื่อสื่อความปรารถนาตรงข้ามความจริงปัจจุบัน (ข้อ A)"
+      },
+      "grammarPoint": {
+        "zh-TW": "排雷 · I wish I + had (非 have)",
+        "zh-CN": "排雷 · I wish I + had (非 have)",
+        "en": "Error Fix · I wish I had...",
+        "ja": "誤文訂正 · I wish I had…",
+        "th": "แก้จุดผิด · I wish I had..."
+      },
+      "tip": {
+        "zh-TW": "把這三句唸熟形成語感：I wish I had... / I wish I knew... / I wish I were...",
+        "zh-CN": "把这三句念熟形成语感：I wish I had... / I wish I knew... / I wish I were...",
+        "en": "Drill by ear: I wish I had / knew / could / were...",
+        "ja": "音読で定着：I wish I had / knew / could / were…！",
+        "th": "ฝึกออกเสียงให้ชิน: I wish I had / knew / could / were..."
+      },
+      "difficulty": 4,
+      "sortOrder": 6,
+      "sourceTag": "Pattern 29 (p.31)"
+    },
+    {
+      "id": "pe-m5-07",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語法變形填空 · P28】填入括號名詞 `city` 的正確形式（千萬別忘了複數拼法！）：",
+        "zh-CN": "【语法变形填空 · P28】填入括号名词 `city` 的正确形式（千万别忘了复数拼法！）：",
+        "en": "[Plural Trap Fill-in · P28] Type the correct plural form of \"city\":",
+        "ja": "【複数形穴埋め · P28】city を正しい複数形にして入力しましょう：",
+        "th": "[เติมคำนามพหูพจน์ · P28] พิมพ์รูปพหูพจน์ที่ถูกต้องของคำว่า city:"
+      },
+      "contextSentence": "Kyoto is one of the most charming ______ I have ever visited.",
+      "acceptedAnswers": [
+        "cities"
+      ],
+      "explanation": {
+        "zh-TW": "1) `one of the + 最高級` 後面名詞必須用複數；2) 子音 + y 結尾的 `city` 變複數要去 y 加 ies → `cities`！",
+        "zh-CN": "1) `one of the + 最高级` 后面名词必须用复数；2) 辅音 + y 结尾的 `city` 变复数要去 y 加 ies → `cities`！",
+        "en": "'one of the most charming...' requires a plural noun; 'city' becomes 'cities' (drop -y, add -ies).",
+        "ja": "one of the ＋ 最上級 の後ろは複数形！city → cities（y を i に変えて es）。",
+        "th": "หลัง one of the + ขั้นสุด ต้องเป็นพหูพจน์ และ city เปลี่ยน y เป็น i แล้วเติม es → cities!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 28 · 複數名詞拼法 (cities)",
+        "zh-CN": "Pattern 28 · 复数名词拼法 (cities)",
+        "en": "Pattern 28 · Plural Spelling (cities)",
+        "ja": "Pattern 28 · 複数形 (cities)",
+        "th": "Pattern 28 · รูปพหูพจน์ (cities)"
+      },
+      "tip": {
+        "zh-TW": "子音 + y 變複數：city→cities / story→stories / country→countries。",
+        "zh-CN": "辅音 + y 变复数：city→cities / story→stories / country→countries。",
+        "en": "Consonant + y → -ies: cities, stories, countries.",
+        "ja": "子音＋y → ies：cities / stories / countries。",
+        "th": "พยัญชนะ + y → -ies: cities / stories / countries"
+      },
+      "difficulty": 4,
+      "sortOrder": 7,
+      "sourceTag": "Pattern 28 (p.30)"
+    },
+    {
+      "id": "pe-m5-08",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "【語境填空 · P27】填入正確的 be 動詞（提示：主詞是單數 The most important thing！）：",
+        "zh-CN": "【语境填空 · P27】填入正确的 be 动词（提示：主语是单数 The most important thing！）：",
+        "en": "[Agreement Fill-in · P27] Fill in the correct singular verb (\"is\" vs \"are\"):",
+        "ja": "【主語と動詞の一致 · P27】主語 The most important thing に合う be 動詞を入力しましょう：",
+        "th": "[เติมคำกริยา · P27] เติม verb to be ให้สอดคล้องกับประธานเอกพจน์ The most important thing:"
+      },
+      "contextSentence": "The most important thing in teamwork ______ listening to each other.",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanation": {
+        "zh-TW": "真正的主詞是單數 `The most important thing`（不是後面的動名詞片語），因此必須填單數 `is`！",
+        "zh-CN": "真正的主语是单数 `The most important thing`（不是后面的动名词短语），因此必须填单数 `is`！",
+        "en": "The head subject is singular 'The most important thing', so the verb is 'is'.",
+        "ja": "主語の核は単数の thing なので、動詞は is です！",
+        "th": "ประธานหลักคือ The most important thing (เอกพจน์) จึงใช้ is"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 27 · 主動一致 (thing is)",
+        "zh-CN": "Pattern 27 · 主谓一致 (thing is)",
+        "en": "Pattern 27 · Subject-Verb Agreement",
+        "ja": "Pattern 27 · 主語と動詞の一致",
+        "th": "Pattern 27 · ความสอดคล้องของประธานและกริยา"
+      },
+      "tip": {
+        "zh-TW": "就算後面列了兩件事，前面如果是 \"The most important thing\"，動詞仍是 is。",
+        "zh-CN": "就算后面列了两件事，前面如果是 \"The most important thing\"，动词仍是 is。",
+        "en": "Singular \"thing\" always takes \"is\".",
+        "ja": "thing（単数）→ is！",
+        "th": "thing เอกพจน์ใช้ is เสมอ"
+      },
+      "difficulty": 4,
+      "sortOrder": 8,
+      "sourceTag": "Pattern 27 (p.29)"
+    },
+    {
+      "id": "pe-m5-09",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【高階詞塊拼裝 · P28】拼出全書最實用的高分讚嘆句：「這是我吃過最好吃的餐廳之一。」",
+        "zh-CN": "【高阶词块拼装 · P28】拼出全书最实用的高分赞叹句：“这是我吃过最好吃的餐厅之一。”",
+        "en": "[Chunk Assembly · P28] Assemble this high-value superlative sentence:",
+        "ja": "【語塊組み立て · P28】「今まで試した中で最高のレストランの1つです」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำ · P28] เรียงประโยคชมเชยขั้นสุด \"นี่คือหนึ่งในร้านอาหารที่ดีที่สุดที่ฉันเคยลอง\":"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：這是我嚐過最棒的餐廳之一。",
+        "zh-CN": "目标句意：这是我尝过最棒的餐厅之一。",
+        "en": "Target meaning: One of the best restaurants I have ever tried.",
+        "ja": "目標の意味：今までで最高のレストランの1つ。",
+        "th": "ความหมายเป้าหมาย: หนึ่งในร้านอาหารที่ดีที่สุดที่ฉันเคยลอง"
+      },
+      "options": [
+        {
+          "value": "It's one of",
+          "label": "It's one of"
+        },
+        {
+          "value": "the best restaurants",
+          "label": "the best restaurants"
+        },
+        {
+          "value": "I have ever tried.",
+          "label": "I have ever tried."
+        }
+      ],
+      "acceptedAnswers": [
+        "It's one of the best restaurants I have ever tried."
+      ],
+      "explanation": {
+        "zh-TW": "三段黃金節奏：`It's one of` | `the best restaurants`（複數！）| `I have ever tried.`（完成式！）",
+        "zh-CN": "三段黄金节奏：`It's one of` | `the best restaurants`（复数！）| `I have ever tried.`（完成时！）",
+        "en": "3-part rhythm: \"It's one of | the best restaurants (plural!) | I have ever tried.\"",
+        "ja": "3チャンク：It's one of / the best restaurants（複数！）/ I have ever tried.",
+        "th": "3 ก้อนคำหลัก: It's one of / the best restaurants (พหูพจน์!) / I have ever tried."
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 28 · 高分詞塊拼裝",
+        "zh-CN": "Pattern 28 · 高分词块拼装",
+        "en": "Pattern 28 · Superlative Chunk Assembly",
+        "ja": "Pattern 28 · 語塊組み立て",
+        "th": "Pattern 28 · เรียงกลุ่มคำขั้นสุด"
+      },
+      "tip": {
+        "zh-TW": "寫美食、旅遊、電影評論直接套用這三段，既道地又零失誤！",
+        "zh-CN": "写美食、旅游、电影评论直接套用这三段，既地道又零失误！",
+        "en": "Instant upgrade for food, travel, and movie reviews!",
+        "ja": "グルメ・旅行・映画の感想にそのまま使える最強フレーズ！",
+        "th": "ใช้รีวิวอาหาร ท่องเที่ยว หรือหนังได้ทันทีและเป็นธรรมชาติสุดๆ!"
+      },
+      "difficulty": 4,
+      "sortOrder": 9,
+      "sourceTag": "Pattern 28 (p.30)"
+    },
+    {
+      "id": "pe-m5-10",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "【高階詞塊拼裝 · P30】拼出安撫夥伴的條件句：「只要我們保持冷靜並按照計畫走，就會沒事的。」",
+        "zh-CN": "【高阶词块拼装 · P30】拼出安抚伙伴的条件句：“只要我们保持冷静并按照计划走，就会没事的。”",
+        "en": "[Chunk Assembly · P30] Assemble this reassuring conditional sentence:",
+        "ja": "【語塊組み立て · P30】「落ち着いて計画通りに進めば大丈夫だよ」を組み立てましょう：",
+        "th": "[เรียงกลุ่มคำ · P30] เรียงประโยคให้กำลังใจ \"เราจะไม่เป็นไรถ้าเราใจเย็นและทำตามแผน\":"
+      },
+      "contextSentence": {
+        "zh-TW": "目標句意：如果我們保持冷靜並照計畫做，就不會有事。",
+        "zh-CN": "目标句意：如果我们保持冷静并照计划做，就不会有事。",
+        "en": "Target meaning: Reassure someone that everything will be okay if we stay calm.",
+        "ja": "目標の意味：落ち着いて計画を守ればきっと大丈夫。",
+        "th": "ความหมายเป้าหมาย: ปลอบใจว่าทุกอย่างจะเรียบร้อยถ้าใจเย็นและทำตามแผน"
+      },
+      "options": [
+        {
+          "value": "We'll be all right",
+          "label": "We'll be all right"
+        },
+        {
+          "value": "if we stay calm",
+          "label": "if we stay calm"
+        },
+        {
+          "value": "and stick to the plan.",
+          "label": "and stick to the plan."
+        }
+      ],
+      "acceptedAnswers": [
+        "We'll be all right if we stay calm and stick to the plan."
+      ],
+      "explanation": {
+        "zh-TW": "`We'll be all right`（主句將來式）+ `if we stay calm and stick to the plan.`（條件從句現在式，主句在前不加逗號！）。剛好與上一板塊的複雜句逗號規則完美串聯！",
+        "zh-CN": "`We'll be all right`（主句将来时）+ `if we stay calm and stick to the plan.`（条件从句现在时，主句在前不加逗号！）。刚好与上一板块的复杂句逗号规则完美串联！",
+        "en": "\"We'll be all right if we stay calm and stick to the plan.\" Notice how Pattern 30 connects right back to our Complex Sentence rules (no comma before 'if' when main clause comes first!).",
+        "ja": "「We'll be all right if we stay calm and stick to the plan.」——主節が先なので if の前にカンマ不要！複文の知識とも繋がっています。",
+        "th": "We'll be all right if we stay calm and stick to the plan. (เชื่อมโยงกับกฎประโยคความซ้อน: ไม่ใส่จุลภาคหน้า if เมื่อประโยคหลักอยู่ข้างหน้า!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 30 · 條件句詞塊拼裝",
+        "zh-CN": "Pattern 30 · 条件句词块拼装",
+        "en": "Pattern 30 · Conditional Chunk Assembly",
+        "ja": "Pattern 30 · 条件文語塊組み立て",
+        "th": "Pattern 30 · เรียงประโยคเงื่อนไข"
+      },
+      "tip": {
+        "zh-TW": "地道片語：stick to the plan = 堅持按計畫執行！",
+        "zh-CN": "地道短语：stick to the plan = 坚持按计划执行！",
+        "en": "Useful idiom: \"stick to the plan\" = follow the plan steadily.",
+        "ja": "便利イディオム：stick to the plan（計画を守る）。",
+        "th": "สำนวนน่ารู้: stick to the plan = ทำตามแผนที่วางไว้"
+      },
+      "difficulty": 4,
+      "sortOrder": 10,
+      "sourceTag": "Pattern 30 (p.32)"
+    },
+    {
+      "id": "pe-m5-11",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【情境轉換寫作 · P29】現實是你現在不會游泳（I cannot swim），請用 Pattern 29（I wish I...）寫出你的願望：",
+        "zh-CN": "【情境转换写作 · P29】现实是你现在不会游泳（I cannot swim），请用 Pattern 29（I wish I...）写出你的愿望：",
+        "en": "[Scenario Rewrite · P29] Reality: \"I cannot swim.\" Turn this into a wish using \"I wish I...\":",
+        "ja": "【場面英作文 · P29】現実：\"I cannot swim.\" を I wish I... の願望文に書き換えましょう：",
+        "th": "[ฝึกเขียนตามสถานการณ์ · P29] ความจริง: \"I cannot swim.\" เปลี่ยนเป็นประโยคปรารถนาด้วย I wish I...:"
+      },
+      "contextSentence": "Reality: I cannot swim.",
+      "acceptedAnswers": [
+        "I wish I could swim.",
+        "I wish that I could swim.",
+        "I wish I knew how to swim."
+      ],
+      "explanation": {
+        "zh-TW": "把 `cannot` 改為肯定過去式 `could`：`I wish I could swim.`（或 `I wish I knew how to swim.`）！切記不可寫 `I wish I can swim.`。",
+        "zh-CN": "把 `cannot` 改为肯定过去式 `could`：`I wish I could swim.`（或 `I wish I knew how to swim.`）！切记不可写 `I wish I can swim.`。",
+        "en": "Flip 'cannot' to positive past 'could': 'I wish I could swim.' (Never 'I wish I can swim.')",
+        "ja": "cannot を肯定の過去形 could に変えて「I wish I could swim.」！",
+        "th": "เปลี่ยน cannot เป็นรูปอดีตบอกเล่า could → I wish I could swim. (ห้ามใช้ can)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 29 · 假設願望改寫",
+        "zh-CN": "Pattern 29 · 虚拟愿望改写",
+        "en": "Pattern 29 · Wish Transformation",
+        "ja": "Pattern 29 · 仮定法書き換え",
+        "th": "Pattern 29 · เขียนประโยคปรารถนา"
+      },
+      "tip": {
+        "zh-TW": "公式：現實 can't → 願望 I wish I could；現實 don't have → 願望 I wish I had！",
+        "zh-CN": "公式：现实 can't → 愿望 I wish I could；现实 don't have → 愿望 I wish I had！",
+        "en": "can't → I wish I could | don't have → I wish I had!",
+        "ja": "can't → I wish I could ／ don't have → I wish I had！",
+        "th": "can't → I wish I could | don't have → I wish I had!"
+      },
+      "difficulty": 4,
+      "sortOrder": 11,
+      "sourceTag": "Pattern 29 (p.31)"
+    },
+    {
+      "id": "pe-m5-12",
+      "moduleSlug": "advanced-emphasis-wishes",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "【終極整合改寫 · P28】把這兩句升級為一句高分口語句（使用 Pattern 28: It's one of the best books I have ever read.）：",
+        "zh-CN": "【终极整合改写 · P28】把这两句升级为一句高分口语句（使用 Pattern 28: It's one of the best books I have ever read.）：",
+        "en": "[Final Upgrade · P28] Upgrade \"This book is amazing. I have read many books.\" using \"It's one of the...\":",
+        "ja": "【最終仕上げ · P28】下の2文を Pattern 28（It's one of the best books...）で洗練された1文に言い換えましょう：",
+        "th": "[อัปเกรดขั้นสุด · P28] ปรับสองประโยคนี้เป็นประโยคขั้นสุดด้วย Pattern 28 (It's one of the...):"
+      },
+      "contextSentence": {
+        "zh-TW": "This book is amazing. I have read many books.  （提示：one of the best + 複數名詞 + I have ever read）",
+        "zh-CN": "This book is amazing. I have read many books.  （提示：one of the best + 复数名词 + I have ever read）",
+        "en": "This book is amazing. I have read many books.  (Hint: It's one of the best + plural noun + I have ever read.)",
+        "ja": "This book is amazing. I have read many books.  （ヒント：It's one of the best ＋ 複数名詞 ＋ I have ever read）",
+        "th": "This book is amazing. I have read many books.  (คำใบ้: It's one of the best + นามพหูพจน์ + I have ever read)"
+      },
+      "acceptedAnswers": [
+        "It's one of the best books I have ever read.",
+        "It's one of the best books I've ever read.",
+        "It is one of the best books I have ever read.",
+        "It is one of the best books I've ever read.",
+        "This is one of the best books I have ever read.",
+        "This is one of the best books I've ever read.",
+        "It's one of the best books I have read.",
+        "It's one of the most amazing books I have ever read."
+      ],
+      "explanation": {
+        "zh-TW": "完美收官！標準高分句：`It's one of the best books I have ever read.`（別忘了 `books` 複數 s！）。恭喜你完成了《Pattern English Basic 3》全部 30 個句型的實戰訓練！",
+        "zh-CN": "完美收官！标准高分句：`It's one of the best books I have ever read.`（别忘了 `books` 复数 s！）。恭喜你完成了《Pattern English Basic 3》全部 30 个句型的实战训练！",
+        "en": "Brilliant finish! \"It's one of the best books I have ever read.\" (plural 'books'!). Congratulations on mastering all 30 patterns!",
+        "ja": "完璧なフィニッシュ！「It's one of the best books I have ever read.」（複数形 books！）。全30パターンの実践制覇おめでとうございます！",
+        "th": "ปิดฉากอย่างสมบูรณ์! \"It's one of the best books I have ever read.\" (books พหูพจน์!) ยินดีด้วยที่ฝึกครบทั้ง 30 รูปประโยคแล้ว!"
+      },
+      "grammarPoint": {
+        "zh-TW": "Pattern 28 · 終極升級寫作",
+        "zh-CN": "Pattern 28 · 终极升级写作",
+        "en": "Pattern 28 · Final Upgrade",
+        "ja": "Pattern 28 · 最終仕上げ",
+        "th": "Pattern 28 · อัปเกรดประโยคขั้นสุด"
+      },
+      "tip": {
+        "zh-TW": "恭喜通關！善用每道題的英語朗讀功能多跟讀，讓 30 個句型真正內化成自然口語！",
+        "zh-CN": "恭喜通关！善用每道题的英语朗读功能多跟读，让 30 个句型真正内化成自然口语！",
+        "en": "Use the Listen buttons to shadow each sentence out loud until these 30 patterns feel effortless!",
+        "ja": "音声再生ボタンで何度も音読して、30パターンを口に馴染ませましょう！",
+        "th": "กดปุ่มฟังเสียงแล้วฝึกพูดตามบ่อยๆ เพื่อให้ทั้ง 30 รูปประโยคติดปากอย่างเป็นธรรมชาติ!"
+      },
+      "difficulty": 4,
+      "sortOrder": 12,
+      "sourceTag": "Pattern 28 (p.30)"
+    }
+  ]
+}
