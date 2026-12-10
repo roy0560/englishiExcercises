@@ -35,7 +35,7 @@ function getTopicIcon(icon: string) {
     case 'link':
       return <LinkIcon className="h-5 w-5" />;
     case 'clock':
-      return <Clock className="h-5 w-5" />;
+      return <Clock className="h-6 w-6" />;
     case 'plus-circle':
       return <PlusCircle className="h-5 w-5" />;
     default:
