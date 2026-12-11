@@ -55,11 +55,11 @@ export function gradeAnswer(question, rawUserAnswer) {
       return {
         isCorrect: true,
         feedbackNote: msg(
-          '語序與逗號位置完全正確！',
-          '语序和逗号位置完全正确！',
-          'Word order and comma placement are spot on!',
-          '語順もカンマの位置も完璧です！',
-          'ลำดับประโยคและตำแหน่งเครื่องหมายจุลภาคถูกต้องสมบูรณ์!'
+          '語序與標點完全正確！',
+          '语序和标点完全正确！',
+          'Word order and punctuation are spot on!',
+          '語順も句読点も完璧です！',
+          'ลำดับคำและเครื่องหมายวรรคตอนถูกต้องสมบูรณ์!'
         ),
       };
     }
@@ -91,11 +91,11 @@ export function gradeAnswer(question, rawUserAnswer) {
     return {
       isCorrect: false,
       feedbackNote: msg(
-        '請核對分句先後順序與逗號位置。',
-        '请核对分句先后顺序和逗号位置。',
-        'Please double-check the clause order and comma placement.',
-        '節の順番とカンマの位置をもう一度確認してください。',
-        'กรุณาตรวจสอบลำดับอนุประโยคและตำแหน่งจุลภาคอีกครั้ง'
+        '請核對詞塊先後順序與標點位置。',
+        '请核对词块先后顺序和标点位置。',
+        'Please double-check the block order and punctuation.',
+        '語句の順番と句読点の位置をもう一度確認してください。',
+        'กรุณาตรวจสอบลำดับคำและเครื่องหมายวรรคตอนอีกครั้ง'
       ),
     };
   }
@@ -169,11 +169,11 @@ export function gradeAnswer(question, rawUserAnswer) {
     return {
       isCorrect: false,
       feedbackNote: msg(
-        '請對照參考答案，重點檢查：連接詞邏輯是否準確、分句順序與逗號是否規範。',
-        '请对照参考答案，重点检查：连词逻辑是否准确、分句顺序与逗号是否规范。',
-        'Compare with the model answers: check the conjunction logic, clause order, and comma rules.',
-        '解答例と見比べて、接続詞の論理関係・語順・カンマのルールを確認しましょう。',
-        'เปรียบเทียบกับคำตอบตัวอย่าง แล้วตรวจดูตรรกะของคำสันธาน ลำดับประโยค และกฎจุลภาค'
+        '請對照參考答案，重點檢查語法結構、時態拼寫與標點是否規範。',
+        '请对照参考答案，重点检查语法结构、时态拼写与标点是否规范。',
+        'Compare with the model answers: check grammar structure, tense/spelling, and punctuation.',
+        '解答例と見比べて、文法構造・時制やスペル・句読点を確認しましょう。',
+        'เปรียบเทียบกับคำตอบตัวอย่าง แล้วตรวจดูโครงสร้างไวยากรณ์ กาล การสะกด และเครื่องหมายวรรคตอน'
       ),
     };
   }

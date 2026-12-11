@@ -508,26 +508,6 @@
       "contextSentence": "Unless she finishes her homework soon, she will fail the class.",
       "options": [
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間）",
-            "zh-CN": "Time（时间）",
-            "en": "Time",
-            "ja": "Time（時間）",
-            "th": "Time (เวลา)"
-          }
-        },
-        {
-          "value": "Condition",
-          "label": {
-            "zh-TW": "Condition（條件）",
-            "zh-CN": "Condition（条件）",
-            "en": "Condition",
-            "ja": "Condition（条件）",
-            "th": "Condition (เงื่อนไข)"
-          }
-        },
-        {
           "value": "Contrast",
           "label": {
             "zh-TW": "Contrast（轉折/對比）",
@@ -545,6 +525,26 @@
             "en": "Reason",
             "ja": "Reason（理由）",
             "th": "Reason (เหตุผล)"
+          }
+        },
+        {
+          "value": "Condition",
+          "label": {
+            "zh-TW": "Condition（條件）",
+            "zh-CN": "Condition（条件）",
+            "en": "Condition",
+            "ja": "Condition（条件）",
+            "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間）",
+            "zh-CN": "Time（时间）",
+            "en": "Time",
+            "ja": "Time（時間）",
+            "th": "Time (เวลา)"
           }
         }
       ],
@@ -590,26 +590,6 @@
       "contextSentence": "John is short, whereas Mary is tall.",
       "options": [
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間）",
-            "zh-CN": "Time（时间）",
-            "en": "Time",
-            "ja": "Time（時間）",
-            "th": "Time (เวลา)"
-          }
-        },
-        {
-          "value": "Condition",
-          "label": {
-            "zh-TW": "Condition（條件）",
-            "zh-CN": "Condition（条件）",
-            "en": "Condition",
-            "ja": "Condition（条件）",
-            "th": "Condition (เงื่อนไข)"
-          }
-        },
-        {
           "value": "Contrast",
           "label": {
             "zh-TW": "Contrast（轉折/對比）",
@@ -627,6 +607,26 @@
             "en": "Reason",
             "ja": "Reason（理由）",
             "th": "Reason (เหตุผล)"
+          }
+        },
+        {
+          "value": "Condition",
+          "label": {
+            "zh-TW": "Condition（條件）",
+            "zh-CN": "Condition（条件）",
+            "en": "Condition",
+            "ja": "Condition（条件）",
+            "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間）",
+            "zh-CN": "Time（时间）",
+            "en": "Time",
+            "ja": "Time（時間）",
+            "th": "Time (เวลา)"
           }
         }
       ],
@@ -672,16 +672,6 @@
       "contextSentence": "Since I have no money, I can't go to the movie.",
       "options": [
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間）",
-            "zh-CN": "Time（时间）",
-            "en": "Time",
-            "ja": "Time（時間）",
-            "th": "Time (เวลา)"
-          }
-        },
-        {
           "value": "Condition",
           "label": {
             "zh-TW": "Condition（條件）",
@@ -699,6 +689,16 @@
             "en": "Contrast",
             "ja": "Contrast（対比・譲歩）",
             "th": "Contrast (ขัดแย้ง/เปรียบเทียบ)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間）",
+            "zh-CN": "Time（时间）",
+            "en": "Time",
+            "ja": "Time（時間）",
+            "th": "Time (เวลา)"
           }
         },
         {
@@ -754,16 +754,6 @@
       "contextSentence": "I'll call you as soon as I get home.",
       "options": [
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間）",
-            "zh-CN": "Time（时间）",
-            "en": "Time",
-            "ja": "Time（時間）",
-            "th": "Time (เวลา)"
-          }
-        },
-        {
           "value": "Condition",
           "label": {
             "zh-TW": "Condition（條件）",
@@ -771,6 +761,16 @@
             "en": "Condition",
             "ja": "Condition（条件）",
             "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間）",
+            "zh-CN": "Time（时间）",
+            "en": "Time",
+            "ja": "Time（時間）",
+            "th": "Time (เวลา)"
           }
         },
         {
@@ -836,26 +836,6 @@
       "contextSentence": "I'll lend you my car, providing you promise to be careful.",
       "options": [
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間）",
-            "zh-CN": "Time（时间）",
-            "en": "Time",
-            "ja": "Time（時間）",
-            "th": "Time (เวลา)"
-          }
-        },
-        {
-          "value": "Condition",
-          "label": {
-            "zh-TW": "Condition（條件）",
-            "zh-CN": "Condition（条件）",
-            "en": "Condition",
-            "ja": "Condition（条件）",
-            "th": "Condition (เงื่อนไข)"
-          }
-        },
-        {
           "value": "Contrast",
           "label": {
             "zh-TW": "Contrast（轉折/對比）",
@@ -866,6 +846,16 @@
           }
         },
         {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間）",
+            "zh-CN": "Time（时间）",
+            "en": "Time",
+            "ja": "Time（時間）",
+            "th": "Time (เวลา)"
+          }
+        },
+        {
           "value": "Reason",
           "label": {
             "zh-TW": "Reason（原因）",
@@ -873,6 +863,16 @@
             "en": "Reason",
             "ja": "Reason（理由）",
             "th": "Reason (เหตุผล)"
+          }
+        },
+        {
+          "value": "Condition",
+          "label": {
+            "zh-TW": "Condition（條件）",
+            "zh-CN": "Condition（条件）",
+            "en": "Condition",
+            "ja": "Condition（条件）",
+            "th": "Condition (เงื่อนไข)"
           }
         }
       ],
@@ -918,20 +918,20 @@
       "contextSentence": "Don't forget to close the window ______ you go out.",
       "options": [
         {
-          "value": "before",
-          "label": "before"
+          "value": "after",
+          "label": "after"
+        },
+        {
+          "value": "until",
+          "label": "until"
         },
         {
           "value": "unless",
           "label": "unless"
         },
         {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "whereas",
-          "label": "whereas"
+          "value": "before",
+          "label": "before"
         }
       ],
       "acceptedAnswers": [
@@ -980,16 +980,16 @@
           "label": "because"
         },
         {
-          "value": "until",
-          "label": "until"
+          "value": "unless",
+          "label": "unless"
         },
         {
-          "value": "even if",
-          "label": "even if"
+          "value": "although",
+          "label": "although"
         },
         {
-          "value": "before",
-          "label": "before"
+          "value": "so",
+          "label": "so"
         }
       ],
       "acceptedAnswers": [
@@ -1034,20 +1034,20 @@
       "contextSentence": "______ it's raining, she's going for a walk in the park.",
       "options": [
         {
-          "value": "Although",
-          "label": "Although"
-        },
-        {
           "value": "Because",
           "label": "Because"
         },
         {
-          "value": "Until",
-          "label": "Until"
+          "value": "Unless",
+          "label": "Unless"
         },
         {
-          "value": "Before",
-          "label": "Before"
+          "value": "Although",
+          "label": "Although"
+        },
+        {
+          "value": "Since",
+          "label": "Since"
         }
       ],
       "acceptedAnswers": [
@@ -1092,20 +1092,20 @@
       "contextSentence": "Wait here ______ I come back.",
       "options": [
         {
+          "value": "since",
+          "label": "since"
+        },
+        {
+          "value": "while",
+          "label": "while"
+        },
+        {
+          "value": "as soon as",
+          "label": "as soon as"
+        },
+        {
           "value": "until",
           "label": "until"
-        },
-        {
-          "value": "because",
-          "label": "because"
-        },
-        {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "unless",
-          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -1150,6 +1150,10 @@
       "contextSentence": "______ you win a million dollars, it doesn't mean you'll be happy.",
       "options": [
         {
+          "value": "Providing",
+          "label": "Providing"
+        },
+        {
           "value": "Even if",
           "label": "Even if"
         },
@@ -1158,12 +1162,8 @@
           "label": "Because"
         },
         {
-          "value": "Before",
-          "label": "Before"
-        },
-        {
-          "value": "As soon as",
-          "label": "As soon as"
+          "value": "Unless",
+          "label": "Unless"
         }
       ],
       "acceptedAnswers": [
@@ -1208,20 +1208,20 @@
       "contextSentence": "I won't go to the party ______ you invite me.",
       "options": [
         {
-          "value": "unless",
-          "label": "unless"
-        },
-        {
           "value": "if",
           "label": "if"
         },
         {
-          "value": "after",
-          "label": "after"
+          "value": "although",
+          "label": "although"
         },
         {
-          "value": "because",
-          "label": "because"
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "even if",
+          "label": "even if"
         }
       ],
       "acceptedAnswers": [
@@ -1270,16 +1270,16 @@
           "label": "since"
         },
         {
+          "value": "until",
+          "label": "until"
+        },
+        {
           "value": "when",
           "label": "when"
         },
         {
           "value": "while",
           "label": "while"
-        },
-        {
-          "value": "until",
-          "label": "until"
         }
       ],
       "acceptedAnswers": [
@@ -1324,20 +1324,20 @@
       "contextSentence": "She smiled ______ she was very tired.",
       "options": [
         {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "after",
-          "label": "after"
-        },
-        {
           "value": "because",
           "label": "because"
         },
         {
           "value": "unless",
           "label": "unless"
+        },
+        {
+          "value": "although",
+          "label": "although"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
         }
       ],
       "acceptedAnswers": [
@@ -1382,20 +1382,20 @@
       "contextSentence": "I'm going to the bank ______ I need some money.",
       "options": [
         {
-          "value": "because",
-          "label": "because"
+          "value": "in case",
+          "label": "in case"
         },
         {
           "value": "so",
           "label": "so"
         },
         {
-          "value": "but",
-          "label": "but"
+          "value": "because",
+          "label": "because"
         },
         {
-          "value": "unless",
-          "label": "unless"
+          "value": "although",
+          "label": "although"
         }
       ],
       "acceptedAnswers": [
@@ -1440,6 +1440,10 @@
       "contextSentence": "You can borrow the book ______ you return it tomorrow.",
       "options": [
         {
+          "value": "even if",
+          "label": "even if"
+        },
+        {
           "value": "if",
           "label": "if"
         },
@@ -1448,12 +1452,8 @@
           "label": "until"
         },
         {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "before",
-          "label": "before"
+          "value": "unless",
+          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -1498,20 +1498,20 @@
       "contextSentence": "You can't go out ______ you finish your homework.",
       "options": [
         {
-          "value": "unless",
-          "label": "unless"
+          "value": "even if",
+          "label": "even if"
+        },
+        {
+          "value": "as soon as",
+          "label": "as soon as"
         },
         {
           "value": "if",
           "label": "if"
         },
         {
-          "value": "because",
-          "label": "because"
-        },
-        {
-          "value": "while",
-          "label": "while"
+          "value": "unless",
+          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -1556,20 +1556,20 @@
       "contextSentence": "She was reading a book ______ the phone suddenly rang.",
       "options": [
         {
+          "value": "as soon as",
+          "label": "as soon as"
+        },
+        {
+          "value": "until",
+          "label": "until"
+        },
+        {
           "value": "when",
           "label": "when"
         },
         {
           "value": "while",
           "label": "while"
-        },
-        {
-          "value": "since",
-          "label": "since"
-        },
-        {
-          "value": "unless",
-          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -1614,20 +1614,20 @@
       "contextSentence": "Take an umbrella with you ______ it rains later.",
       "options": [
         {
-          "value": "in case",
-          "label": "in case"
+          "value": "even though",
+          "label": "even though"
+        },
+        {
+          "value": "as soon as",
+          "label": "as soon as"
         },
         {
           "value": "unless",
           "label": "unless"
         },
         {
-          "value": "whereas",
-          "label": "whereas"
-        },
-        {
-          "value": "until",
-          "label": "until"
+          "value": "in case",
+          "label": "in case"
         }
       ],
       "acceptedAnswers": [
@@ -1672,20 +1672,20 @@
       "contextSentence": "We will go out for a picnic ______ it stops raining.",
       "options": [
         {
+          "value": "in case",
+          "label": "in case"
+        },
+        {
           "value": "if",
           "label": "if"
         },
         {
+          "value": "even if",
+          "label": "even if"
+        },
+        {
           "value": "unless",
           "label": "unless"
-        },
-        {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "since",
-          "label": "since"
         }
       ],
       "acceptedAnswers": [
@@ -1745,22 +1745,22 @@
         },
         {
           "value": "C",
-          "label": "He was tired, after he finished his work."
+          "label": "Although he was tired he finished his work."
         },
         {
           "value": "D",
-          "label": "Because he was tired, he finished his work."
+          "label": "Even though he was tired, yet he finished his work."
         }
       ],
       "acceptedAnswers": [
         "A"
       ],
       "explanation": {
-        "zh-TW": "英語中 although 和 but 絕對不能在同一個句子中同時使用（二選一）！C 項用 after 導致邏輯顛倒，D 項用 because 因果不合邏輯。",
-        "zh-CN": "英语中 although 和 but 绝对不能在同一个句子中同时使用（二选一）！C 项用 after 导致逻辑颠倒（变成干完活才累），D 项用 because 因果不合逻辑。",
-        "en": "In English, never use both 'although' and 'but' in the same sentence. Choice A is clean and accurate; C reverses the logic with 'after', and D misuses 'because'.",
-        "ja": "英語では although と but を同じ文で同時に使えません（どちらか一方のみ）。C は after で論理が逆転し、D は because で不自然です。",
-        "th": "ในภาษาอังกฤษห้ามใช้ although และ but ในประโยคเดียวกัน (ต้องเลือกอย่างใดอย่างหนึ่ง) ข้อ C ใช้ after ผิดตรรกะ ข้อ D ใช้ because ไม่เข้าความหมาย"
+        "zh-TW": "英文中 although / even though 絕對不能與 but / yet 在同一個句子裡同時使用（否則重複轉折），且從句放在句首時中間必須加逗號！只有 A 項語法與標點 100% 正確。",
+        "zh-CN": "英语中 although / even though 绝对不能与 but / yet 在同一个句子里同时使用（否则重复转折），且从句放在句首时中间必须加逗号！只有 A 项语法与标点 100% 正确。",
+        "en": "In English, never pair although/even though with but/yet in the same sentence, and always place a comma after a front dependent clause. Only A is 100% accurate.",
+        "ja": "英語では although / even though と but / yet を併用できず、さらに従属節が文頭に来るときはカンマが必要です。Aのみ完璧です。",
+        "th": "ในภาษาอังกฤษห้ามใช้ although/even though คู่กับ but/yet และต้องใส่จุลภาคหลังอนุประโยคที่อยู่ต้นประโยค ข้อ A เท่านั้นที่ถูกต้อง 100%"
       },
       "grammarPoint": {
         "zh-TW": "高頻陷阱 · although 不與 but 連用",
@@ -1794,6 +1794,10 @@
       "contextSentence": "I won't join the meeting ______ you ask me politely.",
       "options": [
         {
+          "value": "while",
+          "label": "while"
+        },
+        {
           "value": "unless",
           "label": "unless"
         },
@@ -1804,10 +1808,6 @@
         {
           "value": "if",
           "label": "if"
-        },
-        {
-          "value": "while",
-          "label": "while"
         }
       ],
       "acceptedAnswers": [
@@ -1856,16 +1856,16 @@
           "label": "While"
         },
         {
+          "value": "Until",
+          "label": "Until"
+        },
+        {
+          "value": "Since",
+          "label": "Since"
+        },
+        {
           "value": "Before",
           "label": "Before"
-        },
-        {
-          "value": "Unless",
-          "label": "Unless"
-        },
-        {
-          "value": "Because",
-          "label": "Because"
         }
       ],
       "acceptedAnswers": [
@@ -2503,30 +2503,30 @@
       "options": [
         {
           "value": "A",
-          "label": "I won't join unless you ask me politely."
+          "label": "I won't join if you ask me politely."
         },
         {
           "value": "B",
-          "label": "I won't join, if you ask me politely."
+          "label": "I won't join, unless you ask me politely."
         },
         {
           "value": "C",
-          "label": "I won't join because you ask me politely."
+          "label": "I won't join unless you ask me politely."
         },
         {
           "value": "D",
-          "label": "Until you ask me politely I won't join."
+          "label": "Unless you ask me politely I won't join."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "原句有兩處問題：1) 「禮貌邀請」是條件而非時間點，應用 unless 替代 until；2) 主句在前時 unless 前面不加逗號。A 項兩處都完美修正！",
-        "zh-CN": "原句有两处问题：1) “礼貌邀请”是条件而非时间点，应用 unless 替代 until；2) 主句在前时 unless 前面不加逗号。A 项两处都完美修正！",
-        "en": "Two fixes: (1) Replace 'until' with 'unless' to express a condition; (2) Remove the unnecessary comma before 'unless' since the main clause comes first.",
-        "ja": "2か所を修正します：(1) 条件を表すため until → unless に変更；(2) 主節が先なので unless の前の不要なカンマを削除。A が完璧です！",
-        "th": "แก้ 2 จุด: (1) เปลี่ยน until เป็น unless เพื่อแสดงเงื่อนไข (2) ลบจุลภาคหน้า unless ออกเพราะประโยคหลักอยู่ข้างหน้า ข้อ A ถูกต้องสมบูรณ์!"
+        "zh-TW": "原句有兩處問題：1) 「禮貌邀請」是條件而非時間點，應用 unless 替代 until（A 項用 if 意思相反）；2) 主句在前時 unless 前面不加逗號（B 項多了逗號），從句放句首時中間則必須加逗號（D 項漏了逗號）。C 項兩處都完美修正！",
+        "zh-CN": "原句有两处问题：1) “礼貌邀请”是条件而非时间点，应用 unless 替代 until（A 项用 if 意思相反）；2) 主句在前时 unless 前面不加逗号（B 项多了逗号），从句放句首时中间则必须加逗号（D 项漏了逗号）。C 项两处都完美修正！",
+        "en": "Two fixes needed: (1) use \"unless\" (not \"until\"; A's \"if\" flips the meaning); (2) no comma before \"unless\" when the main clause comes first (B has an extra comma; D misses the comma after a front clause). C fixes both!",
+        "ja": "2点修正：①時間ではなく条件なので unless（Aは意味が逆）、②主節が先ならカンマ不要（Bは不要なカンマ、Dは文頭従属節のカンマ抜け）。Cが完璧です！",
+        "th": "ต้องแก้ 2 จุด: (1) ใช้ unless แทน until (ข้อ A ใช้ if ความหมายกลับกัน) (2) ไม่ใส่จุลภาคหน้า unless เมื่อประโยคหลักอยู่หน้า (ข้อ B เกินจุลภาค ข้อ D ขาดจุลภาค) ข้อ C ถูกต้องสมบูรณ์!"
       },
       "grammarPoint": {
         "zh-TW": "錯句診斷 · unless + 逗號規範",
@@ -2561,7 +2561,7 @@
       "options": [
         {
           "value": "A",
-          "label": "I have lived in this city since I was ten years old."
+          "label": "I lived in this city since I was ten years old."
         },
         {
           "value": "B",
@@ -2569,22 +2569,22 @@
         },
         {
           "value": "C",
-          "label": "I lived in this city since I was ten years old."
+          "label": "When I was ten years old, I have lived in this city."
         },
         {
           "value": "D",
-          "label": "When I was ten years old, I have lived in this city."
+          "label": "I have lived in this city since I was ten years old."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "1) 主句是現在完成式（have lived），必須用 since 而不是 when；2) 主句在前、時間從句在後時，since 前不要加逗號。因此 A 完全正確！",
-        "zh-CN": "1) 主句是现在完成时（have lived），必须用 since 而不是 when；2) 主句在前、时间从句在后时，since 前不要加逗号。因此 A 完全正确！",
-        "en": "(1) Present Perfect ('have lived') requires 'since', not 'when'; (2) No comma before 'since' when the main clause comes first. Choice A is completely right.",
-        "ja": "(1) 主節が現在完了形（have lived）なので when ではなく since；(2) 主節が先なので since の前にカンマは不要。A が正解です！",
-        "th": "(1) ประโยคหลักเป็น Present Perfect (have lived) จึงต้องใช้ since ไม่ใช่ when (2) ไม่ใส่จุลภาคหน้า since เมื่อประโยคหลักอยู่ข้างหน้า ข้อ A ถูกต้อง!"
+        "zh-TW": "1) 主句是現在完成式（have lived），必須用 since 而不是 when；2) 主句在前、時間從句在後時，since 前不要加逗號。因此 D 完全正確！",
+        "zh-CN": "1) 主句是现在完成时（have lived），必须用 since 而不是 when；2) 主句在前、时间从句在后时，since 前不要加逗号。因此 D 完全正确！",
+        "en": "(1) Present Perfect ('have lived') requires 'since', not 'when'; (2) No comma before 'since' when the main clause comes first. Choice D is completely right.",
+        "ja": "(1) 主節が現在完了形（have lived）なので when ではなく since；(2) 主節が先なので since の前にカンマは不要。D が正解です！",
+        "th": "(1) ประโยคหลักเป็น Present Perfect (have lived) จึงต้องใช้ since ไม่ใช่ when (2) ไม่ใส่จุลภาคหน้า since เมื่อประโยคหลักอยู่ข้างหน้า ข้อ D ถูกต้อง!"
       },
       "grammarPoint": {
         "zh-TW": "錯句診斷 · since + 逗號規範",
@@ -2619,15 +2619,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Although the exam was very difficult, we managed to finish the exercise on time, and we passed it."
-        },
-        {
-          "value": "B",
           "label": "We managed to finish the exercise and passed the exam which was very difficult."
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Although it was very difficult, but we finished the exercise and we passed the exam."
+        },
+        {
+          "value": "C",
+          "label": "Although the exam was very difficult, we managed to finish the exercise on time, and we passed it."
         },
         {
           "value": "D",
@@ -2635,14 +2635,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "Compound-Complex（複合複雜句）必須包含【至少 2 個獨立主句 + 至少 1 個從句】：\n• A 項：從句（Although the exam was very difficult,）+ 獨立主句 1（we managed to finish...）+ , and + 獨立主句 2（we passed it），且完整保留了轉折邏輯！\n• B 項只有 1 個主語 we，不是兩個獨立主句，且漏掉了 However 的轉折語意；\n• C 項犯了 although + but 同時使用的語法錯誤。",
-        "zh-CN": "Compound-Complex（复合复杂句）必须包含【至少 2 个独立主句 + 至少 1 个从句】：\n• A 项：从句（Although the exam was very difficult,）+ 独立主句 1（we managed to finish...）+ , and + 独立主句 2（we passed it），且完整保留了转折逻辑！\n• B 项只有 1 个主语 we，不是两个独立主句，且漏掉了 However 的转折含义；\n• C 项犯了 although + but 同时使用的语法错误。",
-        "en": "A Compound-Complex sentence needs at least 2 independent clauses + 1 dependent clause:\n• A has Dependent ('Although the exam was very difficult,') + IC1 ('we managed...') + ', and' + IC2 ('we passed it')!\n• B has only 1 subject ('we') and drops the contrast meaning;\n• C wrongly combines 'Although' with 'but'.",
-        "ja": "Compound-Complex 文は【独立節2つ以上＋従属節1つ以上】が必要です：\n• A：従属節（Although the exam was very difficult,）＋独立節1（we managed...）＋, and ＋独立節2（we passed it）で完璧！\n• B は主語が1つだけで対比の意味も脱落；\n• C は Although と but の併用ミス。",
-        "th": "Compound-Complex ต้องมีประโยคหลักอย่างน้อย 2 ประโยค + อนุประโยคอย่างน้อย 1 ประโยค:\n• ข้อ A มีอนุประโยค (Although...) + ประโยคหลัก 1 + , and + ประโยคหลัก 2 ครบสมบูรณ์!\n• ข้อ B มีประธานเดียวและตกความหมายขัดแย้ง\n• ข้อ C ใช้ Although คู่กับ but ซึ่งผิดไวยากรณ์"
+        "zh-TW": "Compound-Complex（複合複雜句）必須包含【至少 2 個獨立主句 + 至少 1 個從句】：\n• C 項：從句（Although the exam was very difficult,）+ 獨立主句 1（we managed to finish...）+ , and + 獨立主句 2（we passed it），且完整保留了轉折邏輯！\n• A 項只有 1 個主語 we，不是兩個獨立主句，且漏掉了 However 的轉折語意；\n• B 項犯了 although + but 同時使用的語法錯誤。",
+        "zh-CN": "Compound-Complex（复合复杂句）必须包含【至少 2 个独立主句 + 至少 1 个从句】：\n• C 项：从句（Although the exam was very difficult,）+ 独立主句 1（we managed to finish...）+ , and + 独立主句 2（we passed it），且完整保留了转折逻辑！\n• A 项只有 1 个主语 we，不是两个独立主句，且漏掉了 However 的转折含义；\n• B 项犯了 although + but 同时使用的语法错误。",
+        "en": "A Compound-Complex sentence needs at least 2 independent clauses + 1 dependent clause:\n• C has Dependent ('Although the exam was very difficult,') + IC1 ('we managed...') + ', and' + IC2 ('we passed it')!\n• A has only 1 subject ('we') and drops the contrast meaning;\n• B wrongly combines 'Although' with 'but'.",
+        "ja": "Compound-Complex 文は【独立節2つ以上＋従属節1つ以上】が必要です：\n• C：従属節（Although the exam was very difficult,）＋独立節1（we managed...）＋, and ＋独立節2（we passed it）で完璧！\n• A は主語が1つだけで対比の意味も脱落；\n• B は Although と but の併用ミス。",
+        "th": "Compound-Complex ต้องมีประโยคหลักอย่างน้อย 2 ประโยค + อนุประโยคอย่างน้อย 1 ประโยค:\n• ข้อ C มีอนุประโยค (Although...) + ประโยคหลัก 1 + , and + ประโยคหลัก 2 ครบสมบูรณ์!\n• ข้อ A มีประธานเดียวและตกความหมายขัดแย้ง\n• ข้อ B ใช้ Although คู่กับ but ซึ่งผิดไวยากรณ์"
       },
       "grammarPoint": {
         "zh-TW": "Unit 4 · Compound-Complex 複合複雜句",
@@ -2872,26 +2872,26 @@
         },
         {
           "value": "B",
-          "label": "We finished our work early, so we went to Allan's Pub."
+          "label": "We finished our work early, and we decided to go to Allan's Pub."
         },
         {
           "value": "C",
-          "label": "After we finished our work early, we went to Allan's Pub for a drink."
+          "label": "We finished our work early, so we went to Allan's Pub."
         },
         {
           "value": "D",
-          "label": "We finished our work early, and we decided to go to Allan's Pub."
+          "label": "After we finished our work early, we went to Allan's Pub for a drink."
         }
       ],
       "acceptedAnswers": [
         "A"
       ],
       "explanation": {
-        "zh-TW": "解析：\n• A 項 = 從句（Because we finished our work early,）+ 獨立主句 1（we decided to go out for a drink）+ , and + 獨立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 結構！\n• B、D 項只有兩個主句、沒有從句（Compound）；\n• C 項只有 1 個從句 + 1 個主句（Complex）。",
-        "zh-CN": "解析：\n• A 项 = 从句（Because we finished our work early,）+ 独立主句 1（we decided to go out for a drink）+ , and + 独立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 结构！\n• B、D 项都是只有两个主句、没有从句的并列句（Compound）；\n• C 项只有 1 个从句 + 1 个主句，是普通复杂句（Complex）。",
-        "en": "Choice A combines Dependent ('Because we finished our work early,') + IC1 ('we decided...') + ', and' + IC2 ('we went to Allan's Pub'). B and D are Compound only; C is Complex only.",
-        "ja": "• A ＝ 従属節（Because we finished our work early,）＋独立節1（we decided to go out for a drink）＋, and ＋独立節2（we went to Allan's Pub） → 完璧な Compound-Complex 文！\n• B・D は独立節のみの重文（Compound）；C は複文（Complex）のみ。",
-        "th": "• ข้อ A = อนุประโยค (Because...) + ประโยคหลัก 1 + , and + ประโยคหลัก 2 ครบโครงสร้าง Compound-Complex!\n• ข้อ B, D เป็น Compound เท่านั้น ส่วนข้อ C เป็น Complex เท่านั้น"
+        "zh-TW": "解析：\n• A 項 = 從句（Because we finished our work early,）+ 獨立主句 1（we decided to go out for a drink）+ , and + 獨立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 結構！\n• B、C 項只有兩個主句、沒有從句（Compound）；\n• D 項只有 1 個從句 + 1 個主句（Complex）。",
+        "zh-CN": "解析：\n• A 项 = 从句（Because we finished our work early,）+ 独立主句 1（we decided to go out for a drink）+ , and + 独立主句 2（we went to Allan's Pub） → 完美符合 Compound-Complex 结构！\n• B、C 项都是只有两个主句、没有从句的并列句（Compound）；\n• D 项只有 1 个从句 + 1 个主句，是普通复杂句（Complex）。",
+        "en": "Choice A combines Dependent ('Because we finished our work early,') + IC1 ('we decided...') + ', and' + IC2 ('we went to Allan's Pub'). C and B are Compound only; D is Complex only.",
+        "ja": "• A ＝ 従属節（Because we finished our work early,）＋独立節1（we decided to go out for a drink）＋, and ＋独立節2（we went to Allan's Pub） → 完璧な Compound-Complex 文！\n• B・C は独立節のみの重文（Compound）；D は複文（Complex）のみ。",
+        "th": "• ข้อ A = อนุประโยค (Because...) + ประโยคหลัก 1 + , and + ประโยคหลัก 2 ครบโครงสร้าง Compound-Complex!\n• ข้อ B, C เป็น Compound เท่านั้น ส่วนข้อ D เป็น Complex เท่านั้น"
       },
       "grammarPoint": {
         "zh-TW": "Unit 4 · Compound-Complex 構造",
@@ -2926,30 +2926,30 @@
       "options": [
         {
           "value": "A",
-          "label": "Sheila loves the Mustang that is red, but she might wait a few months."
+          "label": "Sheila loves the red Mustang, although she might wait a few months."
         },
         {
           "value": "B",
-          "label": "Because Sheila loves red, she likes the Mustang, but she might wait a few months."
-        },
-        {
-          "value": "C",
           "label": "Sheila loves red, and the Mustang is red."
         },
         {
+          "value": "C",
+          "label": "Sheila loves the Mustang that is red, but she might wait a few months."
+        },
+        {
           "value": "D",
-          "label": "Sheila loves the red Mustang, although she might wait a few months."
+          "label": "Because Sheila loves red, she likes the Mustang, but she might wait a few months."
         }
       ],
       "acceptedAnswers": [
-        "B"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "本題檢驗完整語意與 Compound-Complex 結構：\n• B 項包含從句（Because Sheila loves red,）+ 獨立主句 1（she likes the Mustang）+ , but + 獨立主句 2（she might wait a few months），完整還原了「Sheila 喜歡紅色」的因果邏輯！\n（C 為 Compound，D 為 Complex。）",
-        "zh-CN": "本题检验完整语义和 Compound-Complex 结构：\n• B 项包含从句（Because Sheila loves red,）+ 独立主句 1（she likes the Mustang）+ , but + 独立主句 2（she might wait a few months），同时保留了“Sheila 喜欢红色”这一因果逻辑！\n（C 为 Compound，D 为 Complex。）",
-        "en": "Choice B has Dependent ('Because Sheila loves red,') + IC1 ('she likes the Mustang') + ', but' + IC2 ('she might wait a few months'), preserving the causal link clearly. (C is Compound; D is Complex.)",
-        "ja": "B は従属節（Because Sheila loves red,）＋独立節1（she likes the Mustang）＋, but ＋独立節2（she might wait a few months）で構成され、「赤色が好き」という因果関係まで完全に保持しています。（C は Compound、D は Complex）",
-        "th": "ข้อ B ประกอบด้วยอนุประโยค (Because Sheila loves red,) + ประโยคหลัก 1 + , but + ประโยคหลัก 2 คงความหมายเดิมครบถ้วนที่สุด (ข้อ C เป็น Compound ข้อ D เป็น Complex)"
+        "zh-TW": "本題檢驗完整語意與 Compound-Complex 結構：\n• D 項包含從句（Because Sheila loves red,）+ 獨立主句 1（she likes the Mustang）+ , but + 獨立主句 2（she might wait a few months），完整還原了「Sheila 喜歡紅色」的因果邏輯！\n（B 為 Compound，A 為 Complex。）",
+        "zh-CN": "本题检验完整语义和 Compound-Complex 结构：\n• D 项包含从句（Because Sheila loves red,）+ 独立主句 1（she likes the Mustang）+ , but + 独立主句 2（she might wait a few months），同时保留了“Sheila 喜欢红色”这一因果逻辑！\n（B 为 Compound，A 为 Complex。）",
+        "en": "Choice D has Dependent ('Because Sheila loves red,') + IC1 ('she likes the Mustang') + ', but' + IC2 ('she might wait a few months'), preserving the causal link clearly. (B is Compound; A is Complex.)",
+        "ja": "D は従属節（Because Sheila loves red,）＋独立節1（she likes the Mustang）＋, but ＋独立節2（she might wait a few months）で構成され、「赤色が好き」という因果関係まで完全に保持しています。（B は Compound、A は Complex）",
+        "th": "ข้อ D ประกอบด้วยอนุประโยค (Because Sheila loves red,) + ประโยคหลัก 1 + , but + ประโยคหลัก 2 คงความหมายเดิมครบถ้วนที่สุด (ข้อ B เป็น Compound ข้อ A เป็น Complex)"
       },
       "grammarPoint": {
         "zh-TW": "Unit 4 · Compound-Complex 語意完整",
@@ -3025,16 +3025,16 @@
       "contextSentence": "We decided to cancel the hike, ______ a severe thunderstorm was approaching.",
       "options": [
         {
+          "value": "yet",
+          "label": "yet"
+        },
+        {
           "value": "for",
           "label": "for"
         },
         {
           "value": "so",
           "label": "so"
-        },
-        {
-          "value": "yet",
-          "label": "yet"
         },
         {
           "value": "nor",
@@ -3083,10 +3083,6 @@
       "contextSentence": "He did not call me back, ______ did he reply to my message.",
       "options": [
         {
-          "value": "nor",
-          "label": "nor"
-        },
-        {
           "value": "or",
           "label": "or"
         },
@@ -3097,6 +3093,10 @@
         {
           "value": "so",
           "label": "so"
+        },
+        {
+          "value": "nor",
+          "label": "nor"
         }
       ],
       "acceptedAnswers": [
@@ -3141,20 +3141,20 @@
       "contextSentence": "She practiced her speech for weeks, ______ she still felt nervous on stage.",
       "options": [
         {
-          "value": "yet",
-          "label": "yet"
+          "value": "for",
+          "label": "for"
         },
         {
           "value": "so",
           "label": "so"
         },
         {
-          "value": "for",
-          "label": "for"
-        },
-        {
           "value": "or",
           "label": "or"
+        },
+        {
+          "value": "yet",
+          "label": "yet"
         }
       ],
       "acceptedAnswers": [
@@ -3203,16 +3203,16 @@
           "label": "or"
         },
         {
-          "value": "and",
-          "label": "and"
+          "value": "yet",
+          "label": "yet"
         },
         {
           "value": "for",
           "label": "for"
         },
         {
-          "value": "yet",
-          "label": "yet"
+          "value": "and",
+          "label": "and"
         }
       ],
       "acceptedAnswers": [
@@ -3257,20 +3257,20 @@
       "contextSentence": "The museum was closed for renovations, ______ we visited the botanical garden instead.",
       "options": [
         {
-          "value": "so",
-          "label": "so"
-        },
-        {
-          "value": "for",
-          "label": "for"
-        },
-        {
           "value": "nor",
           "label": "nor"
         },
         {
           "value": "but",
           "label": "but"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "for",
+          "label": "for"
         }
       ],
       "acceptedAnswers": [
@@ -3315,20 +3315,20 @@
       "contextSentence": "The laptop is lightweight and fast, ______ its battery life is quite short.",
       "options": [
         {
-          "value": "but",
-          "label": "but"
-        },
-        {
-          "value": "and",
-          "label": "and"
+          "value": "or",
+          "label": "or"
         },
         {
           "value": "so",
           "label": "so"
         },
         {
-          "value": "or",
-          "label": "or"
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "but",
+          "label": "but"
         }
       ],
       "acceptedAnswers": [
@@ -3374,30 +3374,30 @@
       "options": [
         {
           "value": "A",
-          "label": "The rain stopped suddenly, and the sun came out over the hills."
-        },
-        {
-          "value": "B",
-          "label": "The rain stopped suddenly the sun came out over the hills."
-        },
-        {
-          "value": "C",
           "label": "The rain stopped suddenly, because the sun came out over the hills."
         },
         {
-          "value": "D",
+          "value": "B",
+          "label": "The rain stopped suddenly, and the sun came out over the hills."
+        },
+        {
+          "value": "C",
           "label": "The rain stopped suddenly; and the sun came out over the hills."
+        },
+        {
+          "value": "D",
+          "label": "The rain stopped suddenly the sun came out over the hills."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "兩個完整獨立主句不能只用逗號隔開（Comma Splice），也不能什麼都不加（B 項 Run-on 連寫句）。修正方法：\n1. 逗號 + FANBOYS（A 項：`, and`）✅\n2. 只用分號（`;`），但分號後面不加 FANBOYS（所以 D 項 `; and` 不規範）。",
-        "zh-CN": "两个完整独立主句不能只用逗号隔开（Comma Splice），也不能什么都不加（B 项 Run-on 连写句）。修正方法：\n1. 逗号 + FANBOYS（A 项：`, and`）✅\n2. 只用分号（`;`），但分号后面不加 FANBOYS（所以 D 项 `; and` 不规范）。",
-        "en": "Never join two independent clauses with only a comma (comma splice) or nothing (run-on, B). Fix it with ', and' (A) OR a standalone semicolon ';' (without 'and', unlike D).",
-        "ja": "2つの独立節はカンマだけではつなげません（Bはランオン文で誤り）。「, and」（A）または単独のセミコロン「;」（Dのように ; and は不可）で修正します。",
-        "th": "ห้ามเชื่อมประโยคหลัก 2 ประโยคด้วยจุลภาคเฉยๆ หรือไม่ใส่อะไรเลย (ข้อ B) ต้องแก้ด้วย \", and\" (ข้อ A) หรือใช้ \";\" เดี่ยวๆ (ไม่ใช้ \"; and\" แบบข้อ D)"
+        "zh-TW": "兩個完整獨立主句不能只用逗號隔開（Comma Splice），也不能什麼都不加（D 項 Run-on 連寫句）。修正方法：\n1. 逗號 + FANBOYS（B 項：`, and`）✅\n2. 只用分號（`;`），但分號後面不加 FANBOYS（所以 C 項 `; and` 不規範）。",
+        "zh-CN": "两个完整独立主句不能只用逗号隔开（Comma Splice），也不能什么都不加（D 项 Run-on 连写句）。修正方法：\n1. 逗号 + FANBOYS（B 项：`, and`）✅\n2. 只用分号（`;`），但分号后面不加 FANBOYS（所以 C 项 `; and` 不规范）。",
+        "en": "Never join two independent clauses with only a comma (comma splice) or nothing (run-on, D). Fix it with ', and' (B) OR a standalone semicolon ';' (without 'and', unlike C).",
+        "ja": "2つの独立節はカンマだけではつなげません（Dはランオン文で誤り）。「, and」（B）または単独のセミコロン「;」（Cのように ; and は不可）で修正します。",
+        "th": "ห้ามเชื่อมประโยคหลัก 2 ประโยคด้วยจุลภาคเฉยๆ หรือไม่ใส่อะไรเลย (ข้อ D) ต้องแก้ด้วย \", and\" (ข้อ B) หรือใช้ \";\" เดี่ยวๆ (ไม่ใช้ \"; and\" แบบข้อ C)"
       },
       "grammarPoint": {
         "zh-TW": "Compound · 修正 Comma Splice",
@@ -3432,30 +3432,30 @@
       "options": [
         {
           "value": "A",
-          "label": "The power went out; everyone lit candles immediately."
+          "label": "We bought candles; batteries; and bottled water."
         },
         {
           "value": "B",
-          "label": "Because the power went out; everyone lit candles."
-        },
-        {
-          "value": "C",
           "label": "The power went out; and everyone lit candles."
         },
         {
+          "value": "C",
+          "label": "The power went out; everyone lit candles immediately."
+        },
+        {
           "value": "D",
-          "label": "We bought candles; batteries; and bottled water."
+          "label": "Because the power went out; everyone lit candles."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "分號（;）的兩邊都必須是【完整獨立主句】：\n• A 項左右皆是完整主句 ✅\n• B 項左邊是從句（Because...），不可用分號；\n• C 項分號後不應再加 and；\n• D 項只是名詞並列清單，應用逗號。",
-        "zh-CN": "分号（;）的两边都必须是【完整独立主句】：\n• A 项左右皆是完整主句 ✅\n• B 项左边是从句（Because...），不可用分号；\n• C 项分号后不应再加 and；\n• D 项只是名词并列清单，应用逗号。",
-        "en": "A semicolon must have a complete independent clause on BOTH sides (A). In B, the left side is a dependent clause; C wrongly adds 'and'; D is just a simple list.",
-        "ja": "セミコロンの左右はどちらも完全な独立節でなければなりません（A）。Bは左側が従属節、Cは and が余計、Dは単なる名詞の列挙です。",
-        "th": "ทั้งสองฝั่งของ ; ต้องเป็นประโยคหลักที่สมบูรณ์ (ข้อ A) ส่วน B ด้านซ้ายเป็นอนุประโยค C มี and เกินมา และ D เป็นแค่รายการคำนาม"
+        "zh-TW": "分號（;）的兩邊都必須是【完整獨立主句】：\n• C 項左右皆是完整主句 ✅\n• D 項左邊是從句（Because...），不可用分號；\n• B 項分號後不應再加 and；\n• A 項只是名詞並列清單，應用逗號。",
+        "zh-CN": "分号（;）的两边都必须是【完整独立主句】：\n• C 项左右皆是完整主句 ✅\n• D 项左边是从句（Because...），不可用分号；\n• B 项分号后不应再加 and；\n• A 项只是名词并列清单，应用逗号。",
+        "en": "A semicolon must have a complete independent clause on BOTH sides (C). In D, the left side is a dependent clause; B wrongly adds 'and'; A is just a simple list.",
+        "ja": "セミコロンの左右はどちらも完全な独立節でなければなりません（C）。Dは左側が従属節、Bは and が余計、Aは単なる名詞の列挙です。",
+        "th": "ทั้งสองฝั่งของ ; ต้องเป็นประโยคหลักที่สมบูรณ์ (ข้อ C) ส่วน D ด้านซ้ายเป็นอนุประโยค B มี and เกินมา และ A เป็นแค่รายการคำนาม"
       },
       "grammarPoint": {
         "zh-TW": "Compound · 分號 (;) 規則",
@@ -3674,16 +3674,16 @@
           "label": "as soon as"
         },
         {
+          "value": "since",
+          "label": "since"
+        },
+        {
+          "value": "while",
+          "label": "while"
+        },
+        {
           "value": "until",
           "label": "until"
-        },
-        {
-          "value": "before",
-          "label": "before"
-        },
-        {
-          "value": "whereas",
-          "label": "whereas"
         }
       ],
       "acceptedAnswers": [
@@ -3728,20 +3728,20 @@
       "contextSentence": "______ it rains heavily, the street near the bridge floods.",
       "options": [
         {
+          "value": "While",
+          "label": "While"
+        },
+        {
+          "value": "Unless",
+          "label": "Unless"
+        },
+        {
           "value": "Whenever",
           "label": "Whenever"
         },
         {
           "value": "Until",
           "label": "Until"
-        },
-        {
-          "value": "Before",
-          "label": "Before"
-        },
-        {
-          "value": "Unless",
-          "label": "Unless"
         }
       ],
       "acceptedAnswers": [
@@ -3786,20 +3786,20 @@
       "contextSentence": "Always back up your important files ______ you update your computer system.",
       "options": [
         {
-          "value": "before",
-          "label": "before"
-        },
-        {
-          "value": "after",
-          "label": "after"
+          "value": "since",
+          "label": "since"
         },
         {
           "value": "until",
           "label": "until"
         },
         {
-          "value": "since",
-          "label": "since"
+          "value": "before",
+          "label": "before"
+        },
+        {
+          "value": "after",
+          "label": "after"
         }
       ],
       "acceptedAnswers": [
@@ -3844,6 +3844,10 @@
       "contextSentence": "The audience burst into applause ______ the violinist finished her solo.",
       "options": [
         {
+          "value": "until",
+          "label": "until"
+        },
+        {
           "value": "after",
           "label": "after"
         },
@@ -3852,12 +3856,8 @@
           "label": "before"
         },
         {
-          "value": "unless",
-          "label": "unless"
-        },
-        {
-          "value": "whereas",
-          "label": "whereas"
+          "value": "while",
+          "label": "while"
         }
       ],
       "acceptedAnswers": [
@@ -3902,20 +3902,20 @@
       "contextSentence": "I was chopping vegetables ______ my partner was boiling the pasta.",
       "options": [
         {
-          "value": "while",
-          "label": "while"
-        },
-        {
           "value": "until",
           "label": "until"
+        },
+        {
+          "value": "since",
+          "label": "since"
         },
         {
           "value": "before",
           "label": "before"
         },
         {
-          "value": "since",
-          "label": "since"
+          "value": "while",
+          "label": "while"
         }
       ],
       "acceptedAnswers": [
@@ -3960,13 +3960,13 @@
       "contextSentence": "We have known each other since we were in primary school.",
       "options": [
         {
-          "value": "Time",
+          "value": "Contrast",
           "label": {
-            "zh-TW": "Time（時間：自從……以來）",
-            "zh-CN": "Time（时间：自从……以来）",
-            "en": "Time (from that point until now)",
-            "ja": "Time（時間：〜以来ずっと）",
-            "th": "Time (เวลา: ตั้งแต่...จนถึงตอนนี้)"
+            "zh-TW": "Contrast（轉折）",
+            "zh-CN": "Contrast（转折）",
+            "en": "Contrast",
+            "ja": "Contrast（対比・譲歩）",
+            "th": "Contrast (ขัดแย้ง)"
           }
         },
         {
@@ -3980,6 +3980,16 @@
           }
         },
         {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間：自從……以來）",
+            "zh-CN": "Time（时间：自从……以来）",
+            "en": "Time (from that point until now)",
+            "ja": "Time（時間：〜以来ずっと）",
+            "th": "Time (เวลา: ตั้งแต่...จนถึงตอนนี้)"
+          }
+        },
+        {
           "value": "Condition",
           "label": {
             "zh-TW": "Condition（條件）",
@@ -3987,16 +3997,6 @@
             "en": "Condition",
             "ja": "Condition（条件）",
             "th": "Condition (เงื่อนไข)"
-          }
-        },
-        {
-          "value": "Contrast",
-          "label": {
-            "zh-TW": "Contrast（轉折）",
-            "zh-CN": "Contrast（转折）",
-            "en": "Contrast",
-            "ja": "Contrast（対比・譲歩）",
-            "th": "Contrast (ขัดแย้ง)"
           }
         }
       ],
@@ -4042,20 +4042,20 @@
       "contextSentence": "______ everyone is here now, let us begin the presentation.",
       "options": [
         {
-          "value": "As",
-          "label": "As"
-        },
-        {
-          "value": "Until",
-          "label": "Until"
-        },
-        {
           "value": "Unless",
           "label": "Unless"
         },
         {
-          "value": "Whereas",
-          "label": "Whereas"
+          "value": "While",
+          "label": "While"
+        },
+        {
+          "value": "Although",
+          "label": "Although"
+        },
+        {
+          "value": "As",
+          "label": "As"
         }
       ],
       "acceptedAnswers": [
@@ -4101,15 +4101,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Because the flight was delayed, we waited at the gate for three hours."
+          "label": "Since the flight was delayed, so we waited at the gate for three hours."
         },
         {
           "value": "B",
-          "label": "Because the flight was delayed; so we waited at the gate for three hours."
+          "label": "Because the flight was delayed, we waited at the gate for three hours."
         },
         {
           "value": "C",
-          "label": "Since the flight was delayed, so we waited at the gate for three hours."
+          "label": "Because the flight was delayed; so we waited at the gate for three hours."
         },
         {
           "value": "D",
@@ -4117,14 +4117,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "英語因果句只能保留一個連接詞：要麼用 Complex 句 `Because A, B.`（A 項），要麼用 Compound 句 `A, so B.`。B、C 都犯了雙重連接詞錯誤，D 把因果倒置了！",
-        "zh-CN": "英语因果句只能保留一个连词：要么用 Complex 句 `Because A, B.`（A 项），要么用 Compound 句 `A, so B.`。B、C 都犯了双重连词错误，D 把因果倒置了！",
-        "en": "Keep ONE causal connector only: 'Because A, B.' (Complex, A) OR 'A, so B.' (Compound). B and C repeat both; D reverses cause and effect!",
-        "ja": "英語では「Because A, B.」か「A, so B.」のどちらか1つだけ使います。B・Cは二重接続詞、Dは因果が逆です。",
-        "th": "ภาษาอังกฤษต้องเลือกคำเชื่อมเพียงคำเดียว: \"Because A, B.\" (ข้อ A) หรือ \"A, so B.\" ข้อ B/C ซ้ำซ้อน และข้อ D สลับเหตุผลผิดทิศ"
+        "zh-TW": "英語因果句只能保留一個連接詞：要麼用 Complex 句 `Because A, B.`（B 項），要麼用 Compound 句 `A, so B.`。C、A 都犯了雙重連接詞錯誤，D 把因果倒置了！",
+        "zh-CN": "英语因果句只能保留一个连词：要么用 Complex 句 `Because A, B.`（B 项），要么用 Compound 句 `A, so B.`。C、A 都犯了双重连词错误，D 把因果倒置了！",
+        "en": "Keep ONE causal connector only: 'Because A, B.' (Complex, B) OR 'A, so B.' (Compound). C and A repeat both; D reverses cause and effect!",
+        "ja": "英語では「Because A, B.」か「A, so B.」のどちらか1つだけ使います。C・Aは二重接続詞、Dは因果が逆です。",
+        "th": "ภาษาอังกฤษต้องเลือกคำเชื่อมเพียงคำเดียว: \"Because A, B.\" (ข้อ B) หรือ \"A, so B.\" ข้อ C/A ซ้ำซ้อน และข้อ D สลับเหตุผลผิดทิศ"
       },
       "grammarPoint": {
         "zh-TW": "高頻陷阱 · Because 不與 so 連用",
@@ -4358,12 +4358,12 @@
           "label": "Even though"
         },
         {
-          "value": "Even if",
-          "label": "Even if"
-        },
-        {
           "value": "Unless",
           "label": "Unless"
+        },
+        {
+          "value": "Even if",
+          "label": "Even if"
         },
         {
           "value": "In case",
@@ -4412,12 +4412,12 @@
       "contextSentence": "I would not buy that house ______ the price dropped by half tomorrow.",
       "options": [
         {
-          "value": "even if",
-          "label": "even if"
-        },
-        {
           "value": "even though",
           "label": "even though"
+        },
+        {
+          "value": "even if",
+          "label": "even if"
         },
         {
           "value": "whereas",
@@ -4474,16 +4474,16 @@
           "label": "in case"
         },
         {
+          "value": "even if",
+          "label": "even if"
+        },
+        {
           "value": "unless",
           "label": "unless"
         },
         {
-          "value": "although",
-          "label": "although"
-        },
-        {
-          "value": "whereas",
-          "label": "whereas"
+          "value": "as soon as",
+          "label": "as soon as"
         }
       ],
       "acceptedAnswers": [
@@ -4528,20 +4528,20 @@
       "contextSentence": "Please contact customer support ______ you notice any billing errors on your statement.",
       "options": [
         {
-          "value": "if",
-          "label": "if"
-        },
-        {
           "value": "in case",
           "label": "in case"
         },
         {
-          "value": "unless",
-          "label": "unless"
-        },
-        {
           "value": "whereas",
           "label": "whereas"
+        },
+        {
+          "value": "if",
+          "label": "if"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -4586,20 +4586,20 @@
       "contextSentence": "You may use the conference room, ______ you leave it clean afterward.",
       "options": [
         {
-          "value": "providing",
-          "label": "providing"
+          "value": "in case",
+          "label": "in case"
         },
         {
           "value": "unless",
           "label": "unless"
         },
         {
-          "value": "although",
-          "label": "although"
+          "value": "even though",
+          "label": "even though"
         },
         {
-          "value": "whereas",
-          "label": "whereas"
+          "value": "providing",
+          "label": "providing"
         }
       ],
       "acceptedAnswers": [
@@ -4644,20 +4644,20 @@
       "contextSentence": "July is hot in the northern hemisphere, ______ it is winter in Australia.",
       "options": [
         {
-          "value": "whereas",
-          "label": "whereas"
-        },
-        {
-          "value": "unless",
-          "label": "unless"
+          "value": "even if",
+          "label": "even if"
         },
         {
           "value": "because",
           "label": "because"
         },
         {
-          "value": "in case",
-          "label": "in case"
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
         }
       ],
       "acceptedAnswers": [
@@ -4712,16 +4712,6 @@
           }
         },
         {
-          "value": "Time",
-          "label": {
-            "zh-TW": "Time（時間：在……期間）",
-            "zh-CN": "Time（时间：在……期间）",
-            "en": "Time (during the time that)",
-            "ja": "Time（時間：〜している間に）",
-            "th": "Time (เวลา: ในขณะที่กำลัง...)"
-          }
-        },
-        {
           "value": "Condition",
           "label": {
             "zh-TW": "Condition（條件）",
@@ -4729,6 +4719,16 @@
             "en": "Condition",
             "ja": "Condition（条件）",
             "th": "Condition (เงื่อนไข)"
+          }
+        },
+        {
+          "value": "Time",
+          "label": {
+            "zh-TW": "Time（時間：在……期間）",
+            "zh-CN": "Time（时间：在……期间）",
+            "en": "Time (during the time that)",
+            "ja": "Time（時間：〜している間に）",
+            "th": "Time (เวลา: ในขณะที่กำลัง...)"
           }
         },
         {
@@ -4784,20 +4784,20 @@
       "contextSentence": "______ the restaurant looked tiny from the outside, the food was unforgettable.",
       "options": [
         {
-          "value": "Though",
-          "label": "Though"
+          "value": "Even if",
+          "label": "Even if"
+        },
+        {
+          "value": "Since",
+          "label": "Since"
         },
         {
           "value": "Unless",
           "label": "Unless"
         },
         {
-          "value": "Because",
-          "label": "Because"
-        },
-        {
-          "value": "Until",
-          "label": "Until"
+          "value": "Though",
+          "label": "Though"
         }
       ],
       "acceptedAnswers": [
@@ -5036,16 +5036,6 @@
       "contextSentence": "Sara packed her suitcase and booked a taxi to the airport.",
       "options": [
         {
-          "value": "Simple",
-          "label": {
-            "zh-TW": "Simple Sentence（簡單句：1 主句）",
-            "zh-CN": "Simple Sentence（简单句：1 主句）",
-            "en": "Simple Sentence (1 IC)",
-            "ja": "Simple Sentence（単文：IC 1つ）",
-            "th": "Simple Sentence (ประโยคความเดียว: 1 IC)"
-          }
-        },
-        {
           "value": "Compound",
           "label": {
             "zh-TW": "Compound Sentence（並列句：2+ 主句）",
@@ -5053,6 +5043,16 @@
             "en": "Compound Sentence (2+ ICs)",
             "ja": "Compound Sentence（重文：IC 2つ以上）",
             "th": "Compound Sentence (ประโยคความรวม: 2+ IC)"
+          }
+        },
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句：1 主句）",
+            "zh-CN": "Simple Sentence（简单句：1 主句）",
+            "en": "Simple Sentence (1 IC)",
+            "ja": "Simple Sentence（単文：IC 1つ）",
+            "th": "Simple Sentence (ประโยคความเดียว: 1 IC)"
           }
         },
         {
@@ -5118,26 +5118,6 @@
       "contextSentence": "The alarm rang at six, yet nobody in the house woke up.",
       "options": [
         {
-          "value": "Simple",
-          "label": {
-            "zh-TW": "Simple Sentence（簡單句）",
-            "zh-CN": "Simple Sentence（简单句）",
-            "en": "Simple Sentence",
-            "ja": "Simple Sentence（単文）",
-            "th": "Simple Sentence (ประโยคความเดียว)"
-          }
-        },
-        {
-          "value": "Compound",
-          "label": {
-            "zh-TW": "Compound Sentence（並列句）",
-            "zh-CN": "Compound Sentence（并列句）",
-            "en": "Compound Sentence",
-            "ja": "Compound Sentence（重文）",
-            "th": "Compound Sentence (ประโยคความรวม)"
-          }
-        },
-        {
           "value": "Complex",
           "label": {
             "zh-TW": "Complex Sentence（複雜句）",
@@ -5155,6 +5135,26 @@
             "en": "Compound-Complex",
             "ja": "Compound-Complex（重複文）",
             "th": "Compound-Complex"
+          }
+        },
+        {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
+          }
+        },
+        {
+          "value": "Compound",
+          "label": {
+            "zh-TW": "Compound Sentence（並列句）",
+            "zh-CN": "Compound Sentence（并列句）",
+            "en": "Compound Sentence",
+            "ja": "Compound Sentence（重文）",
+            "th": "Compound Sentence (ประโยคความรวม)"
           }
         }
       ],
@@ -5200,13 +5200,13 @@
       "contextSentence": "The ferry stopped running; passengers waited in the terminal until the fog cleared.",
       "options": [
         {
-          "value": "Simple",
+          "value": "Complex",
           "label": {
-            "zh-TW": "Simple Sentence（簡單句）",
-            "zh-CN": "Simple Sentence（简单句）",
-            "en": "Simple Sentence",
-            "ja": "Simple Sentence（単文）",
-            "th": "Simple Sentence (ประโยคความเดียว)"
+            "zh-TW": "Complex Sentence（複雜句）",
+            "zh-CN": "Complex Sentence（复杂句）",
+            "en": "Complex Sentence",
+            "ja": "Complex Sentence（複文）",
+            "th": "Complex Sentence (ประโยคความซ้อน)"
           }
         },
         {
@@ -5220,13 +5220,13 @@
           }
         },
         {
-          "value": "Complex",
+          "value": "Simple",
           "label": {
-            "zh-TW": "Complex Sentence（複雜句）",
-            "zh-CN": "Complex Sentence（复杂句）",
-            "en": "Complex Sentence",
-            "ja": "Complex Sentence（複文）",
-            "th": "Complex Sentence (ประโยคความซ้อน)"
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
           }
         },
         {
@@ -5282,13 +5282,13 @@
       "contextSentence": "The chef who won the contest opened a bakery, and customers line up every morning.",
       "options": [
         {
-          "value": "Simple",
+          "value": "Compound-Complex",
           "label": {
-            "zh-TW": "Simple Sentence（簡單句）",
-            "zh-CN": "Simple Sentence（简单句）",
-            "en": "Simple Sentence",
-            "ja": "Simple Sentence（単文）",
-            "th": "Simple Sentence (ประโยคความเดียว)"
+            "zh-TW": "Compound-Complex（複合複雜句）",
+            "zh-CN": "Compound-Complex（复合复杂句）",
+            "en": "Compound-Complex",
+            "ja": "Compound-Complex（重複文）",
+            "th": "Compound-Complex"
           }
         },
         {
@@ -5302,6 +5302,16 @@
           }
         },
         {
+          "value": "Simple",
+          "label": {
+            "zh-TW": "Simple Sentence（簡單句）",
+            "zh-CN": "Simple Sentence（简单句）",
+            "en": "Simple Sentence",
+            "ja": "Simple Sentence（単文）",
+            "th": "Simple Sentence (ประโยคความเดียว)"
+          }
+        },
+        {
           "value": "Complex",
           "label": {
             "zh-TW": "Complex Sentence（複雜句）",
@@ -5309,16 +5319,6 @@
             "en": "Complex Sentence",
             "ja": "Complex Sentence（複文）",
             "th": "Complex Sentence (ประโยคความซ้อน)"
-          }
-        },
-        {
-          "value": "Compound-Complex",
-          "label": {
-            "zh-TW": "Compound-Complex（複合複雜句）",
-            "zh-CN": "Compound-Complex（复合复杂句）",
-            "en": "Compound-Complex",
-            "ja": "Compound-Complex（重複文）",
-            "th": "Compound-Complex"
           }
         }
       ],
@@ -5364,16 +5364,16 @@
       "contextSentence": "If the package arrives before noon, I will sign for it, ______ I will leave it on your desk.",
       "options": [
         {
-          "value": "and",
-          "label": "and"
-        },
-        {
           "value": "but",
           "label": "but"
         },
         {
           "value": "nor",
           "label": "nor"
+        },
+        {
+          "value": "and",
+          "label": "and"
         },
         {
           "value": "yet",
@@ -5422,20 +5422,20 @@
       "contextSentence": "I stayed late at the office ______ the report had several errors, so I missed the evening yoga class.",
       "options": [
         {
-          "value": "because",
-          "label": "because"
-        },
-        {
           "value": "unless",
           "label": "unless"
         },
         {
-          "value": "whereas",
-          "label": "whereas"
+          "value": "although",
+          "label": "although"
         },
         {
-          "value": "even if",
-          "label": "even if"
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "because",
+          "label": "because"
         }
       ],
       "acceptedAnswers": [
@@ -5481,11 +5481,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Although the road was icy, we drove carefully, and we reached the cabin safely."
+          "label": "Although the road was icy we drove carefully, and we reached the cabin safely."
         },
         {
           "value": "B",
-          "label": "Although the road was icy we drove carefully, and we reached the cabin safely."
+          "label": "Although the road was icy, we drove carefully, and we reached the cabin safely."
         },
         {
           "value": "C",
@@ -5497,14 +5497,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "逐項排查：\n• **A 項**：從句在前有逗號（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• B 項：從句 `Although the road was icy` 後面漏了逗號 ❌\n• C 項：犯了 `Although ... but` 雙重轉折錯誤 ❌\n• D 項：兩個主句之間只用逗號（Comma Splice）少了 `and` ❌",
-        "zh-CN": "逐项排查：\n• **A 项**：从句在前有逗号（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• B 项：从句 `Although the road was icy` 后面漏了逗号 ❌\n• C 项：犯了 `Although ... but` 双重转折错误 ❌\n• D 项：两个主句之间只用逗号（Comma Splice）少了 `and` ❌",
-        "en": "• A: Front DC + comma + IC1 + ', and' + IC2 → 100% correct!\n• B: Missing comma after front DC.\n• C: Double contrast ('Although ... but').\n• D: Comma splice between IC1 and IC2.",
-        "ja": "• A：文頭従属節＋カンマ＋IC1＋, and＋IC2 → 完璧！\n• B：従属節の後にカンマ抜け\n• C：Although…but の二重ミス\n• D：2主節間がカンマ・スプライス。",
-        "th": "• A: อนุประโยคหน้า + จุลภาค + IC1 + , and + IC2 ถูกต้อง 100%!\n• B: ลืมจุลภาคหลัง icy\n• C: ใช้ Although คู่ but\n• D: เป็น Comma Splice ขาด and"
+        "zh-TW": "逐項排查：\n• **B 項**：從句在前有逗號（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• A 項：從句 `Although the road was icy` 後面漏了逗號 ❌\n• C 項：犯了 `Although ... but` 雙重轉折錯誤 ❌\n• D 項：兩個主句之間只用逗號（Comma Splice）少了 `and` ❌",
+        "zh-CN": "逐项排查：\n• **B 项**：从句在前有逗号（`icy,`）+ IC1 + `, and` + IC2 → 100% 完美 ✅\n• A 项：从句 `Although the road was icy` 后面漏了逗号 ❌\n• C 项：犯了 `Although ... but` 双重转折错误 ❌\n• D 项：两个主句之间只用逗号（Comma Splice）少了 `and` ❌",
+        "en": "• B: Front DC + comma + IC1 + ', and' + IC2 → 100% correct!\n• A: Missing comma after front DC.\n• C: Double contrast ('Although ... but').\n• D: Comma splice between IC1 and IC2.",
+        "ja": "• B：文頭従属節＋カンマ＋IC1＋, and＋IC2 → 完璧！\n• A：従属節の後にカンマ抜け\n• C：Although…but の二重ミス\n• D：2主節間がカンマ・スプライス。",
+        "th": "• B: อนุประโยคหน้า + จุลภาค + IC1 + , and + IC2 ถูกต้อง 100%!\n• A: ลืมจุลภาคหลัง icy\n• C: ใช้ Although คู่ but\n• D: เป็น Comma Splice ขาด and"
       },
       "grammarPoint": {
         "zh-TW": "高階診斷 · 複合複雜句全標點",

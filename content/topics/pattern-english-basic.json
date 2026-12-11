@@ -437,11 +437,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Would you please turn up the air conditioning a little?"
+          "label": "Would you please to turn up the air conditioning a little?"
         },
         {
           "value": "B",
-          "label": "Would you please to turn up the air conditioning a little?"
+          "label": "Would you like me to turn up the air conditioning a little?"
         },
         {
           "value": "C",
@@ -449,18 +449,18 @@
         },
         {
           "value": "D",
-          "label": "Do you have anything to turn up the air conditioning?"
+          "label": "Would you please turn up the air conditioning a little?"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "請別人幫忙做某事最禮貌的句型是 `Would you please + 原形動詞`（A 項）✅\n• B 項錯在加了 `to`；\n• C 項（Do you want me to...）是「你想要我幫你做嗎（主動提供幫忙）」，方向反了！",
-        "zh-CN": "请别人帮忙做某事最礼貌的句型是 `Would you please + 原形动词`（A 项）✅\n• B 项错在加了 `to`；\n• C 项（Do you want me to...）是“你想要我帮你做吗（主动提供帮忙）”，方向反了！",
-        "en": "Use 'Would you please + base verb' (A) to politely ask someone else to do something. B wrongly adds 'to'; C ('Do you want me to...') is an OFFER to do it yourself!",
-        "ja": "相手に丁寧に頼むときは「Would you please ＋ 動詞原形」（A）。Bは to が余計、Cは「私がやりましょうか」という申し出なので逆です。",
-        "th": "ใช้ Would you please + กริยาช่อง 1 (ข้อ A) เพื่อขอร้องอย่างสุภาพ ข้อ B ใส่ to เกินมา ส่วนข้อ C คือการเสนอตัวทำเอง"
+        "zh-TW": "請別人幫忙做某事最禮貌的句型是 `Would you please + 原形動詞`（D 項）✅\n• A 項錯在加了 `to`；\n• C 項與 B 項（Do you want me to / Would you like me to）都是「要我幫你調嗎（主動提供幫忙）」，請求方向反了！",
+        "zh-CN": "请别人帮忙做某事最礼貌的句型是 `Would you please + 原形动词`（D 项）✅\n• A 项错在加了 `to`；\n• C 项与 B 项（Do you want me to / Would you like me to）都是“要我帮你调吗（主动提供帮忙）”，请求方向反了！",
+        "en": "Use \"Would you please + base verb\" (D) to politely ask someone else to do something. A wrongly adds \"to\"; C and B (\"Do you want me to...\" / \"Would you like me to...\") are OFFERS to do it yourself!",
+        "ja": "相手に丁寧に頼むときは「Would you please ＋ 動詞原形」（D）。Aは to が余計、C・Bは「私がやりましょうか」という申し出なので方向が逆です。",
+        "th": "ใช้ Would you please + กริยาช่อง 1 (ข้อ D) เพื่อขอร้องอย่างสุภาพ ข้อ A ใส่ to เกิน ส่วนข้อ C และ B คือการเสนอตัวทำเอง ทิศทางกลับกัน!"
       },
       "grammarPoint": {
         "zh-TW": "Pattern 1 · Would you please + V",
@@ -495,30 +495,30 @@
       "options": [
         {
           "value": "A",
-          "label": "Would you like me to carry those boxes for you?"
+          "label": "Is it possible to carry those boxes for me?"
         },
         {
           "value": "B",
-          "label": "Would you like me carry those boxes for you?"
+          "label": "Would you like me to carry those boxes for you?"
         },
         {
           "value": "C",
-          "label": "Would you please carry those boxes for me?"
+          "label": "Would you like me carry those boxes for you?"
         },
         {
           "value": "D",
-          "label": "Is it possible to carry those boxes for me?"
+          "label": "Would you please carry those boxes for me?"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "`Would you like + 人 + to + 原形動詞` 意為「您希望某人做……嗎？」，當「人」是 `me` 時就是極具禮貌的主動提供幫助！B 項漏掉了必備的 `to`；C/D 變成叫客人幫你提。",
-        "zh-CN": "`Would you like + 人 + to + 原形动词` 意为“您希望某人做……吗？”，当“人”是 `me` 时就是极具礼貌的主动提供帮助！B 项漏掉了必备的 `to`；C/D 变成叫客人帮你提。",
-        "en": "'Would you like me TO carry...' (A) is a polished, polite offer. Never drop 'to' (unlike B)!",
-        "ja": "「Would you like me to ＋ 動詞原形」（A）はビジネスでも使える丁寧な申し出です。Bは to が抜けています。",
-        "th": "Would you like me to + V.1 (ข้อ A) เป็นการเสนอช่วยที่สุภาพมาก ข้อ B ลืมใส่ to ส่วน C/D ความหมายกลับด้าน"
+        "zh-TW": "`Would you like + 人 + to + 原形動詞` 意為「您希望某人做……嗎？」，當「人」是 `me` 時就是極具禮貌的主動提供幫助！C 項漏掉了必備的 `to`；D/A 變成叫客人幫你提。",
+        "zh-CN": "`Would you like + 人 + to + 原形动词` 意为“您希望某人做……吗？”，当“人”是 `me` 时就是极具礼貌的主动提供帮助！C 项漏掉了必备的 `to`；D/A 变成叫客人帮你提。",
+        "en": "'Would you like me TO carry...' (B) is a polished, polite offer. Never drop 'to' (unlike C)!",
+        "ja": "「Would you like me to ＋ 動詞原形」（B）はビジネスでも使える丁寧な申し出です。Cは to が抜けています。",
+        "th": "Would you like me to + V.1 (ข้อ B) เป็นการเสนอช่วยที่สุภาพมาก ข้อ C ลืมใส่ to ส่วน D/A ความหมายกลับด้าน"
       },
       "grammarPoint": {
         "zh-TW": "Pattern 2 · Would you like (sb) to V",
@@ -552,20 +552,20 @@
       "contextSentence": "A: ______ get a late checkout today?  B: Let me check availability for you.",
       "options": [
         {
-          "value": "Is it possible to",
-          "label": "Is it possible to"
-        },
-        {
-          "value": "Would you please",
-          "label": "Would you please"
+          "value": "Is it possible for",
+          "label": "Is it possible for"
         },
         {
           "value": "Do you want me to",
           "label": "Do you want me to"
         },
         {
-          "value": "Have you ever",
-          "label": "Have you ever"
+          "value": "Is it possible to",
+          "label": "Is it possible to"
+        },
+        {
+          "value": "Would you please",
+          "label": "Would you please"
         }
       ],
       "acceptedAnswers": [
@@ -622,8 +622,8 @@
           "label": "Is it possible to"
         },
         {
-          "value": "Do you have anything to",
-          "label": "Do you have anything to"
+          "value": "Do you want me",
+          "label": "Do you want me"
         }
       ],
       "acceptedAnswers": [
@@ -668,20 +668,20 @@
       "contextSentence": "Before we wrap up the meeting, ______ add?",
       "options": [
         {
-          "value": "do you have anything to",
-          "label": "do you have anything to"
+          "value": "do you want me",
+          "label": "do you want me"
         },
         {
           "value": "would you please to",
           "label": "would you please to"
         },
         {
-          "value": "is it possible",
-          "label": "is it possible"
+          "value": "do you have anything to",
+          "label": "do you have anything to"
         },
         {
-          "value": "do you want me",
-          "label": "do you want me"
+          "value": "do you have anything",
+          "label": "do you have anything"
         }
       ],
       "acceptedAnswers": [
@@ -727,7 +727,7 @@
       "options": [
         {
           "value": "A",
-          "label": "Would you please speak a bit more slowly?"
+          "label": "Is it possible speak a bit more slowly?"
         },
         {
           "value": "B",
@@ -735,22 +735,22 @@
         },
         {
           "value": "C",
-          "label": "Would you like please speak a bit more slowly?"
+          "label": "Would you please speak a bit more slowly?"
         },
         {
           "value": "D",
-          "label": "Is it possible speak a bit more slowly?"
+          "label": "Would you like please speak a bit more slowly?"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "Would 是情態助動詞，因此 `Would you please` 後必須直接接原形動詞 `speak`（不可加 `to` 也不可用 `speaking`）！D 項則是 `Is it possible` 漏掉了 `to`。",
-        "zh-CN": "Would 是情态助动词，因此 `Would you please` 后必须直接接原形动词 `speak`（不可加 `to` 也不可用 `speaking`）！D 项则是 `Is it possible` 漏掉了 `to`。",
-        "en": "'Would' is a modal verb, so 'Would you please' takes the bare verb 'speak' (A). D is wrong because 'Is it possible' DOES require 'to' ('Is it possible to speak...').",
-        "ja": "Would は助動詞なので直後は必ず原形 speak（A）！Dは逆に Is it possible の後に to が抜けています。",
-        "th": "Would เป็นกริยาช่วย จึงต้องตามด้วยกริยาช่อง 1 speak ทันที (ข้อ A) ส่วนข้อ D ผิดเพราะ Is it possible ต้องมี to"
+        "zh-TW": "Would 是情態助動詞，因此 `Would you please` 後必須直接接原形動詞 `speak`（不可加 `to` 也不可用 `speaking`）！A 項則是 `Is it possible` 漏掉了 `to`。",
+        "zh-CN": "Would 是情态助动词，因此 `Would you please` 后必须直接接原形动词 `speak`（不可加 `to` 也不可用 `speaking`）！A 项则是 `Is it possible` 漏掉了 `to`。",
+        "en": "'Would' is a modal verb, so 'Would you please' takes the bare verb 'speak' (C). A is wrong because 'Is it possible' DOES require 'to' ('Is it possible to speak...').",
+        "ja": "Would は助動詞なので直後は必ず原形 speak（C）！Aは逆に Is it possible の後に to が抜けています。",
+        "th": "Would เป็นกริยาช่วย จึงต้องตามด้วยกริยาช่อง 1 speak ทันที (ข้อ C) ส่วนข้อ A ผิดเพราะ Is it possible ต้องมี to"
       },
       "grammarPoint": {
         "zh-TW": "排雷 · Would you please + V（無 to）",
@@ -785,11 +785,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Do you want Tom to join our project?"
+          "label": "Do you want Tom joining our project?"
         },
         {
           "value": "B",
-          "label": "Do you want Tom join our project?"
+          "label": "Do you want Tom to join our project?"
         },
         {
           "value": "C",
@@ -797,18 +797,18 @@
         },
         {
           "value": "D",
-          "label": "Do you want Tom joining our project?"
+          "label": "Do you want Tom join our project?"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
         "zh-TW": "英語中 `want` 與 `would like` 絕不接 `that 子句`！正確結構永遠是：`want / would like + 受詞 (Tom) + to + 原形動詞 (to join)`！",
         "zh-CN": "英语中 `want` 与 `would like` 绝不接 `that 从句`！正确结构永远是：`want / would like + 宾语 (Tom) + to + 原形动词 (to join)`！",
-        "en": "In English, 'want' and 'would like' NEVER take a 'that'-clause! Always use: want / would like + person + TO + base verb (A).",
-        "ja": "want / would like の後ろに that 節は置けません！必ず「人 ＋ to ＋ 動詞原形」（A）を使います。",
-        "th": "want และ would like ห้ามตามด้วย that-clause เด็ดขาด! ต้องใช้โครงสร้าง want/would like + คน + to + กริยาช่อง 1 (ข้อ A)"
+        "en": "In English, 'want' and 'would like' NEVER take a 'that'-clause! Always use: want / would like + person + TO + base verb (B).",
+        "ja": "want / would like の後ろに that 節は置けません！必ず「人 ＋ to ＋ 動詞原形」（B）を使います。",
+        "th": "want และ would like ห้ามตามด้วย that-clause เด็ดขาด! ต้องใช้โครงสร้าง want/would like + คน + to + กริยาช่อง 1 (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "排雷 · want/like + sb + to V（不用 that）",
@@ -1073,20 +1073,20 @@
       "contextSentence": "______ been to Iceland?",
       "options": [
         {
+          "value": "When have you",
+          "label": "When have you"
+        },
+        {
+          "value": "Did you ever",
+          "label": "Did you ever"
+        },
+        {
+          "value": "Are you ever",
+          "label": "Are you ever"
+        },
+        {
           "value": "Have you ever",
           "label": "Have you ever"
-        },
-        {
-          "value": "How often do you",
-          "label": "How often do you"
-        },
-        {
-          "value": "When was the last time you",
-          "label": "When was the last time you"
-        },
-        {
-          "value": "Who is going to",
-          "label": "Who is going to"
         }
       ],
       "acceptedAnswers": [
@@ -1131,20 +1131,20 @@
       "contextSentence": "What do you think of ______ camping this weekend?",
       "options": [
         {
-          "value": "going",
-          "label": "going"
-        },
-        {
           "value": "go",
           "label": "go"
         },
         {
-          "value": "to go",
-          "label": "to go"
-        },
-        {
           "value": "went",
           "label": "went"
+        },
+        {
+          "value": "going",
+          "label": "going"
+        },
+        {
+          "value": "to go",
+          "label": "to go"
         }
       ],
       "acceptedAnswers": [
@@ -1189,20 +1189,20 @@
       "contextSentence": "Excuse me, ______ get to the airport from here?",
       "options": [
         {
-          "value": "what's the best way to",
-          "label": "what's the best way to"
-        },
-        {
-          "value": "how often do you",
-          "label": "how often do you"
-        },
-        {
-          "value": "when was the last time to",
-          "label": "when was the last time to"
-        },
-        {
           "value": "what do you think of",
           "label": "what do you think of"
+        },
+        {
+          "value": "what's the best way for",
+          "label": "what's the best way for"
+        },
+        {
+          "value": "what's the best way",
+          "label": "what's the best way"
+        },
+        {
+          "value": "what's the best way to",
+          "label": "what's the best way to"
         }
       ],
       "acceptedAnswers": [
@@ -1247,20 +1247,20 @@
       "contextSentence": "______ give the presentation to the client next Tuesday?",
       "options": [
         {
+          "value": "Who is going",
+          "label": "Who is going"
+        },
+        {
           "value": "Who is going to",
           "label": "Who is going to"
         },
         {
-          "value": "How often do you",
-          "label": "How often do you"
+          "value": "Who are going to",
+          "label": "Who are going to"
         },
         {
-          "value": "Have you ever",
-          "label": "Have you ever"
-        },
-        {
-          "value": "When was the last time",
-          "label": "When was the last time"
+          "value": "Who will to",
+          "label": "Who will to"
         }
       ],
       "acceptedAnswers": [
@@ -1309,16 +1309,16 @@
           "label": "When was the last time"
         },
         {
-          "value": "How often do",
-          "label": "How often do"
-        },
-        {
           "value": "Have you ever",
           "label": "Have you ever"
         },
         {
-          "value": "What's the best way",
-          "label": "What's the best way"
+          "value": "When was the last time did",
+          "label": "When was the last time did"
+        },
+        {
+          "value": "How often did",
+          "label": "How often did"
         }
       ],
       "acceptedAnswers": [
@@ -1363,20 +1363,20 @@
       "contextSentence": "A: ______ work out at the gym?  B: Three times a week.",
       "options": [
         {
-          "value": "How often do you",
-          "label": "How often do you"
+          "value": "How often are you",
+          "label": "How often are you"
         },
         {
-          "value": "Have you ever",
-          "label": "Have you ever"
+          "value": "How often do you",
+          "label": "How often do you"
         },
         {
           "value": "When was the last time you",
           "label": "When was the last time you"
         },
         {
-          "value": "Who is going to",
-          "label": "Who is going to"
+          "value": "Have you ever",
+          "label": "Have you ever"
         }
       ],
       "acceptedAnswers": [
@@ -1426,11 +1426,11 @@
         },
         {
           "value": "B",
-          "label": "Have you ever eat raw oysters?"
+          "label": "Did you ever eaten raw oysters?"
         },
         {
           "value": "C",
-          "label": "Did you ever eaten raw oysters?"
+          "label": "Have you ever eat raw oysters?"
         },
         {
           "value": "D",
@@ -1480,15 +1480,15 @@
       "options": [
         {
           "value": "A",
-          "label": "When was the last time you saw your cousin?"
-        },
-        {
-          "value": "B",
           "label": "When was the last time you see your cousin?"
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "When was the last time did you saw your cousin?"
+        },
+        {
+          "value": "C",
+          "label": "When was the last time you saw your cousin?"
         },
         {
           "value": "D",
@@ -1496,7 +1496,7 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
         "zh-TW": "前面 `When WAS` 已經完成疑問倒裝，後面的 `(that) you saw your cousin` 是修飾 time 的子句，要用【陳述語序 + 一般過去式】`you saw`，千萬別再塞一個 `did`！",
@@ -1725,20 +1725,20 @@
       "contextSentence": "Don't worry about the interview. ______ you'll do great!",
       "options": [
         {
+          "value": "I'm sure to",
+          "label": "I'm sure to"
+        },
+        {
+          "value": "I'm not really sure",
+          "label": "I'm not really sure"
+        },
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
+        },
+        {
           "value": "I'm sure",
           "label": "I'm sure"
-        },
-        {
-          "value": "I may never",
-          "label": "I may never"
-        },
-        {
-          "value": "I'm not really",
-          "label": "I'm not really"
-        },
-        {
-          "value": "I fail to",
-          "label": "I fail to"
         }
       ],
       "acceptedAnswers": [
@@ -1783,20 +1783,20 @@
       "contextSentence": "Hmm, that's surprisingly smooth! ______ this drink.",
       "options": [
         {
+          "value": "I think I am liking",
+          "label": "I think I am liking"
+        },
+        {
+          "value": "I'm not really into",
+          "label": "I'm not really into"
+        },
+        {
           "value": "I think I like",
           "label": "I think I like"
         },
         {
-          "value": "I may never",
-          "label": "I may never"
-        },
-        {
           "value": "I've heard that",
           "label": "I've heard that"
-        },
-        {
-          "value": "I have something to",
-          "label": "I have something to"
         }
       ],
       "acceptedAnswers": [
@@ -1845,16 +1845,16 @@
           "label": "I may never"
         },
         {
-          "value": "I'm sure to",
-          "label": "I'm sure to"
+          "value": "I may never to",
+          "label": "I may never to"
         },
         {
           "value": "I just wanted to",
           "label": "I just wanted to"
         },
         {
-          "value": "I have something to",
-          "label": "I have something to"
+          "value": "I'm sure I will",
+          "label": "I'm sure I will"
         }
       ],
       "acceptedAnswers": [
@@ -1899,20 +1899,20 @@
       "contextSentence": "Thanks for asking, though ______ into horror movies.",
       "options": [
         {
+          "value": "I think I like",
+          "label": "I think I like"
+        },
+        {
+          "value": "I don't really",
+          "label": "I don't really"
+        },
+        {
+          "value": "I'm not really to",
+          "label": "I'm not really to"
+        },
+        {
           "value": "I'm not really",
           "label": "I'm not really"
-        },
-        {
-          "value": "I'm sure",
-          "label": "I'm sure"
-        },
-        {
-          "value": "I've heard that",
-          "label": "I've heard that"
-        },
-        {
-          "value": "I just wanted to",
-          "label": "I just wanted to"
         }
       ],
       "acceptedAnswers": [
@@ -1957,20 +1957,20 @@
       "contextSentence": "Hi Ms. Lin, ______ check which room tomorrow's class is in.",
       "options": [
         {
+          "value": "I just wanted",
+          "label": "I just wanted"
+        },
+        {
           "value": "I just wanted to",
           "label": "I just wanted to"
         },
         {
-          "value": "I may never",
-          "label": "I may never"
+          "value": "I have something",
+          "label": "I have something"
         },
         {
-          "value": "I'm not really",
-          "label": "I'm not really"
-        },
-        {
-          "value": "I think I like",
-          "label": "I think I like"
+          "value": "I'm sure to",
+          "label": "I'm sure to"
         }
       ],
       "acceptedAnswers": [
@@ -2015,20 +2015,20 @@
       "contextSentence": "______ the new ramen shop on Main Street has amazing broth. Let's try it!",
       "options": [
         {
-          "value": "I've heard that",
-          "label": "I've heard that"
-        },
-        {
           "value": "I have something to",
           "label": "I have something to"
         },
         {
-          "value": "I may never",
-          "label": "I may never"
+          "value": "I just wanted to",
+          "label": "I just wanted to"
         },
         {
-          "value": "I'm not really",
-          "label": "I'm not really"
+          "value": "I'm heard that",
+          "label": "I'm heard that"
+        },
+        {
+          "value": "I've heard that",
+          "label": "I've heard that"
         }
       ],
       "acceptedAnswers": [
@@ -2073,20 +2073,20 @@
       "contextSentence": "Hey everyone, ______ tell you—I got accepted into the program!",
       "options": [
         {
-          "value": "I have something to",
-          "label": "I have something to"
+          "value": "I just wanted",
+          "label": "I just wanted"
         },
         {
           "value": "I've heard that",
           "label": "I've heard that"
         },
         {
-          "value": "I may never",
-          "label": "I may never"
+          "value": "I have something",
+          "label": "I have something"
         },
         {
-          "value": "I'm not really",
-          "label": "I'm not really"
+          "value": "I have something to",
+          "label": "I have something to"
         }
       ],
       "acceptedAnswers": [
@@ -2136,15 +2136,15 @@
         },
         {
           "value": "B",
-          "label": "I have an important something to discuss with you."
-        },
-        {
-          "value": "C",
           "label": "I have something important discussing with you."
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "I have something to important discuss with you."
+        },
+        {
+          "value": "D",
+          "label": "I have an important something to discuss with you."
         }
       ],
       "acceptedAnswers": [
@@ -2377,20 +2377,20 @@
       "contextSentence": "______ see why we should cancel a project that is already profitable.",
       "options": [
         {
+          "value": "I'm failing",
+          "label": "I'm failing"
+        },
+        {
+          "value": "I think you should",
+          "label": "I think you should"
+        },
+        {
           "value": "I fail to",
           "label": "I fail to"
         },
         {
-          "value": "Let's try to",
-          "label": "Let's try to"
-        },
-        {
-          "value": "I asked him to",
-          "label": "I asked him to"
-        },
-        {
-          "value": "Let me tell you about",
-          "label": "Let me tell you about"
+          "value": "I fail",
+          "label": "I fail"
         }
       ],
       "acceptedAnswers": [
@@ -2435,10 +2435,6 @@
       "contextSentence": "Don't worry about the numbers. ______ send the report before 3 p.m.",
       "options": [
         {
-          "value": "I asked him to",
-          "label": "I asked him to"
-        },
-        {
           "value": "I asked him",
           "label": "I asked him"
         },
@@ -2449,6 +2445,10 @@
         {
           "value": "I asked that he",
           "label": "I asked that he"
+        },
+        {
+          "value": "I asked him to",
+          "label": "I asked him to"
         }
       ],
       "acceptedAnswers": [
@@ -2493,20 +2493,20 @@
       "contextSentence": "We are making good progress. ______ finish this section before lunch!",
       "options": [
         {
+          "value": "Let's trying to",
+          "label": "Let's trying to"
+        },
+        {
           "value": "Let's try to",
           "label": "Let's try to"
         },
         {
+          "value": "Let's to try",
+          "label": "Let's to try"
+        },
+        {
           "value": "Let me tell you about",
           "label": "Let me tell you about"
-        },
-        {
-          "value": "I fail to",
-          "label": "I fail to"
-        },
-        {
-          "value": "I'm sorry, I shouldn't be",
-          "label": "I'm sorry, I shouldn't be"
         }
       ],
       "acceptedAnswers": [
@@ -2551,20 +2551,20 @@
       "contextSentence": "You would have loved Kyoto! ______ the cozy inn we stayed at.",
       "options": [
         {
+          "value": "Let me telling you about",
+          "label": "Let me telling you about"
+        },
+        {
+          "value": "Let me tell you",
+          "label": "Let me tell you"
+        },
+        {
           "value": "Let me tell you about",
           "label": "Let me tell you about"
         },
         {
-          "value": "I think you should",
-          "label": "I think you should"
-        },
-        {
-          "value": "I asked him to",
-          "label": "I asked him to"
-        },
-        {
-          "value": "I fail to",
-          "label": "I fail to"
+          "value": "Let me to tell you about",
+          "label": "Let me to tell you about"
         }
       ],
       "acceptedAnswers": [
@@ -2613,16 +2613,16 @@
           "label": "I think you should"
         },
         {
-          "value": "I'm sorry, I shouldn't be",
-          "label": "I'm sorry, I shouldn't be"
+          "value": "I think you shouldn't",
+          "label": "I think you shouldn't"
         },
         {
-          "value": "You must be crazy to",
-          "label": "You must be crazy to"
+          "value": "I think you should to",
+          "label": "I think you should to"
         },
         {
-          "value": "I fail to",
-          "label": "I fail to"
+          "value": "I asked you",
+          "label": "I asked you"
         }
       ],
       "acceptedAnswers": [
@@ -2667,20 +2667,20 @@
       "contextSentence": "______ checking my phone while you are talking to me.",
       "options": [
         {
+          "value": "I think you should be",
+          "label": "I think you should be"
+        },
+        {
+          "value": "I'm sorry, I shouldn't to be",
+          "label": "I'm sorry, I shouldn't to be"
+        },
+        {
           "value": "I'm sorry, I shouldn't be",
           "label": "I'm sorry, I shouldn't be"
         },
         {
-          "value": "I think you should",
-          "label": "I think you should"
-        },
-        {
-          "value": "Let's try to",
-          "label": "Let's try to"
-        },
-        {
-          "value": "It makes me feel",
-          "label": "It makes me feel"
+          "value": "I'm sorry, I shouldn't",
+          "label": "I'm sorry, I shouldn't"
         }
       ],
       "acceptedAnswers": [
@@ -2726,30 +2726,30 @@
       "options": [
         {
           "value": "A",
-          "label": "This song makes me feel peaceful."
-        },
-        {
-          "value": "B",
-          "label": "This song makes me feeling peaceful."
-        },
-        {
-          "value": "C",
           "label": "This song makes me to peaceful."
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "This song make me feel peaceful."
+        },
+        {
+          "value": "C",
+          "label": "This song makes me feel peaceful."
+        },
+        {
+          "value": "D",
+          "label": "This song makes me feeling peaceful."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "使役動詞 `make` 的結構是：`It makes me + (feel) + 形容詞` 或 `make me + 原形動詞`，**絕不加 to**，也不用 `feeling`！同時注意單數主語 This song 要配三單 `makes`（所以 D 錯）。",
-        "zh-CN": "使役动词 `make` 的结构是：`It makes me + (feel) + 形容词` 或 `make me + 原形动词`，**绝不加 to**，也不用 `feeling`！同时注意单数主语 This song 要配三单 `makes`（所以 D 错）。",
-        "en": "Causative 'make' takes a bare verb or adjective directly—NEVER 'to feel' and NEVER 'feeling'! Also singular 'This song' requires 'makes' (A).",
-        "ja": "make ＋ 人 ＋ 動詞原形（feel）または形容詞！to も -ing も不要。単数主語なので makes（A）！",
-        "th": "make + คน + กริยาช่อง 1 (feel) หรือคำคุณศัพท์ได้เลย ห้ามใส่ to และห้ามใช้ feeling ประธานเอกพจน์ต้องเติม s เป็น makes (ข้อ A)"
+        "zh-TW": "使役動詞 `make` 的結構是：`It makes me + (feel) + 形容詞` 或 `make me + 原形動詞`，**絕不加 to**，也不用 `feeling`！同時注意單數主語 This song 要配三單 `makes`（所以 B 錯）。",
+        "zh-CN": "使役动词 `make` 的结构是：`It makes me + (feel) + 形容词` 或 `make me + 原形动词`，**绝不加 to**，也不用 `feeling`！同时注意单数主语 This song 要配三单 `makes`（所以 B 错）。",
+        "en": "Causative 'make' takes a bare verb or adjective directly—NEVER 'to feel' and NEVER 'feeling'! Also singular 'This song' requires 'makes' (C).",
+        "ja": "make ＋ 人 ＋ 動詞原形（feel）または形容詞！to も -ing も不要。単数主語なので makes（C）！",
+        "th": "make + คน + กริยาช่อง 1 (feel) หรือคำคุณศัพท์ได้เลย ห้ามใส่ to และห้ามใช้ feeling ประธานเอกพจน์ต้องเติม s เป็น makes (ข้อ C)"
       },
       "grammarPoint": {
         "zh-TW": "排雷 · It makes me (feel) + adj（無 to）",
@@ -2784,30 +2784,30 @@
       "options": [
         {
           "value": "A",
-          "label": "Let me tell you about my new hobby."
-        },
-        {
-          "value": "B",
           "label": "Let me telling you about my new hobby."
         },
         {
+          "value": "B",
+          "label": "Let me tell you about my new hobby."
+        },
+        {
           "value": "C",
-          "label": "Let me tell about my new hobby to you."
+          "label": "Let I tell you about my new hobby."
         },
         {
           "value": "D",
-          "label": "Let I tell you about my new hobby."
+          "label": "Let me tell about my new hobby to you."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
         "zh-TW": "使役動詞 `let` 後接【受格 `me` + 原形動詞 `tell`】，絕不加 `to`、不用 `telling`、也不用主格 `I`！",
         "zh-CN": "使役动词 `let` 后接【宾格 `me` + 原形动词 `tell`】，绝不加 `to`、不用 `telling`、也不用主格 `I`！",
         "en": "'Let' takes object pronoun 'me' + bare verb 'tell' (NO 'to', NO '-ing', NO 'I'): 'Let me tell you about my new hobby.'",
-        "ja": "let ＋ 目的格 me ＋ 動詞原形 tell（to なし）が唯一の正解（A）です！",
-        "th": "Let + กรรม (me) + กริยาช่อง 1 (tell) ห้ามใส่ to และห้ามใช้ I (ข้อ A)"
+        "ja": "let ＋ 目的格 me ＋ 動詞原形 tell（to なし）が唯一の正解（B）です！",
+        "th": "Let + กรรม (me) + กริยาช่อง 1 (tell) ห้ามใส่ to และห้ามใช้ I (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "排雷 · Let me + V（無 to）",
@@ -3023,20 +3023,20 @@
       "contextSentence": "______ ride a bike up the mountain during a typhoon!",
       "options": [
         {
+          "value": "You must be crazy",
+          "label": "You must be crazy"
+        },
+        {
+          "value": "You must crazy to",
+          "label": "You must crazy to"
+        },
+        {
+          "value": "You must be crazy for",
+          "label": "You must be crazy for"
+        },
+        {
           "value": "You must be crazy to",
           "label": "You must be crazy to"
-        },
-        {
-          "value": "The most important thing is to",
-          "label": "The most important thing is to"
-        },
-        {
-          "value": "We'll be all right if you",
-          "label": "We'll be all right if you"
-        },
-        {
-          "value": "I wish I could",
-          "label": "I wish I could"
         }
       ],
       "acceptedAnswers": [
@@ -3081,20 +3081,20 @@
       "contextSentence": "The most important thing in ______ a new language is practicing every day.",
       "options": [
         {
-          "value": "learning",
-          "label": "learning"
-        },
-        {
-          "value": "learn",
-          "label": "learn"
-        },
-        {
           "value": "to learn",
           "label": "to learn"
         },
         {
           "value": "learned",
           "label": "learned"
+        },
+        {
+          "value": "learning",
+          "label": "learning"
+        },
+        {
+          "value": "learn",
+          "label": "learn"
         }
       ],
       "acceptedAnswers": [
@@ -3140,30 +3140,30 @@
       "options": [
         {
           "value": "A",
-          "label": "It's one of the best movies I have ever seen."
+          "label": "It's one of best movies I have ever seen."
         },
         {
           "value": "B",
-          "label": "It's one of the best movie I have ever seen."
-        },
-        {
-          "value": "C",
           "label": "It's one of the best movies I have ever saw."
         },
         {
+          "value": "C",
+          "label": "It's one of the best movie I have ever seen."
+        },
+        {
           "value": "D",
-          "label": "It's one of best movies I have ever seen."
+          "label": "It's one of the best movies I have ever seen."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "四大要素缺一不可：\n1. 最高級前要有 `the`（D 漏了 the ❌）\n2. 名詞必須是【複數】`movies`（B 用單數 movie ❌）\n3. `I have ever` 後必須用【過去分詞】`seen`（C 用過去式 saw ❌）\n只有 **A 項**全部命中 ✅！",
-        "zh-CN": "四大要素缺一不可：\n1. 最高级前要有 `the`（D 漏了 the ❌）\n2. 名词必须是【复数】`movies`（B 用单数 movie ❌）\n3. `I have ever` 后必须用【过去分词】`seen`（C 用过去式 saw ❌）\n只有 **A 项**全部命中 ✅！",
-        "en": "3 mandatory checks:\n1) 'the' before superlative (D misses 'the')\n2) PLURAL noun 'movies' (B uses singular)\n3) Past participle 'seen' after 'have ever' (C uses 'saw').\nOnly A passes all 3!",
-        "ja": "3大チェック：①最上級に the（Dは×） ②複数名詞 movies（Bは×） ③過去分詞 seen（Cは×）→ A のみ完璧！",
-        "th": "เช็ก 3 จุดบังคับ: (1) มี the หน้าขั้นสุด (D ผิด) (2) นามพหูพจน์ movies (B ผิด) (3) กริยาช่อง 3 seen (C ผิด) → มีแค่ข้อ A ที่ถูกทั้งหมด!"
+        "zh-TW": "四大要素缺一不可：\n1. 最高級前要有 `the`（A 漏了 the ❌）\n2. 名詞必須是【複數】`movies`（C 用單數 movie ❌）\n3. `I have ever` 後必須用【過去分詞】`seen`（B 用過去式 saw ❌）\n只有 **D 項**全部命中 ✅！",
+        "zh-CN": "四大要素缺一不可：\n1. 最高级前要有 `the`（A 漏了 the ❌）\n2. 名词必须是【复数】`movies`（C 用单数 movie ❌）\n3. `I have ever` 后必须用【过去分词】`seen`（B 用过去式 saw ❌）\n只有 **D 项**全部命中 ✅！",
+        "en": "3 mandatory checks:\n1) 'the' before superlative (A misses 'the')\n2) PLURAL noun 'movies' (C uses singular)\n3) Past participle 'seen' after 'have ever' (B uses 'saw').\nOnly D passes all 3!",
+        "ja": "3大チェック：①最上級に the（Aは×） ②複数名詞 movies（Cは×） ③過去分詞 seen（Bは×）→ D のみ完璧！",
+        "th": "เช็ก 3 จุดบังคับ: (1) มี the หน้าขั้นสุด (A ผิด) (2) นามพหูพจน์ movies (C ผิด) (3) กริยาช่อง 3 seen (B ผิด) → มีแค่ข้อ D ที่ถูกทั้งหมด!"
       },
       "grammarPoint": {
         "zh-TW": "Pattern 28 · one of the + 最高級 + 複數 + V-pp",
@@ -3197,20 +3197,20 @@
       "contextSentence": "I love acoustic music. I wish I ______ play the guitar.",
       "options": [
         {
-          "value": "could",
-          "label": "could"
-        },
-        {
-          "value": "can",
-          "label": "can"
-        },
-        {
           "value": "will",
           "label": "will"
         },
         {
+          "value": "could",
+          "label": "could"
+        },
+        {
           "value": "am able to",
           "label": "am able to"
+        },
+        {
+          "value": "can",
+          "label": "can"
         }
       ],
       "acceptedAnswers": [
@@ -3259,16 +3259,16 @@
           "label": "catch"
         },
         {
-          "value": "will catch",
-          "label": "will catch"
+          "value": "catching",
+          "label": "catching"
         },
         {
           "value": "caught",
           "label": "caught"
         },
         {
-          "value": "catching",
-          "label": "catching"
+          "value": "will catch",
+          "label": "will catch"
         }
       ],
       "acceptedAnswers": [
@@ -3314,30 +3314,30 @@
       "options": [
         {
           "value": "A",
-          "label": "I wish I had more free time to travel."
+          "label": "I wish I to have more free time to travel."
         },
         {
           "value": "B",
-          "label": "I wish I will have more free time to travel."
+          "label": "I wish I had more free time to travel."
         },
         {
           "value": "C",
-          "label": "I wish I am having more free time to travel."
+          "label": "I wish I will have more free time to travel."
         },
         {
           "value": "D",
-          "label": "I wish I to have more free time to travel."
+          "label": "I wish I am having more free time to travel."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "與現在事實相反的願望，動詞 `have` 必須改為過去式 `had` → `I wish I had more free time to travel.`（A 項）！",
-        "zh-CN": "与现在事实相反的愿望，动词 `have` 必须改为过去式 `had` → `I wish I had more free time to travel.`（A 项）！",
-        "en": "Shift 'have' to past tense 'had' for an unreal present wish: 'I wish I had more free time to travel.' (A).",
-        "ja": "現実と反対の願望なので have → 過去形 had（A）にします！",
-        "th": "เปลี่ยน have เป็นรูปอดีต had เพื่อสื่อความปรารถนาตรงข้ามความจริงปัจจุบัน (ข้อ A)"
+        "zh-TW": "與現在事實相反的願望，動詞 `have` 必須改為過去式 `had` → `I wish I had more free time to travel.`（B 項）！",
+        "zh-CN": "与现在事实相反的愿望，动词 `have` 必须改为过去式 `had` → `I wish I had more free time to travel.`（B 项）！",
+        "en": "Shift 'have' to past tense 'had' for an unreal present wish: 'I wish I had more free time to travel.' (B).",
+        "ja": "現実と反対の願望なので have → 過去形 had（B）にします！",
+        "th": "เปลี่ยน have เป็นรูปอดีต had เพื่อสื่อความปรารถนาตรงข้ามความจริงปัจจุบัน (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "排雷 · I wish I + had (非 have)",

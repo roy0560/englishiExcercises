@@ -455,16 +455,6 @@
       "contextSentence": "L: \"There's no milk.\"  J: \"Really? In that case, I'll go and get some.\"",
       "options": [
         {
-          "value": "Will",
-          "label": {
-            "zh-TW": "Will + 原形動詞（臨時決定／主觀預測）",
-            "zh-CN": "Will + 原形动词（临时决定／主观预测）",
-            "en": "Will + base verb (on-the-spot decision / opinion)",
-            "ja": "Will ＋ 動詞原形（その場の決定・主観的な予測）",
-            "th": "Will + V.1 (ตัดสินใจทันที / คาดเดาตามความเห็น)"
-          }
-        },
-        {
           "value": "Be going to",
           "label": {
             "zh-TW": "Be going to + 原形動詞（已有打算／看證據預測）",
@@ -475,16 +465,6 @@
           }
         },
         {
-          "value": "Present Continuous",
-          "label": {
-            "zh-TW": "Present Continuous（已敲定安排 + 未來時間）",
-            "zh-CN": "Present Continuous（已敲定安排 + 将来时间）",
-            "en": "Present Continuous (confirmed arrangement + future time)",
-            "ja": "現在進行形（確定済みの予定 ＋ 未来の時刻）",
-            "th": "Present Continuous (นัดหมาย/จัดการไว้เรียบร้อยแล้ว + เวลาอนาคต)"
-          }
-        },
-        {
           "value": "Simple Present",
           "label": {
             "zh-TW": "Simple Present（固定時刻表／課表／賽程）",
@@ -492,6 +472,26 @@
             "en": "Simple Present (fixed timetable / schedule)",
             "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
             "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
+          }
+        },
+        {
+          "value": "Will",
+          "label": {
+            "zh-TW": "Will + 原形動詞（臨時決定／主觀預測）",
+            "zh-CN": "Will + 原形动词（临时决定／主观预测）",
+            "en": "Will + base verb (on-the-spot decision / opinion)",
+            "ja": "Will ＋ 動詞原形（その場の決定・主観的な予測）",
+            "th": "Will + V.1 (ตัดสินใจทันที / คาดเดาตามความเห็น)"
+          }
+        },
+        {
+          "value": "Present Continuous",
+          "label": {
+            "zh-TW": "Present Continuous（已敲定安排 + 未來時間）",
+            "zh-CN": "Present Continuous（已敲定安排 + 将来时间）",
+            "en": "Present Continuous (confirmed arrangement + future time)",
+            "ja": "現在進行形（確定済みの予定 ＋ 未来の時刻）",
+            "th": "Present Continuous (นัดหมาย/จัดการไว้เรียบร้อยแล้ว + เวลาอนาคต)"
           }
         }
       ],
@@ -537,6 +537,16 @@
       "contextSentence": "We have decided to renovate our kitchen next summer, though we haven't hired a contractor yet.",
       "options": [
         {
+          "value": "Simple Present",
+          "label": {
+            "zh-TW": "Simple Present（固定時刻表／課表／賽程）",
+            "zh-CN": "Simple Present（固定时刻表／课表／赛程）",
+            "en": "Simple Present (fixed timetable / schedule)",
+            "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
+            "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
+          }
+        },
+        {
           "value": "Will",
           "label": {
             "zh-TW": "Will + 原形動詞（臨時決定／主觀預測）",
@@ -544,16 +554,6 @@
             "en": "Will + base verb (on-the-spot decision / opinion)",
             "ja": "Will ＋ 動詞原形（その場の決定・主観的な予測）",
             "th": "Will + V.1 (ตัดสินใจทันที / คาดเดาตามความเห็น)"
-          }
-        },
-        {
-          "value": "Be going to",
-          "label": {
-            "zh-TW": "Be going to + 原形動詞（已有打算／看證據預測）",
-            "zh-CN": "Be going to + 原形动词（已有打算／看证据预测）",
-            "en": "Be going to + base verb (prior intention / evidence-based prediction)",
-            "ja": "Be going to ＋ 動詞原形（事前の計画・根拠ある予測）",
-            "th": "Be going to + V.1 (ตั้งใจไว้แล้ว / คาดการณ์จากหลักฐาน)"
           }
         },
         {
@@ -567,13 +567,13 @@
           }
         },
         {
-          "value": "Simple Present",
+          "value": "Be going to",
           "label": {
-            "zh-TW": "Simple Present（固定時刻表／課表／賽程）",
-            "zh-CN": "Simple Present（固定时刻表／课表／赛程）",
-            "en": "Simple Present (fixed timetable / schedule)",
-            "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
-            "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
+            "zh-TW": "Be going to + 原形動詞（已有打算／看證據預測）",
+            "zh-CN": "Be going to + 原形动词（已有打算／看证据预测）",
+            "en": "Be going to + base verb (prior intention / evidence-based prediction)",
+            "ja": "Be going to ＋ 動詞原形（事前の計画・根拠ある予測）",
+            "th": "Be going to + V.1 (ตั้งใจไว้แล้ว / คาดการณ์จากหลักฐาน)"
           }
         }
       ],
@@ -629,16 +629,6 @@
           }
         },
         {
-          "value": "Be going to",
-          "label": {
-            "zh-TW": "Be going to + 原形動詞（已有打算／看證據預測）",
-            "zh-CN": "Be going to + 原形动词（已有打算／看证据预测）",
-            "en": "Be going to + base verb (prior intention / evidence-based prediction)",
-            "ja": "Be going to ＋ 動詞原形（事前の計画・根拠ある予測）",
-            "th": "Be going to + V.1 (ตั้งใจไว้แล้ว / คาดการณ์จากหลักฐาน)"
-          }
-        },
-        {
           "value": "Present Continuous",
           "label": {
             "zh-TW": "Present Continuous（已敲定安排 + 未來時間）",
@@ -656,6 +646,16 @@
             "en": "Simple Present (fixed timetable / schedule)",
             "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
             "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
+          }
+        },
+        {
+          "value": "Be going to",
+          "label": {
+            "zh-TW": "Be going to + 原形動詞（已有打算／看證據預測）",
+            "zh-CN": "Be going to + 原形动词（已有打算／看证据预测）",
+            "en": "Be going to + base verb (prior intention / evidence-based prediction)",
+            "ja": "Be going to ＋ 動詞原形（事前の計画・根拠ある予測）",
+            "th": "Be going to + V.1 (ตั้งใจไว้แล้ว / คาดการณ์จากหลักฐาน)"
           }
         }
       ],
@@ -701,13 +701,13 @@
       "contextSentence": "My aerobics class ends at 7:00, and the last bus to downtown leaves at 7:15.",
       "options": [
         {
-          "value": "Will",
+          "value": "Simple Present",
           "label": {
-            "zh-TW": "Will + 原形動詞（臨時決定／主觀預測）",
-            "zh-CN": "Will + 原形动词（临时决定／主观预测）",
-            "en": "Will + base verb (on-the-spot decision / opinion)",
-            "ja": "Will ＋ 動詞原形（その場の決定・主観的な予測）",
-            "th": "Will + V.1 (ตัดสินใจทันที / คาดเดาตามความเห็น)"
+            "zh-TW": "Simple Present（固定時刻表／課表／賽程）",
+            "zh-CN": "Simple Present（固定时刻表／课表／赛程）",
+            "en": "Simple Present (fixed timetable / schedule)",
+            "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
+            "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
           }
         },
         {
@@ -721,6 +721,16 @@
           }
         },
         {
+          "value": "Will",
+          "label": {
+            "zh-TW": "Will + 原形動詞（臨時決定／主觀預測）",
+            "zh-CN": "Will + 原形动词（临时决定／主观预测）",
+            "en": "Will + base verb (on-the-spot decision / opinion)",
+            "ja": "Will ＋ 動詞原形（その場の決定・主観的な予測）",
+            "th": "Will + V.1 (ตัดสินใจทันที / คาดเดาตามความเห็น)"
+          }
+        },
+        {
           "value": "Present Continuous",
           "label": {
             "zh-TW": "Present Continuous（已敲定安排 + 未來時間）",
@@ -728,16 +738,6 @@
             "en": "Present Continuous (confirmed arrangement + future time)",
             "ja": "現在進行形（確定済みの予定 ＋ 未来の時刻）",
             "th": "Present Continuous (นัดหมาย/จัดการไว้เรียบร้อยแล้ว + เวลาอนาคต)"
-          }
-        },
-        {
-          "value": "Simple Present",
-          "label": {
-            "zh-TW": "Simple Present（固定時刻表／課表／賽程）",
-            "zh-CN": "Simple Present（固定时刻表／课表／赛程）",
-            "en": "Simple Present (fixed timetable / schedule)",
-            "ja": "現在形（時刻表・授業・試合などの固定スケジュール）",
-            "th": "Simple Present (ตารางเวลาตายตัว เช่น เที่ยวบิน ชั้นเรียน)"
           }
         }
       ],
@@ -783,20 +783,20 @@
       "contextSentence": "I think our school team ______ the championship this year.",
       "options": [
         {
-          "value": "will win",
-          "label": "will win"
-        },
-        {
           "value": "is winning",
           "label": "is winning"
+        },
+        {
+          "value": "will win",
+          "label": "will win"
         },
         {
           "value": "wins",
           "label": "wins"
         },
         {
-          "value": "won",
-          "label": "won"
+          "value": "has won",
+          "label": "has won"
         }
       ],
       "acceptedAnswers": [
@@ -849,23 +849,23 @@
           "label": "am lending"
         },
         {
-          "value": "lend",
-          "label": "lend"
+          "value": "am going to lend",
+          "label": "am going to lend"
         },
         {
-          "value": "am going to lending",
-          "label": "am going to lending"
+          "value": "lend",
+          "label": "lend"
         }
       ],
       "acceptedAnswers": [
         "will lend"
       ],
       "explanation": {
-        "zh-TW": "B 聽到 A 沒帶傘後「當下主動提出幫忙（instant offer）」，必須用 `will lend`（口語常縮寫成 `I'll lend`）。D 項 `going to` 後接了 `-ing` 語法錯誤。",
-        "zh-CN": "B 听到 A 没带伞后“当下主动提出帮忙（instant offer）”，必须用 `will lend`（口语常缩写成 `I'll lend`）。D 项 `going to` 后接了 `-ing` 语法错误。",
-        "en": "B makes a spontaneous offer on the spot after hearing A's problem, so use \"will lend\" (\"I'll lend\").",
-        "ja": "Aの困りごとを聞いてその場で申し出ているので、will lend が正解です。",
-        "th": "B เสนอตัวช่วยทันทีที่ได้ยินปัญหาของ A จึงใช้ will lend (ข้อ D ผิดเพราะหลัง going to ต้องเป็นกริยาช่อง 1)"
+        "zh-TW": "B 聽到 A 沒帶傘後「當下主動提出幫忙（instant offer）」，必須用 `will lend`（口語常縮寫成 `I'll lend`）。`am going to lend` 與 `am lending` 聽起來像早就事先計畫好，不符合突發狀況！",
+        "zh-CN": "B 听到 A 没带伞后“当下主动提出帮忙（instant offer）”，必须用 `will lend`（口语常缩写成 `I'll lend`）。`am going to lend` 与 `am lending` 听起来像早就事先计划好，不符合突发状况！",
+        "en": "B makes a spontaneous offer on the spot after hearing A's problem, so use \"will lend\" (\"I'll lend\")—not \"am going to lend\" or \"am lending\", which imply a prior plan.",
+        "ja": "Aの困りごとを聞いてその場で申し出ているので will lend が正解です。am going to lend や am lending は事前の予定に聞こえてしまいます。",
+        "th": "B เสนอตัวช่วยทันทีที่ได้ยินปัญหาของ A จึงใช้ will lend (ไม่ใช้ am going to lend หรือ am lending เพราะฟังเหมือนวางแผนไว้ก่อนแล้ว)"
       },
       "grammarPoint": {
         "zh-TW": "Will · 臨時主動幫忙",
@@ -899,20 +899,20 @@
       "contextSentence": "Look at those thick black clouds! It ______ soon.",
       "options": [
         {
-          "value": "is going to rain",
-          "label": "is going to rain"
+          "value": "will rain",
+          "label": "will rain"
         },
         {
           "value": "is raining",
           "label": "is raining"
         },
         {
-          "value": "rains",
-          "label": "rains"
+          "value": "is going to rain",
+          "label": "is going to rain"
         },
         {
-          "value": "will raining",
-          "label": "will raining"
+          "value": "rains",
+          "label": "rains"
         }
       ],
       "acceptedAnswers": [
@@ -957,20 +957,20 @@
       "contextSentence": "I have already bought the train tickets. I ______ my grandparents this weekend.",
       "options": [
         {
-          "value": "am visiting",
-          "label": "am visiting"
+          "value": "visit",
+          "label": "visit"
+        },
+        {
+          "value": "have visited",
+          "label": "have visited"
         },
         {
           "value": "will visit",
           "label": "will visit"
         },
         {
-          "value": "visit",
-          "label": "visit"
-        },
-        {
-          "value": "am going to visiting",
-          "label": "am going to visiting"
+          "value": "am visiting",
+          "label": "am visiting"
         }
       ],
       "acceptedAnswers": [
@@ -1015,31 +1015,31 @@
       "contextSentence": "Hurry up! Our flight to Osaka ______ at 6:45 tomorrow morning.",
       "options": [
         {
-          "value": "departs",
-          "label": "departs"
-        },
-        {
-          "value": "will departing",
-          "label": "will departing"
-        },
-        {
-          "value": "going to depart",
-          "label": "going to depart"
+          "value": "has departed",
+          "label": "has departed"
         },
         {
           "value": "depart",
           "label": "depart"
+        },
+        {
+          "value": "departs",
+          "label": "departs"
+        },
+        {
+          "value": "will depart",
+          "label": "will depart"
         }
       ],
       "acceptedAnswers": [
         "departs"
       ],
       "explanation": {
-        "zh-TW": "航班起飛時間屬於航空公司固定時刻表，英文用一般現在時 `departs`（主語 `Our flight` 為第三人稱單數，動詞必須加 `-s`）。B 項 `will` 後誤加 `-ing`；C 項漏了 `is`。",
-        "zh-CN": "航班起飞时间属于航空公司固定时刻表，英语用一般现在时 `departs`（主语 `Our flight` 为第三人称单数，动词必须加 `-s`）。B 项 `will` 后误加 `-ing`；C 项漏了 `is`。",
-        "en": "Flight schedules use Simple Present, and singular \"Our flight\" needs the -s ending: \"departs\".",
-        "ja": "フライトの発着時刻は時刻表なので現在形を使います。主語が単数なので三単現の -s をつけて departs。",
-        "th": "ตารางเที่ยวบินใช้ Simple Present และประธานเอกพจน์ Our flight ต้องเติม -s เป็น departs"
+        "zh-TW": "航班起飛時間屬於航空公司固定時刻表，依課本規則用一般現在時 `departs`（主語 `Our flight` 為第三人稱單數，動詞必須加 `-s`，故 `depart` 錯；`will depart` 不符合時刻表首選；`has departed` 表示已經起飛）。",
+        "zh-CN": "航班起飞时间属于航空公司固定时刻表，依课本规则用一般现在时 `departs`（主语 `Our flight` 为第三人称单数，动词必须加 `-s`，故 `depart` 错；`will depart` 不符合时刻表首选；`has departed` 表示已经起飞）。",
+        "en": "Airline timetables use Simple Present with 3rd-person singular -s: \"departs\" (not \"depart\", \"will depart\", or past/completed \"has departed\").",
+        "ja": "フライトの発着時刻は時刻表なので三単現の現在形 departs を使います（depart は -s 抜け、has departed は出発済み）。",
+        "th": "ตารางเที่ยวบินใช้ Simple Present และประธานเอกพจน์ Our flight ต้องเติม -s เป็น departs (ไม่ใช่ depart, will depart หรือ has departed)"
       },
       "grammarPoint": {
         "zh-TW": "Simple Present · 航班時刻表",
@@ -1081,23 +1081,23 @@
           "label": "going to having"
         },
         {
-          "value": "will have",
-          "label": "will have"
+          "value": "going have",
+          "label": "going have"
         },
         {
-          "value": "go to have",
-          "label": "go to have"
+          "value": "will have",
+          "label": "will have"
         }
       ],
       "acceptedAnswers": [
         "going to have"
       ],
       "explanation": {
-        "zh-TW": "句首已有 `We're (= We are)`，完整結構為 `be going to + 原形動詞` → `We're going to have`。C 項 `We're will have` 重複助動詞大錯；B 項 `to` 後不能接 `-ing`。",
-        "zh-CN": "句首已有 `We're (= We are)`，完整结构为 `be going to + 原形动词` → `We're going to have`。C 项 `We're will have` 重复助动词大错；B 项 `to` 后不能接 `-ing`。",
-        "en": "With \"We're\" already in place, complete the structure \"be going to + base verb\": \"going to have\".",
-        "ja": "文頭に We're（＝We are）があるので、going to ＋ 動詞原形 で going to have が正解です。",
-        "th": "มี We're อยู่แล้ว จึงต่อด้วย going to + กริยาช่อง 1 คือ going to have (ห้ามใช้ We're will have)"
+        "zh-TW": "句首已有 `We're (= We are)`，完整結構為 `be going to + 原形動詞` → `We're going to have`。`We're will have` 重複助動詞大錯；`going to having` 多加 `-ing`；`going have` 漏了 `to`。",
+        "zh-CN": "句首已有 `We're (= We are)`，完整结构为 `be going to + 原形动词` → `We're going to have`。`We're will have` 重复助动词大错；`going to having` 多加 `-ing`；`going have` 漏了 `to`。",
+        "en": "With \"We're\" already in place, complete \"be going to + base verb\": \"going to have\" (avoid \"We're will have\", \"going to having\", or missing \"to\").",
+        "ja": "文頭に We're があるので going to ＋ 動詞原形 で going to have（will 併用・-ing・to抜けはすべてNG）。",
+        "th": "มี We're อยู่แล้ว จึงต่อด้วย going to + กริยาช่อง 1 คือ going to have (ห้ามใช้ will ซ้ำ เติม -ing หรือตก to)"
       },
       "grammarPoint": {
         "zh-TW": "Be going to · 基本結構",
@@ -1259,8 +1259,8 @@
       "contextSentence": "Look at that car! It is driving extremely fast toward the wall. It ______!",
       "options": [
         {
-          "value": "is going to crash",
-          "label": "is going to crash"
+          "value": "is crashing",
+          "label": "is crashing"
         },
         {
           "value": "will crash",
@@ -1271,8 +1271,8 @@
           "label": "crashes"
         },
         {
-          "value": "is crashing",
-          "label": "is crashing"
+          "value": "is going to crash",
+          "label": "is going to crash"
         }
       ],
       "acceptedAnswers": [
@@ -1317,20 +1317,20 @@
       "contextSentence": "We have decided to move to a bigger office next year, but we haven't arranged the move yet. We ______ offices.",
       "options": [
         {
-          "value": "are going to move",
-          "label": "are going to move"
-        },
-        {
           "value": "will move",
           "label": "will move"
+        },
+        {
+          "value": "are going to move",
+          "label": "are going to move"
         },
         {
           "value": "move",
           "label": "move"
         },
         {
-          "value": "moved",
-          "label": "moved"
+          "value": "are moving",
+          "label": "are moving"
         }
       ],
       "acceptedAnswers": [
@@ -1375,8 +1375,8 @@
       "contextSentence": "A: \"I forgot to buy coffee.\"  B: \"No problem. I ______ some for you now.\"",
       "options": [
         {
-          "value": "will buy",
-          "label": "will buy"
+          "value": "am buying",
+          "label": "am buying"
         },
         {
           "value": "am going to buy",
@@ -1387,8 +1387,8 @@
           "label": "buy"
         },
         {
-          "value": "am buying",
-          "label": "am buying"
+          "value": "will buy",
+          "label": "will buy"
         }
       ],
       "acceptedAnswers": [
@@ -1433,10 +1433,6 @@
       "contextSentence": "A: \"Why are you holding a paintbrush and a bucket of white paint?\"  B: \"I ______ the living room wall today.\"",
       "options": [
         {
-          "value": "am going to paint",
-          "label": "am going to paint"
-        },
-        {
           "value": "will paint",
           "label": "will paint"
         },
@@ -1445,8 +1441,12 @@
           "label": "paint"
         },
         {
-          "value": "will be paint",
-          "label": "will be paint"
+          "value": "have painted",
+          "label": "have painted"
+        },
+        {
+          "value": "am going to paint",
+          "label": "am going to paint"
         }
       ],
       "acceptedAnswers": [
@@ -1495,12 +1495,12 @@
           "label": "will answer"
         },
         {
-          "value": "am going to answer",
-          "label": "am going to answer"
-        },
-        {
           "value": "am answering",
           "label": "am answering"
+        },
+        {
+          "value": "am going to answer",
+          "label": "am going to answer"
         },
         {
           "value": "answer",
@@ -1549,20 +1549,20 @@
       "contextSentence": "My guess is that people ______ flying cars in fifty years.",
       "options": [
         {
-          "value": "will drive",
-          "label": "will drive"
-        },
-        {
           "value": "are going to drive",
           "label": "are going to drive"
         },
         {
-          "value": "are driving",
-          "label": "are driving"
-        },
-        {
           "value": "drive",
           "label": "drive"
+        },
+        {
+          "value": "will drive",
+          "label": "will drive"
+        },
+        {
+          "value": "are driving",
+          "label": "are driving"
         }
       ],
       "acceptedAnswers": [
@@ -1607,20 +1607,20 @@
       "contextSentence": "Watch out! You're carrying too many plates—you ______ them!",
       "options": [
         {
-          "value": "are going to drop",
-          "label": "are going to drop"
+          "value": "drop",
+          "label": "drop"
         },
         {
           "value": "will drop",
           "label": "will drop"
         },
         {
-          "value": "drop",
-          "label": "drop"
-        },
-        {
           "value": "are dropping",
           "label": "are dropping"
+        },
+        {
+          "value": "are going to drop",
+          "label": "are going to drop"
         }
       ],
       "acceptedAnswers": [
@@ -1666,11 +1666,11 @@
       "options": [
         {
           "value": "A",
-          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team is going to win!"
+          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team was going to win!"
         },
         {
           "value": "B",
-          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team wins!"
+          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team is going to win!"
         },
         {
           "value": "C",
@@ -1678,18 +1678,18 @@
         },
         {
           "value": "D",
-          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team will winning!"
+          "label": "Look at the scoreboard—it is 5 to 0 with two minutes left! Our team wins!"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "只剩兩分鐘且 5:0 遙遙領先，勝負已成眼前明確證據（不再是賽前純猜測 `I think they will win`），因此要改成 `is going to win`（A 項）。C 項漏了 `is`，D 項 `will` 後誤接 `-ing`。",
-        "zh-CN": "只剩两分钟且 5:0 遥遥领先，胜负已成眼前明确证据（不再是赛前纯猜测 `I think they will win`），因此要改成 `is going to win`（A 项）。C 项漏了 `is`，D 项 `will` 后误接 `-ing`。",
-        "en": "Before a game, \"I think our team will win\" is a guess; at 5–0 with 2 minutes left, the scoreboard is hard present evidence → \"is going to win\" (A).",
-        "ja": "試合前の予想なら will win ですが、残り2分で5対0という明確な証拠があるので is going to win（A）が適切です。",
-        "th": "ถ้าเดาก่อนแข่งใช้ will win แต่ตอนนี้เหลือ 2 นาทีและนำ 5-0 เป็นหลักฐานชัดเจนตรงหน้า จึงต้องแก้เป็น is going to win (ข้อ A)"
+        "zh-TW": "只剩兩分鐘且 5:0 遙遙領先，勝負已成眼前明確證據（不再是賽前純猜測 `I think they will win`），因此要改成 `is going to win`（B 項）。C 項漏了 `is`，A 項誤用過去式 `was going to`。",
+        "zh-CN": "只剩两分钟且 5:0 遥遥领先，胜负已成眼前明确证据（不再是赛前纯猜测 `I think they will win`），因此要改成 `is going to win`（B 项）。C 项漏了 `is`，A 项误用过去式 `was going to`。",
+        "en": "At 5–0 with 2 minutes left, the scoreboard is hard present evidence → \"is going to win\" (B). C drops \"is\", and A wrongly uses past tense \"was going to\".",
+        "ja": "残り2分で5対0という明確な証拠があるので is going to win（B）が正解。Cは is 抜け、Aは過去形になっています。",
+        "th": "เหลือ 2 นาทีและนำ 5-0 เป็นหลักฐานชัดเจนตรงหน้า จึงต้องใช้ is going to win (ข้อ B) ส่วนข้อ C ขาด is และข้อ A ใช้รูปอดีตผิด"
       },
       "grammarPoint": {
         "zh-TW": "賽前猜測(will) vs 賽末證據(going to)",
@@ -1724,30 +1724,30 @@
       "options": [
         {
           "value": "A",
-          "label": "B: \"I am going to bake a birthday cake for Mom.\""
+          "label": "B: \"I am going bake a birthday cake for Mom.\""
         },
         {
           "value": "B",
-          "label": "B: \"I bake a birthday cake for Mom.\""
+          "label": "B: \"I have baked a birthday cake for Mom.\""
         },
         {
           "value": "C",
-          "label": "B: \"I am going to baking a birthday cake for Mom.\""
+          "label": "B: \"I am going to bake a birthday cake for Mom.\""
         },
         {
           "value": "D",
-          "label": "B: \"I will to bake a birthday cake for Mom.\""
+          "label": "B: \"I bake a birthday cake for Mom.\""
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "B 已經把蛋買回來了，烤蛋糕是「買蛋之前就決定好的計畫」，不是現在才臨時起意！所以應把 `will bake` 改為 `am going to bake`（A 項）。",
-        "zh-CN": "B 已经把蛋买回来了，烤蛋糕是“买蛋之前就决定好的计划”，不是现在才临时起意！所以应把 `will bake` 改为 `am going to bake`（A 项）。",
-        "en": "Since B already bought the eggs, baking the cake was decided beforehand—use \"am going to bake\" (A), not \"will bake\".",
-        "ja": "卵をすでに買ってきた＝前から決めていた計画なので、will ではなく am going to bake（A）にします。",
-        "th": "B ซื้อไข่มาแล้ว แสดงว่าวางแผนจะอบเค้กไว้ก่อนพูด จึงต้องแก้จาก will bake เป็น am going to bake (ข้อ A)"
+        "zh-TW": "B 已經把蛋買回來了，烤蛋糕是「買蛋之前就決定好的計畫」，不是現在才臨時起意！所以應把 `will bake` 改為 `am going to bake`（C 項）。",
+        "zh-CN": "B 已经把蛋买回来了，烤蛋糕是“买蛋之前就决定好的计划”，不是现在才临时起意！所以应把 `will bake` 改为 `am going to bake`（C 项）。",
+        "en": "Since B already bought the eggs, baking the cake was decided beforehand—use \"am going to bake\" (C), not \"will bake\".",
+        "ja": "卵をすでに買ってきた＝前から決めていた計画なので、will ではなく am going to bake（C）にします。",
+        "th": "B ซื้อไข่มาแล้ว แสดงว่าวางแผนจะอบเค้กไว้ก่อนพูด จึงต้องแก้จาก will bake เป็น am going to bake (ข้อ C)"
       },
       "grammarPoint": {
         "zh-TW": "事先計畫不可誤用 will",
@@ -1786,15 +1786,15 @@
         },
         {
           "value": "B",
-          "label": "B: \"Don't worry, I carry it for you.\""
+          "label": "B: \"Don't worry, I have carried it for you.\""
         },
         {
           "value": "C",
-          "label": "B: \"Don't worry, I am carrying it for you.\""
+          "label": "B: \"Don't worry, I carry it for you.\""
         },
         {
           "value": "D",
-          "label": "B: \"Don't worry, I will carrying it for you.\""
+          "label": "B: \"Don't worry, I am carrying it for you.\""
         }
       ],
       "acceptedAnswers": [
@@ -1923,29 +1923,29 @@
       "contextSentence": "A: \"I ______ a little party at my place Friday night. Can you come?\"",
       "options": [
         {
-          "value": "am having",
-          "label": "am having"
-        },
-        {
           "value": "will have",
           "label": "will have"
         },
         {
-          "value": "have",
-          "label": "have"
-        },
-        {
           "value": "am haveing",
           "label": "am haveing"
+        },
+        {
+          "value": "am having",
+          "label": "am having"
+        },
+        {
+          "value": "have",
+          "label": "have"
         }
       ],
       "acceptedAnswers": [
         "am having"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.1 第一句！A 正在邀請朋友來參加「週五晚上已經計畫安排好的派對」，不是此刻才臨時決定要辦派對，所以不用 `will have`，應用現在進行式 `am having`（或 `am going to have`）。D 項 `haveing` 拼寫錯誤（去 e 加 ing → `having`）。",
-        "zh-CN": "课本 Ex.1 第一句！A 正在邀请朋友来参加“周五晚上已经计划安排好的派对”，不是此刻才临时决定要办派对，所以不用 `will have`，应用现在进行时 `am having`（或 `am going to have`）。D 项 `haveing` 拼写错误（去 e 加 ing → `having`）。",
-        "en": "Textbook Ex.1! A has already planned the Friday night party and is inviting B—not deciding on the spot—so Present Continuous \"am having\" fits best (note: drop -e in \"having\").",
+        "zh-TW": "課本 Ex.1 第一句！A 正在邀請朋友來參加「週五晚上已經計畫安排好的派對」，不是此刻才臨時決定要辦派對，所以不用 `will have`，應用現在進行式 `am having`（或 `am going to have`）。注意 `haveing` 拼寫錯誤（去 e 加 ing → `having`）。",
+        "zh-CN": "课本 Ex.1 第一句！A 正在邀请朋友来参加“周五晚上已经计划安排好的派对”，不是此刻才临时决定要办派对，所以不用 `will have`，应用现在进行时 `am having`（或 `am going to have`）。注意 `haveing` 拼写错误（去 e 加 ing → `having`）。",
+        "en": "Textbook Ex.1! A has already planned the Friday night party and is inviting B—not deciding on the spot—so Present Continuous \"am having\" fits best (note: drop -e in \"having\", not \"haveing\").",
         "ja": "教科書 Ex.1 の冒頭！金曜夜のパーティーはすでに計画して招待しているので、will ではなく現在進行形の am having（e を取って having）が正解です。",
         "th": "จากหนังสือ Ex.1! A วางแผนจัดปาร์ตี้คืนวันศุกร์ไว้แล้วจึงชวน B ไม่ใช่เพิ่งคิดตอนพูด ดังนั้นใช้ am having (และตัด e ออก ไม่ใช่ haveing)"
       },
@@ -1981,20 +1981,20 @@
       "contextSentence": "B: \"Actually, I ______ to the basketball game Friday night. It starts at 8:00.\"",
       "options": [
         {
-          "value": "am going",
-          "label": "am going"
+          "value": "go",
+          "label": "go"
         },
         {
           "value": "will go",
           "label": "will go"
         },
         {
-          "value": "go",
-          "label": "go"
+          "value": "am going",
+          "label": "am going"
         },
         {
-          "value": "will going",
-          "label": "will going"
+          "value": "have gone",
+          "label": "have gone"
         }
       ],
       "acceptedAnswers": [
@@ -2039,20 +2039,20 @@
       "contextSentence": "A: \"My guess is that most people won't arrive until after 9:00.\"  B: \"Great! So I ______ over right after the game.\"",
       "options": [
         {
-          "value": "will come",
-          "label": "will come"
-        },
-        {
           "value": "am coming",
           "label": "am coming"
         },
         {
-          "value": "am comeing",
-          "label": "am comeing"
+          "value": "will come",
+          "label": "will come"
         },
         {
           "value": "come",
           "label": "come"
+        },
+        {
+          "value": "am comeing",
+          "label": "am comeing"
         }
       ],
       "acceptedAnswers": [
@@ -2097,20 +2097,20 @@
       "contextSentence": "The basketball game ______ at 8:00, so I don't think it will be over until after 9:00.",
       "options": [
         {
-          "value": "starts",
-          "label": "starts"
+          "value": "start",
+          "label": "start"
         },
         {
           "value": "will start",
           "label": "will start"
         },
         {
-          "value": "start",
-          "label": "start"
+          "value": "has started",
+          "label": "has started"
         },
         {
-          "value": "going to start",
-          "label": "going to start"
+          "value": "starts",
+          "label": "starts"
         }
       ],
       "acceptedAnswers": [
@@ -2155,10 +2155,6 @@
       "contextSentence": "I made an appointment yesterday—I ______ Dr. Chen at 3:30 this afternoon.",
       "options": [
         {
-          "value": "am seeing",
-          "label": "am seeing"
-        },
-        {
           "value": "will see",
           "label": "will see"
         },
@@ -2167,8 +2163,12 @@
           "label": "see"
         },
         {
-          "value": "going to see",
-          "label": "going to see"
+          "value": "am seeing",
+          "label": "am seeing"
+        },
+        {
+          "value": "have seen",
+          "label": "have seen"
         }
       ],
       "acceptedAnswers": [
@@ -2213,20 +2213,20 @@
       "contextSentence": "Someday I want to live by the ocean, so I ______ save more money this year.",
       "options": [
         {
-          "value": "am going to",
-          "label": "am going to"
-        },
-        {
-          "value": "am",
-          "label": "am"
-        },
-        {
           "value": "will to",
           "label": "will to"
         },
         {
+          "value": "am going",
+          "label": "am going"
+        },
+        {
           "value": "going to",
           "label": "going to"
+        },
+        {
+          "value": "am going to",
+          "label": "am going to"
         }
       ],
       "acceptedAnswers": [
@@ -2272,11 +2272,11 @@
       "options": [
         {
           "value": "A",
-          "label": "The meeting is already on the company calendar. It is starting at 2:00 tomorrow."
+          "label": "The meeting is already on the company calendar. It will starting at 2:00 tomorrow."
         },
         {
           "value": "B",
-          "label": "The meeting is already on the company calendar. It will starting at 2:00 tomorrow."
+          "label": "The meeting is already on the company calendar. It is starting at 2:00 tomorrow."
         },
         {
           "value": "C",
@@ -2288,14 +2288,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.2 第 5 題真實錯句！原句寫 `It's going to at 2:00` 漏掉了核心動詞 `start`！因為會議已正式排上公司行事曆並有明確未來時間（at 2:00 tomorrow），依課本與老師批改，改為 `It is starting at 2:00 tomorrow.`（A 項；口語時刻表也常見 `starts`）。",
-        "zh-CN": "课本 Ex.2 第 5 题真实错句！原句写 `It's going to at 2:00` 漏掉了核心动词 `start`！因为会议已正式排上公司日历并有明确将来时间（at 2:00 tomorrow），依课本与老师批改，改为 `It is starting at 2:00 tomorrow.`（A 项；口语时刻表也常见 `starts`）。",
-        "en": "Textbook Ex.2 Q5! The original drops the verb \"start\" completely. Because the meeting is already on the calendar for 2:00 tomorrow, \"It is starting at 2:00 tomorrow\" (A) is accurate and complete (Simple Present \"starts\" is also valid for schedules).",
-        "ja": "教科書 Ex.2 Q5 の実例ミス！元の文は動詞 start が脱落しています。会社のカレンダーに登録済みの確定予定なので、It is starting at 2:00 tomorrow.（A）が正解（時刻表として starts も可）。",
-        "th": "ข้อสอบจากหนังสือ Ex.2 Q5! ประโยคเดิมตกคำกริยา start ไป และการประชุมลงปฏิทินบริษัทไว้เรียบร้อยแล้ว จึงแก้เป็น It is starting at 2:00 tomorrow (ข้อ A)"
+        "zh-TW": "課本 Ex.2 第 5 題真實錯句！原句寫 `It's going to at 2:00` 漏掉了核心動詞 `start`！因為會議已正式排上公司行事曆並有明確未來時間（at 2:00 tomorrow），依課本與老師批改，改為 `It is starting at 2:00 tomorrow.`（B 項；口語時刻表也常見 `starts`）。",
+        "zh-CN": "课本 Ex.2 第 5 题真实错句！原句写 `It's going to at 2:00` 漏掉了核心动词 `start`！因为会议已正式排上公司日历并有明确将来时间（at 2:00 tomorrow），依课本与老师批改，改为 `It is starting at 2:00 tomorrow.`（B 项；口语时刻表也常见 `starts`）。",
+        "en": "Textbook Ex.2 Q5! The original drops the verb \"start\" completely. Because the meeting is already on the calendar for 2:00 tomorrow, \"It is starting at 2:00 tomorrow\" (B) is accurate and complete (Simple Present \"starts\" is also valid for schedules).",
+        "ja": "教科書 Ex.2 Q5 の実例ミス！元の文は動詞 start が脱落しています。会社のカレンダーに登録済みの確定予定なので、It is starting at 2:00 tomorrow.（B）が正解（時刻表として starts も可）。",
+        "th": "ข้อสอบจากหนังสือ Ex.2 Q5! ประโยคเดิมตกคำกริยา start ไป และการประชุมลงปฏิทินบริษัทไว้เรียบร้อยแล้ว จึงแก้เป็น It is starting at 2:00 tomorrow (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "行事曆確定會議 + 防漏動詞",
@@ -2334,26 +2334,26 @@
         },
         {
           "value": "B",
-          "label": "Hurry! The museum close at 5:00 p.m. every day, including today."
+          "label": "Hurry! The museum will close at 5:00 p.m. every day, including today."
         },
         {
           "value": "C",
-          "label": "Hurry! The museum will closing at 5:00 p.m. every day, including today."
+          "label": "Hurry! The museum is closing at 5:00 p.m. every day, including today."
         },
         {
           "value": "D",
-          "label": "Hurry! The museum is close at 5:00 p.m. every day, including today."
+          "label": "Hurry! The museum close at 5:00 p.m. every day, including today."
         }
       ],
       "acceptedAnswers": [
         "A"
       ],
       "explanation": {
-        "zh-TW": "博物館的固定營業時間屬於公開時刻表，必須用一般現在時 `closes`（A 項）。原句不只時態不合，還犯了 `going to + V-ing` 的結構錯；B 項漏了單數 `-s`；D 項 `is close` 漏了 `-ing` 或錯用 `be`。",
-        "zh-CN": "博物馆的固定营业时间属于公开时刻表，必须用一般现在时 `closes`（A 项）。原句不只时态不合，还犯了 `going to + V-ing` 的结构错；B 项漏了单数 `-s`；D 项 `is close` 漏了 `-ing` 或错用 `be`。",
-        "en": "Public opening/closing hours use Simple Present (\"closes\", A). The original also wrongly combines \"going to + V-ing\".",
-        "ja": "博物館の閉館時間は固定スケジュールなので現在形の closes（A）が正解です。going to ＋ V-ing も文法誤り。",
-        "th": "เวลาปิดเปิดของพิพิธภัณฑ์เป็นตารางเวลาตายตัว ใช้ Simple Present (closes ข้อ A) และห้ามใช้ going to + V-ing"
+        "zh-TW": "博物館「每天（every day）」的固定營業時間屬於公開時刻表與規律事實，必須用一般現在時 `closes`（A 項）。D 項漏了單數 `-s`；B 項 `will close` 與 C 項 `is closing` 都不能搭配 `every day` 表示固定營業時間。",
+        "zh-CN": "博物馆“每天（every day）”的固定营业时间属于公开时刻表与规律事实，必须用一般现在时 `closes`（A 项）。D 项漏了单数 `-s`；B 项 `will close` 与 C 项 `is closing` 都不能搭配 `every day` 表示固定营业时间。",
+        "en": "Fixed daily opening/closing hours (\"every day\") require Simple Present \"closes\" (A). D misses -s; B (\"will close\") and C (\"is closing\") clash with recurring \"every day\".",
+        "ja": "「毎日（every day）」の固定閉館時間には現在形 closes（A）を使います。Dは三単現の -s 抜け、B・Cは every day と合いません。",
+        "th": "เวลาปิดเปิดประจำทุกวัน (\"every day\") ต้องใช้ Simple Present คือ closes (ข้อ A) ข้อ D ขาด -s ส่วนข้อ B และ C ไม่เข้ากับ every day"
       },
       "grammarPoint": {
         "zh-TW": "營業時間時刻表：Simple Present",
@@ -2601,15 +2601,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Great! So I will come to your place right after the basketball game."
+          "label": "Great! So I will coming to your place right after the basketball game."
         },
         {
           "value": "B",
-          "label": "Great! So I am comeing over right after the basketball game."
+          "label": "Great! So I will come to your place right after the basketball game."
         },
         {
           "value": "C",
-          "label": "Great! So I will coming to your place right after the basketball game."
+          "label": "Great! So I am comeing over right after the basketball game."
         },
         {
           "value": "D",
@@ -2617,14 +2617,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "原句同時踩了兩個雷：① `comeing` 拼寫錯（以不發音 e 結尾要去 e 加 ing → `coming`）；② 聽到對方回答後說「Great! So...」是臨時決定，應用 `will come`（A 項）。C 項 `will` 後不能加 `-ing`；D 項漏了 `am`。",
-        "zh-CN": "原句同时踩了两个雷：① `comeing` 拼写错（以不发音 e 结尾要去 e 加 ing → `coming`）；② 听到对方回答后说“Great! So...”是临时决定，应用 `will come`（A 项）。C 项 `will` 后不能加 `-ing`；D 项漏了 `am`。",
-        "en": "The original makes two real errors: misspelling \"coming\" as \"comeing\" AND using Present Continuous for a spontaneous decision (\"Great! So...\"). A fixes both with \"will come\".",
-        "ja": "元の文は①comeing（正しくは coming）のスペルミス、②「Great! So...」はその場の決定なのに進行形を使っている、の2重ミス。Aが正解です。",
-        "th": "ประโยคเดิมพลาด 2 จุด: สะกด comeing ผิด (ต้องเป็น coming) และใช้ Continuous กับการตัดสินใจฉับพลัน (\"Great! So...\") ข้อ A แก้ถูกต้องครบถ้วน"
+        "zh-TW": "原句同時踩了兩個雷：① `comeing` 拼寫錯（以不發音 e 結尾要去 e 加 ing → `coming`）；② 聽到對方回答後說「Great! So...」是臨時決定，應用 `will come`（B 項）。A 項 `will` 後不能加 `-ing`；D 項漏了 `am`。",
+        "zh-CN": "原句同时踩了两个雷：① `comeing` 拼写错（以不发音 e 结尾要去 e 加 ing → `coming`）；② 听到对方回答后说“Great! So...”是临时决定，应用 `will come`（B 项）。A 项 `will` 后不能加 `-ing`；D 项漏了 `am`。",
+        "en": "The original makes two real errors: misspelling \"coming\" as \"comeing\" AND using Present Continuous for a spontaneous decision (\"Great! So...\"). B fixes both with \"will come\".",
+        "ja": "元の文は①comeing（正しくは coming）のスペルミス、②「Great! So...」はその場の決定なのに進行形を使っている、の2重ミス。Bが正解です。",
+        "th": "ประโยคเดิมพลาด 2 จุด: สะกด comeing ผิด (ต้องเป็น coming) และใช้ Continuous กับการตัดสินใจฉับพลัน (\"Great! So...\") ข้อ B แก้ถูกต้องครบถ้วน"
       },
       "grammarPoint": {
         "zh-TW": "拼寫 + 臨時決定雙重排雷",
@@ -2717,7 +2717,7 @@
       "options": [
         {
           "value": "A",
-          "label": "You are going to be out of town next Monday, right?"
+          "label": "You will being out of town next Monday, right?"
         },
         {
           "value": "B",
@@ -2725,7 +2725,7 @@
         },
         {
           "value": "C",
-          "label": "You will being out of town next Monday, right?"
+          "label": "You are going to be out of town next Monday, right?"
         },
         {
           "value": "D",
@@ -2733,14 +2733,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "`be`（處於某狀態／在某地）屬於**狀態動詞（stative verb）**，即使行程已定也不能用現在進行式 `are being` 表未來！課本表格標準寫法是 `You are going to be out of town`（A 項）或 `You will be out of town`。",
-        "zh-CN": "`be`（处于某状态／在某地）属于**状态动词（stative verb）**，即使行程已定也不能用现在进行时 `are being` 表将来！课本表格标准写法是 `You are going to be out of town`（A 项）或 `You will be out of town`。",
-        "en": "\"Be\" (location/state) is a stative verb and cannot take Present Continuous for future plans. Use \"are going to be\" (A) or \"will be\".",
-        "ja": "存在・状態を表す be は状態動詞なので未来の進行形（are being）は不可。are going to be（A）を使います。",
-        "th": "be เป็นกริยาบอกสภาพ (stative verb) จึงห้ามใช้ are being เพื่อบอกอนาคต ต้องใช้ are going to be (ข้อ A) หรือ will be"
+        "zh-TW": "`be`（處於某狀態／在某地）屬於**狀態動詞（stative verb）**，即使行程已定也不能用現在進行式 `are being` 表未來！課本表格標準寫法是 `You are going to be out of town`（C 項）或 `You will be out of town`。",
+        "zh-CN": "`be`（处于某状态／在某地）属于**状态动词（stative verb）**，即使行程已定也不能用现在进行时 `are being` 表将来！课本表格标准写法是 `You are going to be out of town`（C 项）或 `You will be out of town`。",
+        "en": "\"Be\" (location/state) is a stative verb and cannot take Present Continuous for future plans. Use \"are going to be\" (C) or \"will be\".",
+        "ja": "存在・状態を表す be は状態動詞なので未来の進行形（are being）は不可。are going to be（C）を使います。",
+        "th": "be เป็นกริยาบอกสภาพ (stative verb) จึงห้ามใช้ are being เพื่อบอกอนาคต ต้องใช้ are going to be (ข้อ C) หรือ will be"
       },
       "grammarPoint": {
         "zh-TW": "狀態動詞禁進行式：be / know / own",
@@ -2775,30 +2775,30 @@
       "options": [
         {
           "value": "A",
-          "label": "Will you join us for dinner after work?"
+          "label": "Will you to join us for dinner after work?"
         },
         {
           "value": "B",
-          "label": "Do you will join us for dinner after work?"
-        },
-        {
-          "value": "C",
           "label": "Are you going join us for dinner after work?"
         },
         {
+          "value": "C",
+          "label": "Do you will join us for dinner after work?"
+        },
+        {
           "value": "D",
-          "label": "Will you to join us for dinner after work?"
+          "label": "Will you join us for dinner after work?"
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "`will` 本身就是助動詞，形成疑問句時直接把 `Will` 移到主語前面（`Will you join...?`），絕不能在前面多加 `Are` 或 `Do`！C 項漏了 `to`；D 項 `will` 後多加了 `to`。",
-        "zh-CN": "`will` 本身就是助动词，形成疑问句时直接把 `Will` 移到主语前面（`Will you join...?`），绝不能在前面多加 `Are` 或 `Do`！C 项漏了 `to`；D 项 `will` 后多加了 `to`。",
-        "en": "\"Will\" is already an auxiliary verb, so invert it directly (\"Will you join...?\", A)—never add \"Are\" or \"Do\".",
-        "ja": "will は助動詞なので、疑問文はそのまま主語の前に出して Will you join...?（A）。Are や Do を足してはいけません。",
-        "th": "will เป็นกริยาช่วยอยู่แล้ว เมื่อทำเป็นคำถามให้ย้าย Will มาไว้หน้าประธานเลย (Will you join...? ข้อ A) ห้ามใส่ Are หรือ Do เพิ่ม"
+        "zh-TW": "`will` 本身就是助動詞，形成疑問句時直接把 `Will` 移到主語前面（`Will you join...?`），絕不能在前面多加 `Are` 或 `Do`！B 項漏了 `to`；A 項 `will` 後多加了 `to`。",
+        "zh-CN": "`will` 本身就是助动词，形成疑问句时直接把 `Will` 移到主语前面（`Will you join...?`），绝不能在前面多加 `Are` 或 `Do`！B 项漏了 `to`；A 项 `will` 后多加了 `to`。",
+        "en": "\"Will\" is already an auxiliary verb, so invert it directly (\"Will you join...?\", D)—never add \"Are\" or \"Do\".",
+        "ja": "will は助動詞なので、疑問文はそのまま主語の前に出して Will you join...?（D）。Are や Do を足してはいけません。",
+        "th": "will เป็นกริยาช่วยอยู่แล้ว เมื่อทำเป็นคำถามให้ย้าย Will มาไว้หน้าประธานเลย (Will you join...? ข้อ D) ห้ามใส่ Are หรือ Do เพิ่ม"
       },
       "grammarPoint": {
         "zh-TW": "未來式疑問句語序",
@@ -2839,30 +2839,30 @@
       "options": [
         {
           "value": "A",
-          "label": "I don't think the game will be over before 9:00."
-        },
-        {
-          "value": "B",
-          "label": "I think the game won't be over before 9:00."
-        },
-        {
-          "value": "C",
           "label": "I don't think the game won't be over before 9:00."
         },
         {
-          "value": "D",
+          "value": "B",
           "label": "I not think the game will be over before 9:00."
+        },
+        {
+          "value": "C",
+          "label": "I don't think the game will be over before 9:00."
+        },
+        {
+          "value": "D",
+          "label": "I think the game won't be over before 9:00."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.1 原句結構（`So I don't think it will be over until after 9:00.`）！英文中 `think` 表否定意見時習慣「否定前移」：說 **`I don't think ... will ...`**（A 項），而不是 `I think ... won't ...`（B 項較不自然），更不可雙重否定（C 項）。",
-        "zh-CN": "课本 Ex.1 原句结构（`So I don't think it will be over until after 9:00.`）！英语中 `think` 表否定意见时习惯“否定前移”：说 **`I don't think ... will ...`**（A 项），而不是 `I think ... won't ...`（B 项较不自然），更不可双重否定（C 项）。",
-        "en": "In natural English (as in Textbook Ex.1), negation moves to \"think\": \"I don't think ... will ...\" (A) rather than \"I think ... won't ...\" or double negation.",
-        "ja": "英語では否定を前に移す「I don't think ... will ...」（A）が最も自然です（教科書 Ex.1 と同じ構造）。",
-        "th": "ในภาษาอังกฤษที่เป็นธรรมชาติ (เหมือน Ex.1 ในหนังสือ) มักย้ายคำปฏิเสธมาไว้ข้างหน้าเป็น I don't think ... will ... (ข้อ A)"
+        "zh-TW": "課本 Ex.1 原句結構（`So I don't think it will be over until after 9:00.`）！英文中 `think` 表否定意見時習慣「否定前移」：說 **`I don't think ... will ...`**（C 項），而不是 `I think ... won't ...`（D 項較不自然），更不可雙重否定（A 項）。",
+        "zh-CN": "课本 Ex.1 原句结构（`So I don't think it will be over until after 9:00.`）！英语中 `think` 表否定意见时习惯“否定前移”：说 **`I don't think ... will ...`**（C 项），而不是 `I think ... won't ...`（D 项较不自然），更不可双重否定（A 项）。",
+        "en": "In natural English (as in Textbook Ex.1), negation moves to \"think\": \"I don't think ... will ...\" (C) rather than \"I think ... won't ...\" or double negation.",
+        "ja": "英語では否定を前に移す「I don't think ... will ...」（C）が最も自然です（教科書 Ex.1 と同じ構造）。",
+        "th": "ในภาษาอังกฤษที่เป็นธรรมชาติ (เหมือน Ex.1 ในหนังสือ) มักย้ายคำปฏิเสธมาไว้ข้างหน้าเป็น I don't think ... will ... (ข้อ C)"
       },
       "grammarPoint": {
         "zh-TW": "否定前移：I don't think ... will ...",
@@ -2907,7 +2907,7 @@
         },
         {
           "value": "B",
-          "label": "What you are going to do this weekend? What time the train leaves?"
+          "label": "What will you going to do this weekend? What time does the train leaves?"
         },
         {
           "value": "C",
@@ -2915,15 +2915,15 @@
         },
         {
           "value": "D",
-          "label": "What will you going to do this weekend? What time does the train leaves?"
+          "label": "What you are going to do this weekend? What time the train leaves?"
         }
       ],
       "acceptedAnswers": [
         "A"
       ],
       "explanation": {
-        "zh-TW": "A 項完全正確：`What are you going to do...?`（be 動詞倒裝在 you 之前）+ `What time does the train leave?`（一般現在時時刻表疑問句用 `does + 原形動詞 leave`）。B 項沒倒裝；C 項漏 `to` 且誤用 `is leave`；D 項混用 `will` 與 `going to` 且 `does` 後多加 `-s`。",
-        "zh-CN": "A 项完全正确：`What are you going to do...?`（be 动词倒装在 you 之前）+ `What time does the train leave?`（一般现在时时刻表疑问句用 `does + 原形动词 leave`）。B 项没倒装；C 项漏 `to` 且误用 `is leave`；D 项混用 `will` 与 `going to` 且 `does` 后多加 `-s`。",
+        "zh-TW": "A 項完全正確：`What are you going to do...?`（be 動詞倒裝在 you 之前）+ `What time does the train leave?`（一般現在時時刻表疑問句用 `does + 原形動詞 leave`）。D 項沒倒裝；C 項漏 `to` 且誤用 `is leave`；B 項混用 `will` 與 `going to` 且 `does` 後多加 `-s`。",
+        "zh-CN": "A 项完全正确：`What are you going to do...?`（be 动词倒装在 you 之前）+ `What time does the train leave?`（一般现在时时刻表疑问句用 `does + 原形动词 leave`）。D 项没倒装；C 项漏 `to` 且误用 `is leave`；B 项混用 `will` 与 `going to` 且 `does` 后多加 `-s`。",
         "en": "A gets both question structures right: \"What are you going to do...?\" and Simple Present schedule question \"What time does the train leave?\" (base verb after \"does\").",
         "ja": "Aのみ両方の疑問文が完璧です。be動詞の倒置（are you going to do）と、does の後ろの原形（does the train leave）。",
         "th": "ข้อ A ถูกต้องทั้งสองประโยคคำถาม: การสลับตำแหน่ง are you going to do และใช้ does + กริยาช่อง 1 (does the train leave)"
@@ -3241,20 +3241,20 @@
       "contextSentence": "I will text you as soon as my plane ______ in Taipei.",
       "options": [
         {
-          "value": "lands",
-          "label": "lands"
-        },
-        {
-          "value": "will land",
-          "label": "will land"
+          "value": "landed",
+          "label": "landed"
         },
         {
           "value": "is going to land",
           "label": "is going to land"
         },
         {
-          "value": "landed",
-          "label": "landed"
+          "value": "will land",
+          "label": "will land"
+        },
+        {
+          "value": "lands",
+          "label": "lands"
         }
       ],
       "acceptedAnswers": [
@@ -3299,20 +3299,20 @@
       "contextSentence": "If it ______ tomorrow afternoon, we'll move the picnic indoors.",
       "options": [
         {
-          "value": "rains",
-          "label": "rains"
-        },
-        {
-          "value": "will rain",
-          "label": "will rain"
-        },
-        {
           "value": "is going to rain",
           "label": "is going to rain"
         },
         {
+          "value": "rains",
+          "label": "rains"
+        },
+        {
           "value": "rain",
           "label": "rain"
+        },
+        {
+          "value": "will rain",
+          "label": "will rain"
         }
       ],
       "acceptedAnswers": [
@@ -3357,20 +3357,20 @@
       "contextSentence": "I tried turning the key three times, but my car ______! I'll have to call a mechanic.",
       "options": [
         {
-          "value": "won't start",
-          "label": "won't start"
-        },
-        {
-          "value": "isn't starting",
-          "label": "isn't starting"
+          "value": "mustn't start",
+          "label": "mustn't start"
         },
         {
           "value": "isn't going to start",
           "label": "isn't going to start"
         },
         {
-          "value": "didn't will start",
-          "label": "didn't will start"
+          "value": "isn't starting",
+          "label": "isn't starting"
+        },
+        {
+          "value": "won't start",
+          "label": "won't start"
         }
       ],
       "acceptedAnswers": [
@@ -3415,20 +3415,20 @@
       "contextSentence": "A: \"Please don't tell anyone about my surprise plan.\"  B: \"I promise I ______ a word to anyone!\"",
       "options": [
         {
-          "value": "won't say",
-          "label": "won't say"
+          "value": "don't say",
+          "label": "don't say"
+        },
+        {
+          "value": "haven't said",
+          "label": "haven't said"
         },
         {
           "value": "am not saying",
           "label": "am not saying"
         },
         {
-          "value": "don't say",
-          "label": "don't say"
-        },
-        {
-          "value": "am not going to saying",
-          "label": "am not going to saying"
+          "value": "won't say",
+          "label": "won't say"
         }
       ],
       "acceptedAnswers": [
@@ -3477,16 +3477,16 @@
           "label": "Shall I"
         },
         {
-          "value": "Will I",
-          "label": "Will I"
+          "value": "Must I",
+          "label": "Must I"
         },
         {
           "value": "Am I going to",
           "label": "Am I going to"
         },
         {
-          "value": "Do I will",
-          "label": "Do I will"
+          "value": "Will I",
+          "label": "Will I"
         }
       ],
       "acceptedAnswers": [
@@ -3532,7 +3532,7 @@
       "options": [
         {
           "value": "A",
-          "label": "We will wait at the station until the last train arrives."
+          "label": "We will wait at the station until the last train arrive."
         },
         {
           "value": "B",
@@ -3540,7 +3540,7 @@
         },
         {
           "value": "C",
-          "label": "We will wait at the station until the last train arrive."
+          "label": "We will wait at the station until the last train arrives."
         },
         {
           "value": "D",
@@ -3548,14 +3548,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "C"
       ],
       "explanation": {
         "zh-TW": "`until` 引導時間狀語從句，必須遵守「主將從現」：主句 `We will wait` 用未來式，從句 `until the last train arrives` 用一般現在時（單數加 `-s`）。B 項主從句顛倒了！",
         "zh-CN": "`until` 引导时间状语从句，必须遵守“主将从现”：主句 `We will wait` 用将来时，从句 `until the last train arrives` 用一般现在时（单数加 `-s`）。B 项主从句颠倒了！",
-        "en": "After \"until\", drop \"will\" and use Simple Present (\"arrives\", A). Note B reverses the rule by putting \"will\" in the wrong clause!",
-        "ja": "until 節の中では現在形（arrives）を使い、主節に will を使います（A）。Bは主節と従属節が逆！",
-        "th": "หลัง until ต้องใช้ Simple Present (arrives) และใช้ will ในประโยคหลัก (ข้อ A) ส่วนข้อ B สลับที่กันผิด"
+        "en": "After \"until\", drop \"will\" and use Simple Present (\"arrives\", C). Note B reverses the rule by putting \"will\" in the wrong clause!",
+        "ja": "until 節の中では現在形（arrives）を使い、主節に will を使います（C）。Bは主節と従属節が逆！",
+        "th": "หลัง until ต้องใช้ Simple Present (arrives) และใช้ will ในประโยคหลัก (ข้อ C) ส่วนข้อ B สลับที่กันผิด"
       },
       "grammarPoint": {
         "zh-TW": "主將從現：until 從句",
@@ -3590,30 +3590,30 @@
       "options": [
         {
           "value": "A",
-          "label": "Before she leaves the office tonight, she will turn off all the lights."
-        },
-        {
-          "value": "B",
           "label": "Before she leave the office tonight, she will turn off all the lights."
         },
         {
-          "value": "C",
+          "value": "B",
           "label": "Before she will leave the office tonight, she turns off all the lights."
         },
         {
-          "value": "D",
+          "value": "C",
           "label": "Before she leaving the office tonight, she will turn off all the lights."
+        },
+        {
+          "value": "D",
+          "label": "Before she leaves the office tonight, she will turn off all the lights."
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "即使 `Before` 從句放在句首，也一樣適用「主將從現」：從句去掉 `will` 改成第三人稱單數現在式 `Before she leaves...`，主句維持 `she will turn off...`（A 項）。",
-        "zh-CN": "即使 `Before` 从句放在句首，也一样适用“主将从现”：从句去掉 `will` 改成第三人称单数现在时 `Before she leaves...`，主句维持 `she will turn off...`（A 项）。",
-        "en": "Even when the \"before\" clause comes first, it still takes Simple Present (\"Before she leaves\", A), while the main clause takes \"will\".",
-        "ja": "Before 節が文頭に来てもルールは同じ。従属節を現在形（Before she leaves）にして主節に will を置きます（A）。",
-        "th": "แม้ประโยค Before จะอยู่ต้นประโยค ก็ยังต้องใช้ Present Simple (Before she leaves) และใช้ will ในประโยคหลัก (ข้อ A)"
+        "zh-TW": "即使 `Before` 從句放在句首，也一樣適用「主將從現」：從句去掉 `will` 改成第三人稱單數現在式 `Before she leaves...`，主句維持 `she will turn off...`（D 項）。",
+        "zh-CN": "即使 `Before` 从句放在句首，也一样适用“主将从现”：从句去掉 `will` 改成第三人称单数现在时 `Before she leaves...`，主句维持 `she will turn off...`（D 项）。",
+        "en": "Even when the \"before\" clause comes first, it still takes Simple Present (\"Before she leaves\", D), while the main clause takes \"will\".",
+        "ja": "Before 節が文頭に来てもルールは同じ。従属節を現在形（Before she leaves）にして主節に will を置きます（D）。",
+        "th": "แม้ประโยค Before จะอยู่ต้นประโยค ก็ยังต้องใช้ Present Simple (Before she leaves) และใช้ will ในประโยคหลัก (ข้อ D)"
       },
       "grammarPoint": {
         "zh-TW": "句首時間從句：Before + 現在式",
@@ -3648,15 +3648,15 @@
       "options": [
         {
           "value": "A",
-          "label": "Are you sure? I don't know if he will join us, so I'll call him now."
+          "label": "Are you sure? I'm not knowing if he will join us, so I'll call him now."
         },
         {
           "value": "B",
-          "label": "Are you sure? I don't know if he joins us, so I am calling him now."
+          "label": "Are you sure? I don't know if he will join us, so I'll call him now."
         },
         {
           "value": "C",
-          "label": "Are you sure? I'm not knowing if he will join us, so I'll call him now."
+          "label": "Are you sure? I don't know if he joins us, so I am calling him now."
         },
         {
           "value": "D",
@@ -3664,14 +3664,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
         "zh-TW": "高階綜合雷區（一次藏三個考點）！① `know` 是狀態動詞不能寫 `I'm not knowing`，改 `I don't know`；② 這裡的 `if` 意為「**是否**」（引導賓語從句，不是條件「如果」），因此 `if he will join us` 的 `will` 是**完全正確**的！③ 聽完才立刻決定打電話，用 `I'll call him now`（而且 `going to calling` 語法錯）。",
         "zh-CN": "高阶综合雷区（一次藏三个考点）！① `know` 是状态动词不能写 `I'm not knowing`，改 `I don't know`；② 这里的 `if` 意为“**是否**”（引导宾语从句，不是条件“如果”），因此 `if he will join us` 的 `will` 是**完全正确**的！③ 听完才立刻决定打电话，用 `I'll call him now`（而且 `going to calling` 语法错）。",
-        "en": "Advanced 3-in-1 fix! (1) Stative \"know\" → \"I don't know\"; (2) here \"if\" means \"whether\" (noun clause, NOT a condition!), so \"if he will join us\" is CORRECT; (3) instant decision right now → \"I'll call him now\" (A).",
-        "ja": "上級3重ポイント！①knowは状態動詞なので I don't know、②ここの if は「〜かどうか」（名詞節）なので will join が正解、③今すぐ電話するのは即決の I'll call（A）。",
-        "th": "จุดขั้นสูง 3 ต่อ! (1) know เป็นกริยาบอกสภาพใช้ I don't know (2) if ในที่นี้แปลว่า \"หรือไม่\" (นามานุประโยค ไม่ใช่เงื่อนไข) จึงใช้ will join ได้! (3) เพิ่งตัดสินใจโทรตอนนี้ใช้ I'll call (ข้อ A)"
+        "en": "Advanced 3-in-1 fix! (1) Stative \"know\" → \"I don't know\"; (2) here \"if\" means \"whether\" (noun clause, NOT a condition!), so \"if he will join us\" is CORRECT; (3) instant decision right now → \"I'll call him now\" (B).",
+        "ja": "上級3重ポイント！①knowは状態動詞なので I don't know、②ここの if は「〜かどうか」（名詞節）なので will join が正解、③今すぐ電話するのは即決の I'll call（B）。",
+        "th": "จุดขั้นสูง 3 ต่อ! (1) know เป็นกริยาบอกสภาพใช้ I don't know (2) if ในที่นี้แปลว่า \"หรือไม่\" (นามานุประโยค ไม่ใช่เงื่อนไข) จึงใช้ will join ได้! (3) เพิ่งตัดสินใจโทรตอนนี้ใช้ I'll call (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "高階辨析：if（是否）可用 will！",
@@ -3876,20 +3876,20 @@
       "contextSentence": "A: \"Did you call Grandma yet?\"  B: \"Oh, I completely forgot! I ______ her right now.\"",
       "options": [
         {
-          "value": "will call",
-          "label": "will call"
-        },
-        {
-          "value": "am going to call",
-          "label": "am going to call"
-        },
-        {
           "value": "am calling",
           "label": "am calling"
         },
         {
           "value": "call",
           "label": "call"
+        },
+        {
+          "value": "will call",
+          "label": "will call"
+        },
+        {
+          "value": "am going to call",
+          "label": "am going to call"
         }
       ],
       "acceptedAnswers": [
@@ -3946,8 +3946,8 @@
           "label": "call"
         },
         {
-          "value": "will calling",
-          "label": "will calling"
+          "value": "have called",
+          "label": "have called"
         }
       ],
       "acceptedAnswers": [
@@ -3992,20 +3992,20 @@
       "contextSentence": "She looks terribly pale and dizzy—hold her arm, she ______!",
       "options": [
         {
+          "value": "faints",
+          "label": "faints"
+        },
+        {
+          "value": "has fainted",
+          "label": "has fainted"
+        },
+        {
           "value": "is going to faint",
           "label": "is going to faint"
         },
         {
           "value": "will faint",
           "label": "will faint"
-        },
-        {
-          "value": "faints",
-          "label": "faints"
-        },
-        {
-          "value": "will be faint",
-          "label": "will be faint"
         }
       ],
       "acceptedAnswers": [
@@ -4050,10 +4050,6 @@
       "contextSentence": "We can't meet at 7:00 because our seminar ______ at 7:30, and I ______ dinner with my advisor at 8:00.",
       "options": [
         {
-          "value": "ends / am having",
-          "label": "ends / am having"
-        },
-        {
           "value": "will end / will have",
           "label": "will end / will have"
         },
@@ -4062,8 +4058,12 @@
           "label": "is ending / have"
         },
         {
-          "value": "end / am going to having",
-          "label": "end / am going to having"
+          "value": "ends / am having",
+          "label": "ends / am having"
+        },
+        {
+          "value": "is going to end / will have",
+          "label": "is going to end / will have"
         }
       ],
       "acceptedAnswers": [
@@ -4109,15 +4109,15 @@
       "options": [
         {
           "value": "A",
-          "label": "I've already booked our hotel in Kyoto, so we are staying there next weekend when the festival begins."
+          "label": "I've already booked our hotel in Kyoto, so we are staying there next weekend when the festival will begin."
         },
         {
           "value": "B",
-          "label": "I've already booked our hotel in Kyoto, so we stay there next weekend when the festival will begin."
+          "label": "I've already booked our hotel in Kyoto, so we are staying there next weekend when the festival begins."
         },
         {
           "value": "C",
-          "label": "I've already booked our hotel in Kyoto, so we are staying there next weekend when the festival will begin."
+          "label": "I've already booked our hotel in Kyoto, so we stay there next weekend when the festival will begin."
         },
         {
           "value": "D",
@@ -4125,14 +4125,14 @@
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "B"
       ],
       "explanation": {
-        "zh-TW": "一次修復兩個經典錯誤！① 飯店已經訂好（already booked）+ 明確時間（next weekend）→ 改用現在進行式 `we are staying`；② `when` 引導時間從句適用「主將從現」→ 去掉 `will`，改用一般現在時 `when the festival begins`（A 項）！",
-        "zh-CN": "一次修复两个经典错误！① 酒店已经订好（already booked）+ 明确时间（next weekend）→ 改用现在进行时 `we are staying`；② `when` 引导时间从句适用“主将从现”→ 去掉 `will`，改用一般现在时 `when the festival begins`（A 项）！",
-        "en": "Fixes two classic traps at once: (1) booked hotel for next weekend → Present Continuous \"are staying\"; (2) time clause after \"when\" → Simple Present \"begins\" (A).",
-        "ja": "2つの定番ミスを一挙修正！①ホテル予約済み＋来週末＝are staying、②when節の中は現在形＝begins（A）。",
-        "th": "แก้สองจุดฮิตพร้อมกัน: (1) จองโรงแรมไว้แล้วสำหรับสุดสัปดาห์หน้า = are staying (2) ในประโยค when ห้ามใช้ will ต้องเป็น begins (ข้อ A)"
+        "zh-TW": "一次修復兩個經典錯誤！① 飯店已經訂好（already booked）+ 明確時間（next weekend）→ 改用現在進行式 `we are staying`；② `when` 引導時間從句適用「主將從現」→ 去掉 `will`，改用一般現在時 `when the festival begins`（B 項）！",
+        "zh-CN": "一次修复两个经典错误！① 酒店已经订好（already booked）+ 明确时间（next weekend）→ 改用现在进行时 `we are staying`；② `when` 引导时间从句适用“主将从现”→ 去掉 `will`，改用一般现在时 `when the festival begins`（B 项）！",
+        "en": "Fixes two classic traps at once: (1) booked hotel for next weekend → Present Continuous \"are staying\"; (2) time clause after \"when\" → Simple Present \"begins\" (B).",
+        "ja": "2つの定番ミスを一挙修正！①ホテル予約済み＋来週末＝are staying、②when節の中は現在形＝begins（B）。",
+        "th": "แก้สองจุดฮิตพร้อมกัน: (1) จองโรงแรมไว้แล้วสำหรับสุดสัปดาห์หน้า = are staying (2) ในประโยค when ห้ามใช้ will ต้องเป็น begins (ข้อ B)"
       },
       "grammarPoint": {
         "zh-TW": "已訂房進行式 + when 從句主將從現",
@@ -4167,11 +4167,11 @@
       "options": [
         {
           "value": "A",
-          "label": "B: \"Really? I'll buy a pack on my way back, and I promise I won't forget.\""
+          "label": "B: \"Really? I am going to buy a pack on my way back, and I promise I won't forget.\""
         },
         {
           "value": "B",
-          "label": "B: \"Really? I am going to buy a pack on my way back, and I promise I won't forget.\""
+          "label": "B: \"Really? I buy a pack on my way back, and I promise I won't forget.\""
         },
         {
           "value": "C",
@@ -4179,18 +4179,18 @@
         },
         {
           "value": "D",
-          "label": "B: \"Really? I buy a pack on my way back, and I promise I won't forget.\""
+          "label": "B: \"Really? I'll buy a pack on my way back, and I promise I won't forget.\""
         }
       ],
       "acceptedAnswers": [
-        "A"
+        "D"
       ],
       "explanation": {
-        "zh-TW": "雙重修復！① 聽到「Really?（真的嗎？）」才剛決定順路買紙，必須用臨時決定 `I'll buy`（不是進行式 `am buying` 也不是事先打算 `am going to`）；② `won't` 後必須接原形動詞 `forget`（不是 `forgetting`）。A 項 100% 正確！",
-        "zh-CN": "双重修复！① 听到“Really?（真的吗？）”才刚决定顺路买纸，必须用临时决定 `I'll buy`（不是进行时 `am buying` 也不是事先打算 `am going to`）；② `won't` 后必须接原形动词 `forget`（不是 `forgetting`）。A 项 100% 正确！",
-        "en": "Fixes two bugs: (1) instant decision right after \"Really?\" → \"I'll buy\"; (2) base verb after \"won't\" → \"won't forget\" (A).",
-        "ja": "2点修正！①「Really?」に続くその場の決定は I'll buy、②won't の後ろは原形 forget（A）。",
-        "th": "แก้ 2 จุด: (1) เพิ่งตัดสินใจหลังพูด \"Really?\" ใช้ I'll buy (2) หลัง won't ต้องเป็นกริยาช่อง 1 คือ forget (ข้อ A)"
+        "zh-TW": "雙重修復！① 聽到「Really?（真的嗎？）」才剛決定順路買紙，必須用臨時決定 `I'll buy`（不是進行式 `am buying` 也不是事先打算 `am going to`）；② `won't` 後必須接原形動詞 `forget`（不是 `forgetting`）。D 項 100% 正確！",
+        "zh-CN": "双重修复！① 听到“Really?（真的吗？）”才刚决定顺路买纸，必须用临时决定 `I'll buy`（不是进行时 `am buying` 也不是事先打算 `am going to`）；② `won't` 后必须接原形动词 `forget`（不是 `forgetting`）。D 项 100% 正确！",
+        "en": "Fixes two bugs: (1) instant decision right after \"Really?\" → \"I'll buy\"; (2) base verb after \"won't\" → \"won't forget\" (D).",
+        "ja": "2点修正！①「Really?」に続くその場の決定は I'll buy、②won't の後ろは原形 forget（D）。",
+        "th": "แก้ 2 จุด: (1) เพิ่งตัดสินใจหลังพูด \"Really?\" ใช้ I'll buy (2) หลัง won't ต้องเป็นกริยาช่อง 1 คือ forget (ข้อ D)"
       },
       "grammarPoint": {
         "zh-TW": "臨時決定 + 承諾原形動詞",
