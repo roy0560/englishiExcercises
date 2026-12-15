@@ -47,25 +47,27 @@ export function gradeAnswer(question, rawUserAnswer) {
   }
 
   if (type === 'clause_order') {
-    const normUser = normalizeSpaces(userAnswer);
+    const normUser = stripEndPunct(normalizeSpaces(userAnswer));
     const exactMatch = acceptedAnswers.some(
-      (ans) => normalizeSpaces(ans).toLowerCase() === normUser.toLowerCase()
+      (ans) => stripEndPunct(normalizeSpaces(ans)).toLowerCase() === normUser.toLowerCase()
     );
     if (exactMatch) {
       return {
         isCorrect: true,
         feedbackNote: msg(
-          '語序與標點完全正確！',
-          '语序和标点完全正确！',
-          'Word order and punctuation are spot on!',
-          '語順も句読点も完璧です！',
-          'ลำดับคำและเครื่องหมายวรรคตอนถูกต้องสมบูรณ์!'
+          '語序、選詞與標點完全正確！',
+          '语序、选词和标点完全正确！',
+          'Word order, grammar choice, and punctuation are spot on!',
+          '語順・語句選択・句読点すべて完璧です！',
+          'ลำดับคำ การเลือกไวยากรณ์ และเครื่องหมายวรรคตอนถูกต้องสมบูรณ์!'
         ),
       };
     }
     const userNoComma = normUser.replace(/,/g, '').replace(/\s+/g, ' ').toLowerCase();
     const commaIssue = acceptedAnswers.some(
-      (ans) => normalizeSpaces(ans).replace(/,/g, '').replace(/\s+/g, ' ').toLowerCase() === userNoComma
+      (ans) =>
+        stripEndPunct(normalizeSpaces(ans)).replace(/,/g, '').replace(/\s+/g, ' ').toLowerCase() ===
+        userNoComma
     );
     if (commaIssue) {
       const expectsComma = acceptedAnswers.some((ans) => ans.includes(','));

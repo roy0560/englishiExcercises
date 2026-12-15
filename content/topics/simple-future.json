@@ -1137,20 +1137,32 @@
       },
       "options": [
         {
-          "value": "My class ends",
-          "label": "My class ends"
+          "value": "my class",
+          "label": "my class"
         },
         {
-          "value": "I'm meeting Anna",
-          "label": "I'm meeting Anna"
-        },
-        {
-          "value": "at 7:00.",
-          "label": "at 7:00."
+          "value": "at 7:00",
+          "label": "at 7:00"
         },
         {
           "value": "after class.",
           "label": "after class."
+        },
+        {
+          "value": "I'm meeting",
+          "label": "I'm meeting"
+        },
+        {
+          "value": "ends",
+          "label": "ends"
+        },
+        {
+          "value": "Anna",
+          "label": "Anna"
+        },
+        {
+          "value": "will end",
+          "label": "will end"
         }
       ],
       "acceptedAnswers": [
@@ -1205,16 +1217,28 @@
           "label": "out of town,"
         },
         {
-          "value": "but you'll be back",
-          "label": "but you'll be back"
+          "value": "you're going",
+          "label": "you're going"
         },
         {
-          "value": "You're going to be",
-          "label": "You're going to be"
+          "value": "on Friday, right",
+          "label": "on Friday, right"
         },
         {
-          "value": "on Friday, right?",
-          "label": "on Friday, right?"
+          "value": "to be",
+          "label": "to be"
+        },
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "you'll be back",
+          "label": "you'll be back"
+        },
+        {
+          "value": "being",
+          "label": "being"
         }
       ],
       "acceptedAnswers": [
@@ -2482,16 +2506,28 @@
           "label": "tomorrow morning."
         },
         {
-          "value": "The flight leaves",
-          "label": "The flight leaves"
+          "value": "the flight",
+          "label": "the flight"
         },
         {
-          "value": "I'm flying to Tokyo",
-          "label": "I'm flying to Tokyo"
+          "value": "at 9:15",
+          "label": "at 9:15"
         },
         {
-          "value": "at 9:15.",
-          "label": "at 9:15."
+          "value": "I'm flying",
+          "label": "I'm flying"
+        },
+        {
+          "value": "leaves",
+          "label": "leaves"
+        },
+        {
+          "value": "to Tokyo",
+          "label": "to Tokyo"
+        },
+        {
+          "value": "will leave",
+          "label": "will leave"
         }
       ],
       "acceptedAnswers": [
@@ -2542,20 +2578,32 @@
       },
       "options": [
         {
+          "value": "to the game",
+          "label": "to the game"
+        },
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "right after",
+          "label": "right after"
+        },
+        {
+          "value": "I'm going",
+          "label": "I'm going"
+        },
+        {
           "value": "Friday night,",
           "label": "Friday night,"
         },
         {
-          "value": "but I'll come over",
-          "label": "but I'll come over"
+          "value": "I'll come over",
+          "label": "I'll come over"
         },
         {
-          "value": "I'm going to the game",
-          "label": "I'm going to the game"
-        },
-        {
-          "value": "right after.",
-          "label": "right after."
+          "value": "I'm coming over",
+          "label": "I'm coming over"
         }
       ],
       "acceptedAnswers": [
@@ -3183,20 +3231,36 @@
       },
       "options": [
         {
-          "value": "going to invite",
-          "label": "going to invite"
+          "value": "next Saturday",
+          "label": "next Saturday"
         },
         {
-          "value": "Who are you",
-          "label": "Who are you"
+          "value": "going to",
+          "label": "going to"
         },
         {
-          "value": "next Saturday?",
-          "label": "next Saturday?"
+          "value": "who",
+          "label": "who"
         },
         {
           "value": "to the party",
           "label": "to the party"
+        },
+        {
+          "value": "are you",
+          "label": "are you"
+        },
+        {
+          "value": "invite",
+          "label": "invite"
+        },
+        {
+          "value": "you are",
+          "label": "you are"
+        },
+        {
+          "value": "inviting",
+          "label": "inviting"
         }
       ],
       "acceptedAnswers": [
@@ -4313,20 +4377,32 @@
       },
       "options": [
         {
-          "value": "before we get home.",
-          "label": "before we get home."
+          "value": "before we",
+          "label": "before we"
         },
         {
-          "value": "Look at those dark clouds!",
-          "label": "Look at those dark clouds!"
+          "value": "those dark clouds!",
+          "label": "those dark clouds!"
         },
         {
           "value": "to rain",
           "label": "to rain"
         },
         {
-          "value": "It is going",
-          "label": "It is going"
+          "value": "look at",
+          "label": "look at"
+        },
+        {
+          "value": "it is going",
+          "label": "it is going"
+        },
+        {
+          "value": "get home",
+          "label": "get home"
+        },
+        {
+          "value": "will get",
+          "label": "will get"
         }
       ],
       "acceptedAnswers": [
@@ -4377,20 +4453,32 @@
       },
       "options": [
         {
-          "value": "this weekend.",
-          "label": "this weekend."
+          "value": "this weekend",
+          "label": "this weekend"
         },
         {
-          "value": "I've already bought the tickets,",
-          "label": "I've already bought the tickets,"
+          "value": "the tickets,",
+          "label": "the tickets,"
+        },
+        {
+          "value": "I'm going",
+          "label": "I'm going"
+        },
+        {
+          "value": "I've already bought",
+          "label": "I've already bought"
         },
         {
           "value": "to the concert",
           "label": "to the concert"
         },
         {
-          "value": "and I'm going",
-          "label": "and I'm going"
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "I'll go",
+          "label": "I'll go"
         }
       ],
       "acceptedAnswers": [

@@ -2162,22 +2162,32 @@
       },
       "options": [
         {
-          "value": "When the cake is brown",
-          "label": "When the cake is brown"
+          "value": "take it out",
+          "label": "take it out"
+        },
+        {
+          "value": "is brown",
+          "label": "is brown"
+        },
+        {
+          "value": "of the oven",
+          "label": "of the oven"
+        },
+        {
+          "value": "when",
+          "label": "when"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "take it out of the oven.",
-          "label": "take it out of the oven."
+          "value": "the cake",
+          "label": "the cake"
+        },
+        {
+          "value": "then",
+          "label": "then"
         }
       ],
       "acceptedAnswers": [
@@ -2228,22 +2238,32 @@
       },
       "options": [
         {
-          "value": "I stayed inside",
-          "label": "I stayed inside"
+          "value": "because",
+          "label": "because"
+        },
+        {
+          "value": "very cold",
+          "label": "very cold"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "because it was very cold.",
-          "label": "because it was very cold."
+          "value": "stayed inside",
+          "label": "stayed inside"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "I",
+          "label": "I"
+        },
+        {
+          "value": "it was",
+          "label": "it was"
         }
       ],
       "acceptedAnswers": [
@@ -2294,22 +2314,32 @@
       },
       "options": [
         {
-          "value": "I felt happy",
-          "label": "I felt happy"
+          "value": "when",
+          "label": "when"
+        },
+        {
+          "value": "my friend",
+          "label": "my friend"
+        },
+        {
+          "value": "I felt",
+          "label": "I felt"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "when I saw my friend.",
-          "label": "when I saw my friend."
+          "value": "while",
+          "label": "while"
+        },
+        {
+          "value": "I saw",
+          "label": "I saw"
+        },
+        {
+          "value": "happy",
+          "label": "happy"
         }
       ],
       "acceptedAnswers": [
@@ -2360,22 +2390,32 @@
       },
       "options": [
         {
-          "value": "Since I have no money",
-          "label": "Since I have no money"
+          "value": "I can't go",
+          "label": "I can't go"
+        },
+        {
+          "value": "no money",
+          "label": "no money"
+        },
+        {
+          "value": "since",
+          "label": "since"
+        },
+        {
+          "value": "to the movie",
+          "label": "to the movie"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "I can't go to the movie.",
-          "label": "I can't go to the movie."
+          "value": "I have",
+          "label": "I have"
+        },
+        {
+          "value": "so",
+          "label": "so"
         }
       ],
       "acceptedAnswers": [
@@ -3569,22 +3609,32 @@
       "contextSentence": "",
       "options": [
         {
-          "value": "Tom cooked dinner",
-          "label": "Tom cooked dinner"
+          "value": "washed",
+          "label": "washed"
+        },
+        {
+          "value": "Tom",
+          "label": "Tom"
+        },
+        {
+          "value": "the dishes",
+          "label": "the dishes"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "and washed the dishes.",
-          "label": "and washed the dishes."
+          "value": "cooked dinner",
+          "label": "cooked dinner"
+        },
+        {
+          "value": "and",
+          "label": "and"
+        },
+        {
+          "value": "washing",
+          "label": "washing"
         }
       ],
       "acceptedAnswers": [
@@ -4247,22 +4297,36 @@
       },
       "options": [
         {
-          "value": "As it was getting dark",
-          "label": "As it was getting dark"
+          "value": "headed back",
+          "label": "headed back"
+        },
+        {
+          "value": "getting dark",
+          "label": "getting dark"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "to camp",
+          "label": "to camp"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "we headed back to camp.",
-          "label": "we headed back to camp."
+          "value": "it was",
+          "label": "it was"
+        },
+        {
+          "value": "we",
+          "label": "we"
+        },
+        {
+          "value": "so",
+          "label": "so"
         }
       ],
       "acceptedAnswers": [
@@ -4932,22 +4996,36 @@
       },
       "options": [
         {
-          "value": "Unless you have a badge",
-          "label": "Unless you have a badge"
+          "value": "cannot enter",
+          "label": "cannot enter"
+        },
+        {
+          "value": "a badge",
+          "label": "a badge"
+        },
+        {
+          "value": "unless",
+          "label": "unless"
+        },
+        {
+          "value": "the lab",
+          "label": "the lab"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "you cannot enter the lab.",
-          "label": "you cannot enter the lab."
+          "value": "you have",
+          "label": "you have"
+        },
+        {
+          "value": "you",
+          "label": "you"
+        },
+        {
+          "value": "if",
+          "label": "if"
         }
       ],
       "acceptedAnswers": [
@@ -5544,26 +5622,40 @@
       },
       "options": [
         {
-          "value": "When the bell rang",
-          "label": "When the bell rang"
+          "value": "the students",
+          "label": "the students"
+        },
+        {
+          "value": "hurried outside",
+          "label": "hurried outside"
+        },
+        {
+          "value": "when",
+          "label": "when"
+        },
+        {
+          "value": "closed their books",
+          "label": "closed their books"
         },
         {
           "value": ",",
-          "label": {
-            "zh-TW": ", (逗號)",
-            "zh-CN": ", (逗号)",
-            "en": ", (comma)",
-            "ja": ", (カンマ)",
-            "th": ", (จุลภาค)"
-          }
+          "label": ","
         },
         {
-          "value": "the students closed their books",
-          "label": "the students closed their books"
+          "value": "the bell rang",
+          "label": "the bell rang"
         },
         {
-          "value": ", and they hurried outside.",
-          "label": ", and they hurried outside."
+          "value": ", and",
+          "label": ", and"
+        },
+        {
+          "value": "they",
+          "label": "they"
+        },
+        {
+          "value": ", but",
+          "label": ", but"
         }
       ],
       "acceptedAnswers": [

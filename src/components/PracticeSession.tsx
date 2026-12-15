@@ -70,9 +70,13 @@ function restoreClauseSelections(
     if (!saved) continue;
     let remaining = saved;
     const matched: string[] = [];
-    const available = q.options.map((o) => o.value);
+    const available = [...q.options.map((o) => o.value)].sort((a, b) => b.length - a.length);
     while (remaining.length > 0) {
-      const idx = available.findIndex((tok) => remaining.startsWith(tok));
+      const idx = available.findIndex((tok) => {
+        if (!remaining.startsWith(tok)) return false;
+        const nextChar = remaining[tok.length];
+        return !nextChar || nextChar === ' ' || nextChar === ',' || nextChar === '.' || tok === ',';
+      });
       if (idx === -1) break;
       const tok = available.splice(idx, 1)[0];
       matched.push(tok);
