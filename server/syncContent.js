@@ -91,9 +91,9 @@ export function syncContentFromDisk() {
     INSERT INTO questions (
       id, topic_id, module_id, type, prompt, context_sentence,
       options_json, accepted_answers_json, explanation, grammar_point,
-      tip, difficulty, sort_order, source_tag, i18n_json, is_active
+      tip, difficulty, sort_order, source_tag, i18n_json, audio_meta_json, is_active
     )
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
     ON CONFLICT(id) DO UPDATE SET
       topic_id = excluded.topic_id,
       module_id = excluded.module_id,
@@ -109,6 +109,7 @@ export function syncContentFromDisk() {
       sort_order = excluded.sort_order,
       source_tag = excluded.source_tag,
       i18n_json = excluded.i18n_json,
+      audio_meta_json = excluded.audio_meta_json,
       is_active = 1
   `);
 
@@ -189,7 +190,8 @@ export function syncContentFromDisk() {
               Number(q.difficulty ?? 1),
               Number(q.sortOrder ?? 0),
               defaultText(q.sourceTag),
-              JSON.stringify(qI18n)
+              JSON.stringify(qI18n),
+              JSON.stringify(q.audioMeta || {})
             );
             questionsUpserted++;
           }

@@ -12,6 +12,7 @@ import {
   Sparkles,
   Check,
   Loader2,
+  Eye,
 } from 'lucide-react';
 import { api } from '../api';
 import { useI18n } from '../i18n';
@@ -22,7 +23,9 @@ import {
   stopSpeaking,
 } from '../speech';
 import { AudioButton } from './AudioButton';
+import { DictationAudioPlayer, stopDictationAudio } from './DictationAudioPlayer';
 import type {
+  DictationCheckResult,
   I18nFieldMap,
   InProgressSession,
   PracticeQuestion,
@@ -119,6 +122,9 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   // Default to per-question instant review mode (逐題看解析)
   const [feedbackMode, setFeedbackMode] = useState<'exam' | 'instant'>('instant');
   const [instantChecks, setInstantChecks] = useState<Record<string, SingleCheckResult>>({});
+  const [dictationFeedback, setDictationFeedback] = useState<Record<string, DictationCheckResult>>({});
+  const [dictationAttempts, setDictationAttempts] = useState<Record<string, number>>({});
+  const [dictationHintLevel, setDictationHintLevel] = useState<Record<string, number>>({});
   const [checkingSingle, setCheckingSingle] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
@@ -147,11 +153,13 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       clearInterval(timer);
       if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
       stopSpeaking();
+      stopDictationAudio();
     };
   }, []);
 
   useEffect(() => {
     stopSpeaking();
+    stopDictationAudio();
   }, [currentIdx]);
 
   // Enqueue a single-question save into SQLite sequentially so sessionId is never duplicated
@@ -303,6 +311,67 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
             },
           }));
         }
+      }
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : t.saveFailed);
+    } finally {
+      setCheckingSingle(false);
+    }
+  }
+
+  async function handleDictationVerify(opts?: { bumpHint?: boolean; reveal?: boolean }) {
+    if (!currentQ) return;
+    if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
+    const qId = currentQ.id;
+    const prevHint = dictationHintLevel[qId] || 0;
+    const prevAttempts = dictationAttempts[qId] || 0;
+    const isReveal = Boolean(opts?.reveal);
+    const isBumpHint = Boolean(opts?.bumpHint);
+
+    let nextHint = prevHint;
+    if (isBumpHint) {
+      nextHint = Math.min(3, prevHint + 1);
+    } else if (!isReveal && prevAttempts >= 1 && prevHint === 0) {
+      // Auto-upgrade to word-length hint on repeated wrong attempts
+      nextHint = 1;
+    }
+
+    setCheckingSingle(true);
+    setError('');
+    try {
+      const res = await api.checkDictation({
+        questionId: qId,
+        userAnswer: currentAnswer,
+        hintLevel: nextHint,
+        reveal: isReveal,
+      });
+
+      setDictationFeedback((prev) => ({ ...prev, [qId]: res }));
+      if (nextHint !== prevHint) {
+        setDictationHintLevel((prev) => ({ ...prev, [qId]: nextHint }));
+      }
+      if (!isBumpHint && !isReveal && !res.isCorrect) {
+        setDictationAttempts((prev) => ({ ...prev, [qId]: prevAttempts + 1 }));
+      }
+
+      if (currentAnswer.trim()) {
+        persistAnswer(qId, currentAnswer, false).catch(() => {});
+      }
+
+      if (res.isCorrect || isReveal) {
+        setInstantChecks((prev) => ({
+          ...prev,
+          [qId]: {
+            questionId: qId,
+            isCorrect: res.isCorrect,
+            feedbackNote: '',
+            acceptedAnswers: res.acceptedAnswers || (res.fullAnswer ? [res.fullAnswer] : []),
+            explanation: res.explanation || '',
+            grammarPoint: res.grammarPoint || '',
+            tip: res.tip || '',
+            i18n: res.i18n,
+          },
+        }));
       }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : t.saveFailed);
@@ -527,7 +596,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
 
         <h2 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">{promptText}</h2>
 
-        {renderContextSentence(contextText)}
+        {currentQ.type !== 'listening_dictation' && renderContextSentence(contextText)}
 
         {(currentQ.type === 'single_choice' ||
           currentQ.type === 'category_match' ||
@@ -716,7 +785,148 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
           </div>
         )}
 
-        {feedbackMode === 'instant' && !currentCheck && (
+        {currentQ.type === 'listening_dictation' && (
+          <div className="space-y-4 pt-1">
+            {currentQ.audioMeta?.audioFile && (
+              <DictationAudioPlayer audioMeta={currentQ.audioMeta} />
+            )}
+
+            <div className="space-y-2">
+              <label className="block text-xs font-semibold text-slate-500">
+                {t.dictationInputLabel}
+              </label>
+              <textarea
+                rows={3}
+                disabled={Boolean(currentCheck)}
+                value={currentAnswer}
+                onChange={(e) => handleTextChange(currentQ.id, e.target.value)}
+                onBlur={flushPendingTextSave}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !e.shiftKey && !currentCheck) {
+                    e.preventDefault();
+                    if (currentAnswer.trim() && !checkingSingle) {
+                      handleDictationVerify();
+                    }
+                  }
+                }}
+                placeholder={t.dictationPlaceholder}
+                className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-base font-medium text-slate-900 focus:border-sky-500 focus:outline-none focus:ring-4 focus:ring-sky-100 disabled:bg-slate-50"
+              />
+            </div>
+
+            {!currentCheck && (
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  disabled={!currentAnswer.trim() || checkingSingle}
+                  onClick={() => handleDictationVerify()}
+                  className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-emerald-700 disabled:opacity-50 transition cursor-pointer"
+                >
+                  <Sparkles className="h-4 w-4" />
+                  {checkingSingle ? t.checkingSingle : t.dictationCheckBtn}
+                </button>
+
+                <button
+                  type="button"
+                  disabled={checkingSingle || (dictationHintLevel[currentQ.id] || 0) >= 3}
+                  onClick={() => handleDictationVerify({ bumpHint: true })}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 px-4 py-2.5 text-sm font-semibold text-amber-800 hover:bg-amber-100 disabled:opacity-50 transition cursor-pointer"
+                >
+                  <Lightbulb className="h-4 w-4" />
+                  {t.dictationHintBtn(dictationHintLevel[currentQ.id] || 0)}
+                </button>
+
+                <button
+                  type="button"
+                  disabled={checkingSingle}
+                  onClick={() => handleDictationVerify({ reveal: true })}
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-4 py-2.5 text-sm font-semibold transition cursor-pointer ${
+                    (dictationAttempts[currentQ.id] || 0) >= 2
+                      ? 'border-indigo-300 bg-indigo-50 text-indigo-700 hover:bg-indigo-100'
+                      : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                  }`}
+                >
+                  <Eye className="h-4 w-4" />
+                  {t.dictationRevealBtn}
+                </button>
+              </div>
+            )}
+
+            {/* Live word-level accuracy & progressive hints (when attempted or hinted, before locked) */}
+            {dictationFeedback[currentQ.id] && !currentCheck && (
+              <div className="rounded-2xl border border-amber-200 bg-amber-50/50 p-4 sm:p-5 space-y-3 animate-fade-in">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span
+                      className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-bold ${
+                        dictationFeedback[currentQ.id].accuracyPercent >= 80
+                          ? 'bg-emerald-100 text-emerald-800'
+                          : dictationFeedback[currentQ.id].accuracyPercent >= 50
+                          ? 'bg-amber-100 text-amber-900'
+                          : 'bg-rose-100 text-rose-800'
+                      }`}
+                    >
+                      {t.dictationAccuracy(
+                        dictationFeedback[currentQ.id].accuracyPercent,
+                        dictationFeedback[currentQ.id].matchedWords,
+                        dictationFeedback[currentQ.id].totalWords
+                      )}
+                    </span>
+                    {(dictationAttempts[currentQ.id] || 0) > 0 && (
+                      <span className="text-xs font-medium text-slate-500">
+                        {t.dictationAttemptBadge(dictationAttempts[currentQ.id])}
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                {/* Word-by-word slots */}
+                <div className="flex flex-wrap gap-1.5 leading-relaxed">
+                  {dictationFeedback[currentQ.id].slots.map((slot, idx) =>
+                    slot.status === 'match' ? (
+                      <span
+                        key={idx}
+                        className="inline-flex items-center rounded-lg bg-emerald-100 border border-emerald-200 px-2.5 py-1 text-sm font-semibold text-emerald-900"
+                      >
+                        {slot.text}
+                      </span>
+                    ) : (
+                      <span
+                        key={idx}
+                        className="inline-flex items-center rounded-lg border border-dashed border-amber-400 bg-white px-2.5 py-1 text-sm font-mono font-semibold text-amber-800"
+                      >
+                        {slot.hint || '_____'}
+                      </span>
+                    )
+                  )}
+                </div>
+
+                {dictationFeedback[currentQ.id].wrongTyped.length > 0 && (
+                  <div className="text-xs text-rose-700 flex flex-wrap items-center gap-1.5">
+                    <span className="font-semibold">{t.dictationWrongWordsLabel}</span>
+                    {dictationFeedback[currentQ.id].wrongTyped.map((w, i) => (
+                      <span
+                        key={`${w}-${i}`}
+                        className="rounded-md bg-rose-100 px-2 py-0.5 font-mono font-semibold text-rose-800"
+                      >
+                        {w}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                {(dictationAttempts[currentQ.id] || 0) >= 2 && (
+                  <p className="text-xs text-amber-900/85 flex items-center gap-1.5">
+                    <Lightbulb className="h-3.5 w-3.5 shrink-0 text-amber-600" />
+                    <span>{t.dictationEncourageHint}</span>
+                  </p>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {feedbackMode === 'instant' && !currentCheck && currentQ.type !== 'listening_dictation' && (
           <div className="pt-1">
             <button
               type="button"

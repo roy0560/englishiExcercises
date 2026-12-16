@@ -18,6 +18,147 @@ function msg(zhTW, zhCN, en, ja, th) {
   return { 'zh-TW': zhTW, 'zh-CN': zhCN, en, ja, th };
 }
 
+const NUM_WORD_TO_DIGIT = {
+  zero: '0', one: '1', two: '2', three: '3', four: '4', five: '5',
+  six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
+  eleven: '11', twelve: '12', thirteen: '13', fourteen: '14', fifteen: '15',
+  sixteen: '16', seventeen: '17', eighteen: '18', nineteen: '19',
+  twenty: '20', thirty: '30', forty: '40', fifty: '50', sixty: '60',
+  seventy: '70', eighty: '80', ninety: '90', hundred: '100',
+};
+
+const WORD_ALIASES = {
+  ok: 'okay',
+  okay: 'okay',
+  am: 'am',
+  pm: 'pm',
+  tv: 'tv',
+  mr: 'mr',
+  mrs: 'mrs',
+  ms: 'ms',
+  dr: 'dr',
+  umm: 'um',
+  uhh: 'uh',
+  hmm: 'hm',
+  mmm: 'mm',
+  center: 'center',
+  centre: 'center',
+  color: 'color',
+  colour: 'color',
+  favorite: 'favorite',
+  favourite: 'favorite',
+  traveled: 'traveled',
+  travelled: 'traveled',
+  canceled: 'canceled',
+  cancelled: 'canceled',
+};
+
+function expandDictationTokens(str) {
+  const cleaned = String(str ?? '')
+    .replace(/[’‘`]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\*+/g, '')
+    .replace(/([A-Za-z])\.([A-Za-z])\./g, '$1$2') // a.m. -> am, p.m. -> pm, U.S. -> US
+    .replace(/—|–/g, ' ')
+    .replace(/\$([0-9]+(?:\.[0-9]+)?)/g, '$1 dollars')
+    .replace(/([A-Za-z0-9])-([A-Za-z0-9])/g, '$1 $2')
+    .trim();
+
+  if (!cleaned) return [];
+  const rawParts = cleaned.split(/\s+/);
+  const out = [];
+  for (const raw of rawParts) {
+    const stripped = raw.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '');
+    if (!stripped) continue;
+    let key = stripped.toLowerCase().replace(/'/g, '');
+    if (NUM_WORD_TO_DIGIT[key]) key = NUM_WORD_TO_DIGIT[key];
+    if (WORD_ALIASES[key]) key = WORD_ALIASES[key];
+    out.push({ display: raw, clean: stripped, key });
+  }
+  return out;
+}
+
+function buildMaskedHint(cleanWord, hintLevel) {
+  const len = cleanWord.length;
+  if (hintLevel <= 0) return '_____';
+  if (hintLevel === 1) return `${'_'.repeat(Math.min(len, 10))} (${len})`;
+  if (hintLevel === 2) {
+    if (len <= 1) return cleanWord;
+    if (len <= 3) return cleanWord[0] + '_'.repeat(len - 1);
+    return cleanWord[0] + '_'.repeat(len - 2) + cleanWord[len - 1];
+  }
+  // hintLevel >= 3: reveal ~55% of letters
+  if (len <= 2) return cleanWord;
+  if (len <= 4) return cleanWord.slice(0, 2) + '_'.repeat(len - 2);
+  const lead = Math.ceil(len * 0.45);
+  return cleanWord.slice(0, lead) + '_'.repeat(Math.max(1, len - lead - 1)) + cleanWord[len - 1];
+}
+
+export function gradeDictation(expectedSentence, rawUserAnswer, hintLevel = 0) {
+  const targetTokens = expandDictationTokens(expectedSentence);
+  const userTokens = expandDictationTokens(rawUserAnswer);
+  const m = targetTokens.length;
+  const n = userTokens.length;
+
+  // LCS DP table
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) {
+    for (let j = n - 1; j >= 0; j--) {
+      if (targetTokens[i].key === userTokens[j].key) {
+        dp[i][j] = dp[i + 1][j + 1] + 1;
+      } else {
+        dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }
+    }
+  }
+
+  const matchedTarget = new Set();
+  const matchedUser = new Set();
+  let i = 0;
+  let j = 0;
+  while (i < m && j < n) {
+    if (targetTokens[i].key === userTokens[j].key) {
+      matchedTarget.add(i);
+      matchedUser.add(j);
+      i++;
+      j++;
+    } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+      i++;
+    } else {
+      j++;
+    }
+  }
+
+  const matchedWords = matchedTarget.size;
+  const wrongTyped = [];
+  for (let u = 0; u < n; u++) {
+    if (!matchedUser.has(u)) wrongTyped.push(userTokens[u].clean);
+  }
+
+  const isCorrect = m > 0 && matchedWords === m && wrongTyped.length === 0;
+  const accuracyPercent =
+    m === 0 ? 100 : Math.max(0, Math.min(100, Math.round((matchedWords / Math.max(m, n)) * 100)));
+
+  const slots = targetTokens.map((tok, idx) =>
+    matchedTarget.has(idx)
+      ? { status: 'match', text: tok.display }
+      : {
+          status: 'miss',
+          wordLength: tok.clean.length,
+          hint: buildMaskedHint(tok.clean, hintLevel),
+        }
+  );
+
+  return {
+    isCorrect,
+    accuracyPercent,
+    matchedWords,
+    totalWords: m,
+    wrongTyped,
+    slots,
+  };
+}
+
 export function gradeAnswer(question, rawUserAnswer) {
   const acceptedAnswers = JSON.parse(question.accepted_answers_json || '[]');
   const userAnswer = String(rawUserAnswer ?? '').trim();
@@ -30,6 +171,36 @@ export function gradeAnswer(question, rawUserAnswer) {
   }
 
   const type = question.type;
+
+  if (type === 'listening_dictation') {
+    const primary = acceptedAnswers[0] || '';
+    const best = acceptedAnswers.reduce((acc, candidate) => {
+      const r = gradeDictation(candidate, userAnswer, 0);
+      if (!acc || r.accuracyPercent > acc.accuracyPercent || (r.isCorrect && !acc.isCorrect)) {
+        return r;
+      }
+      return acc;
+    }, null) || gradeDictation(primary, userAnswer, 0);
+
+    return {
+      isCorrect: best.isCorrect,
+      feedbackNote: best.isCorrect
+        ? msg(
+            '聽寫 100% 完全正確！',
+            '听写 100% 完全正确！',
+            '100% exact dictation match!',
+            'ディクテーション100%完璧です！',
+            'เขียนตามคำบอกถูกต้อง 100%!'
+          )
+        : msg(
+            `本句聽寫準確率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 詞正確）。`,
+            `本句听写准确率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 词正确）。`,
+            `Dictation accuracy: ${best.accuracyPercent}% (${best.matchedWords}/${best.totalWords} words matched).`,
+            `正答率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 語一致）。`,
+            `ความแม่นยำ ${best.accuracyPercent}% (ถูก ${best.matchedWords}/${best.totalWords} คำ)`
+          ),
+    };
+  }
 
   if (type === 'single_choice' || type === 'category_match' || type === 'error_correction') {
     const isCorrect = acceptedAnswers.some(

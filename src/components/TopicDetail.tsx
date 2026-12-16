@@ -52,6 +52,28 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
 }) => {
   const { t, pick, pickField } = useI18n();
   const [tab, setTab] = useState<'practice' | 'guide'>('practice');
+  const [unitFilter, setUnitFilter] = useState<string>('all');
+
+  // Extract Unit groups if topic has >12 modules with uXX- slugs (e.g. Listening Units 1-10)
+  const unitGroups = React.useMemo(() => {
+    if (topic.modules.length <= 12) return [];
+    const seen = new Map<string, number>();
+    for (const m of topic.modules) {
+      const match = m.slug.match(/^u(\d+)-/i);
+      if (match) {
+        const key = `u${match[1]}`;
+        seen.set(key, Number(match[1]));
+      }
+    }
+    return Array.from(seen.entries())
+      .sort((a, b) => a[1] - b[1])
+      .map(([key, num]) => ({ key, label: `Unit ${num}` }));
+  }, [topic.modules]);
+
+  const visibleModules = React.useMemo(() => {
+    if (unitFilter === 'all' || unitGroups.length === 0) return topic.modules;
+    return topic.modules.filter((m) => m.slug.startsWith(`${unitFilter}-`));
+  }, [topic.modules, unitFilter, unitGroups.length]);
 
   return (
     <div className="space-y-6 animate-fade-in">
@@ -180,8 +202,39 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
               </div>
             </div>
 
+            {unitGroups.length > 0 && (
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                <button
+                  type="button"
+                  onClick={() => setUnitFilter('all')}
+                  className={`rounded-xl px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                    unitFilter === 'all'
+                      ? 'bg-indigo-600 text-white shadow-xs'
+                      : 'bg-white border border-slate-200 text-slate-600 hover:border-indigo-300'
+                  }`}
+                >
+                  {t.dictationUnitAll(topic.modules.length)}
+                </button>
+                {unitGroups.map((ug) => (
+                  <button
+                    key={ug.key}
+                    type="button"
+                    onClick={() => setUnitFilter(ug.key)}
+                    className={`rounded-xl px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                      unitFilter === ug.key
+                        ? 'bg-indigo-600 text-white shadow-xs'
+                        : 'bg-white border border-slate-200 text-slate-600 hover:border-indigo-300'
+                    }`}
+                  >
+                    {ug.label}
+                  </button>
+                ))}
+              </div>
+            )}
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {topic.modules.map((mod, idx) => {
+              {visibleModules.map((mod) => {
+                const idx = topic.modules.findIndex((m) => m.slug === mod.slug);
                 const status = mod.stats?.status ?? 'not_started';
                 const attempts = mod.stats?.attempts ?? 0;
                 const best = mod.stats?.bestScore ?? 0;

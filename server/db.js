@@ -61,6 +61,7 @@ db.exec(`
     sort_order INTEGER NOT NULL DEFAULT 0,
     source_tag TEXT DEFAULT '',
     i18n_json TEXT DEFAULT '{}',
+    audio_meta_json TEXT DEFAULT '{}',
     is_active INTEGER NOT NULL DEFAULT 1,
     FOREIGN KEY (topic_id) REFERENCES topics(id) ON DELETE CASCADE,
     FOREIGN KEY (module_id) REFERENCES modules(id) ON DELETE CASCADE
@@ -133,6 +134,10 @@ for (const table of ['topics', 'modules', 'questions']) {
   const psCols = db.prepare(`PRAGMA table_info(practice_sessions)`).all();
   if (!psCols.some((c) => c.name === 'status')) {
     db.exec(`ALTER TABLE practice_sessions ADD COLUMN status TEXT NOT NULL DEFAULT 'completed'`);
+  }
+  const qCols = db.prepare(`PRAGMA table_info(questions)`).all();
+  if (!qCols.some((c) => c.name === 'audio_meta_json')) {
+    db.exec(`ALTER TABLE questions ADD COLUMN audio_meta_json TEXT DEFAULT '{}'`);
   }
 }
 

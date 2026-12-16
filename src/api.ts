@@ -1,5 +1,6 @@
 import type {
   AdminOverviewData,
+  DictationCheckResult,
   I18nFieldMap,
   InProgressSession,
   Learner,
@@ -119,6 +120,18 @@ export const api = {
     return request<SingleCheckResult>('/api/practice/check-single', {
       method: 'POST',
       body: JSON.stringify({ questionId, userAnswer }),
+    });
+  },
+
+  checkDictation(payload: {
+    questionId: string;
+    userAnswer: string;
+    hintLevel?: number;
+    reveal?: boolean;
+  }) {
+    return request<DictationCheckResult>('/api/practice/check-dictation', {
+      method: 'POST',
+      body: JSON.stringify(payload),
     });
   },
 

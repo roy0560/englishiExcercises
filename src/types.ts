@@ -102,7 +102,43 @@ export type QuestionType =
   | 'fill_blank'
   | 'clause_order'
   | 'sentence_combine'
-  | 'error_correction';
+  | 'error_correction'
+  | 'listening_dictation';
+
+export interface AudioMeta {
+  audioFile: string;
+  startSec: number;
+  endSec: number;
+  speaker?: string;
+  itemLabel?: string;
+  unitNumber?: number;
+  trackNumber?: number;
+}
+
+export interface DictationSlot {
+  status: 'match' | 'miss';
+  text?: string;
+  wordLength?: number;
+  hint?: string;
+}
+
+export interface DictationCheckResult {
+  questionId: string;
+  isCorrect: boolean;
+  accuracyPercent: number;
+  matchedWords: number;
+  totalWords: number;
+  wrongTyped: string[];
+  slots: DictationSlot[];
+  hintLevel: number;
+  revealed: boolean;
+  fullAnswer?: string;
+  acceptedAnswers?: string[];
+  explanation?: string;
+  grammarPoint?: string;
+  tip?: string;
+  i18n?: I18nFieldMap;
+}
 
 export interface QuestionOption {
   value: string;
@@ -122,6 +158,7 @@ export interface PracticeQuestion {
   grammarPoint: string;
   difficulty: number;
   sourceTag: string;
+  audioMeta?: AudioMeta | null;
   i18n?: I18nFieldMap;
 }
 
@@ -170,6 +207,7 @@ export interface GradedItem {
   grammarPoint: string;
   tip: string;
   sourceTag?: string;
+  audioMeta?: AudioMeta | null;
   i18n?: I18nFieldMap;
 }
 

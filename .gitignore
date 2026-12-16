@@ -6,3 +6,7 @@ data/
 *.log
 DEPLOY_VPS.md
 lerningContent/
+data/listening-audios/
+*.mp3
+*.wav
+*.m4a

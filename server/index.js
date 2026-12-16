@@ -5,7 +5,7 @@ import express from 'express';
 import cors from 'cors';
 import { db, getDbPath } from './db.js';
 import { syncContentFromDisk } from './syncContent.js';
-import { gradeAnswer } from './grader.js';
+import { gradeAnswer, gradeDictation } from './grader.js';
 
 const PORT = Number(process.env.PORT || 3001);
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'admin123';
@@ -68,9 +68,36 @@ function toClientQuestion(row) {
     grammarPoint: row.grammar_point,
     difficulty: row.difficulty,
     sourceTag: row.source_tag,
+    audioMeta: parseJsonSafe(row.audio_meta_json, null),
     i18n: safeI18n,
   };
 }
+
+// ---------- Listening Audio File Streaming ----------
+const AUDIO_DIRS = [
+  process.env.LISTENING_AUDIO_DIR ? path.resolve(process.cwd(), process.env.LISTENING_AUDIO_DIR) : null,
+  path.resolve(process.cwd(), 'data', 'listening-audios'),
+  path.resolve(process.cwd(), 'lerningContent', 'listening', 'audios'),
+].filter(Boolean);
+
+function resolveAudioPath(filename) {
+  if (!/^[A-Za-z0-9_.-]+\.mp3$/i.test(filename)) return null;
+  for (const dir of AUDIO_DIRS) {
+    const candidate = path.join(dir, filename);
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
+app.get('/api/listening/audio/:filename', (req, res) => {
+  const filename = String(req.params.filename || '');
+  const fullPath = resolveAudioPath(filename);
+  if (!fullPath) {
+    return res.status(404).json({ error: 'AUDIO_FILE_MISSING', filename });
+  }
+  res.setHeader('Cache-Control', 'public, max-age=86400');
+  return res.sendFile(fullPath);
+});
 
 function requireAdmin(req, res, next) {
   const pwd = req.headers['x-admin-password'] || req.query.adminPassword || '';
@@ -613,6 +640,43 @@ app.post('/api/practice/check-single', (req, res) => {
   });
 });
 
+// Progressive listening dictation verification (returns word-level accuracy & masked hints without leaking full answer unless correct or revealed)
+app.post('/api/practice/check-dictation', (req, res) => {
+  const { questionId, userAnswer = '', hintLevel = 0, reveal = false } = req.body || {};
+  const question = db.prepare(`SELECT * FROM questions WHERE id = ?`).get(String(questionId || ''));
+  if (!question) {
+    return res.status(404).json({ error: 'QUESTION_NOT_FOUND' });
+  }
+
+  const acceptedAnswers = parseJsonSafe(question.accepted_answers_json, []);
+  const primary = acceptedAnswers[0] || '';
+  const level = Math.max(0, Math.min(3, Number(hintLevel) || 0));
+  const result = gradeDictation(primary, userAnswer, level);
+  const shouldExpose = Boolean(result.isCorrect || reveal);
+
+  res.json({
+    questionId: question.id,
+    isCorrect: result.isCorrect,
+    accuracyPercent: result.accuracyPercent,
+    matchedWords: result.matchedWords,
+    totalWords: result.totalWords,
+    wrongTyped: result.wrongTyped,
+    slots: result.slots,
+    hintLevel: level,
+    revealed: shouldExpose,
+    ...(shouldExpose
+      ? {
+          fullAnswer: primary,
+          acceptedAnswers,
+          explanation: question.explanation,
+          grammarPoint: question.grammar_point,
+          tip: question.tip,
+          i18n: parseJsonSafe(question.i18n_json, {}),
+        }
+      : {}),
+  });
+});
+
 app.post('/api/practice/submit', (req, res) => {
   const {
     sessionId: incomingSessionId,
@@ -677,6 +741,7 @@ app.post('/api/practice/submit', (req, res) => {
       grammarPoint: q.grammar_point,
       tip: q.tip,
       sourceTag: q.source_tag,
+      audioMeta: parseJsonSafe(q.audio_meta_json, null),
       i18n: parseJsonSafe(q.i18n_json, {}),
     });
   }
@@ -932,6 +997,7 @@ app.get('/api/sessions/:sessionId', (req, res) => {
         q.grammar_point AS grammarPoint,
         q.tip,
         q.source_tag AS sourceTag,
+        q.audio_meta_json AS audioMetaJson,
         q.i18n_json AS i18nJson
        FROM practice_answers pa
        JOIN questions q ON q.id = pa.question_id
@@ -952,6 +1018,7 @@ app.get('/api/sessions/:sessionId', (req, res) => {
       grammarPoint: row.grammarPoint,
       tip: row.tip,
       sourceTag: row.sourceTag,
+      audioMeta: parseJsonSafe(row.audioMetaJson, null),
       i18n: parseJsonSafe(row.i18nJson, {}),
     }));
 

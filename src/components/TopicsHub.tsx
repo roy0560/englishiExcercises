@@ -2,6 +2,7 @@ import React from 'react';
 import {
   GitBranch,
   MessageSquareText,
+  Headphones,
   Link as LinkIcon,
   Clock,
   PlusCircle,
@@ -32,6 +33,8 @@ function getTopicIcon(icon: string) {
       return <GitBranch className="h-6 w-6" />;
     case 'message-square':
       return <MessageSquareText className="h-6 w-6" />;
+    case 'headphones':
+      return <Headphones className="h-6 w-6" />;
     case 'link':
       return <LinkIcon className="h-5 w-5" />;
     case 'clock':

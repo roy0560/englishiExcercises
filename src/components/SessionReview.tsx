@@ -17,6 +17,7 @@ import {
   stopSpeaking,
 } from '../speech';
 import { AudioButton } from './AudioButton';
+import { SegmentReplayButton, stopDictationAudio } from './DictationAudioPlayer';
 import type { QuestionOption, SessionDetail } from '../types';
 
 interface SessionReviewProps {
@@ -35,7 +36,10 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
   const { t, pick, pickField } = useI18n();
   const [filter, setFilter] = useState<'all' | 'wrong' | 'correct'>('all');
 
-  useEffect(() => () => stopSpeaking(), []);
+  useEffect(() => () => {
+    stopSpeaking();
+    stopDictationAudio();
+  }, []);
 
   const wrongCount = session.totalQuestions - session.correctCount;
   const filteredItems = session.items.filter((item) => {
@@ -227,9 +231,12 @@ export const SessionReview: React.FC<SessionReviewProps> = ({
                     {pickField(item.i18n, 'prompt', item.prompt)}
                   </h3>
                   {ctxText && (
-                    <p className="mt-1.5 rounded-xl bg-slate-50 px-3.5 sm:px-4 py-2.5 text-sm sm:text-base font-medium text-slate-800 border border-slate-100 break-words">
-                      {ctxText}
-                    </p>
+                    <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-slate-50 px-3.5 sm:px-4 py-2.5 text-sm sm:text-base font-medium text-slate-800 border border-slate-100 break-words">
+                      <span>{ctxText}</span>
+                      {item.type === 'listening_dictation' && item.audioMeta?.audioFile && (
+                        <SegmentReplayButton audioMeta={item.audioMeta} />
+                      )}
+                    </div>
                   )}
                 </div>
 
