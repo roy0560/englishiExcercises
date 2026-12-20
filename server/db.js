@@ -23,6 +23,7 @@ db.exec(`
     description TEXT DEFAULT '',
     icon TEXT DEFAULT 'book-open',
     color TEXT DEFAULT 'indigo',
+    category TEXT NOT NULL DEFAULT 'grammar',
     status TEXT NOT NULL DEFAULT 'active',
     sort_order INTEGER NOT NULL DEFAULT 0,
     grammar_guide_json TEXT DEFAULT '{}',
@@ -131,6 +132,10 @@ for (const table of ['topics', 'modules', 'questions']) {
 }
 
 {
+  const tCols = db.prepare(`PRAGMA table_info(topics)`).all();
+  if (!tCols.some((c) => c.name === 'category')) {
+    db.exec(`ALTER TABLE topics ADD COLUMN category TEXT NOT NULL DEFAULT 'grammar'`);
+  }
   const psCols = db.prepare(`PRAGMA table_info(practice_sessions)`).all();
   if (!psCols.some((c) => c.name === 'status')) {
     db.exec(`ALTER TABLE practice_sessions ADD COLUMN status TEXT NOT NULL DEFAULT 'completed'`);

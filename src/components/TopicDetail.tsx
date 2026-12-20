@@ -12,15 +12,18 @@ import {
   Star,
   Clock,
   Circle,
+  ChevronRight,
 } from 'lucide-react';
+import { CATEGORY_THEMES } from '../categories';
 import { useI18n } from '../i18n';
 import { extractSpokenEnglish } from '../speech';
 import { AudioButton } from './AudioButton';
-import type { TopicDetailData } from '../types';
+import type { TopicCategory, TopicDetailData } from '../types';
 
 interface TopicDetailProps {
   topic: TopicDetailData;
-  onBack: () => void;
+  onBackHome: () => void;
+  onBackCategory: (category: TopicCategory) => void;
   onStartPractice: (config: {
     topicSlug: string;
     mode: 'module' | 'quiz' | 'wrong_review';
@@ -47,12 +50,16 @@ const pillColors: Record<string, string> = {
 
 export const TopicDetail: React.FC<TopicDetailProps> = ({
   topic,
-  onBack,
+  onBackHome,
+  onBackCategory,
   onStartPractice,
 }) => {
   const { t, pick, pickField } = useI18n();
   const [tab, setTab] = useState<'practice' | 'guide'>('practice');
   const [unitFilter, setUnitFilter] = useState<string>('all');
+  const category: TopicCategory = topic.category || 'grammar';
+  const theme = CATEGORY_THEMES[category];
+  const catMeta = t.categories[category];
 
   // Extract Unit groups if topic has >12 modules with uXX- slugs (e.g. Listening Units 1-10)
   const unitGroups = React.useMemo(() => {
@@ -77,48 +84,70 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
 
   return (
     <div className="space-y-6 animate-fade-in">
-      {/* Top breadcrumb + header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
+      {/* Top 3-level breadcrumb + header */}
+      <div className="space-y-3">
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm">
           <button
-            onClick={onBack}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-indigo-600 mb-2 cursor-pointer"
+            type="button"
+            onClick={onBackHome}
+            className="inline-flex items-center gap-1 rounded-lg px-2 py-1 font-medium text-slate-500 hover:bg-slate-200/60 hover:text-slate-800 transition cursor-pointer"
           >
-            <ArrowLeft className="h-4 w-4" />
-            {t.backAllTopics}
+            {t.breadcrumbHome}
           </button>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+          <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
+          <button
+            type="button"
+            onClick={() => onBackCategory(category)}
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-0.5 font-bold hover:opacity-85 transition cursor-pointer ${theme.breadcrumbPill}`}
+          >
+            <ArrowLeft className="h-3 w-3" />
+            <span>{catMeta.name}</span>
+          </button>
+          <ChevronRight className="h-3.5 w-3.5 text-slate-300" />
+          <span className="font-semibold text-slate-700 truncate max-w-[220px] sm:max-w-none">
             {pickField(topic.i18n, 'title', topic.title)}
-          </h1>
-          <p className="text-sm text-slate-500 mt-1">
-            {pickField(topic.i18n, 'subtitle', topic.subtitle)}
-          </p>
-        </div>
+          </span>
+        </nav>
 
-        {/* Tab Switcher */}
-        <div className="grid grid-cols-2 sm:inline-flex rounded-2xl bg-slate-200/70 p-1 w-full sm:w-auto">
-          <button
-            onClick={() => setTab('practice')}
-            className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
-              tab === 'practice'
-                ? 'bg-white text-indigo-700 shadow-xs'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            <Play className="h-4 w-4 shrink-0" />
-            <span className="truncate">{t.tabPractice}</span>
-          </button>
-          <button
-            onClick={() => setTab('guide')}
-            className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
-              tab === 'guide'
-                ? 'bg-white text-indigo-700 shadow-xs'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            <BookOpenCheck className="h-4 w-4 shrink-0" />
-            <span className="truncate">{t.tabGuide}</span>
-          </button>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+              {pickField(topic.i18n, 'title', topic.title)}
+            </h1>
+            <p className="text-sm text-slate-500 mt-1">
+              {pickField(topic.i18n, 'subtitle', topic.subtitle)}
+            </p>
+          </div>
+
+          {/* Tab Switcher */}
+          <div className="grid grid-cols-2 sm:inline-flex rounded-2xl bg-slate-200/70 p-1 w-full sm:w-auto">
+            <button
+              onClick={() => setTab('practice')}
+              className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                tab === 'practice'
+                  ? 'bg-white text-indigo-700 shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Play className="h-4 w-4 shrink-0" />
+              <span className="truncate">
+                {category === 'listening' ? t.tabPracticeListening : t.tabPractice}
+              </span>
+            </button>
+            <button
+              onClick={() => setTab('guide')}
+              className={`inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-xl px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                tab === 'guide'
+                  ? 'bg-white text-indigo-700 shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <BookOpenCheck className="h-4 w-4 shrink-0" />
+              <span className="truncate">
+                {category === 'listening' ? t.tabGuideListening : t.tabGuide}
+              </span>
+            </button>
+          </div>
         </div>
       </div>
 

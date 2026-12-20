@@ -25,7 +25,8 @@
     "icon": "link",
     "color": "emerald",
     "status": "coming_soon",
-    "sortOrder": 3
+    "sortOrder": 3,
+    "category": "grammar"
   },
   {
     "slug": "tenses-and-conditionals",
@@ -53,7 +54,8 @@
     "icon": "clock",
     "color": "amber",
     "status": "coming_soon",
-    "sortOrder": 4
+    "sortOrder": 4,
+    "category": "grammar"
   },
   {
     "slug": "custom-next-topic",
@@ -81,6 +83,7 @@
     "icon": "plus-circle",
     "color": "violet",
     "status": "coming_soon",
-    "sortOrder": 5
+    "sortOrder": 5,
+    "category": "grammar"
   }
 ]

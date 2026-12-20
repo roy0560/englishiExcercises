@@ -1,12 +1,12 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import type { I18nFieldMap, Locale, LocalizedText } from './types';
+import type { I18nFieldMap, Locale, LocalizedText, TopicCategory } from './types';
 
 const LANG_STORAGE_KEY = 'grammarflow_lang';
 
 const messages = {
   'zh-TW': {
-    pageTitle: 'GrammarFlow · 英語語法精練工坊',
-    brandSubtitle: '英語語法精練工坊',
+    pageTitle: 'GrammarFlow · 英語文法、句型與聽力精練工坊',
+    brandSubtitle: '文法 · 句型 · 聽力精練',
     navHistory: '練習紀錄與錯題本',
     navHistoryShort: '紀錄',
     navAdmin: '管理員統計',
@@ -21,7 +21,7 @@ const messages = {
     // Name gate
     welcomeTitle: '歡迎來到 GrammarFlow',
     switchLearnerTitle: '切換練習者',
-    welcomeSub: '英語語法精練工坊 · 無需註冊登入',
+    welcomeSub: '文法 · 句型 · 聽力精練平台 · 無需註冊登入',
     welcomeDesc1: '只需輸入你的名字即可開始練習！系統會自動將你的',
     welcomeDescBold: '答題成績、進度與個人錯題本',
     welcomeDesc2: '保存在資料庫中；下次輸入相同名字即可繼續複習。',
@@ -35,16 +35,16 @@ const messages = {
     deviceTip: '支援電腦與手機瀏覽器，練習紀錄永久保留，隨時回看每題解析。',
 
     // Hub
-    heroBadge: '互動式英語語法闖關 · 錯題自動追蹤',
-    heroGreeting: (name: string) => `你好，${name}！今天想攻克哪個語法專題？`,
-    heroGuest: '系統精練英語語法，徹底告別同類錯題',
+    heroBadge: '文法 · 句型 · 聽力三大核心訓練 · 錯題自動追蹤',
+    heroGreeting: (name: string) => `你好，${name}！今天想從哪個學習板塊開始？`,
+    heroGuest: '系統精練英語文法、句型與聽力，全面突破盲區',
     heroDesc:
-      '每個專題均配備「語法速查與避坑卡」+ 多題型分層訓練（辨析、填空、詞塊拼句、改錯、句子寫作），答完即看詳盡解析並自動收入個人錯題本。',
+      '涵蓋「文法」、「句型」、「聽力」三大主分類：配備核心速查指南、多題型語法與口語實戰，以及原聲逐句精聽默寫，所有成績與錯題自動保存。',
     statSessions: '完成練習',
     statAvgScore: '平均正確率',
     statBestReview: '最高分 · 複習→',
-    activeTopicsTitle: '當前開放學習板塊',
-    activeTopicsSub: '選擇一個語法板塊開始闖關或查閱核心筆記',
+    activeTopicsTitle: '三大學習板塊',
+    activeTopicsSub: '先選擇一級分類進入對應專題或教材，也可直接點擊卡片內的子項目快速開始',
     totalVisitsLabel: '總訪問',
     learnersLabel: '練習者',
     topicOpenBadge: (m: number, q: number) => `已開放 · ${m} 大關卡 · ${q} 題`,
@@ -266,11 +266,79 @@ const messages = {
     dictationEncourageHint: '卡住了嗎？可以點「給我提示」查看字母線索，或直接點「顯示答案」。',
     dictationRevealedTitle: '完整原文參考',
     dictationUnitAll: (n: number) => `全部 (${n})`,
+    breadcrumbHome: '首頁（三大板塊）',
+    pillarTag: (num: string, en: string) => `${num} · ${en}`,
+    pillarMasteryLabel: '整體掌握度',
+    pillarCountBadge: (items: number, levels: number, cat: TopicCategory) =>
+      cat === 'grammar'
+        ? `${items} 個專題 · ${levels} 關`
+        : cat === 'listening'
+        ? `${items} 套教材 · ${levels} 音軌`
+        : `${items} 本教材 · ${levels} 關`,
+    categoryItemCount: (items: number, totalQ: number, cat: TopicCategory) =>
+      cat === 'listening'
+        ? `共收錄 ${items} 套聽力教材 · 累計 ${totalQ} 句`
+        : cat === 'patterns'
+        ? `共收錄 ${items} 本句型教材 · 累計 ${totalQ} 題`
+        : `共收錄 ${items} 個文法專題 · 累計 ${totalQ} 題`,
+    subTopicMetaBadge: (levels: number, q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${levels} 音軌 · ${q} 句` : `${levels} 大關卡 · ${q} 題`,
+    compactItemCount: (q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${q} 句` : `${q} 題`,
+    tabPracticeListening: '逐句聽寫音軌',
+    tabGuideListening: '精聽技巧與指南',
+    categories: {
+      grammar: {
+        name: '文法',
+        fullTitle: '文法板塊',
+        level1Desc: '系統攻克英語核心語法結構與高頻易錯點，從複雜句連接詞到時態精細辨析。',
+        includedHeading: '收錄文法專題',
+        enterPillarCta: '進入文法板塊',
+        level2Desc: '選擇下方任一文法專題開始分級闖關，每個專題均配備語法速查卡、錯句診斷與個人錯題本。',
+        level2Heading: '文法專題列表',
+        level2Sub: '依學習進度逐一攻克各個核心文法專題',
+        unitCollectionLabel: '文法專題',
+        unitLevelLabel: '總關卡數',
+        itemBadgePrefix: '專題',
+        cardFooterHint: '含語法速查卡 · 多題型分層訓練',
+        enterItemCta: '進入專題練習',
+      },
+      patterns: {
+        name: '句型',
+        fullTitle: '句型板塊',
+        level1Desc: '告別死背套公式！按教材分冊精練高頻口語句型，並融合旅遊、職場與日常多場景實戰。',
+        includedHeading: '收錄句型教材',
+        enterPillarCta: '進入句型板塊',
+        level2Desc: '按教材分冊或自訂主題收錄口語句型練習（支援持續擴充 Basic 4 及更多句型系列）。',
+        level2Heading: '句型教材與分冊',
+        level2Sub: '選擇教材分冊進入分級與跨場景混合練習',
+        unitCollectionLabel: '收錄分冊',
+        unitLevelLabel: '總關卡數',
+        itemBadgePrefix: '教材',
+        cardFooterHint: '含句型速查卡 · 分課精練 + 全場景混練',
+        enterItemCta: '進入教材練習',
+      },
+      listening: {
+        name: '聽力',
+        fullTitle: '聽力板塊',
+        level1Desc: '原版教材真實錄音逐句精聽默寫！支援 0.75x 慢速、單句循環、即時準確率與三階漸進提示。',
+        includedHeading: '收錄聽力教材',
+        enterPillarCta: '進入聽力板塊',
+        level2Desc: '按教材分冊收錄逐句精聽默寫音軌（支援後續擴充 Listening 1、2、4 及自訂聽力材料）。',
+        level2Heading: '聽力教材與分冊',
+        level2Sub: '選擇教材分冊，按單元音軌一句一句精聽默寫',
+        unitCollectionLabel: '聽力分冊',
+        unitLevelLabel: '音軌總數',
+        itemBadgePrefix: '分冊',
+        cardFooterHint: '原聲分段播放 · 詞級驗證 · 三階提示',
+        enterItemCta: '進入精聽音軌',
+      },
+    },
   },
 
   'zh-CN': {
-    pageTitle: 'GrammarFlow · 英语语法精练工坊',
-    brandSubtitle: '英语语法精练工坊',
+    pageTitle: 'GrammarFlow · 英语文法、句型与听力精练工坊',
+    brandSubtitle: '文法 · 句型 · 听力精练',
     navHistory: '练习记录与错题本',
     navHistoryShort: '记录',
     navAdmin: '管理员统计',
@@ -284,7 +352,7 @@ const messages = {
 
     welcomeTitle: '欢迎来到 GrammarFlow',
     switchLearnerTitle: '切换练习者',
-    welcomeSub: '英语语法精练工坊 · 无需注册登录',
+    welcomeSub: '文法 · 句型 · 听力精练平台 · 无需注册登录',
     welcomeDesc1: '只需输入你的名字即可开始练习！系统会自动将你的',
     welcomeDescBold: '答题成绩、进度和个人错题本',
     welcomeDesc2: '保存在数据库中；下次输入相同名字即可继续复习。',
@@ -297,16 +365,16 @@ const messages = {
     startPractice: '开始练习',
     deviceTip: '支持电脑与手机浏览器，练习记录永久保留，随时回看每题解析。',
 
-    heroBadge: '互动式英语语法闯关 · 错题自动追踪',
-    heroGreeting: (name: string) => `你好，${name}！今天想攻克哪个语法专题？`,
-    heroGuest: '系统精练英语语法，彻底告别同类错题',
+    heroBadge: '文法 · 句型 · 听力三大核心训练 · 错题自动追踪',
+    heroGreeting: (name: string) => `你好，${name}！今天想从哪个学习板块开始？`,
+    heroGuest: '系统精练英语文法、句型与听力，全面突破盲区',
     heroDesc:
-      '每个专题均配备「语法速查与避坑卡」+ 多题型分层训练（辨析、填空、词块拼句、改错、句子写作），答完即看详尽解析并自动收入个人错题本。',
+      '涵盖「文法」、「句型」、「听力」三大主分类：配备核心速查指南、多题型语法与口语实战，以及原声逐句精听默写，所有成绩与错题自动保存。',
     statSessions: '完成练习',
     statAvgScore: '平均正确率',
     statBestReview: '最高分 · 复习→',
-    activeTopicsTitle: '当前开放学习板块',
-    activeTopicsSub: '选择一个语法板块开始闯关或查阅核心笔记',
+    activeTopicsTitle: '三大学习板块',
+    activeTopicsSub: '先选择一级分类进入对应专题或教材，也可直接点击卡片内的子项目快速开始',
     totalVisitsLabel: '总访问',
     learnersLabel: '练习者',
     topicOpenBadge: (m: number, q: number) => `已开放 · ${m} 大关卡 · ${q} 题`,
@@ -523,11 +591,79 @@ const messages = {
     dictationEncourageHint: '卡住了吗？可以点「给我提示」查看字母线索，或直接点「显示答案」。',
     dictationRevealedTitle: '完整原文参考',
     dictationUnitAll: (n: number) => `全部 (${n})`,
+    breadcrumbHome: '首页（三大板块）',
+    pillarTag: (num: string, en: string) => `${num} · ${en}`,
+    pillarMasteryLabel: '整体掌握度',
+    pillarCountBadge: (items: number, levels: number, cat: TopicCategory) =>
+      cat === 'grammar'
+        ? `${items} 个专题 · ${levels} 关`
+        : cat === 'listening'
+        ? `${items} 套教材 · ${levels} 音轨`
+        : `${items} 本教材 · ${levels} 关`,
+    categoryItemCount: (items: number, totalQ: number, cat: TopicCategory) =>
+      cat === 'listening'
+        ? `共收录 ${items} 套听力教材 · 累计 ${totalQ} 句`
+        : cat === 'patterns'
+        ? `共收录 ${items} 本句型教材 · 累计 ${totalQ} 题`
+        : `共收录 ${items} 个文法专题 · 累计 ${totalQ} 题`,
+    subTopicMetaBadge: (levels: number, q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${levels} 音轨 · ${q} 句` : `${levels} 大关卡 · ${q} 题`,
+    compactItemCount: (q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${q} 句` : `${q} 题`,
+    tabPracticeListening: '逐句听写音轨',
+    tabGuideListening: '精听技巧与指南',
+    categories: {
+      grammar: {
+        name: '文法',
+        fullTitle: '文法板块',
+        level1Desc: '系统攻克英语核心语法结构与高频易错点，从复杂句连接词到时态精细辨析。',
+        includedHeading: '收录文法专题',
+        enterPillarCta: '进入文法板块',
+        level2Desc: '选择下方任一文法专题开始分级闯关，每个专题均配备语法速查卡、错句诊断与个人错题本。',
+        level2Heading: '文法专题列表',
+        level2Sub: '按学习进度逐一攻克各个核心文法专题',
+        unitCollectionLabel: '文法专题',
+        unitLevelLabel: '总关卡数',
+        itemBadgePrefix: '专题',
+        cardFooterHint: '含语法速查卡 · 多题型分层训练',
+        enterItemCta: '进入专题练习',
+      },
+      patterns: {
+        name: '句型',
+        fullTitle: '句型板块',
+        level1Desc: '告别死背套公式！按教材分册精练高频口语句型，并融合旅游、职场与日常多场景实战。',
+        includedHeading: '收录句型教材',
+        enterPillarCta: '进入句型板块',
+        level2Desc: '按教材分册或自定义主题收录口语句型练习（支持持续扩充 Basic 4 及更多句型系列）。',
+        level2Heading: '句型教材与分册',
+        level2Sub: '选择教材分册进入分级与跨场景混合练习',
+        unitCollectionLabel: '收录分册',
+        unitLevelLabel: '总关卡数',
+        itemBadgePrefix: '教材',
+        cardFooterHint: '含句型速查卡 · 分课精练 + 全场景混练',
+        enterItemCta: '进入教材练习',
+      },
+      listening: {
+        name: '听力',
+        fullTitle: '听力板块',
+        level1Desc: '原版教材真实录音逐句精听默写！支持 0.75x 慢速、单句循环、实时准确率与三阶渐进提示。',
+        includedHeading: '收录听力教材',
+        enterPillarCta: '进入听力板块',
+        level2Desc: '按教材分册收录逐句精听默写音轨（支持后续扩充 Listening 1、2、4 及自定义听力材料）。',
+        level2Heading: '听力教材与分册',
+        level2Sub: '选择教材分册，按单元音轨一句一句精听默写',
+        unitCollectionLabel: '听力分册',
+        unitLevelLabel: '音轨总数',
+        itemBadgePrefix: '分册',
+        cardFooterHint: '原声分段播放 · 词级验证 · 三阶提示',
+        enterItemCta: '进入精听音轨',
+      },
+    },
   },
 
   en: {
-    pageTitle: 'GrammarFlow · English Grammar Practice Studio',
-    brandSubtitle: 'English Grammar Studio',
+    pageTitle: 'GrammarFlow · Grammar, Patterns & Listening Studio',
+    brandSubtitle: 'Grammar · Patterns · Listening',
     navHistory: 'History & Mistakes',
     navHistoryShort: 'History',
     navAdmin: 'Admin Stats',
@@ -541,7 +677,7 @@ const messages = {
 
     welcomeTitle: 'Welcome to GrammarFlow',
     switchLearnerTitle: 'Switch Learner',
-    welcomeSub: 'English Grammar Studio · No Login Required',
+    welcomeSub: 'Grammar · Patterns · Listening · No Login Required',
     welcomeDesc1: 'Just enter your name to begin! Your ',
     welcomeDescBold: 'scores, mastery progress, and mistake bank',
     welcomeDesc2: ' are saved automatically—enter the same name next time to continue reviewing.',
@@ -554,16 +690,16 @@ const messages = {
     startPractice: 'Start Practicing',
     deviceTip: 'Works on desktop and mobile. Review every answer and explanation anytime.',
 
-    heroBadge: 'Interactive Grammar Mastery · Auto Mistake Tracking',
-    heroGreeting: (name: string) => `Hi, ${name}! Which grammar topic shall we master today?`,
-    heroGuest: 'Master English Grammar & Eliminate Repeat Mistakes',
+    heroBadge: 'Grammar · Patterns · Listening · Auto Progress Tracking',
+    heroGreeting: (name: string) => `Hi, ${name}! Which learning pillar would you like to practice today?`,
+    heroGuest: 'Master English Grammar, Spoken Patterns & Listening',
     heroDesc:
-      'Each topic includes a concise Grammar Cheat Sheet plus multi-format drills (classification, fill-in-the-blank, sentence assembly, error correction, sentence writing) with full explanations.',
+      'Organized into 3 focused pillars—Grammar, Sentence Patterns, and Listening—with reference guides, multi-format drills, and authentic sentence-by-sentence audio dictation.',
     statSessions: 'Sessions',
     statAvgScore: 'Avg Score',
     statBestReview: 'Best · Review →',
-    activeTopicsTitle: 'Active Grammar Topics',
-    activeTopicsSub: 'Choose a topic to practice or study the grammar guide',
+    activeTopicsTitle: '3 Core Learning Pillars',
+    activeTopicsSub: 'Choose a primary pillar to browse its topics or textbooks, or jump directly to any sub-course',
     totalVisitsLabel: 'Visits',
     learnersLabel: 'Learners',
     topicOpenBadge: (m: number, q: number) => `Active · ${m} Levels · ${q} Questions`,
@@ -781,11 +917,79 @@ const messages = {
     dictationEncourageHint: 'Stuck? Tap "Get Hint" for letter clues, or tap "Show Answer" anytime.',
     dictationRevealedTitle: 'Full Transcript',
     dictationUnitAll: (n: number) => `All (${n})`,
+    breadcrumbHome: 'Home (3 Pillars)',
+    pillarTag: (num: string, en: string) => `${num} · ${en}`,
+    pillarMasteryLabel: 'Mastery',
+    pillarCountBadge: (items: number, levels: number, cat: TopicCategory) =>
+      cat === 'grammar'
+        ? `${items} Topics · ${levels} Levels`
+        : cat === 'listening'
+        ? `${items} Book · ${levels} Tracks`
+        : `${items} Book · ${levels} Levels`,
+    categoryItemCount: (items: number, totalQ: number, cat: TopicCategory) =>
+      cat === 'listening'
+        ? `${items} listening volume(s) · ${totalQ} sentences`
+        : cat === 'patterns'
+        ? `${items} pattern volume(s) · ${totalQ} questions`
+        : `${items} grammar topics · ${totalQ} questions`,
+    subTopicMetaBadge: (levels: number, q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${levels} Tracks · ${q} Sentences` : `${levels} Levels · ${q} Qs`,
+    compactItemCount: (q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${q} lines` : `${q} Qs`,
+    tabPracticeListening: 'Dictation Tracks',
+    tabGuideListening: 'Listening Guide',
+    categories: {
+      grammar: {
+        name: 'Grammar',
+        fullTitle: 'Grammar Hub',
+        level1Desc: 'Master core English structures and high-frequency traps—from complex conjunctions to future tenses.',
+        includedHeading: 'Grammar Topics',
+        enterPillarCta: 'Explore Grammar',
+        level2Desc: 'Select a grammar topic below for progressive drills, quick cheat sheets, and automatic mistake tracking.',
+        level2Heading: 'Grammar Topics',
+        level2Sub: 'Master each core grammar topic step by step',
+        unitCollectionLabel: 'Topics',
+        unitLevelLabel: 'Levels',
+        itemBadgePrefix: 'Topic',
+        cardFooterHint: 'Cheat sheet · Multi-format drills',
+        enterItemCta: 'Open Topic',
+      },
+      patterns: {
+        name: 'Patterns',
+        fullTitle: 'Sentence Patterns Hub',
+        level1Desc: 'Go beyond formula-plugging! Practice high-frequency spoken patterns organized by textbook volume and real-world scenes.',
+        includedHeading: 'Pattern Volumes',
+        enterPillarCta: 'Explore Patterns',
+        level2Desc: 'Browse spoken pattern volumes and custom packs (ready to expand with Pattern English Basic 4 and more).',
+        level2Heading: 'Pattern Volumes & Packs',
+        level2Sub: 'Select a volume for focused drills and multi-pattern scenarios',
+        unitCollectionLabel: 'Volumes',
+        unitLevelLabel: 'Levels',
+        itemBadgePrefix: 'Book',
+        cardFooterHint: 'Pattern guide · Unit & mixed-scene drills',
+        enterItemCta: 'Open Volume',
+      },
+      listening: {
+        name: 'Listening',
+        fullTitle: 'Listening Hub',
+        level1Desc: 'Authentic sentence-by-sentence dictation with 0.75x speed, loop mode, word accuracy, and 3-tier hints.',
+        includedHeading: 'Listening Volumes',
+        enterPillarCta: 'Explore Listening',
+        level2Desc: 'Browse sentence dictation volumes by textbook (ready to expand with Listening 1, 2, 4, and custom audio).',
+        level2Heading: 'Listening Volumes & Materials',
+        level2Sub: 'Select a volume to practice track-by-track sentence dictation',
+        unitCollectionLabel: 'Volumes',
+        unitLevelLabel: 'Tracks',
+        itemBadgePrefix: 'Book',
+        cardFooterHint: 'Real audio clips · Word diff · 3-tier hints',
+        enterItemCta: 'Open Tracks',
+      },
+    },
   },
 
   ja: {
-    pageTitle: 'GrammarFlow · 英語文法トレーニングスタジオ',
-    brandSubtitle: '英語文法トレーニング',
+    pageTitle: 'GrammarFlow · 文法・表現パターン・リスニング総合演習',
+    brandSubtitle: '文法 · パターン · リスニング',
     navHistory: '学習履歴と間違いノート',
     navHistoryShort: '履歴',
     navAdmin: '管理者統計',
@@ -799,7 +1003,7 @@ const messages = {
 
     welcomeTitle: 'GrammarFlow へようこそ',
     switchLearnerTitle: '学習者を切り替え',
-    welcomeSub: '英語文法トレーニング · ログイン不要',
+    welcomeSub: '文法 · パターン · リスニング総合学習 · ログイン不要',
     welcomeDesc1: 'お名前を入力するだけですぐ始められます！あなたの',
     welcomeDescBold: 'スコア・習得進度・間違いノート',
     welcomeDesc2: 'は自動保存され、次回同じ名前で復習を続けられます。',
@@ -812,16 +1016,16 @@ const messages = {
     startPractice: '練習を始める',
     deviceTip: 'PC・スマホ対応。全問題の解答と解説をいつでも振り返れます。',
 
-    heroBadge: 'インタラクティブ英語文法演習 · 間違い自動記録',
-    heroGreeting: (name: string) => `こんにちは、${name}さん！今日はどの文法を攻略しますか？`,
-    heroGuest: '英語文法を体系的に習得し、同じミスを卒業しよう',
+    heroBadge: '文法 · パターン · リスニング3大柱 · 間違い自動記録',
+    heroGreeting: (name: string) => `こんにちは、${name}さん！今日はどの分野から始めますか？`,
+    heroGuest: '英語の文法・会話パターン・リスニングを体系的に習得',
     heroDesc:
-      '各トピックに「文法早見表＆落とし穴ガイド」＋6種類の実践問題（分類・穴埋め・語順組立・誤文訂正・英作文）を搭載。回答後すぐに詳しい解説を確認できます。',
+      '「文法」「表現パターン」「リスニング」の3大カテゴリーで構成。早見表・実践ドリル・ネイティブ音声の1文ディクテーションまで一括サポートします。',
     statSessions: '完了回数',
     statAvgScore: '平均正答率',
     statBestReview: '最高点 · 復習→',
-    activeTopicsTitle: '公開中の学習トピック',
-    activeTopicsSub: 'トピックを選んで演習または文法ガイドを確認しましょう',
+    activeTopicsTitle: '3大ラーニングカテゴリー',
+    activeTopicsSub: '大カテゴリーを選んで教材・トピックへ進むか、カード内の項目から直接開始できます',
     totalVisitsLabel: '総アクセス',
     learnersLabel: '学習者',
     topicOpenBadge: (m: number, q: number) => `公開中 · ${m} レベル · ${q} 問`,
@@ -1039,11 +1243,77 @@ const messages = {
     dictationEncourageHint: '迷ったら「ヒントを見る」で文字の手がかりを確認するか、「答えを表示」を押してください。',
     dictationRevealedTitle: '正解スクリプト',
     dictationUnitAll: (n: number) => `すべて (${n})`,
+    breadcrumbHome: 'ホーム（3大分野）',
+    pillarTag: (num: string, en: string) => `${num} · ${en}`,
+    pillarMasteryLabel: '全体習得率',
+    pillarCountBadge: (items: number, levels: number, cat: TopicCategory) =>
+      cat === 'grammar'
+        ? `${items} トピック · ${levels} 段階`
+        : cat === 'listening'
+        ? `${items} 冊 · ${levels} トラック`
+        : `${items} 冊 · ${levels} 段階`,
+    categoryItemCount: (items: number, totalQ: number, cat: TopicCategory) =>
+      cat === 'listening'
+        ? `収録教材 ${items} 冊 · 計 ${totalQ} 文`
+        : `収録 ${items} 件 · 計 ${totalQ} 問`,
+    subTopicMetaBadge: (levels: number, q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${levels} トラック · ${q} 文` : `${levels} 段階 · ${q} 問`,
+    compactItemCount: (q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${q} 文` : `${q} 問`,
+    tabPracticeListening: 'トラック別精聴',
+    tabGuideListening: '精聴のコツ＆ガイド',
+    categories: {
+      grammar: {
+        name: '文法',
+        fullTitle: '文法カテゴリー',
+        level1Desc: '複文・接続詞や未来表現の使い分けなど、英語の核心文法と頻出ミスを体系的に攻略。',
+        includedHeading: '収録文法トピック',
+        enterPillarCta: '文法カテゴリーへ',
+        level2Desc: '下の文法トピックを選んで段階別演習を始めましょう。各トピックに早見表と間違いノートを完備。',
+        level2Heading: '文法トピック一覧',
+        level2Sub: '重要文法をトピックごとに着実にマスター',
+        unitCollectionLabel: 'トピック',
+        unitLevelLabel: '総ステージ',
+        itemBadgePrefix: 'トピック',
+        cardFooterHint: '文法早見表 · 多形式ドリル',
+        enterItemCta: '演習を始める',
+      },
+      patterns: {
+        name: 'パターン',
+        fullTitle: '会話パターンカテゴリー',
+        level1Desc: '丸暗記から卒業！テキスト別に頻出会話パターンを磨き、旅行・職場など実践場面で活用。',
+        includedHeading: '収録テキスト',
+        enterPillarCta: 'パターンカテゴリーへ',
+        level2Desc: 'テキスト巻別・カスタム別に英会話パターンを収録（Basic 4 等の続編拡張にも対応）。',
+        level2Heading: 'パターン教材一覧',
+        level2Sub: '教材を選んで基礎演習と実践ミックスに挑戦',
+        unitCollectionLabel: '収録冊数',
+        unitLevelLabel: '総ステージ',
+        itemBadgePrefix: '教材',
+        cardFooterHint: 'パターン早見表 · 実践ミックス演習',
+        enterItemCta: '教材を開く',
+      },
+      listening: {
+        name: 'リスニング',
+        fullTitle: 'リスニングカテゴリー',
+        level1Desc: 'ネイティブ教材音声の1文ディクテーション！0.75倍速・ループ・リアルタイム判定・3段階ヒント対応。',
+        includedHeading: '収録リスニング教材',
+        enterPillarCta: 'リスニングへ',
+        level2Desc: '巻別・カスタム別に逐次ディクテーション教材を収録（Listening 1・2・4 等の拡張にも対応）。',
+        level2Heading: 'リスニング教材一覧',
+        level2Sub: '教材を選んでユニット別トラックの精聴を開始',
+        unitCollectionLabel: '収録冊数',
+        unitLevelLabel: '総トラック',
+        itemBadgePrefix: '教材',
+        cardFooterHint: 'ネイティブ音声 · 語単位判定 · 3段階ヒント',
+        enterItemCta: 'トラックを開く',
+      },
+    },
   },
 
   th: {
-    pageTitle: 'GrammarFlow · สตูดิโอฝึกไวยากรณ์ภาษาอังกฤษ',
-    brandSubtitle: 'ฝึกไวยากรณ์ภาษาอังกฤษ',
+    pageTitle: 'GrammarFlow · ฝึกไวยากรณ์ รูปประโยค และการฟังภาษาอังกฤษ',
+    brandSubtitle: 'ไวยากรณ์ · รูปประโยค · การฟัง',
     navHistory: 'ประวัติฝึกและข้อที่ผิด',
     navHistoryShort: 'ประวัติ',
     navAdmin: 'สถิติผู้ดูแล',
@@ -1057,7 +1327,7 @@ const messages = {
 
     welcomeTitle: 'ยินดีต้อนรับสู่ GrammarFlow',
     switchLearnerTitle: 'เปลี่ยนชื่อผู้เรียน',
-    welcomeSub: 'ฝึกไวยากรณ์ภาษาอังกฤษ · ไม่ต้องสมัครสมาชิก',
+    welcomeSub: 'ไวยากรณ์ · รูปประโยค · การฟัง · ไม่ต้องสมัครสมาชิก',
     welcomeDesc1: 'เพียงกรอกชื่อของคุณก็เริ่มฝึกได้ทันที ระบบจะบันทึก',
     welcomeDescBold: 'คะแนน ความก้าวหน้า และสมุดข้อผิดพลาดส่วนตัว',
     welcomeDesc2: 'ไว้โดยอัตโนมัติ ครั้งหน้ากรอกชื่อเดิมเพื่อทบทวนต่อได้เลย',
@@ -1070,16 +1340,16 @@ const messages = {
     startPractice: 'เริ่มทำแบบฝึกหัด',
     deviceTip: 'ใช้งานได้ทั้งคอมพิวเตอร์และมือถือ ดูเฉลยและคำอธิบายย้อนหลังได้ตลอดเวลา',
 
-    heroBadge: 'ฝึกไวยากรณ์อังกฤษแบบโต้ตอบ · เก็บข้อผิดพลาดอัตโนมัติ',
-    heroGreeting: (name: string) => `สวัสดี ${name}! วันนี้อยากฝึกหัวข้อไวยากรณ์เรื่องไหนดี?`,
-    heroGuest: 'ฝึกไวยากรณ์อังกฤษอย่างเป็นระบบ เลิกพลาดซ้ำจุดเดิม',
+    heroBadge: '3 หมวดหลัก: ไวยากรณ์ · รูปประโยค · การฟัง · เก็บสถิติอัตโนมัติ',
+    heroGreeting: (name: string) => `สวัสดี ${name}! วันนี้อยากฝึกหมวดไหนก่อนดี?`,
+    heroGuest: 'ฝึกไวยากรณ์ รูปประโยคสนทนา และการฟังอย่างเป็นระบบ',
     heroDesc:
-      'แต่ละหัวข้อมาพร้อม "สรุปไวยากรณ์และจุดระวัง" + แบบฝึกหัด 6 รูปแบบ (จัดหมวด เติมคำ เรียงประโยค แก้ประโยค เขียนประโยค) พร้อมเฉลยละเอียดหลังทำเสร็จ',
+      'แบ่งหมวดหมู่ชัดเจนเป็น 3 หมวดหลัก (ไวยากรณ์ รูปประโยค การฟัง) พร้อมคู่มือสรุป แบบฝึกหัดหลากรูปแบบ และระบบฝึกฟังเขียนตามคำบอกทีละประโยค',
     statSessions: 'ฝึกแล้ว',
     statAvgScore: 'คะแนนเฉลี่ย',
     statBestReview: 'สูงสุด · ทบทวน→',
-    activeTopicsTitle: 'หัวข้อบทเรียนที่เปิดให้ฝึก',
-    activeTopicsSub: 'เลือกหัวข้อเพื่อเริ่มทำแบบฝึกหัดหรืออ่านสรุปไวยากรณ์',
+    activeTopicsTitle: '3 หมวดการเรียนรู้หลัก',
+    activeTopicsSub: 'เลือกหมวดหลักเพื่อดูบทเรียนและหนังสือย่อย หรือคลิกรายการในการ์ดเพื่อเข้าฝึกได้ทันที',
     totalVisitsLabel: 'เข้าชม',
     learnersLabel: 'ผู้เรียน',
     topicOpenBadge: (m: number, q: number) => `เปิดแล้ว · ${m} ด่าน · ${q} ข้อ`,
@@ -1297,6 +1567,72 @@ const messages = {
     dictationEncourageHint: 'ติดขัดไหม? กด "ขอคำใบ้" เพื่อดูตัวอักษรใบ้ หรือกด "ดูเฉลย" ได้เลย',
     dictationRevealedTitle: 'ประโยคเฉลยเต็ม',
     dictationUnitAll: (n: number) => `ทั้งหมด (${n})`,
+    breadcrumbHome: 'หน้าแรก (3 หมวดหลัก)',
+    pillarTag: (num: string, en: string) => `${num} · ${en}`,
+    pillarMasteryLabel: 'ความก้าวหน้ารวม',
+    pillarCountBadge: (items: number, levels: number, cat: TopicCategory) =>
+      cat === 'grammar'
+        ? `${items} หัวข้อ · ${levels} ด่าน`
+        : cat === 'listening'
+        ? `${items} เล่ม · ${levels} แทร็ก`
+        : `${items} เล่ม · ${levels} ด่าน`,
+    categoryItemCount: (items: number, totalQ: number, cat: TopicCategory) =>
+      cat === 'listening'
+        ? `รวม ${items} เล่ม · ทั้งหมด ${totalQ} ประโยค`
+        : `รวม ${items} รายการ · ทั้งหมด ${totalQ} ข้อ`,
+    subTopicMetaBadge: (levels: number, q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${levels} แทร็ก · ${q} ประโยค` : `${levels} ด่าน · ${q} ข้อ`,
+    compactItemCount: (q: number, cat: TopicCategory) =>
+      cat === 'listening' ? `${q} ประโยค` : `${q} ข้อ`,
+    tabPracticeListening: 'แทร็กฝึกฟังเขียน',
+    tabGuideListening: 'เทคนิคการฟัง',
+    categories: {
+      grammar: {
+        name: 'ไวยากรณ์',
+        fullTitle: 'หมวดไวยากรณ์ (Grammar)',
+        level1Desc: 'เจาะลึกโครงสร้างไวยากรณ์หลักและจุดผิดพลาดบ่อย ตั้งแต่ประโยคซ้อน คำสันธาน ไปจนถึงอนาคตกาล',
+        includedHeading: 'หัวข้อไวยากรณ์ทั้งหมด',
+        enterPillarCta: 'เข้าสู่หมวดไวยากรณ์',
+        level2Desc: 'เลือกหัวข้อไวยากรณ์ด้านล่างเพื่อเริ่มฝึกทีละด่าน พร้อมคู่มือสรุปและสมุดเก็บข้อผิดพลาดอัตโนมัติ',
+        level2Heading: 'รายการหัวข้อไวยากรณ์',
+        level2Sub: 'ฝึกฝนทีละหัวข้ออย่างเป็นระบบ',
+        unitCollectionLabel: 'หัวข้อ',
+        unitLevelLabel: 'จำนวนด่าน',
+        itemBadgePrefix: 'หัวข้อ',
+        cardFooterHint: 'สรุปไวยากรณ์ · แบบฝึกหัดหลากรูปแบบ',
+        enterItemCta: 'เข้าฝึกหัวข้อนี้',
+      },
+      patterns: {
+        name: 'รูปประโยค',
+        fullTitle: 'หมวดรูปประโยค (Patterns)',
+        level1Desc: 'ฝึกรูปประโยคสนทนาที่ใช้บ่อยตามเล่มหนังสือเรียน พร้อมแบบฝึกหัดผสมสถานการณ์ท่องเที่ยวและที่ทำงาน',
+        includedHeading: 'หนังสือรูปประโยค',
+        enterPillarCta: 'เข้าสู่หมวดรูปประโยค',
+        level2Desc: 'รวบรวมแบบฝึกหัดตามเล่มหนังสือ (พร้อมขยายเพิ่ม Pattern English Basic 4 และชุดรูปประโยคอื่นๆ ในอนาคต)',
+        level2Heading: 'หนังสือและชุดรูปประโยค',
+        level2Sub: 'เลือกเล่มเพื่อฝึกแยกบทและผสมหลายสถานการณ์',
+        unitCollectionLabel: 'จำนวนเล่ม',
+        unitLevelLabel: 'จำนวนด่าน',
+        itemBadgePrefix: 'เล่มที่',
+        cardFooterHint: 'สรุปรูปประโยค · ฝึกแยกบท + ผสมสถานการณ์',
+        enterItemCta: 'เปิดเล่มฝึกหัด',
+      },
+      listening: {
+        name: 'การฟัง',
+        fullTitle: 'หมวดการฟัง (Listening)',
+        level1Desc: 'ฝึกฟังเสียงจริงจากหนังสือเรียนและเขียนตามคำบอกทีละประโยค ปรับสปีด 0.75x วนซ้ำ และขอคำใบ้ 3 ระดับ',
+        includedHeading: 'หนังสือฝึกฟังทั้งหมด',
+        enterPillarCta: 'เข้าสู่หมวดการฟัง',
+        level2Desc: 'รวบรวมแทร็กฝึกฟังตามเล่มหนังสือ (พร้อมขยายเพิ่ม Listening 1, 2, 4 และสื่อฟังกำหนดเองในอนาคต)',
+        level2Heading: 'หนังสือและสื่อฝึกฟัง',
+        level2Sub: 'เลือกเล่มเพื่อเข้าสู่แทร็กฝึกฟังเขียนตามคำบอกรายบท',
+        unitCollectionLabel: 'จำนวนเล่ม',
+        unitLevelLabel: 'จำนวนแทร็ก',
+        itemBadgePrefix: 'เล่มที่',
+        cardFooterHint: 'เสียงจริงแบ่งประโยค · ตรวจรายคำ · คำใบ้ 3 ขั้น',
+        enterItemCta: 'เปิดแทร็กฝึกฟัง',
+      },
+    },
   },
 } as const;
 

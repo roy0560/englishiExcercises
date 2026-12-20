@@ -55,14 +55,15 @@ export function syncContentFromDisk() {
   }
 
   const upsertTopic = db.prepare(`
-    INSERT INTO topics (slug, title, subtitle, description, icon, color, status, sort_order, grammar_guide_json, i18n_json, updated_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+    INSERT INTO topics (slug, title, subtitle, description, icon, color, category, status, sort_order, grammar_guide_json, i18n_json, updated_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
     ON CONFLICT(slug) DO UPDATE SET
       title = excluded.title,
       subtitle = excluded.subtitle,
       description = excluded.description,
       icon = excluded.icon,
       color = excluded.color,
+      category = excluded.category,
       status = excluded.status,
       sort_order = excluded.sort_order,
       grammar_guide_json = excluded.grammar_guide_json,
@@ -128,6 +129,7 @@ export function syncContentFromDisk() {
         defaultText(topic.description),
         topic.icon || 'book-open',
         topic.color || 'indigo',
+        topic.category || 'grammar',
         topic.status || 'active',
         Number(topic.sortOrder ?? 0),
         JSON.stringify(topic.grammarGuide || {}),

@@ -16,12 +16,14 @@ import type {
   PracticeQuestion,
   PublicStats,
   SessionDetail,
+  TopicCategory,
   TopicDetailData,
   TopicSummary,
 } from './types';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
 import { NameGateModal } from './components/NameGateModal';
 import { TopicsHub } from './components/TopicsHub';
+import { CategoryHub } from './components/CategoryHub';
 import { TopicDetail } from './components/TopicDetail';
 import { PracticeSession } from './components/PracticeSession';
 import { SessionReview } from './components/SessionReview';
@@ -30,6 +32,7 @@ import { AdminDashboard } from './components/AdminDashboard';
 
 type AppView =
   | { name: 'hub' }
+  | { name: 'category'; category: TopicCategory }
   | { name: 'topic'; slug: string }
   | {
       name: 'practice';
@@ -194,6 +197,14 @@ export default function App() {
       const hist = await api.getLearnerHistory(identified.id);
       setHistoryData(hist);
     }
+  }
+
+  function openCategory(category: TopicCategory) {
+    setToastError('');
+    activeTopicSlugRef.current = null;
+    setView({ name: 'category', category });
+    window.scrollTo(0, 0);
+    loadTopics(learner?.id);
   }
 
   async function openTopic(slug: string, options?: { waitBeforeRefresh?: Promise<unknown> }) {
@@ -465,18 +476,26 @@ export default function App() {
             topics={topics}
             publicStats={publicStats}
             loading={topicsLoading}
+            onSelectCategory={openCategory}
             onSelectTopic={openTopic}
             onOpenHistory={openHistory}
+          />
+        )}
+
+        {view.name === 'category' && (
+          <CategoryHub
+            category={view.category}
+            topics={topics}
+            onBackHome={navigateToHub}
+            onSelectTopic={openTopic}
           />
         )}
 
         {view.name === 'topic' && topicDetail && (
           <TopicDetail
             topic={topicDetail}
-            onBack={() => {
-              setView({ name: 'hub' });
-              loadTopics(learner?.id);
-            }}
+            onBackHome={navigateToHub}
+            onBackCategory={openCategory}
             onStartPractice={startPractice}
           />
         )}

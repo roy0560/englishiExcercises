@@ -1,30 +1,30 @@
 {
   "slug": "listening-dictation",
   "title": {
-    "zh-TW": "英語聽力精聽默寫",
-    "zh-CN": "英语听力精听默写",
-    "en": "English Listening Dictation",
-    "ja": "英語リスニング精聴ディクテーション",
-    "th": "ฝึกฟังและเขียนตามคำบอกภาษาอังกฤษ"
+    "zh-TW": "Listening 3",
+    "zh-CN": "Listening 3",
+    "en": "Listening 3",
+    "ja": "Listening 3",
+    "th": "Listening 3"
   },
   "subtitle": {
-    "zh-TW": "Developing Tactics for Listening · Units 1–10（30 音軌逐句聽寫）",
-    "zh-CN": "Developing Tactics for Listening · Units 1–10（30 音轨逐句听写）",
-    "en": "Developing Tactics for Listening · Units 1–10 (30 Tracks Sentence-by-Sentence)",
+    "zh-TW": "Developing Tactics for Listening · Units 1–10（30 音軌逐句精聽默寫）",
+    "zh-CN": "Developing Tactics for Listening · Units 1–10（30 音轨逐句精听默写）",
+    "en": "Developing Tactics for Listening · Units 1–10 (30 Tracks · Sentence Dictation)",
     "ja": "Developing Tactics for Listening · Units 1–10（全30トラック逐次精聴）",
-    "th": "Developing Tactics for Listening · Units 1–10 (30 แทร็ก ฝึกฟังทีละประโยค)"
+    "th": "Developing Tactics for Listening · Units 1–10 (30 แทร็ก ฝึกฟังเขียนตามคำบอก)"
   },
   "description": {
-    "zh-TW": "結合原版教材真實錄音與逐句精準時間軸！一句一句聽、完整默寫驗證準確率，支持 0.75x 慢速、單句循環、三階漸進字母提示與一鍵顯示原文，徹底攻克連讀弱讀與聽力盲區。",
-    "zh-CN": "结合原版教材真实录音与逐句精准时间轴！一句一句听、完整默写验证准确率，支持 0.75x 慢速、单句循环、三阶渐进字母提示与一键显示原文，彻底攻克连读弱读与听力盲区。",
-    "en": "Practice sentence-by-sentence dictation with authentic textbook recordings! Verify word-level accuracy in real time with 0.75x slow playback, single-sentence loop, 3-tier letter hints, and instant transcript reveal.",
-    "ja": "教材のネイティブ音声を1文ずつ正確に区切って精聴ディクテーション！リアルタイム正答率判定・0.75倍速・1文ループ・3段階ヒント・スクリプト表示でリスニング力を徹底強化。",
-    "th": "ฝึกฟังเขียนตามคำบอกทีละประโยคจากไฟล์เสียงจริงของหนังสือเรียน ตรวจความแม่นยำรายคำแบบเรียลไทม์ พร้อมปรับสปีด 0.75x วนซ้ำ คำใบ้ 3 ระดับ และปุ่มดูเฉลย"
+    "zh-TW": "對應《Developing Tactics for Listening》全 10 單元原聲錄音：支援逐句精準定位播放、0.75x 慢速、單句循環、即時詞級準確率驗證、三階漸進提示與一鍵對照原文。",
+    "zh-CN": "对应《Developing Tactics for Listening》全 10 单元原声录音：支持逐句精准定位播放、0.75x 慢速、单句循环、实时词级准确率验证、三阶渐进提示与一键对照原文。",
+    "en": "Authentic recordings for all 10 units of Developing Tactics for Listening: sentence-level clip playback, 0.75x speed, loop mode, word-by-word accuracy, 3-tier hints, and transcript reveal.",
+    "ja": "『Developing Tactics for Listening』全10ユニットのネイティブ音声に対応。1文ごとの正確再生・0.75倍速・ループ・リアルタイム正答率判定・3段階ヒントを搭載。",
+    "th": "เสียงจริงครบทั้ง 10 บทจาก Developing Tactics for Listening: เล่นทีละประโยคแม่นยำ ปรับสปีด 0.75x วนซ้ำ ตรวจความแม่นยำรายคำ คำใบ้ 3 ระดับ และปุ่มดูเฉลย"
   },
   "icon": "headphones",
   "color": "sky",
   "status": "active",
-  "sortOrder": 4,
+  "sortOrder": 1,
   "grammarGuide": {
     "overview": {
       "zh-TW": "精聽默寫（Dictation）是突破英語聽力瓶頸最高效的訓練法！建議每句按照「① 原速盲聽 2 遍並寫下主幹 → ② 驗證準確率找出漏詞 → ③ 切 0.75x 慢速或單句循環補齊細節 → ④ 必要時用漸進提示或看原文跟讀」四步完成。",
@@ -3887,7 +3887,7 @@
       "sourceTag": "Unit 1 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_01_02.mp3",
-        "startSec": 70.0,
+        "startSec": 70,
         "endSec": 72.32,
         "speaker": "A",
         "itemLabel": "Dialogue 4",
@@ -5904,7 +5904,7 @@
       "audioMeta": {
         "audioFile": "Developing_01_03.mp3",
         "startSec": 105.28,
-        "endSec": 109.0,
+        "endSec": 109,
         "speaker": "",
         "itemLabel": "Passage 3",
         "unitNumber": 1,
@@ -6856,7 +6856,7 @@
       "audioMeta": {
         "audioFile": "Developing_02_01.mp3",
         "startSec": 40.12,
-        "endSec": 41.0,
+        "endSec": 41,
         "speaker": "A",
         "itemLabel": "Dialogue 3",
         "unitNumber": 2,
@@ -7528,7 +7528,7 @@
       "audioMeta": {
         "audioFile": "Developing_02_01.mp3",
         "startSec": 73.56,
-        "endSec": 75.0,
+        "endSec": 75,
         "speaker": "A",
         "itemLabel": "Dialogue 5",
         "unitNumber": 2,
@@ -7583,7 +7583,7 @@
       "sourceTag": "Unit 2 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_02_01.mp3",
-        "startSec": 75.0,
+        "startSec": 75,
         "endSec": 77.66,
         "speaker": "B",
         "itemLabel": "Dialogue 5",
@@ -7863,7 +7863,7 @@
       "sourceTag": "Unit 2 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_02_01.mp3",
-        "startSec": 89.0,
+        "startSec": 89,
         "endSec": 92.8,
         "speaker": "A",
         "itemLabel": "Dialogue 6",
@@ -8143,7 +8143,7 @@
       "sourceTag": "Unit 2 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_02_02.mp3",
-        "startSec": 30.0,
+        "startSec": 30,
         "endSec": 33.08,
         "speaker": "B",
         "itemLabel": "Dialogue 1",
@@ -8591,7 +8591,7 @@
       "sourceTag": "Unit 2 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_02_02.mp3",
-        "startSec": 60.0,
+        "startSec": 60,
         "endSec": 62.22,
         "speaker": "A",
         "itemLabel": "Dialogue 2",
@@ -8703,7 +8703,7 @@
       "sourceTag": "Unit 2 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_02_02.mp3",
-        "startSec": 64.0,
+        "startSec": 64,
         "endSec": 64.38,
         "speaker": "A",
         "itemLabel": "Dialogue 2",
@@ -10552,7 +10552,7 @@
       "audioMeta": {
         "audioFile": "Developing_02_02.mp3",
         "startSec": 165.48,
-        "endSec": 166.0,
+        "endSec": 166,
         "speaker": "B",
         "itemLabel": "Dialogue 4",
         "unitNumber": 2,
@@ -15311,7 +15311,7 @@
       "sourceTag": "Unit 3 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_03_02.mp3",
-        "startSec": 68.0,
+        "startSec": 68,
         "endSec": 68.8,
         "speaker": "B",
         "itemLabel": "Dialogue 2",
@@ -15424,7 +15424,7 @@
       "audioMeta": {
         "audioFile": "Developing_03_02.mp3",
         "startSec": 70.88,
-        "endSec": 73.0,
+        "endSec": 73,
         "speaker": "B",
         "itemLabel": "Dialogue 2",
         "unitNumber": 3,
@@ -16488,7 +16488,7 @@
       "audioMeta": {
         "audioFile": "Developing_03_02.mp3",
         "startSec": 141.7,
-        "endSec": 145.0,
+        "endSec": 145,
         "speaker": "B",
         "itemLabel": "Dialogue 4",
         "unitNumber": 3,
@@ -16935,7 +16935,7 @@
       "sourceTag": "Unit 3 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_03_02.mp3",
-        "startSec": 169.0,
+        "startSec": 169,
         "endSec": 169.72,
         "speaker": "B",
         "itemLabel": "Dialogue 4",
@@ -18055,7 +18055,7 @@
       "sourceTag": "Unit 3 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_03_03.mp3",
-        "startSec": 98.0,
+        "startSec": 98,
         "endSec": 100.48,
         "speaker": "A",
         "itemLabel": "Dialogue 4",
@@ -19679,7 +19679,7 @@
       "sourceTag": "Unit 4 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_04_01.mp3",
-        "startSec": 27.0,
+        "startSec": 27,
         "endSec": 28.28,
         "speaker": "B",
         "itemLabel": "Dialogue 1",
@@ -19848,7 +19848,7 @@
       "audioMeta": {
         "audioFile": "Developing_04_01.mp3",
         "startSec": 35.86,
-        "endSec": 37.0,
+        "endSec": 37,
         "speaker": "A",
         "itemLabel": "Dialogue 2",
         "unitNumber": 4,
@@ -20239,7 +20239,7 @@
       "sourceTag": "Unit 4 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_04_01.mp3",
-        "startSec": 60.0,
+        "startSec": 60,
         "endSec": 62.16,
         "speaker": "A",
         "itemLabel": "Dialogue 3",
@@ -22872,7 +22872,7 @@
       "audioMeta": {
         "audioFile": "Developing_04_03.mp3",
         "startSec": 31.96,
-        "endSec": 36.0,
+        "endSec": 36,
         "speaker": "",
         "itemLabel": "Passage 1",
         "unitNumber": 4,
@@ -24216,7 +24216,7 @@
       "audioMeta": {
         "audioFile": "Developing_04_03.mp3",
         "startSec": 125.7,
-        "endSec": 129.0,
+        "endSec": 129,
         "speaker": "",
         "itemLabel": "Passage 4",
         "unitNumber": 4,
@@ -25112,7 +25112,7 @@
       "audioMeta": {
         "audioFile": "Developing_05_01.mp3",
         "startSec": 69.26,
-        "endSec": 73.0,
+        "endSec": 73,
         "speaker": "A",
         "itemLabel": "Dialogue 5",
         "unitNumber": 5,
@@ -25167,7 +25167,7 @@
       "sourceTag": "Unit 5 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_05_01.mp3",
-        "startSec": 73.0,
+        "startSec": 73,
         "endSec": 77.8,
         "speaker": "B",
         "itemLabel": "Dialogue 5",
@@ -25448,7 +25448,7 @@
       "audioMeta": {
         "audioFile": "Developing_05_01.mp3",
         "startSec": 98.34,
-        "endSec": 100.0,
+        "endSec": 100,
         "speaker": "B",
         "itemLabel": "Dialogue 7",
         "unitNumber": 5,
@@ -28527,7 +28527,7 @@
       "sourceTag": "Unit 5 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_05_02.mp3",
-        "startSec": 134.0,
+        "startSec": 134,
         "endSec": 136.36,
         "speaker": "B",
         "itemLabel": "Dialogue 6",
@@ -28863,7 +28863,7 @@
       "sourceTag": "Unit 5 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_05_03.mp3",
-        "startSec": 30.0,
+        "startSec": 30,
         "endSec": 33.84,
         "speaker": "",
         "itemLabel": "Passage 1",
@@ -30431,7 +30431,7 @@
       "sourceTag": "Unit 5 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_05_03.mp3",
-        "startSec": 129.0,
+        "startSec": 129,
         "endSec": 133.76,
         "speaker": "",
         "itemLabel": "Passage 3",
@@ -31159,8 +31159,8 @@
       "sourceTag": "Unit 6 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_06_01.mp3",
-        "startSec": 30.0,
-        "endSec": 31.0,
+        "startSec": 30,
+        "endSec": 31,
         "speaker": "A",
         "itemLabel": "Dialogue 2",
         "unitNumber": 6,
@@ -32111,7 +32111,7 @@
       "sourceTag": "Unit 6 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_06_01.mp3",
-        "startSec": 100.0,
+        "startSec": 100,
         "endSec": 102.4,
         "speaker": "B",
         "itemLabel": "Dialogue 6",
@@ -32392,7 +32392,7 @@
       "audioMeta": {
         "audioFile": "Developing_06_02.mp3",
         "startSec": 21.96,
-        "endSec": 26.0,
+        "endSec": 26,
         "speaker": "B",
         "itemLabel": "Dialogue 1",
         "unitNumber": 6,
@@ -32447,7 +32447,7 @@
       "sourceTag": "Unit 6 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_06_02.mp3",
-        "startSec": 26.0,
+        "startSec": 26,
         "endSec": 31.66,
         "speaker": "A",
         "itemLabel": "Dialogue 1",
@@ -36592,7 +36592,7 @@
       "audioMeta": {
         "audioFile": "Developing_07_01.mp3",
         "startSec": 17.02,
-        "endSec": 21.0,
+        "endSec": 21,
         "speaker": "A",
         "itemLabel": "Dialogue 1",
         "unitNumber": 7,
@@ -39112,7 +39112,7 @@
       "audioMeta": {
         "audioFile": "Developing_07_03.mp3",
         "startSec": 14.16,
-        "endSec": 19.0,
+        "endSec": 19,
         "speaker": "",
         "itemLabel": "Passage 1",
         "unitNumber": 7,
@@ -39895,7 +39895,7 @@
       "sourceTag": "Unit 7 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_07_03.mp3",
-        "startSec": 63.0,
+        "startSec": 63,
         "endSec": 64.42,
         "speaker": "",
         "itemLabel": "Passage 2",
@@ -40063,7 +40063,7 @@
       "sourceTag": "Unit 7 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_07_03.mp3",
-        "startSec": 68.0,
+        "startSec": 68,
         "endSec": 69.86,
         "speaker": "",
         "itemLabel": "Passage 2",
@@ -42584,7 +42584,7 @@
       "audioMeta": {
         "audioFile": "Developing_08_02.mp3",
         "startSec": 21.6,
-        "endSec": 26.0,
+        "endSec": 26,
         "speaker": "B",
         "itemLabel": "Dialogue 1",
         "unitNumber": 8,
@@ -43199,7 +43199,7 @@
       "sourceTag": "Unit 8 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_08_02.mp3",
-        "startSec": 63.0,
+        "startSec": 63,
         "endSec": 69.5,
         "speaker": "B",
         "itemLabel": "Dialogue 2",
@@ -43647,7 +43647,7 @@
       "sourceTag": "Unit 8 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_08_02.mp3",
-        "startSec": 89.0,
+        "startSec": 89,
         "endSec": 91.04,
         "speaker": "B",
         "itemLabel": "Dialogue 3",
@@ -44879,7 +44879,7 @@
       "sourceTag": "Unit 8 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_08_02.mp3",
-        "startSec": 156.0,
+        "startSec": 156,
         "endSec": 159.28,
         "speaker": "B",
         "itemLabel": "Dialogue 5",
@@ -45552,7 +45552,7 @@
       "audioMeta": {
         "audioFile": "Developing_08_02.mp3",
         "startSec": 207.06,
-        "endSec": 209.0,
+        "endSec": 209,
         "speaker": "B",
         "itemLabel": "Dialogue 6",
         "unitNumber": 8,
@@ -46447,7 +46447,7 @@
       "sourceTag": "Unit 8 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_08_03.mp3",
-        "startSec": 76.0,
+        "startSec": 76,
         "endSec": 78.46,
         "speaker": "",
         "itemLabel": "Passage 2",
@@ -46559,7 +46559,7 @@
       "sourceTag": "Unit 8 · Track 3",
       "audioMeta": {
         "audioFile": "Developing_08_03.mp3",
-        "startSec": 86.0,
+        "startSec": 86,
         "endSec": 88.84,
         "speaker": "",
         "itemLabel": "Passage 3",
@@ -47176,7 +47176,7 @@
       "audioMeta": {
         "audioFile": "Developing_08_03.mp3",
         "startSec": 133.86,
-        "endSec": 138.0,
+        "endSec": 138,
         "speaker": "",
         "itemLabel": "Passage 4",
         "unitNumber": 8,
@@ -47679,7 +47679,7 @@
       "sourceTag": "Unit 9 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_09_01.mp3",
-        "startSec": 33.0,
+        "startSec": 33,
         "endSec": 35.1,
         "speaker": "A",
         "itemLabel": "Dialogue 2",
@@ -50087,7 +50087,7 @@
       "sourceTag": "Unit 9 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_09_02.mp3",
-        "startSec": 28.0,
+        "startSec": 28,
         "endSec": 30.44,
         "speaker": "A",
         "itemLabel": "Dialogue 1",
@@ -53224,7 +53224,7 @@
       "audioMeta": {
         "audioFile": "Developing_09_03.mp3",
         "startSec": 102.86,
-        "endSec": 105.0,
+        "endSec": 105,
         "speaker": "",
         "itemLabel": "Passage 3",
         "unitNumber": 9,
@@ -54623,7 +54623,7 @@
       "sourceTag": "Unit 10 · Track 1",
       "audioMeta": {
         "audioFile": "Developing_10_01.mp3",
-        "startSec": 53.0,
+        "startSec": 53,
         "endSec": 54.64,
         "speaker": "A",
         "itemLabel": "Dialogue 3",
@@ -55967,7 +55967,7 @@
       "sourceTag": "Unit 10 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_10_02.mp3",
-        "startSec": 41.0,
+        "startSec": 41,
         "endSec": 42.72,
         "speaker": "",
         "itemLabel": "Passage 2",
@@ -56247,7 +56247,7 @@
       "sourceTag": "Unit 10 · Track 2",
       "audioMeta": {
         "audioFile": "Developing_10_02.mp3",
-        "startSec": 53.0,
+        "startSec": 53,
         "endSec": 56.6,
         "speaker": "",
         "itemLabel": "Passage 2",
@@ -56472,7 +56472,7 @@
       "audioMeta": {
         "audioFile": "Developing_10_02.mp3",
         "startSec": 67.84,
-        "endSec": 70.0,
+        "endSec": 70,
         "speaker": "",
         "itemLabel": "Passage 3",
         "unitNumber": 10,
@@ -59447,5 +59447,6 @@
         "trackNumber": 3
       }
     }
-  ]
+  ],
+  "category": "listening"
 }

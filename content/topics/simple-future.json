@@ -5,26 +5,26 @@
     "zh-CN": "一般将来时与三大用法辨析",
     "en": "Simple Future Tense Mastery",
     "ja": "未来表現（Simple Future）完全マスター",
-    "th": "การใช้อนาคตกาล (Simple Future) และการแยกความต่างทั้ง 3 แบบ"
+    "th": "การใช้อนาคตกาล (Simple Future)"
   },
   "subtitle": {
-    "zh-TW": "Unit 8: Simple Future · Will / Be going to / Present Continuous (+ 時刻表與從句擴充)",
-    "zh-CN": "Unit 8: Simple Future · Will / Be going to / Present Continuous（+ 时刻表与从句扩充）",
-    "en": "Unit 8: Simple Future · Will vs. Be going to vs. Present Continuous (+ Schedules & Time Clauses)",
-    "ja": "Unit 8: Simple Future · Will / Be going to / 現在進行形（＋時刻表・時条件節）",
-    "th": "Unit 8: Simple Future · แยกแยะ Will / Be going to / Present Continuous (+ ตารางเวลาและอนุประโยค)"
+    "zh-TW": "Will · Be going to · Present Continuous · 時刻表與主將從現（6 大關卡）",
+    "zh-CN": "Will · Be going to · Present Continuous · 时刻表与主将从现（6 大关卡）",
+    "en": "Will · Be going to · Present Continuous · Schedules & Time Clauses (6 Levels)",
+    "ja": "Will · Be going to · 現在進行形 · 時刻表と時条件節（全6ステージ）",
+    "th": "Will · Be going to · Present Continuous · ตารางเวลาและอนุประโยค (6 ด่าน)"
   },
   "description": {
-    "zh-TW": "徹底告別「不管什麼未來都用 will」的習慣！從課本三大核心用法出發，專攻臨時決定 vs. 事先打算、主觀猜測 vs. 眼前證據、已敲定行程 vs. 固定時刻表，再延伸至拼寫排雷與時間條件從句「主將從現」。",
-    "zh-CN": "彻底告别“不管什么将来都用 will”的习惯！从课本三大核心用法出发，专攻临时决定 vs. 事先打算、主观猜测 vs. 眼前证据、已敲定行程 vs. 固定时刻表，再延伸至拼写排雷与时间条件从句“主将从现”。",
-    "en": "Stop defaulting every future sentence to \"will\"! Master the textbook's three core forms—instant decisions vs. prior intentions, guesses vs. visible evidence, fixed arrangements vs. timetables—plus spelling traps and time/condition clauses.",
-    "ja": "「未来は全部 will」から卒業！その場の決定 vs. 事前の意図、推測 vs. 目の前の根拠、確定予定 vs. 時刻表の使い分けから、スペルの罠や「時・条件の副詞節は現在形」まで6ステージで徹底演習。",
-    "th": "เลิกใช้ will กับทุกประโยคอนาคต! ฝึกแยกทั้ง 3 รูปแบบจากหนังสือเรียนอย่างแม่นยำ ทั้งการตัดสินใจทันที vs แผนที่วางไว้ การเดา vs หลักฐานตรงหน้า ตารางเวลาตายตัว ไปจนถึงกับดักไวยากรณ์และอนุประโยคเวลา"
+    "zh-TW": "徹底告別萬事都用 will 的習慣！專攻臨時決定 vs. 事先打算、主觀猜測 vs. 眼前證據、已敲定安排 vs. 固定時刻表，以及時間條件從句「主將從現」。",
+    "zh-CN": "彻底告别万事都用 will 的习惯！专攻临时决定 vs. 事先打算、主观猜测 vs. 眼前证据、已敲定安排 vs. 固定时刻表，以及时间条件从句“主将从现”。",
+    "en": "Stop defaulting every future sentence to \"will\"! Master instant decisions vs. prior intentions, guesses vs. visible evidence, fixed plans vs. timetables, and time clauses.",
+    "ja": "「未来は全部 will」から卒業！その場の決定 vs. 事前の意図、推測 vs. 目の前の証拠、確定予定 vs. 時刻表、時・条件節まで徹底演習。",
+    "th": "เลิกใช้ will กับทุกประโยคอนาคต! แยกให้ชัดระหว่างตัดสินใจทันที vs แผนเดิม การเดา vs หลักฐานตรงหน้า ตารางเวลา และอนุประโยคเวลา"
   },
   "icon": "clock",
-  "color": "amber",
+  "color": "indigo",
   "status": "active",
-  "sortOrder": 3,
+  "sortOrder": 2,
   "grammarGuide": {
     "overview": {
       "zh-TW": "英文表達「未來」絕不是只有 will！判斷該用哪一種形式，只需抓準兩個維度：①【決定是什麼時候做的？】說話當下臨時決定用 will；早已決定但還沒排妥用 be going to；已經訂票／約好／寫上行事曆的固定安排用 Present Continuous（S + be + V-ing + 未來時間）；②【預測有沒有眼前證據？】主觀猜測（I think / probably）用 will；看到明確跡象（Look at that car!）用 be going to。另外，火車、航班、課程、球賽等固定時刻表用 Simple Present！",
@@ -4608,5 +4608,6 @@
       "sortOrder": 12,
       "sourceTag": "Real-World Writing"
     }
-  ]
+  ],
+  "category": "grammar"
 }

@@ -1,30 +1,30 @@
 {
   "slug": "pattern-english-basic",
   "title": {
-    "zh-TW": "實用口語句型精練",
-    "zh-CN": "实用口语句型精练",
+    "zh-TW": "Pattern English Basic 3",
+    "zh-CN": "Pattern English Basic 3",
     "en": "Pattern English Basic 3",
-    "ja": "実践英会話パターン精選 (Basic 3)",
-    "th": "ฝึกใช้รูปประโยคสนทนาพื้นฐาน (Pattern English Basic 3)"
+    "ja": "Pattern English Basic 3",
+    "th": "Pattern English Basic 3"
   },
   "subtitle": {
-    "zh-TW": "Pattern English (Basic 3) · Patterns 1–30 情境靈活運用",
-    "zh-CN": "Pattern English (Basic 3) · Patterns 1–30 情境灵活运用",
-    "en": "Pattern English (Basic 3) · All 30 Core Spoken Patterns in Action",
-    "ja": "Pattern English (Basic 3) · 全30パターン場面別マスター",
-    "th": "Pattern English (Basic 3) · ครบทั้ง 30 รูปประโยคใช้งานจริง"
+    "zh-TW": "Patterns 1–30 分級精練 + 跨場景混合實戰（8 大關卡）",
+    "zh-CN": "Patterns 1–30 分级精练 + 跨场景混合实战（8 大关卡）",
+    "en": "Patterns 1–30 Core Drills + Multi-Pattern Real-World Mix (8 Levels)",
+    "ja": "Patterns 1–30 段階演習＋実践ミックス（全8ステージ）",
+    "th": "Patterns 1–30 ฝึกแยกบทและรวมสถานการณ์จริง (8 ด่าน)"
   },
   "description": {
-    "zh-TW": "告別死背公式套句！透過真實對話情境選型、後接語法排雷、口語詞塊拼裝、錯句診斷與地道升級改寫，徹底活用《Pattern English Basic 3》全部 30 個高頻句型。",
-    "zh-CN": "告别死背公式套句！通过真实对话情境选型、后接语法排雷、口语词块拼装、错句诊断与地道升级改写，彻底活用《Pattern English Basic 3》全部 30 个高频句型。",
-    "en": "Go beyond mechanical formula-plugging! Master all 30 spoken patterns through real-life scenarios, grammar-trap fixes, dialogue fills, chunk assembly, and natural rewrites.",
-    "ja": "丸暗記の当てはめから卒業！場面別選択・後続文法トラップ対策・語塊組み立て・誤文訂正・自然な言い換えで全30パターンを自在に使いこなします。",
-    "th": "ก้าวข้ามการท่องจำสูตรแบบเดิม! ฝึกใช้ครบทั้ง 30 รูปประโยคผ่านสถานการณ์สนทนาจริง แก้จุดพลาดไวยากรณ์ เรียงวลี และปรับประโยคให้เป็นธรรมชาติ"
+    "zh-TW": "收錄《Pattern English Basic 3》全部 30 個高頻口語句型：前 5 關分主題打牢後接結構與語氣，後 3 關打亂全部句型融入旅遊、職場與日常對話進行綜合實戰。",
+    "zh-CN": "收录《Pattern English Basic 3》全部 30 个高频口语句型：前 5 关分主题打牢后接结构与语气，后 3 关打乱全部句型融入旅游、职场与日常对话进行综合实战。",
+    "en": "Covers all 30 core spoken patterns from Pattern English Basic 3: 5 focused unit drills plus 3 shuffled multi-pattern levels set in real travel, workplace, and social scenes.",
+    "ja": "『Pattern English Basic 3』の全30パターンを完全収録。基礎5ステージで型と語法を固め、応用3ステージで旅行・職場・日常の複合会話に挑みます。",
+    "th": "รวบรวมครบทั้ง 30 รูปประโยคสนทนาจาก Pattern English Basic 3: 5 ด่านปูพื้นฐานแยกหมวด และ 3 ด่านสุ่มผสมในสถานการณ์ท่องเที่ยว ที่ทำงาน และชีวิตประจำวัน"
   },
   "icon": "message-square",
   "color": "emerald",
   "status": "active",
-  "sortOrder": 2,
+  "sortOrder": 1,
   "grammarGuide": {
     "overview": {
       "zh-TW": "學好句型（Patterns）絕不只是「把詞套進空格」！真正流利運用要過三關：① 聽懂語境與語氣，選出最得體的句型；② 牢記每個句型後面該接【原形 V / to V / V-ing / 過去分詞 / 過去式 / 複數名詞】；③ 把整組高頻詞塊練到脫口而出。",
@@ -5888,5 +5888,6 @@
       "sortOrder": 12,
       "sourceTag": "Multi-Pattern Finale"
     }
-  ]
+  ],
+  "category": "patterns"
 }

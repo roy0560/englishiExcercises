@@ -27,6 +27,8 @@ export interface TopicProgress {
   bestScore: number;
 }
 
+export type TopicCategory = 'grammar' | 'patterns' | 'listening';
+
 export interface TopicSummary {
   id: number;
   slug: string;
@@ -35,6 +37,7 @@ export interface TopicSummary {
   description: string;
   icon: string;
   color: string;
+  category: TopicCategory;
   status: 'active' | 'coming_soon';
   sortOrder: number;
   moduleCount: number;
@@ -88,6 +91,7 @@ export interface TopicDetailData {
   description: string;
   icon: string;
   color: string;
+  category: TopicCategory;
   status: string;
   totalQuestions: number;
   wrongCount: number;

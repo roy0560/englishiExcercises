@@ -4,22 +4,22 @@
     "zh-TW": "複雜句連接詞精練",
     "zh-CN": "复杂句连接词精练",
     "en": "Complex Sentences & Conjunctions",
-    "ja": "複文と従属接続詞マスター",
-    "th": "ประโยคความซ้อนและคำสันธานรอง"
+    "ja": "複文と接続詞マスター",
+    "th": "ประโยคความซ้อนและคำสันธาน"
   },
   "subtitle": {
-    "zh-TW": "Unit 3-4 · Complex & Compound-Complex Sentences",
-    "zh-CN": "Unit 3-4 · Complex & Compound-Complex Sentences",
-    "en": "Unit 3-4 · Subordinating Conjunctions & Compound-Complex Sentences",
-    "ja": "Unit 3-4 · 複文・重複文と従属接続詞",
-    "th": "Unit 3-4 · คำสันธานรองและประโยคความซ้อน-ความรวม"
+    "zh-TW": "從屬與並列連接詞 · 逗號規則 · 複合複雜句（8 大關卡）",
+    "zh-CN": "从属与并列连词 · 逗号规则 · 复合复杂句（8 大关卡）",
+    "en": "Subordinating & Coordinating Conjunctions · Commas · Compound-Complex (8 Levels)",
+    "ja": "従属・等位接続詞 · カンマ規則 · 重複文（全8ステージ）",
+    "th": "คำสันธานรองและเชื่อมความ · กฎจุลภาค · Compound-Complex (8 ด่าน)"
   },
   "description": {
-    "zh-TW": "系統攻克英語複雜句四大類從屬連接詞（時間、條件、轉折、原因），精準突破 if/unless、since/when、while/when、逗號規則與複合複雜句合併。",
-    "zh-CN": "系统攻克英语复杂句四大类从属连词（时间、条件、转折、原因），精准突破 if/unless、since/when、while/when、逗号规则与复合复杂句合并。",
-    "en": "Master the 4 categories of subordinating conjunctions (Time, Condition, Contrast, Reason), conquer common traps like if/unless, since/when, comma placement, and build compound-complex sentences.",
-    "ja": "英語の複文で使われる4大従属接続詞（時間・条件・対比・理由）を体系的に習得し、if/unless・since/when・while/when・カンマ規則・重複文の弱点を徹底攻略します。",
-    "th": "ฝึกฝนคำสันธานรองทั้ง 4 หมวด (เวลา เงื่อนไข ขัดแย้ง เหตุผล) อย่างเป็นระบบ พร้อมเจาะลึกจุดพลาดบ่อยอย่าง if/unless, since/when, กฎจุลภาค และประโยค Compound-Complex"
+    "zh-TW": "系統攻克從屬連接詞（時間、條件、轉折、原因）與對等連接詞（FANBOYS），精準突破 if/unless、since/when、逗號規則與複合複雜句合併。",
+    "zh-CN": "系统攻克从属连词（时间、条件、转折、原因）与并列连词（FANBOYS），精准突破 if/unless、since/when、逗号规则与复合复杂句合并。",
+    "en": "Master subordinating conjunctions (Time, Condition, Contrast, Reason) and FANBOYS, conquering if/unless, since/when, comma rules, and compound-complex writing.",
+    "ja": "4大従属接続詞（時間・条件・対比・理由）と FANBOYS を体系的に攻略し、カンマ規則や重複文まで徹底習得します。",
+    "th": "ฝึกคำสันธานรองทั้ง 4 หมวดและ FANBOYS อย่างเป็นระบบ พร้อมเจาะลึก if/unless, since/when, กฎจุลภาค และประโยค Compound-Complex"
   },
   "icon": "git-branch",
   "color": "indigo",
@@ -5773,5 +5773,6 @@
       "sortOrder": 10,
       "sourceTag": "Unit 4 Mastery"
     }
-  ]
+  ],
+  "category": "grammar"
 }
