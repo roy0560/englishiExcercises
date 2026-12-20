@@ -144,7 +144,11 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
             >
               <BookOpenCheck className="h-4 w-4 shrink-0" />
               <span className="truncate">
-                {category === 'listening' ? t.tabGuideListening : t.tabGuide}
+                {category === 'listening'
+                  ? t.tabGuideListening
+                  : category === 'patterns'
+                  ? t.tabGuidePatterns
+                  : t.tabGuide}
               </span>
             </button>
           </div>
@@ -206,7 +210,9 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
           <div className="space-y-3.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-base font-bold text-slate-800">
-                {t.levelsHeading(topic.modules.length)}
+                {category === 'listening'
+                  ? t.levelsHeadingListening(topic.modules.length)
+                  : t.levelsHeading(topic.modules.length)}
               </h2>
               <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-emerald-700">
@@ -296,7 +302,9 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                       <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
                         <div className="flex items-center gap-2">
                           <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
-                            {t.levelBadge(idx + 1, mod.questionCount)}
+                            {category === 'listening'
+                              ? t.levelBadgeListening(idx + 1, mod.questionCount)
+                              : t.levelBadge(idx + 1, mod.questionCount)}
                           </span>
 
                           {status === 'completed' && (

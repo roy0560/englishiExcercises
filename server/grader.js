@@ -193,7 +193,7 @@ export function gradeAnswer(question, rawUserAnswer) {
             'เขียนตามคำบอกถูกต้อง 100%!'
           )
         : msg(
-            `本句聽寫準確率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 詞正確）。`,
+            `本句聽寫準確率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 個單字正確）。`,
             `本句听写准确率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 词正确）。`,
             `Dictation accuracy: ${best.accuracyPercent}% (${best.matchedWords}/${best.totalWords} words matched).`,
             `正答率 ${best.accuracyPercent}%（${best.matchedWords}/${best.totalWords} 語一致）。`,
@@ -246,14 +246,14 @@ export function gradeAnswer(question, rawUserAnswer) {
         isCorrect: false,
         feedbackNote: expectsComma
           ? msg(
-              '語序對了，但缺少逗號！記住：從句在前時，中間必須加逗號。',
+              '語序對了，但缺少逗號！記住：從屬子句在前時，中間必須加逗號。',
               '语序对了，但缺少逗号！记住：从句在前时，中间必须加逗号。',
               'Right word order, but missing a comma! Remember: use a comma when the dependent clause comes first.',
               '語順は合っていますが、カンマが抜けています！従属節が先に来るときはカンマが必要です。',
               'เรียงประโยคถูกแล้ว แต่ขาดเครื่องหมายจุลภาค! จำไว้ว่าเมื่ออนุประโยคอยู่ข้างหน้า ต้องใส่จุลภาคคั่นเสมอ'
             )
           : msg(
-              '語序對了，但多加了逗號！記住：主句在前接 because/when/if 等從句時，中間不要加逗號。',
+              '語序對了，但多加了逗號！記住：主要子句在前接 because/when/if 等從屬子句時，中間不要加逗號。',
               '语序对了，但多加了逗号！记住：主句在前接 because/when/if 等从句时，中间不要加逗号。',
               'Right word order, but extra comma! Remember: no comma is needed before because/when/if when the main clause comes first.',
               '語順は合っていますが、不要なカンマが入っています！主節が先に来るとき、because/when/if などの前にカンマは不要です。',
@@ -323,14 +323,14 @@ export function gradeAnswer(question, rawUserAnswer) {
         isCorrect: false,
         feedbackNote: userHasComma
           ? msg(
-              '主幹和連接詞選對了，但注意標點：主句在前時，because/when/if/unless 前通常不要加逗號！',
+              '主要子句和連接詞都選對了，但注意標點：主要子句在前時，because/when/if/unless 前通常不要加逗號！',
               '主干和连词选对了，但注意标点：主句在前时，because/when/if/unless 前通常不要加逗号！',
               'Right clauses and conjunction, but watch the comma: usually no comma before because/when/if/unless when the main clause comes first!',
               '節と接続詞は合っていますが、カンマに注意！主節が先に来るとき、because/when/if/unless の前には通常カンマを置きません。',
               'เลือกประโยคและคำสันธานถูกแล้ว แต่ระวังจุลภาค: เมื่อประโยคหลักอยู่ข้างหน้า ปกติไม่ใส่จุลภาคหน้า because/when/if/unless!'
             )
           : msg(
-              '主幹和連接詞選對了，但缺少逗號！從句放句首或用 , or / , and 連接兩個獨立主句時，必須加逗號。',
+              '主要子句和連接詞都選對了，但缺少逗號！從屬子句放句首或用 , or / , and 連接兩個獨立子句時，必須加逗號。',
               '主干和连词选对了，但缺少逗号！从句放在句首或用 , or / , and 连接两个独立主句时，必须加逗号。',
               'Right clauses and conjunction, but missing a comma! Add a comma after a front dependent clause or before coordinating conjunctions (, or / , and) joining two independent clauses.',
               '節と接続詞は合っていますが、カンマが抜けています！従属節が文頭に来るときや、2つの独立節を , or / , and でつなぐときはカンマが必要です。',
@@ -342,7 +342,7 @@ export function gradeAnswer(question, rawUserAnswer) {
     return {
       isCorrect: false,
       feedbackNote: msg(
-        '請對照參考答案，重點檢查語法結構、時態拼寫與標點是否規範。',
+        '請對照參考答案，重點檢查文法結構、時態拼字與標點是否正確。',
         '请对照参考答案，重点检查语法结构、时态拼写与标点是否规范。',
         'Compare with the model answers: check grammar structure, tense/spelling, and punctuation.',
         '解答例と見比べて、文法構造・時制やスペル・句読点を確認しましょう。',

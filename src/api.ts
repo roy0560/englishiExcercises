@@ -37,7 +37,7 @@ async function request<T>(url: string, options: RequestInit = {}): Promise<T> {
   });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
-    throw new Error(data.error || `请求失败 (${res.status})`);
+    throw new Error(data.error || `Request failed (${res.status})`);
   }
   return data as T;
 }

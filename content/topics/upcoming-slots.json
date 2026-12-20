@@ -2,7 +2,7 @@
   {
     "slug": "relative-clauses",
     "title": {
-      "zh-TW": "定語從句與關係代名詞",
+      "zh-TW": "形容詞子句（關係子句）與關係代名詞",
       "zh-CN": "定语从句与关系代词",
       "en": "Relative Clauses & Pronouns",
       "ja": "関係代名詞と関係節",
@@ -16,7 +16,7 @@
       "th": "เร็วๆ นี้ · Relative Clauses (who / which / that / whose)"
     },
     "description": {
-      "zh-TW": "預留擴展板塊：將新課程筆記或照片放入 lerningContent 資料夾，即可快速擴充定語從句專項題庫。",
+      "zh-TW": "預留擴展板塊：將新課程筆記或照片放入 lerningContent 資料夾，即可快速擴充形容詞子句（關係子句）專項題庫。",
       "zh-CN": "预留扩展板块：将新课程笔记或照片放入 lerningContent 文件夹，即可快速扩充定语从句专项题库。",
       "en": "Reserved expansion slot: drop new class notes or photos into lerningContent to generate a full Relative Clauses question bank.",
       "ja": "拡張予定スロット：新しい教材写真やノートを lerningContent に追加すると、関係節の問題集をすぐ拡充できます。",
@@ -74,7 +74,7 @@
       "th": "ช่องขยายอิสระ · เพิ่มไฟล์ใน ./lerningContent เพื่อสร้างบทเรียน"
     },
     "description": {
-      "zh-TW": "架構已原生支援熱插拔題庫：只需在 content/topics/ 新增 JSON 檔案並點擊同步，頁面即自動呈現新板塊。",
+      "zh-TW": "架構已原生支援熱插拔題庫：只需在 content/topics/ 新增 JSON 檔案並點選同步，頁面即自動呈現新板塊。",
       "zh-CN": "架构已原生支持热插拔题库：只需在 content/topics/ 添加新的 JSON 文件并点击同步，页面自动呈现新板块。",
       "en": "Built for zero-code expansion: simply add a new JSON file under content/topics/ and click Sync to publish a new topic.",
       "ja": "コード変更なしで拡張可能：content/topics/ に新しい JSON を追加して同期するだけで自動公開されます。",

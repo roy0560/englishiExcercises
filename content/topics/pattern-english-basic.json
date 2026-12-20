@@ -8,7 +8,7 @@
     "th": "Pattern English Basic 3"
   },
   "subtitle": {
-    "zh-TW": "Patterns 1–30 分級精練 + 跨場景混合實戰（8 大關卡）",
+    "zh-TW": "Patterns 1–30 分級精練 + 跨情境混合實戰（8 大關卡）",
     "zh-CN": "Patterns 1–30 分级精练 + 跨场景混合实战（8 大关卡）",
     "en": "Patterns 1–30 Core Drills + Multi-Pattern Real-World Mix (8 Levels)",
     "ja": "Patterns 1–30 段階演習＋実践ミックス（全8ステージ）",
@@ -30,7 +30,7 @@
       "zh-TW": "學好句型（Patterns）絕不只是「把詞套進空格」！真正流利運用要過三關：① 聽懂語境與語氣，選出最得體的句型；② 牢記每個句型後面該接【原形 V / to V / V-ing / 過去分詞 / 過去式 / 複數名詞】；③ 把整組高頻詞塊練到脫口而出。",
       "zh-CN": "学好句型（Patterns）绝不只是“把词套进空格”！真正流利运用要过三关：① 听懂语境与语气，选出最得体的句型；② 牢记每个句型后面该接【原形 V / to V / V-ing / 过去分词 / 过去时 / 复数名词】；③ 把整组高频词块练到脱口而出。",
       "en": "Mastering spoken patterns takes 3 steps beyond formula-plugging: (1) choose the right pattern for the real-life tone & situation, (2) nail the exact grammar form that follows (V / to V / V-ing / V-pp / past / plural noun), and (3) internalize full spoken chunks.",
-      "ja": "パターン英語を本当に使いこなす鍵は3つ：① 場面と丁寧さに合う型を選ぶ ② 後ろに続く形（原形 / to V / V-ing / 過去分詞 / 過去形 / 複数名詞）を正確に押さえる ③ 語塊ごと口から出るようにする。",
+      "ja": "パターン英語を本当に使いこなす鍵は3つ：① 場面と丁寧さに合う型を選ぶ ② 後ろに続く形（原形 / to V / V-ing / 過去分詞 / 過去形 / 複数名詞）を正確に押さえる ③ フレーズごと口から出るようにする。",
       "th": "การเก่งรูปประโยคจริงต้องผ่าน 3 ขั้น: (1) เลือกรูปประโยคให้เหมาะกับสถานการณ์และน้ำเสียง (2) ใช้โครงสร้างที่ตามหลังให้ถูก (V.1 / to V / V-ing / V.3 / V.2 / นามพหูพจน์) และ (3) ฝึกพูดเป็นกลุ่มคำให้คล่อง"
     },
     "commaRule": {
@@ -213,7 +213,7 @@
           "We'll be all right if..."
         ],
         "summary": {
-          "zh-TW": "全書語法含金量最高的 5 個句型：最高級配複數名詞、I wish 假設過去式、主將從現條件句！",
+          "zh-TW": "全書文法含金量最高的 5 個句型：最高級配複數名詞、I wish 假設過去式、主將從現條件句！",
           "zh-CN": "全书语法含金量最高的 5 个句型：最高级配复数名词、I wish 虚拟过去式、主将从现条件句！",
           "en": "The 5 highest-value grammar patterns: plural noun after \"one of the\", past tense after \"I wish I\", and first conditional.",
           "ja": "最上級＋複数名詞、I wish の仮定法過去、if節の現在形など文法重要度MAXの5表現！",
@@ -335,7 +335,7 @@
         "th": "Level 1 · การขอร้องอย่างสุภาพและเสนอความช่วยเหลือ (P1–P5)"
       },
       "description": {
-        "zh-TW": "靈活運用 Would you please / Would you like (sb) to / Is it possible to / Do you want me to / Do you have anything to，在真實對話中精準拿捏禮貌與語法。",
+        "zh-TW": "靈活運用 Would you please / Would you like (sb) to / Is it possible to / Do you want me to / Do you have anything to，在真實對話中精準掌握禮貌與文法。",
         "zh-CN": "灵活运用 Would you please / Would you like (sb) to / Is it possible to / Do you want me to / Do you have anything to，在真实对话中精准拿捏礼貌与语法。",
         "en": "Master Patterns 1–5 in real conversations: polite requests, feasibility checks, and offering help with zero grammar slips.",
         "ja": "Patterns 1–5 を使いこなし、実際の会話で丁寧な依頼・可否確認・手助けの申し出を正確に表現します。",
@@ -423,14 +423,14 @@
     {
       "slug": "mixed-travel-social",
       "title": {
-        "zh-TW": "Level 6 · 旅遊與社交全場景混練",
+        "zh-TW": "Level 6 · 旅遊與社交全情境混練",
         "zh-CN": "Level 6 · 旅游与社交全场景混练",
         "en": "Level 6 · Travel & Social Multi-Pattern Mix",
         "ja": "Level 6 · 旅行・日常会話ミックス実践",
         "th": "Level 6 · รวมรูปประโยคสถานการณ์ท่องเที่ยวและสังคม"
       },
       "description": {
-        "zh-TW": "打亂全書句型順序！將飯店入住、餐廳點餐、旅途閒聊與朋友聚會融入同一對話場景，一次活用多個句型。",
+        "zh-TW": "打亂全書句型順序！將飯店入住、餐廳點餐、旅途閒聊與朋友聚會融入同一對話情境，一次活用多個句型。",
         "zh-CN": "打乱全书句型顺序！将酒店入住、餐厅点餐、旅途闲聊与朋友聚会融入同一对话场景，一次活用多个句型。",
         "en": "All 30 patterns shuffled into real travel, hotel, dining, and social dialogues—mixing multiple patterns in one scene.",
         "ja": "全30パターンをシャッフル！ホテル・レストラン・旅行・友人との会話で複数パターンを同時に使いこなします。",
@@ -442,7 +442,7 @@
     {
       "slug": "mixed-workplace-teamwork",
       "title": {
-        "zh-TW": "Level 7 · 職場溝通與協作全場景混練",
+        "zh-TW": "Level 7 · 職場溝通與協作全情境混練",
         "zh-CN": "Level 7 · 职场沟通与协作全场景混练",
         "en": "Level 7 · Workplace & Teamwork Multi-Pattern Mix",
         "ja": "Level 7 · 職場・チーム連携ミックス実践",
@@ -464,7 +464,7 @@
         "zh-TW": "Level 8 · 全 30 句型終極盲測與複合實戰",
         "zh-CN": "Level 8 · 全 30 句型终极盲测与复合实战",
         "en": "Level 8 · All-30 Blind Mastery & Multi-Pattern Finale",
-        "ja": "Level 8 · 全30パターン総仕上げ盲テスト",
+        "ja": "Level 8 · 全30パターン総仕上げ実力テスト",
         "th": "Level 8 · บททดสอบรวม 30 รูปประโยคขั้นสุดยอดแบบไม่บอกใบ้"
       },
       "description": {
@@ -484,7 +484,7 @@
       "moduleSlug": "requests-and-offers",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "辦公室冷氣太強，你想很有禮貌地請同事幫忙調高溫度，哪句最得體且語法正確？",
+        "zh-TW": "辦公室冷氣太強，你想很有禮貌地請同事幫忙調高溫度，哪句最得體且文法正確？",
         "zh-CN": "办公室空调太冷，你想很有礼貌地请同事帮忙调高温度，哪句最得体且语法正确？",
         "en": "The office AC is freezing. Which is the most polite, grammatically accurate request?",
         "ja": "オフィスの冷房が寒すぎます。同僚に丁寧に温度調整を頼む正しい表現はどれですか？",
@@ -774,7 +774,7 @@
       "moduleSlug": "requests-and-offers",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -832,7 +832,7 @@
       "moduleSlug": "requests-and-offers",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "想表達「你希望 Tom 加入我們的專案嗎？」，下面這句有語法錯誤，請選出正確的一句：",
+        "zh-TW": "想表達「你希望 Tom 加入我們的專案嗎？」，下面這句有文法錯誤，請選出正確的一句：",
         "zh-CN": "想表达“你希望 Tom 加入我们的项目吗？”，下面这句有语法错误，请选出正确的一句：",
         "en": "The sentence below tries to ask if someone wants Tom to join the project, but it has a grammar error. Choose the correct sentence:",
         "ja": "「トムにプロジェクトに参加してほしいですか？」を表す正しい文を選んでください：",
@@ -971,7 +971,7 @@
       "moduleSlug": "requests-and-offers",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出自然客氣的提議：「您希望我幫您叫一台計程車嗎？」",
+        "zh-TW": "請點選下方詞塊，拼出自然客氣的提議：「您希望我幫您叫一台計程車嗎？」",
         "zh-CN": "请点击下方词块，拼出自然客气的提议：“您希望我帮您叫一台出租车吗？”",
         "en": "Arrange the blocks into a polite offer to call a taxi for someone:",
         "ja": "下のブロックを並べ替えて「タクシーをお呼びしましょうか？」という丁寧な申し出の文を作ってください：",
@@ -1025,18 +1025,18 @@
         "zh-TW": "完整語塊節奏：`Would you like` + `me to call` + `a taxi for you?` 朗讀兩遍記住整體語調！",
         "zh-CN": "完整语块节奏：`Would you like` + `me to call` + `a taxi for you?` 朗读两遍记住整体语调！",
         "en": "Natural spoken rhythm: 'Would you like | me to call | a taxi for you?' Play the audio and shadow it!",
-        "ja": "語塊のリズム：Would you like / me to call / a taxi for you? 音声を聞いて真似してみましょう！",
+        "ja": "フレーズのリズム：Would you like / me to call / a taxi for you? 音声を聞いて真似してみましょう！",
         "th": "จังหวะการพูดที่เป็นธรรมชาติ: Would you like / me to call / a taxi for you? ลองกดฟังเสียงแล้วพูดตาม!"
       },
       "grammarPoint": {
         "zh-TW": "Pattern 2 · 口語詞塊流利度",
         "zh-CN": "Pattern 2 · 口语词块流利度",
         "en": "Pattern 2 · Spoken Chunk Fluency",
-        "ja": "Pattern 2 · 語塊リズム定着",
+        "ja": "Pattern 2 · フレーズリズム定着",
         "th": "Pattern 2 · ความคล่องของกลุ่มคำ"
       },
       "tip": {
-        "zh-TW": "把 `Would you like me to` 當成一個單詞整體說出來，口語立刻變流利！",
+        "zh-TW": "把 `Would you like me to` 當成一個單字整體說出來，口語立刻變流利！",
         "zh-CN": "把 `Would you like me to` 当成一个单词整体说出来，口语立刻变流利！",
         "en": "Say \"Would-you-like-me-to\" as one smooth rhythm unit.",
         "ja": "「Would you like me to」を一息のチャンクとして発音しよう！",
@@ -1112,7 +1112,7 @@
         "Would you like me to drive for you?"
       ],
       "explanation": {
-        "zh-TW": "地道口語越簡短越自然：`Do you want me to drive?`（或 `Do you want me to drive for you?`）。",
+        "zh-TW": "道地口語越簡短越自然：`Do you want me to drive?`（或 `Do you want me to drive for you?`）。",
         "zh-CN": "地道口语越简短越自然：`Do you want me to drive?`（或 `Do you want me to drive for you?`）。",
         "en": "Short and super natural: 'Do you want me to drive?' (or 'Do you want me to drive for you?').",
         "ja": "短くて超自然：「Do you want me to drive?」（for you を付けてもOK）。",
@@ -1344,7 +1344,7 @@
         "Who is going to"
       ],
       "explanation": {
-        "zh-TW": "`Who is going to + V...?` 詢問將來的安排「誰打算／誰將會去做某事？」（注意 Who 當主語時一律配單數 `is`！）。",
+        "zh-TW": "`Who is going to + V...?` 詢問將來的安排「誰打算／誰將會去做某事？」（注意 Who 當主詞時一律配單數 `is`！）。",
         "zh-CN": "`Who is going to + V...?` 询问将来的安排“谁打算/谁将会去做某事？”（注意 Who 当主语时一律配单数 `is`！）。",
         "en": "'Who is going to + base verb?' asks who plans to do a future task. Notice 'Who' as subject takes singular 'is'!",
         "ja": "未来の予定・担当を聞く「Who is going to ＋ 原形?」。Who が主語のときは常に単数 is を使います！",
@@ -1358,7 +1358,7 @@
         "th": "Pattern 9 · Who is going to + V.1?"
       },
       "tip": {
-        "zh-TW": "語法細節：Who is going to...（永遠用單數 is，不用 Who are going to）！",
+        "zh-TW": "文法細節：Who is going to...（永遠用單數 is，不用 Who are going to）！",
         "zh-CN": "语法细节：Who is going to...（永远用单数 is，不用 Who are going to）！",
         "en": "Always singular \"Who IS going to...\", even if multiple people might volunteer.",
         "ja": "複数人が想定されても主語の Who には単数 is！",
@@ -1489,7 +1489,7 @@
       "moduleSlug": "everyday-questions",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -1547,7 +1547,7 @@
       "moduleSlug": "everyday-questions",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -1590,7 +1590,7 @@
         "th": "แก้จุดผิด · หลัง the last time ใช้บอกเล่า + V.2"
       },
       "tip": {
-        "zh-TW": "公式：When was the last time + 主語 + 過去式動詞（沒有 did）！",
+        "zh-TW": "公式：When was the last time + 主詞 + 過去式動詞（沒有 did）！",
         "zh-CN": "公式：When was the last time + 主语 + 过去时动词（没有 did）！",
         "en": "Formula: When was the last time + Subject + Past Verb (NO \"did\")!",
         "ja": "公式：When was the last time ＋ 主語 ＋ 過去形（did なし）！",
@@ -1685,7 +1685,7 @@
       "moduleSlug": "everyday-questions",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出自然口語問句：「記住新英文單字最好的方法是什麼？」",
+        "zh-TW": "請點選下方詞塊，拼出自然口語問句：「記住新英文單字最好的方法是什麼？」",
         "zh-CN": "请点击下方词块，拼出自然口语问句：“记住新英文单词最好的方法是什么？”",
         "en": "Arrange the blocks into a natural question asking how to memorize new English vocabulary:",
         "ja": "下のブロックを並べ替えて「新しい英単語を覚える一番良い方法は何ですか？」という文を作ってください：",
@@ -1742,7 +1742,7 @@
         "zh-TW": "Pattern 8 · 口語詞塊拼裝",
         "zh-CN": "Pattern 8 · 口语词块拼装",
         "en": "Pattern 8 · Spoken Chunk Assembly",
-        "ja": "Pattern 8 · 語塊組み立て",
+        "ja": "Pattern 8 · 語順並べ替え",
         "th": "Pattern 8 · เรียงกลุ่มคำพูด"
       },
       "tip": {
@@ -1761,7 +1761,7 @@
       "moduleSlug": "everyday-questions",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "請用本關句型詢問朋友「你上次看醫生是什麼時候？」（關鍵詞組：see a doctor）：",
+        "zh-TW": "請用本關句型詢問朋友「你上次看醫生是什麼時候？」（關鍵片語：see a doctor）：",
         "zh-CN": "请用本关句型询问朋友“你上次看医生是什么时候？”（关键词组：see a doctor）：",
         "en": "Use a pattern from this level to ask your friend when they last saw a doctor (phrase: see a doctor):",
         "ja": "このレベルの表現を使って「最後に医者に行ったのはいつですか？」と尋ねる文を書いてください（語句：see a doctor）：",
@@ -2142,7 +2142,7 @@
         "th": "Pattern 17 · I've heard that + ประโยค"
       },
       "tip": {
-        "zh-TW": "注意是完成式 I've heard（= I have heard，聽到並且現在仍記得），比 I hear 更地道！",
+        "zh-TW": "注意是完成式 I've heard（= I have heard，聽到並且現在仍記得），比 I hear 更道地！",
         "zh-CN": "注意是完成时 I've heard（= I have heard，听到并且现在仍记得），比 I hear 更地道！",
         "en": "I've heard (= I have heard) sounds more natural for news you've come across.",
         "ja": "I've heard（＝I have heard）で「〜と聞いているよ」。",
@@ -2215,7 +2215,7 @@
       "moduleSlug": "opinions-and-softening",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -2273,7 +2273,7 @@
       "moduleSlug": "opinions-and-softening",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "在空格中填入委婉自然的開場詞組，表達「我只是想打個電話祝你生日快樂」：",
+        "zh-TW": "在空格中填入委婉自然的開場片語，表達「我只是想打個電話祝你生日快樂」：",
         "zh-CN": "在空格中填入委婉自然的开场词组，表达“我只是想打个电话祝你生日快乐”：",
         "en": "Fill in the blank with a polite, natural opener meaning \"I simply wanted to\":",
         "ja": "「ただ〜したかっただけなんです」という丁寧な切り出しの語句を空欄に入力してください：",
@@ -2313,7 +2313,7 @@
       "moduleSlug": "opinions-and-softening",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "在空格中填入合適的詞組，表達「我聽說一月的北海道會下很多雪」：",
+        "zh-TW": "在空格中填入合適的片語，表達「我聽說一月的北海道會下很多雪」：",
         "zh-CN": "在空格中填入合适的词组，表达“我听说一月的北海道会下很多雪”：",
         "en": "Fill in the blank with an expression meaning \"People have told me / I heard that\":",
         "ja": "「〜だと聞いています」という伝聞の表現を空欄に入力してください：",
@@ -2356,7 +2356,7 @@
       "moduleSlug": "opinions-and-softening",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出自然委婉的一句話：「我其實不太喜歡太甜的甜點。」",
+        "zh-TW": "請點選下方詞塊，拼出自然委婉的一句話：「我其實不太喜歡太甜的甜點。」",
         "zh-CN": "请点击下方词块，拼出自然委婉的一句话：“我其实不太喜欢太甜的甜点。”",
         "en": "Arrange the blocks into a polite way of saying you do not enjoy overly sweet desserts:",
         "ja": "下のブロックを並べ替えて「すごく甘いデザートはあまり得意ではないんです」という表現を作ってください：",
@@ -2821,7 +2821,7 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -2850,7 +2850,7 @@
         "C"
       ],
       "explanation": {
-        "zh-TW": "使役動詞 `make` 的結構是：`It makes me + (feel) + 形容詞` 或 `make me + 原形動詞`，**絕不加 to**，也不用 `feeling`！同時注意單數主語 This song 要配三單 `makes`（所以 B 錯）。",
+        "zh-TW": "使役動詞 `make` 的結構是：`It makes me + (feel) + 形容詞` 或 `make me + 原形動詞`，**絕不加 to**，也不用 `feeling`！同時注意單數主詞 This song 要配三單 `makes`（所以 B 錯）。",
         "zh-CN": "使役动词 `make` 的结构是：`It makes me + (feel) + 形容词` 或 `make me + 原形动词`，**绝不加 to**，也不用 `feeling`！同时注意单数主语 This song 要配三单 `makes`（所以 B 错）。",
         "en": "Causative 'make' takes a bare verb or adjective directly—NEVER 'to feel' and NEVER 'feeling'! Also singular 'This song' requires 'makes' (C).",
         "ja": "make ＋ 人 ＋ 動詞原形（feel）または形容詞！to も -ing も不要。単数主語なので makes（C）！",
@@ -2879,7 +2879,7 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -2949,7 +2949,7 @@
         "makes me"
       ],
       "explanation": {
-        "zh-TW": "單數主語 `it` 配三單動詞 `makes`，接 `me feel`（或省略 feel 直接接 `me`）：`it makes me feel so proud!`",
+        "zh-TW": "單數主詞 `it` 配三單動詞 `makes`，接 `me feel`（或省略 feel 直接接 `me`）：`it makes me feel so proud!`",
         "zh-CN": "单数主语 `it` 配三单动词 `makes`，接 `me feel`（或省略 feel 直接接 `me`）：`it makes me feel so proud!`",
         "en": "Singular 'it' takes 'makes' → 'it makes me feel so proud!' (or 'it makes me so proud!').",
         "ja": "主語が it なので三単現の makes → makes me feel（または makes me）！",
@@ -3018,7 +3018,7 @@
       "moduleSlug": "actions-advice-feelings",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出一句真誠的道歉：「對不起，我不應該對你這麼沒耐心的。」",
+        "zh-TW": "請點選下方詞塊，拼出一句真誠的道歉：「對不起，我不應該對你這麼沒耐心的。」",
         "zh-CN": "请点击下方词块，拼出一句真诚的道歉：“对不起，我不应该对你这么没耐心的。”",
         "en": "Arrange the blocks into a sincere apology for losing patience with someone:",
         "ja": "下のブロックを並べ替えて「ごめんなさい、こんなに短気になるべきじゃなかったです」という文を作ってください：",
@@ -3079,7 +3079,7 @@
         "zh-TW": "Pattern 24 · I'm sorry, I shouldn't be + adj",
         "zh-CN": "Pattern 24 · I'm sorry, I shouldn't be + adj",
         "en": "Pattern 24 · Apology Chunk Assembly",
-        "ja": "Pattern 24 · 謝罪語塊組み立て",
+        "ja": "Pattern 24 · 謝罪フレーズ並べ替え",
         "th": "Pattern 24 · เรียงประโยคขอโทษ"
       },
       "tip": {
@@ -3197,7 +3197,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出空格中語法正確的動詞形式：",
+        "zh-TW": "選出空格中文法正確的動詞形式：",
         "zh-CN": "选出空格中语法正确的动词形式：",
         "en": "Choose the grammatically correct verb form to complete the sentence:",
         "ja": "文を完成させるために、文法的に正しい動詞の形を選んでください：",
@@ -3255,7 +3255,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -3313,7 +3313,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "現實中你不會彈吉他，想感嘆「真希望我會彈吉他啊！」，選出語法正確的一項：",
+        "zh-TW": "現實中你不會彈吉他，想感嘆「真希望我會彈吉他啊！」，選出文法正確的一項：",
         "zh-CN": "现实中你不会弹吉他，想感叹“真希望我会弹吉他啊！”，选出语法正确的一项：",
         "en": "You cannot play the guitar in reality, and you want to express that wish. Choose the grammatically correct word:",
         "ja": "現実にはギターが弾けず、「弾けたらいいのになぁ」と願う文です。文法的に正しい語を選んでください：",
@@ -3371,7 +3371,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "搭火車快遲到了，你安撫夥伴「只要我們搭上九點的班次，就沒問題的！」，選出語法正確的一項：",
+        "zh-TW": "搭火車快遲到了，你安撫夥伴「只要我們搭上九點的班次，就沒問題的！」，選出文法正確的一項：",
         "zh-CN": "坐火车快迟到了，你安抚伙伴“只要我们赶上九点的班次，就没问题的！”，选出语法正确的一项：",
         "en": "Choose the grammatically correct verb form to complete this conditional reassurance:",
         "ja": "「9時の電車に乗れれば大丈夫だよ！」という文で、空欄に入る文法的に正しい動詞の形は？",
@@ -3400,7 +3400,7 @@
         "catch"
       ],
       "explanation": {
-        "zh-TW": "主句 `We'll be all right` 是將來式（主將），`if` 引導的條件從句必須用【一般現在式】`catch` 表示將來（從現）！絕不寫 `if we will catch`！",
+        "zh-TW": "主要子句 `We'll be all right` 是將來式（主將），`if` 引導的條件從屬子句必須用【一般現在式】`catch` 表示將來（從現）！絕不寫 `if we will catch`！",
         "zh-CN": "主句 `We'll be all right` 是将来时（主将），`if` 引导的条件从句必须用【一般现在时】`catch` 表示将来（从现）！绝不写 `if we will catch`！",
         "en": "First Conditional rule: Main clause uses 'will' (We'll be all right), and the if-clause MUST use Simple Present ('catch'), NEVER 'will catch'!",
         "ja": "条件の if 節では未来のことでも現在形（catch）を使います！will catch は定番の誤りです。",
@@ -3414,7 +3414,7 @@
         "th": "Pattern 30 · We'll be all right if + Present"
       },
       "tip": {
-        "zh-TW": "口訣：主句有 will，if 後面不准再出現 will！",
+        "zh-TW": "口訣：主要子句有 will，if 後面不准再出現 will！",
         "zh-CN": "口诀：主句有 will，if 后面不准再出现 will！",
         "en": "Rule: Never put \"will\" right after \"if\" in a conditional!",
         "ja": "if の後ろに will を置かない（現在形にする）！",
@@ -3429,7 +3429,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話有語法或標點錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話有文法或標點錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话有语法或标点错误，请选出修改后完全正确的一句：",
         "en": "The sentence below contains a grammar or punctuation error. Choose the correct revision:",
         "ja": "下の文には文法または句読点の誤りがあります。正しく修正された文を選んでください：",
@@ -3567,7 +3567,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出自然讚嘆句：「這是我吃過最好吃的餐廳之一。」",
+        "zh-TW": "請點選下方詞塊，拼出自然讚嘆句：「這是我吃過最好吃的餐廳之一。」",
         "zh-CN": "请点击下方词块，拼出自然赞叹句：“这是我吃过最好吃的餐厅之一。”",
         "en": "Arrange the blocks into an enthusiastic compliment about a restaurant you visited:",
         "ja": "下のブロックを並べ替えて「今まで行った中で一番おいしいレストランの一つです」という文を作ってください：",
@@ -3628,7 +3628,7 @@
         "zh-TW": "Pattern 28 · 高分詞塊拼裝",
         "zh-CN": "Pattern 28 · 高分词块拼装",
         "en": "Pattern 28 · Superlative Chunk Assembly",
-        "ja": "Pattern 28 · 語塊組み立て",
+        "ja": "Pattern 28 · 語順並べ替え",
         "th": "Pattern 28 · เรียงกลุ่มคำขั้นสุด"
       },
       "tip": {
@@ -3647,7 +3647,7 @@
       "moduleSlug": "advanced-emphasis-wishes",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出安撫夥伴的句子：「只要我們保持冷靜並按照計畫走，就會沒事的。」",
+        "zh-TW": "請點選下方詞塊，拼出安撫夥伴的句子：「只要我們保持冷靜並按照計畫走，就會沒事的。」",
         "zh-CN": "请点击下方词块，拼出安抚伙伴的句子：“只要我们保持冷静并按照计划走，就会没事的。”",
         "en": "Arrange the blocks into a reassuring statement about staying calm and following the plan:",
         "ja": "下のブロックを並べ替えて「落ち着いて計画通りに進めれば大丈夫です」という文を作ってください：",
@@ -3694,7 +3694,7 @@
         "We'll be all right if we stay calm and stick to the plan."
       ],
       "explanation": {
-        "zh-TW": "`We'll be all right`（主句將來式）+ `if we stay calm and stick to the plan.`（條件從句現在式，主句在前不加逗號！）。剛好與上一板塊的複雜句逗號規則完美串聯！",
+        "zh-TW": "`We'll be all right`（主要子句將來式）+ `if we stay calm and stick to the plan.`（條件從屬子句現在式，主要子句在前不加逗號！）。剛好與上一板塊的複雜句逗號規則完美串聯！",
         "zh-CN": "`We'll be all right`（主句将来时）+ `if we stay calm and stick to the plan.`（条件从句现在时，主句在前不加逗号！）。刚好与上一板块的复杂句逗号规则完美串联！",
         "en": "\"We'll be all right if we stay calm and stick to the plan.\" Notice how Pattern 30 connects right back to our Complex Sentence rules (no comma before 'if' when main clause comes first!).",
         "ja": "「We'll be all right if we stay calm and stick to the plan.」——主節が先なので if の前にカンマ不要！複文の知識とも繋がっています。",
@@ -3704,11 +3704,11 @@
         "zh-TW": "Pattern 30 · 條件句詞塊拼裝",
         "zh-CN": "Pattern 30 · 条件句词块拼装",
         "en": "Pattern 30 · Conditional Chunk Assembly",
-        "ja": "Pattern 30 · 条件文語塊組み立て",
+        "ja": "Pattern 30 · 条件文の語順並べ替え",
         "th": "Pattern 30 · เรียงประโยคเงื่อนไข"
       },
       "tip": {
-        "zh-TW": "地道片語：stick to the plan = 堅持按計畫執行！",
+        "zh-TW": "道地片語：stick to the plan = 堅持按計畫執行！",
         "zh-CN": "地道短语：stick to the plan = 坚持按计划执行！",
         "en": "Useful idiom: \"stick to the plan\" = follow the plan steadily.",
         "ja": "便利イディオム：stick to the plan（計画を守る）。",
@@ -3841,7 +3841,7 @@
         "Is it possible to / Would you please"
       ],
       "explanation": {
-        "zh-TW": "同一場景融合兩大高頻句型：① 詢問飯店規定允不允許用 `Is it possible to + 原形動詞 (get)`；② 禮貌請對方幫忙做某事用 `Would you please + 原形動詞 (check)`（絕不加 `to`！）。其他選項要麼結構錯（`possible for` / `please to`），要麼把「請對方幫忙」搞反成「主動幫對方做」。",
+        "zh-TW": "同一情境融合兩大高頻句型：① 詢問飯店規定允不允許用 `Is it possible to + 原形動詞 (get)`；② 禮貌請對方幫忙做某事用 `Would you please + 原形動詞 (check)`（絕不加 `to`！）。其他選項要麼結構錯（`possible for` / `please to`），要麼把「請對方幫忙」搞反成「主動幫對方做」。",
         "zh-CN": "同一场景融合两大高频句型：① 询问酒店规定允不允许用 `Is it possible to + 原形动词 (get)`；② 礼貌请对方帮忙做某事用 `Would you please + 原形动词 (check)`（绝不加 `to`！）。其他选项要么结构错（`possible for` / `please to`），要么把“请对方帮忙”搞反成“主动帮对方做”。",
         "en": "Combines two hotel essentials: \"Is it possible to + base verb (get)\" to ask about feasibility, followed by \"Would you please + base verb (check)\" (no \"to\"!) for a polite request.",
         "ja": "ホテル定番の2パターン連携！可能性を尋ねる「Is it possible to ＋ 原形」＋ 丁寧な依頼「Would you please ＋ 原形（to不要）」。",
@@ -4029,7 +4029,7 @@
         "th": "ผสานแพตเทิร์น: P6 + P10 (คุยที่สนามบิน)"
       },
       "tip": {
-        "zh-TW": "Have you ever + 過去分詞；When was the last time + 主語 + 過去式（絕不塞 did）。",
+        "zh-TW": "Have you ever + 過去分詞；When was the last time + 主詞 + 過去式（絕不塞 did）。",
         "zh-CN": "Have you ever + 过去分词；When was the last time + 主语 + 过去式（绝不塞 did）。",
         "en": "Have you ever + V-pp | When was the last time + S + past verb.",
         "ja": "Have you ever＋過去分詞 ／ When was the last time＋S＋過去形。",
@@ -4044,7 +4044,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "站在冰島極光下，你既感動又遺憾沒帶專業相機。選出最符合語氣與語法的兩句組合：",
+        "zh-TW": "站在冰島極光下，你既感動又遺憾沒帶專業相機。選出最符合語氣與文法的兩句組合：",
         "zh-CN": "站在冰岛极光下，你既感动又遗憾没带专业相机。选出最符合语气与语法的两句组合：",
         "en": "Watching the aurora in Iceland, you feel amazed yet wish you had brought a better camera. Choose the accurate pair:",
         "ja": "オーロラを見て感動しつつカメラを後悔する場面：文法も自然なペアを選んでください：",
@@ -4102,7 +4102,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這段旅遊分享裡藏著兩處句型語法錯誤，請選出完全修正且最自然的一句：",
+        "zh-TW": "下面這段旅遊分享裡藏著兩處句型文法錯誤，請選出完全修正且最自然的一句：",
         "zh-CN": "下面这段旅游分享里藏着两处句型语法错误，请选出完全修正且最自然的一句：",
         "en": "The travel comment below contains two pattern grammar errors. Choose the completely accurate revision:",
         "ja": "下の旅行の感想には2か所の文法ミスがあります。完全に正しい文を選んでください：",
@@ -4160,7 +4160,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這段親切的待客對話有兩處常見語法錯，請選出完全正確的一句：",
+        "zh-TW": "下面這段親切的待客對話有兩處常見文法錯，請選出完全正確的一句：",
         "zh-CN": "下面这段亲切的待客对话有两处常见语法错，请选出完全正确的一句：",
         "en": "The hospitality sentence below has two common pattern errors. Choose the accurate revision:",
         "ja": "下のもてなしの会話には2か所の誤りがあります。完全に正しい文を選んでください：",
@@ -4189,7 +4189,7 @@
         "B"
       ],
       "explanation": {
-        "zh-TW": "絕妙的「有 to vs. 無 to」正面對決！① `Would you like me TO carry` 必須有 `to`（A 漏了 `to`）；② `makes me feel` 使役動詞後絕不能加 `to`（C 多了 `to`），且單數主語 `This quiet hotel` 要用三單 `makes`（D 漏了 `s`）。只有 B 項完美！",
+        "zh-TW": "絕妙的「有 to vs. 無 to」正面對決！① `Would you like me TO carry` 必須有 `to`（A 漏了 `to`）；② `makes me feel` 使役動詞後絕不能加 `to`（C 多了 `to`），且單數主詞 `This quiet hotel` 要用三單 `makes`（D 漏了 `s`）。只有 B 項完美！",
         "zh-CN": "绝妙的“有 to vs. 无 to”正面对决！① `Would you like me TO carry` 必须有 `to`（A 漏了 `to`）；② `makes me feel` 使役动词后绝不能加 `to`（C 多了 `to`），且单数主语 `This quiet hotel` 要用三单 `makes`（D 漏了 `s`）。只有 B 项完美！",
         "en": "Classic \"to\" vs. \"bare verb\" showdown! (1) \"Would you like me TO carry\" requires \"to\" (A omits it); (2) \"makes me feel\" forbids \"to\" (C adds it) and needs singular \"makes\" (D drops -s). Only B is right!",
         "ja": "「toあり vs toなし」の直接対決！①Would you like me to carry（to必須、A×）②makes me feel（to禁止、C×／単数 makes、D×）。Bのみ正解！",
@@ -4301,7 +4301,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出旅行時對朋友的感嘆句：「這是我目前為止去過最安靜的小鎮之一，真希望我們能多待幾天。」",
+        "zh-TW": "請點選下方詞塊，拼出旅行時對朋友的感嘆句：「這是我目前為止去過最安靜的小鎮之一，真希望我們能多待幾天。」",
         "zh-CN": "请点击下方词块，拼出旅行时对朋友的感叹句：“这是我目前为止去过最安静的小镇之一，真希望我们能多待几天。”",
         "en": "Arrange the blocks into a natural travel remark combining a superlative compliment and a wish to stay longer:",
         "ja": "下のブロックを並べ替えて「今まで訪れた中で一番静かな町の一つだよ、もっと長く滞在できたらいいのに。」という文を作ってください：",
@@ -4385,7 +4385,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出自然對話：「你覺得去海邊散步怎麼樣？這總能讓我感到很放鬆。」",
+        "zh-TW": "請點選下方詞塊，拼出自然對話：「你覺得去海邊散步怎麼樣？這總能讓我感到很放鬆。」",
         "zh-CN": "请点击下方词块，拼出自然对话：“你觉得去海边散步怎么样？这总能让我感到很放松。”",
         "en": "Arrange the blocks into a natural suggestion about taking a beach walk and how relaxing it feels:",
         "ja": "下のブロックを並べ替えて「ビーチを散歩するのはどう思う？いつもとてもリラックスできるんだ。」という文を作ってください：",
@@ -4469,7 +4469,7 @@
       "moduleSlug": "mixed-travel-social",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "你在旅途中準備出門買咖啡，看到旅伴很累，請用自然口語主動提議「要我幫你帶一杯咖啡嗎？」（關鍵詞組：get you a coffee）：",
+        "zh-TW": "你在旅途中準備出門買咖啡，看到旅伴很累，請用自然口語主動提議「要我幫你帶一杯咖啡嗎？」（關鍵片語：get you a coffee）：",
         "zh-CN": "你在旅途中准备出门买咖啡，看到旅伴很累，请用自然口语主动提议“要我帮你带一杯咖啡吗？”（关键词组：get you a coffee）：",
         "en": "You are stepping out for coffee and your travel buddy looks tired. Write a natural spoken offer to grab them a coffee (phrase: get you a coffee):",
         "ja": "旅行中、疲れている仲間に「コーヒーを買ってこようか？」と自然に申し出る英文を書いてください（語句：get you a coffee）：",
@@ -4716,7 +4716,7 @@
         "We'll be all right if / I'm sure"
       ],
       "explanation": {
-        "zh-TW": "① 安撫團隊條件句用 `We'll be all right if + 一般現在時 (we respond)`（`unless` 語意相反，`if we will` 違反主將從現）；② 後面接完整子句 `the client will appreciate...` 要用 `I'm sure`（不加 `to`！`I'm sure to` 後面接的是原形動詞而非完整子句）。",
+        "zh-TW": "① 安撫團隊條件句用 `We'll be all right if + 現在簡單式 (we respond)`（`unless` 語意相反，`if we will` 違反主將從現）；② 後面接完整子句 `the client will appreciate...` 要用 `I'm sure`（不加 `to`！`I'm sure to` 後面接的是原形動詞而非完整子句）。",
         "zh-CN": "① 安抚团队条件句用 `We'll be all right if + 一般现在时 (we respond)`（`unless` 语义相反，`if we will` 违反主将从现）；② 后面接完整从句 `the client will appreciate...` 要用 `I'm sure`（不加 `to`！`I'm sure to` 后面接的是原形动词而非完整从句）。",
         "en": "\"We'll be all right if\" fits the positive condition (with Simple Present \"respond\"), and \"I'm sure\" (not \"I'm sure to\") introduces a full clause (\"the client will...\").",
         "ja": "肯定条件の「We'll be all right if」＋ 節（S＋V）を導く「I'm sure」（I'm sure to は動詞原形用なので不可）。",
@@ -4803,7 +4803,7 @@
       "moduleSlug": "mixed-workplace-teamwork",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句職場心得結合了兩個常用句型，但有兩處語法錯，請選出完全正確的一句：",
+        "zh-TW": "下面這句職場心得結合了兩個常用句型，但有兩處文法錯，請選出完全正確的一句：",
         "zh-CN": "下面这句职场心得结合了两个常用句型，但有两处语法错，请选出完全正确的一句：",
         "en": "The workplace takeaway below combines two patterns with two grammar mistakes. Choose the accurate revision:",
         "ja": "下の仕事についての英文には2か所の誤りがあります。完全に正しい文を選んでください：",
@@ -4832,7 +4832,7 @@
         "C"
       ],
       "explanation": {
-        "zh-TW": "三個考點一次到位：① 介系詞 `in` 後接動名詞 `managing`（B 錯）；② 主語 `The most important thing` 是單數，配單數動詞 `is`（A 錯）；③ 形容詞修飾 `something` 永遠放後面 → `something urgent`（D 錯）。只有 C 項 100% 正確！",
+        "zh-TW": "三個考點一次到位：① 介系詞 `in` 後接動名詞 `managing`（B 錯）；② 主詞 `The most important thing` 是單數，配單數動詞 `is`（A 錯）；③ 形容詞修飾 `something` 永遠放後面 → `something urgent`（D 錯）。只有 C 項 100% 正確！",
         "zh-CN": "三个考点一次到位：① 介词 `in` 后接动名词 `managing`（B 错）；② 主语 `The most important thing` 是单数，配单数动词 `is`（A 错）；③ 形容词修饰 `something` 永远放后面 → `something urgent`（D 错）。只有 C 项 100% 正确！",
         "en": "Three checks in one sentence: (1) V-ing \"managing\" after \"in\" (B fails); (2) singular \"is\" for \"The most important thing\" (A fails); (3) adjective AFTER \"something\" → \"something urgent\" (D fails). Only C nails all three!",
         "ja": "3重チェック！①前置詞 in の後ろは動名詞 managing（B×）②単数主語なので is（A×）③something の後ろに形容詞 something urgent（D×）。Cのみ正解！",
@@ -4890,7 +4890,7 @@
         "A"
       ],
       "explanation": {
-        "zh-TW": "① 轉述請求不可用 `that 子句`，必須用 `I asked Sarah to send`（B 漏 `to`，D 多了 `that`）；② `if` 條件從句適用主將從現，不可用 `will pay`，必須改為一般現在時 `pays`（C 錯）。A 項完美無缺！",
+        "zh-TW": "① 轉述請求不可用 `that 子句`，必須用 `I asked Sarah to send`（B 漏 `to`，D 多了 `that`）；② `if` 條件從屬子句適用主將從現，不可用 `will pay`，必須改為現在簡單式 `pays`（C 錯）。A 項完美無缺！",
         "zh-CN": "① 转述请求不可用 `that 从句`，必须用 `I asked Sarah to send`（B 漏 `to`，D 多了 `that`）；② `if` 条件从句适用主将从现，不可用 `will pay`，必须改为一般现在时 `pays`（C 错）。A 项完美无缺！",
         "en": "(1) Use \"ask + person + to + V\" (\"asked Sarah to send\", no \"that\", no missing \"to\"); (2) use Simple Present (\"pays\") inside the \"if\" clause, never \"will pay\". Only A is accurate!",
         "ja": "①ask＋人＋to＋原形（asked Sarah to send、that不可）②if節の中は現在形 pays（will pay不可）。Aのみ完璧！",
@@ -4904,7 +4904,7 @@
         "th": "แก้ผิด 2 จุด: P20 + P30"
       },
       "tip": {
-        "zh-TW": "跨專題聯動：Pattern 30（We'll be all right if...）正好呼應一般將來時的「主將從現」！",
+        "zh-TW": "跨專題聯動：Pattern 30（We'll be all right if...）正好呼應未來簡單式的「主將從現」！",
         "zh-CN": "跨专题联动：Pattern 30（We'll be all right if...）正好呼应一般将来时的“主将从现”！",
         "en": "Cross-topic link: \"We'll be all right if...\" uses the exact Simple Future first-conditional rule!",
         "ja": "未来表現の「if節は現在形」ルールがここでも活きます！",
@@ -4973,7 +4973,7 @@
         "building"
       ],
       "explanation": {
-        "zh-TW": "介系詞 `in` 後面必須接名詞或動名詞 `V-ing`，因此填 `building`（且注意整句主語 `the most important thing` 配單數動詞 `is`）。",
+        "zh-TW": "介系詞 `in` 後面必須接名詞或動名詞 `V-ing`，因此填 `building`（且注意整句主詞 `the most important thing` 配單數動詞 `is`）。",
         "zh-CN": "介词 `in` 后面必须接名词或动名词 `V-ing`，因此填 `building`（且注意整句主语 `the most important thing` 配单数动词 `is`）。",
         "en": "After preposition \"in\", use the gerund (-ing form): \"building\".",
         "ja": "前置詞 in の後ろは動名詞（V-ing）になるため building が正解です。",
@@ -5002,7 +5002,7 @@
       "moduleSlug": "mixed-workplace-teamwork",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出職場電話句：「我只是想確認一下誰負責準備明天的簡報。」",
+        "zh-TW": "請點選下方詞塊，拼出職場電話句：「我只是想確認一下誰負責準備明天的簡報。」",
         "zh-CN": "请点击下方词块，拼出职场电话句：“我只是想确认一下谁负责准备明天的简报。”",
         "en": "Arrange the blocks into one polite office sentence checking who is handling tomorrow's slides:",
         "ja": "下のブロックを並べ替えて「明日のスライドを誰が準備するのか確認したかっただけです。」という文を作ってください：",
@@ -5082,7 +5082,7 @@
       "moduleSlug": "mixed-workplace-teamwork",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出團隊鼓勵句：「我們試著在五點前完成，我敢肯定客戶會非常滿意。」",
+        "zh-TW": "請點選下方詞塊，拼出團隊鼓勵句：「我們試著在五點前完成，我敢肯定客戶會非常滿意。」",
         "zh-CN": "请点击下方词块，拼出团队鼓励句：“我们试着在五点前完成，我敢肯定客户会非常满意。”",
         "en": "Arrange the blocks into a motivating team sentence suggesting a 5:00 finish and reassuring everyone the client will be pleased:",
         "ja": "下のブロックを並べ替えて「5時までに終わらせよう、クライアントもきっと満足してくれるよ。」という文を作ってください：",
@@ -5262,7 +5262,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "週末聚會上，朋友先禮貌請你幫忙拍照，拍完後你主動問「要我幫大家再多拍一張嗎？」。選出方向與語法全對的組合：",
+        "zh-TW": "週末聚會上，朋友先禮貌請你幫忙拍照，拍完後你主動問「要我幫大家再多拍一張嗎？」。選出方向與文法全對的組合：",
         "zh-CN": "周末聚会上，朋友先礼貌请你帮忙拍照，拍完后你主动问“要我帮大家再多拍一张吗？”。选出方向与语法全对的组合：",
         "en": "At a weekend gathering, a friend asks you to take a photo, then you offer to take one more. Choose the accurate pair:",
         "ja": "週末の集まりで写真を撮ってと頼まれ、もう1枚撮ろうかと申し出る場面：方向も文法も正しいペアは？",
@@ -5378,7 +5378,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "朋友熱愛烘焙，你先問「你聽過那家手作麵包店嗎？它是我吃過最棒的店之一！」，選出語法毫無破綻的選項：",
+        "zh-TW": "朋友熱愛烘焙，你先問「你聽過那家手作麵包店嗎？它是我吃過最棒的店之一！」，選出文法毫無破綻的選項：",
         "zh-CN": "朋友热爱烘焙，你先问“你听过那家手作面包店吗？它是我吃过最棒的店之一！”，选出语法毫无破绽的选项：",
         "en": "Recommending a bakery to a friend: choose the sentence with zero grammar flaws across both patterns:",
         "ja": "友達にパン屋をおすすめする場面：2つのパターンともに文法ミスゼロの文を選んでください：",
@@ -5494,7 +5494,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這段行前對話藏著兩處經典語法雷，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這段行前對話藏著兩處經典文法雷，請選出修改後完全正確的一句：",
         "zh-CN": "下面这段行前对话藏着两处经典语法雷，请选出修改后完全正确的一句：",
         "en": "The pre-trip remark below contains two classic grammar traps. Choose the completely accurate sentence:",
         "ja": "下の出発前の発言には2つの定番トラップが潜んでいます。正しい文を選んでください：",
@@ -5523,7 +5523,7 @@
         "A"
       ],
       "explanation": {
-        "zh-TW": "① 與現在事實相反的願望用過去式 `I wish I could`（C 用 `can`、D 用 `will` 皆錯）；② 問做某事最佳方法標準句型為 `what's the best way to + 原形動詞 (learn)`（B 用 `for learning` 不如 `to learn` 符合固定搭配）。A 項最精準地道！",
+        "zh-TW": "① 與現在事實相反的願望用過去式 `I wish I could`（C 用 `can`、D 用 `will` 皆錯）；② 問做某事最佳方法標準句型為 `what's the best way to + 原形動詞 (learn)`（B 用 `for learning` 不如 `to learn` 符合固定搭配）。A 項最精準道地！",
         "zh-CN": "① 与现在事实相反的愿望用过去式 `I wish I could`（C 用 `can`、D 用 `will` 皆错）；② 问做某事最佳方法标准句型为 `what's the best way to + 原形动词 (learn)`（B 用 `for learning` 不如 `to learn` 符合固定搭配）。A 项最精准地道！",
         "en": "(1) Unreal present wish takes past modal \"I wish I could\" (not \"can\" or \"will\"); (2) idiomatic Pattern 8 is \"what's the best way to + base verb (learn)\". A nails both!",
         "ja": "①現実と反対の願望は過去形「I wish I could」（C・D×）②自然な定番型は「what's the best way to learn」。Aが最も正確で自然！",
@@ -5552,7 +5552,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這段談心對話裡有兩處句型語法錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這段談心對話裡有兩處句型文法錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这段谈心对话里有两处句型语法错误，请选出修改后完全正确的一句：",
         "en": "The heart-to-heart conversation line below has two pattern errors. Choose the accurate revision:",
         "ja": "下の本音トークには2か所の誤りがあります。完全に正しい文を選んでください：",
@@ -5610,7 +5610,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "在餐廳和朋友討論新開幕的甜點店，根據上下文填入讓整段自然流暢的句型詞組（表「我其實不太喜歡……」）：",
+        "zh-TW": "在餐廳和朋友討論新開幕的甜點店，根據上下文填入讓整段自然流暢的句型片語（表「我其實不太喜歡……」）：",
         "zh-CN": "在餐厅和朋友讨论新开幕的甜品店，根据上下文填入让整段自然流畅的句型词组（表“我其实不太喜欢……”）：",
         "en": "Chatting about a new dessert shop: fill in the blank to politely say you are not fond of overly rich cakes:",
         "ja": "新しいスイーツ店についての会話：「濃厚すぎるケーキはあまり得意ではない」と丁寧に伝える語句を入力してください：",
@@ -5664,7 +5664,7 @@
         "stay"
       ],
       "explanation": {
-        "zh-TW": "前半句 `I'm sure we can handle this` 加上後半句 `we'll be all right if we stay focused`——在 `if` 條件從句中不能用 `will stay`，必須用一般現在時 `stay`！",
+        "zh-TW": "前半句 `I'm sure we can handle this` 加上後半句 `we'll be all right if we stay focused`——在 `if` 條件從屬子句中不能用 `will stay`，必須用現在簡單式 `stay`！",
         "zh-CN": "前半句 `I'm sure we can handle this` 加上后半句 `we'll be all right if we stay focused`——在 `if` 条件从句中不能用 `will stay`，必须用一般现在时 `stay`！",
         "en": "Inside the \"if\" clause of \"we'll be all right if...\", use Simple Present \"stay\" (never \"will stay\").",
         "ja": "if 節の中では未来のことでも現在形を使うため、will stay ではなく stay が正解です。",
@@ -5678,7 +5678,7 @@
         "th": "เติมคำในบริบท: เชื่อม P12 + P30"
       },
       "tip": {
-        "zh-TW": "看到 if 從句時立刻啟動雷達：絕對不要填 will！",
+        "zh-TW": "看到 if 從屬子句時立刻啟動雷達：絕對不要填 will！",
         "zh-CN": "看到 if 从句时立刻启动雷达：绝对不要填 will！",
         "en": "Spot \"if\" → use Simple Present, zero \"will\".",
         "ja": "if 節を見たら即チェック：will は入れない！",
@@ -5693,7 +5693,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出雙句型複合句：「這部紀錄片讓我覺得很受啟發，而且這是我今年看過最棒的影片之一。」",
+        "zh-TW": "請點選下方詞塊，拼出雙句型複合句：「這部紀錄片讓我覺得很受啟發，而且這是我今年看過最棒的影片之一。」",
         "zh-CN": "请点击下方词块，拼出双句型复合句：“这部纪录片让我觉得很受启发，而且这是我今年看过最棒的影片之一。”",
         "en": "Arrange the blocks into a compound sentence praising a documentary using two distinct patterns:",
         "ja": "下のブロックを並べ替えて「このドキュメンタリーはとても刺激的で、今年観た中で最高の映画の一つです。」という文を作ってください：",
@@ -5773,7 +5773,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出雙句型對話回應：「我聽說你剛從義大利回來，讓我聽聽你說說那趟旅程吧！」",
+        "zh-TW": "請點選下方詞塊，拼出雙句型對話回應：「我聽說你剛從義大利回來，讓我聽聽你說說那趟旅程吧！」",
         "zh-CN": "请点击下方词块，拼出双句型对话回应：“我听说你刚从意大利回来，让我听听你说说那趟旅程吧！”",
         "en": "Arrange the blocks into a warm two-part sentence mentioning what you heard about a trip and asking to hear about it:",
         "ja": "下のブロックを並べ替えて「イタリアから戻ったばかりだと聞いたよ、旅行の話を聞かせてよ！」という文を作ってください：",
@@ -5849,7 +5849,7 @@
       "moduleSlug": "mixed-all-30-mastery",
       "type": "sentence_combine",
       "prompt": {
-        "zh-TW": "終極場景寫作：同事問你為什麼還沒離開，請寫出一句自然英文，先禮貌說「我只是想寄出這封信」，並禮貌反問「你還有什麼要補充的嗎？」（關鍵動詞：send this email / add）：",
+        "zh-TW": "終極情境寫作：同事問你為什麼還沒離開，請寫出一句自然英文，先禮貌說「我只是想寄出這封信」，並禮貌反問「你還有什麼要補充的嗎？」（關鍵動詞：send this email / add）：",
         "zh-CN": "终极场景写作：同事问你为什么还没离开，请写出一句自然英文，先礼貌说“我只是想寄出这封信”，并礼貌反问“你还有什么要补充的吗？”（关键词动词：send this email / add）：",
         "en": "Finale multi-pattern writing: write two short natural sentences saying you simply wanted to send this email, then asking if your coworker has anything to add (verbs: send this email / add):",
         "ja": "最終実践英作文：「このメールを送りたかっただけです。何か付け加えることはありますか？」を自然な2文で書いてください（語句：send this email / add）：",
@@ -5864,7 +5864,7 @@
         "I just wanted to send this email, and do you have anything to add?"
       ],
       "explanation": {
-        "zh-TW": "完美整合兩大高頻實戰句型：`I just wanted to send this email. Do you have anything to add?`——兩個句型都是「`to + 原形動詞`」收尾，自然流暢又極度地道，直接在真實職場與生活中脫口而出！",
+        "zh-TW": "完美整合兩大高頻實戰句型：`I just wanted to send this email. Do you have anything to add?`——兩個句型都是「`to + 原形動詞`」收尾，自然流暢又極度道地，直接在真實職場與生活中脫口而出！",
         "zh-CN": "完美整合两大高频实战句型：`I just wanted to send this email. Do you have anything to add?`——两个句型都是“`to + 原形动词`”收尾，自然流畅又极度地道，直接在真实职场与生活中脱口而出！",
         "en": "Seamlessly chains two practical patterns: \"I just wanted to send this email. Do you have anything to add?\"—ready for immediate real-world use!",
         "ja": "実践でそのまま使える2文連携：「I just wanted to send this email. Do you have anything to add?」どちらも「to＋原形」で美しく決まります！",
@@ -5878,7 +5878,7 @@
         "th": "เขียนผสานแพตเทิร์นขั้นสุด: P16 + P5"
       },
       "tip": {
-        "zh-TW": "恭喜完成全 30 句型跨場景實戰！試著在日常對話中把兩個句型連著說，流利度會立刻倍增。",
+        "zh-TW": "恭喜完成全 30 句型跨情境實戰！試著在日常對話中把兩個句型連著說，流利度會立刻倍增。",
         "zh-CN": "恭喜完成全 30 句型跨场景实战！试着在日常对话中把两个句型连着说，流利度会立刻倍增。",
         "en": "Congrats on mastering all 30 patterns in real scenes! Chaining 2 patterns together makes your spoken English sound effortlessly natural.",
         "ja": "全30パターンの実践ミックス達成おめでとうございます！2つの型を繋げて話す練習で会話力が一気に伸びます。",

@@ -1,7 +1,7 @@
 {
   "slug": "simple-future",
   "title": {
-    "zh-TW": "一般將來時與三大用法辨析",
+    "zh-TW": "未來簡單式與三大用法區分",
     "zh-CN": "一般将来时与三大用法辨析",
     "en": "Simple Future Tense Mastery",
     "ja": "未来表現（Simple Future）完全マスター",
@@ -15,7 +15,7 @@
     "th": "Will · Be going to · Present Continuous · ตารางเวลาและอนุประโยค (6 ด่าน)"
   },
   "description": {
-    "zh-TW": "徹底告別萬事都用 will 的習慣！專攻臨時決定 vs. 事先打算、主觀猜測 vs. 眼前證據、已敲定安排 vs. 固定時刻表，以及時間條件從句「主將從現」。",
+    "zh-TW": "徹底告別萬事都用 will 的習慣！專攻臨時決定 vs. 事先打算、主觀猜測 vs. 眼前證據、已敲定安排 vs. 固定時刻表，以及時間與條件子句「主將從現」。",
     "zh-CN": "彻底告别万事都用 will 的习惯！专攻临时决定 vs. 事先打算、主观猜测 vs. 眼前证据、已敲定安排 vs. 固定时刻表，以及时间条件从句“主将从现”。",
     "en": "Stop defaulting every future sentence to \"will\"! Master instant decisions vs. prior intentions, guesses vs. visible evidence, fixed plans vs. timetables, and time clauses.",
     "ja": "「未来は全部 will」から卒業！その場の決定 vs. 事前の意図、推測 vs. 目の前の証拠、確定予定 vs. 時刻表、時・条件節まで徹底演習。",
@@ -120,7 +120,7 @@
       },
       {
         "name": {
-          "zh-TW": "4. Simple Present（固定時刻表 & 時間條件從句）",
+          "zh-TW": "4. Simple Present（固定時刻表 & 時間與條件子句）",
           "zh-CN": "4. Simple Present（固定时刻表 & 时间条件从句）",
           "en": "4. Simple Present (Schedules & Time/Condition Clauses)",
           "ja": "4. 現在形（時刻表・スケジュール＆時・条件の副詞節）",
@@ -133,7 +133,7 @@
           "when / if / as soon as + V"
         ],
         "summary": {
-          "zh-TW": "①火車、航班、課程、電影、比賽等官方固定時刻表用一般現在時；②在 when / as soon as / before / until / if 引導的從句裡，即使指未來也不能用 will（主將從現）。",
+          "zh-TW": "①火車、航班、課程、電影、比賽等官方固定時刻表用現在簡單式；②在 when / as soon as / before / until / if 引導的子句裡，即使指未來也不能用 will（主將從現）。",
           "zh-CN": "①火车、航班、课程、电影、比赛等官方固定时刻表用一般现在时；②在 when / as soon as / before / until / if 引导的从句里，即使指将来也不能用 will（主将从现）。",
           "en": "(1) Use Simple Present for public timetables (trains, flights, classes, games). (2) Never use \"will\" inside time/condition clauses (when, if, as soon as, before, until).",
           "ja": "①電車・フライト・授業・試合などの公式時刻表は現在形。②when / if / as soon as / until 節の中では未来のことでも現在形（will 不可）。",
@@ -199,7 +199,7 @@
           },
           "example": "I've bought the tickets. I'm visiting my grandparents this weekend.",
           "note": {
-            "zh-TW": "別忘了兩個必備元素：be 動詞 + V-ing（注意拼寫如 coming），且句中或語境通常有明確未來時間。",
+            "zh-TW": "別忘了兩個必備元素：be 動詞 + V-ing（注意拼字如 coming），且句中或語境通常有明確未來時間。",
             "zh-CN": "别忘了两个必备元素：be 动词 + V-ing（注意拼写如 coming），且句中或语境通常有明确将来时间。",
             "en": "Always pair be + V-ing (watch spelling like coming/having) with a clear future time context.",
             "ja": "be ＋ V-ing（coming 等のスペルに注意）と未来の時刻表現をセットで使います。",
@@ -208,7 +208,7 @@
         },
         {
           "pattern": {
-            "zh-TW": "Step 4：看「官方時刻表」或「when / if 從句」→ Simple Present",
+            "zh-TW": "Step 4：看「官方時刻表」或「when / if 子句」→ Simple Present",
             "zh-CN": "Step 4：看“官方时刻表”或“when / if 从句”→ Simple Present",
             "en": "Step 4: Public timetable OR inside when/if clauses → Simple Present",
             "ja": "Step 4：公式時刻表 OR when/if 節の中 → 現在形",
@@ -216,7 +216,7 @@
           },
           "example": "The train leaves at 6:30. / Call me when you arrive.",
           "note": {
-            "zh-TW": "航班、火車、課表、比賽時間，以及 when / if / as soon as / until 後面都用一般現在時（第三人稱單數記得加 -s）。",
+            "zh-TW": "航班、火車、課表、比賽時間，以及 when / if / as soon as / until 後面都用現在簡單式（第三人稱單數記得加 -s）。",
             "zh-CN": "航班、火车、课表、比赛时间，以及 when / if / as soon as / until 后面都用一般现在时（第三人称单数记得加 -s）。",
             "en": "Timetables and time/condition clauses take Simple Present (remember -s for he/she/it!).",
             "ja": "時刻表や when/if 節内は現在形（三単現の -s を忘れずに！）。",
@@ -267,7 +267,7 @@
           "th": "กับดัก 3: ลืมใส่ be หรือลืมกริยาช่อง 1 หลัง be going to"
         },
         "detail": {
-          "zh-TW": "❌ It's going to at 2:00.（漏了動詞 start！） / ❌ She going to call you.（漏了 is！）\n記住完整骨架：主語 + am/is/are + going to + 原形動詞。",
+          "zh-TW": "❌ It's going to at 2:00.（漏了動詞 start！） / ❌ She going to call you.（漏了 is！）\n記住完整骨架：主詞 + am/is/are + going to + 原形動詞。",
           "zh-CN": "❌ It's going to at 2:00.（漏了动词 start！） / ❌ She going to call you.（漏了 is！）\n记住完整骨架：主语 + am/is/are + going to + 原形动词。",
           "en": "❌ It's going to at 2:00. (missing verb!) / ❌ She going to call. (missing \"is\"!) Always check all 3 parts: be + going to + base verb.",
           "ja": "❌ It's going to at 2:00.（動詞が抜けている！） / ❌ She going to call.（be動詞抜け！）必ず be ＋ going to ＋ 原形 の3点セットを確認。",
@@ -276,7 +276,7 @@
       },
       {
         "title": {
-          "zh-TW": "高危雷區 4：V-ing 拼寫錯誤與 won't 拼法",
+          "zh-TW": "高危雷區 4：V-ing 拼字錯誤與 won't 拼法",
           "zh-CN": "高危雷区 4：V-ing 拼写错误与 won't 拼法",
           "en": "Trap 4: -ing spelling errors & \"won't\" contraction",
           "ja": "罠 4：V-ing のスペルミスと won't の形",
@@ -292,14 +292,14 @@
       },
       {
         "title": {
-          "zh-TW": "高危雷區 5：時間與條件從句裡誤加 will（違反主將從現）",
+          "zh-TW": "高危雷區 5：時間與條件子句裡誤加 will（違反主將從現）",
           "zh-CN": "高危雷区 5：时间与条件从句里误加 will（违反主将从现）",
           "en": "Trap 5: Putting \"will\" inside when / if / as soon as clauses",
           "ja": "罠 5：when / if / as soon as 節の中に will を入れてしまう",
           "th": "กับดัก 5: ใส่ will หลัง when / if / as soon as / before / until"
         },
         "detail": {
-          "zh-TW": "❌ I will call you when I will arrive.\n✅ I will call you when I arrive.（主句用未來式，when/if/as soon as/before/until 從句用一般現在時！）",
+          "zh-TW": "❌ I will call you when I will arrive.\n✅ I will call you when I arrive.（主要子句用未來式，when/if/as soon as/before/until 從屬子句用現在簡單式！）",
           "zh-CN": "❌ I will call you when I will arrive.\n✅ I will call you when I arrive.（主句用将来时，when/if/as soon as/before/until 从句用一般现在时！）",
           "en": "❌ I will call you when I will arrive. → ✅ I will call you when I arrive. Use Simple Present in time/condition clauses even when referring to the future.",
           "ja": "❌ when I will arrive → ✅ when I arrive。時・条件の副詞節（when/if/as soon as/before/until）の中では現在形を使います。",
@@ -328,7 +328,7 @@
     {
       "slug": "core-three-usages",
       "title": {
-        "zh-TW": "第 1 關：三大未來用法核心識別",
+        "zh-TW": "第 1 關：三大未來用法核心辨識",
         "zh-CN": "第 1 关：三大将来用法核心识别",
         "en": "Level 1: Core Identification of the 3 Future Forms",
         "ja": "ステージ 1：未来表現3パターンの基本識別",
@@ -385,14 +385,14 @@
     {
       "slug": "forms-negatives-spelling",
       "title": {
-        "zh-TW": "第 4 關：句型結構、否定疑問與拼寫排雷",
+        "zh-TW": "第 4 關：句型結構、否定疑問與拼字排雷",
         "zh-CN": "第 4 关：句型结构、否定疑问与拼写排雷",
         "en": "Level 4: Form, Negatives, Questions & Spelling Traps",
         "ja": "ステージ 4：文構造・否定疑問・スペルの罠対策",
         "th": "ด่านที่ 4: โครงสร้างประโยค ปฏิเสธ คำถาม และกับดักการสะกด"
       },
       "description": {
-        "zh-TW": "專攻漏動詞、won't 縮寫、I don't think...、V-ing 拼寫（coming/planning）以及狀態動詞禁進行式等常見失誤。",
+        "zh-TW": "專攻漏動詞、won't 縮寫、I don't think...、V-ing 拼字（coming/planning）以及狀態動詞禁進行式等常見失誤。",
         "zh-CN": "专攻漏动词、won't 缩写、I don't think...、V-ing 拼写（coming/planning）以及状态动词禁进行时等常见失误。",
         "en": "Fix mechanical errors: missing verbs, won't, natural negation, -ing spelling (coming/planning), and stative verbs.",
         "ja": "動詞の脱落、won't、I don't think...、coming等のスペルミス、状態動詞の進行形NGを一掃します。",
@@ -411,7 +411,7 @@
         "th": "ด่านที่ 5: ขั้นสูง อนุประโยคเวลา/เงื่อนไข และน้ำเสียงพิเศษของอนาคต"
       },
       "description": {
-        "zh-TW": "擴充常考高階用法：when / if / as soon as / until 從句「主將從現」、won't 表拒絕／機器罷工、承諾與禮貌提議。",
+        "zh-TW": "擴充常考高階用法：when / if / as soon as / until 子句「主將從現」、won't 表拒絕／機器罷工、承諾與禮貌提議。",
         "zh-CN": "扩充常考高阶用法：when / if / as soon as / until 从句“主将从现”、won't 表拒绝／机器罢工、承诺与礼貌提议。",
         "en": "Expand into key exam traps: Simple Present in when/if/as soon as clauses, won't for refusal, promises, and Shall we offers.",
         "ja": "when/if/as soon as節の現在形ルール、won't（どうしても〜しない）、約束・Shall weの提案まで網羅。",
@@ -1035,7 +1035,7 @@
         "departs"
       ],
       "explanation": {
-        "zh-TW": "航班起飛時間屬於航空公司固定時刻表，依課本規則用一般現在時 `departs`（主語 `Our flight` 為第三人稱單數，動詞必須加 `-s`，故 `depart` 錯；`will depart` 不符合時刻表首選；`has departed` 表示已經起飛）。",
+        "zh-TW": "航班起飛時間屬於航空公司固定時刻表，依課本規則用現在簡單式 `departs`（主詞 `Our flight` 為第三人稱單數，動詞必須加 `-s`，故 `depart` 錯；`will depart` 不符合時刻表首選；`has departed` 表示已經起飛）。",
         "zh-CN": "航班起飞时间属于航空公司固定时刻表，依课本规则用一般现在时 `departs`（主语 `Our flight` 为第三人称单数，动词必须加 `-s`，故 `depart` 错；`will depart` 不符合时刻表首选；`has departed` 表示已经起飞）。",
         "en": "Airline timetables use Simple Present with 3rd-person singular -s: \"departs\" (not \"depart\", \"will depart\", or past/completed \"has departed\").",
         "ja": "フライトの発着時刻は時刻表なので三単現の現在形 departs を使います（depart は -s 抜け、has departed は出発済み）。",
@@ -1122,7 +1122,7 @@
       "moduleSlug": "core-three-usages",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「我下課後要和 Anna 見面，我的課七點結束。」：",
+        "zh-TW": "請點選下方詞塊，拼出「我下課後要和 Anna 見面，我的課七點結束。」：",
         "zh-CN": "请点击下方词块，拼出“我下课后要和 Anna 见面，我的课七点结束。”：",
         "en": "Arrange the blocks into two natural sentences about meeting Anna after a class that finishes at 7:00:",
         "ja": "下のブロックを並べ替えて「授業のあとにアンナに会う予定です。授業は7時に終わります。」という文を作ってください：",
@@ -1169,7 +1169,7 @@
         "I'm meeting Anna after class. My class ends at 7:00."
       ],
       "explanation": {
-        "zh-TW": "這正是課本表格的經典雙句對比！第一句個人已約定好的行程用現在進行式 `I'm meeting Anna after class.`；第二句固定課表用一般現在時 `My class ends at 7:00.`。",
+        "zh-TW": "這正是課本表格的經典雙句對比！第一句個人已約定好的行程用現在進行式 `I'm meeting Anna after class.`；第二句固定課表用現在簡單式 `My class ends at 7:00.`。",
         "zh-CN": "这正是课本表格的经典双句对比！第一句个人已约定好的行程用现在进行时 `I'm meeting Anna after class.`；第二句固定课表用一般现在时 `My class ends at 7:00.`。",
         "en": "A classic pair from the textbook: Present Continuous for your personal arrangement (\"I'm meeting Anna\") and Simple Present for the fixed schedule (\"My class ends at 7:00\").",
         "ja": "教科書の定番ペア！個人の確定予定は現在進行形（I'm meeting Anna）、授業の終了時刻は現在形（My class ends at 7:00）。",
@@ -1183,7 +1183,7 @@
         "th": "นัดหมาย + ตารางเวลา"
       },
       "tip": {
-        "zh-TW": "「人」約好的行程常用進行式；「課表／交通工具」的時間表用一般現在時。",
+        "zh-TW": "「人」約好的行程常用進行式；「課表／交通工具」的時間表用現在簡單式。",
         "zh-CN": "“人”约好的行程常用进行时；“课表／交通工具”的时间表用一般现在时。",
         "en": "People's arrangements → Present Continuous; classes/transport schedules → Simple Present.",
         "ja": "人の約束＝現在進行形、授業や電車の時刻＝現在形。",
@@ -1198,7 +1198,7 @@
       "moduleSlug": "core-three-usages",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「你下週會出差不在鎮上，但週五就會回來，對吧？」：",
+        "zh-TW": "請點選下方詞塊，拼出「你下週會出差不在鎮上，但週五就會回來，對吧？」：",
         "zh-CN": "请点击下方词块，拼出“你下周会出差不在镇上，但周五就会回来，对吧？”：",
         "en": "Arrange the blocks into a natural question checking someone's upcoming trip and Friday return:",
         "ja": "下のブロックを並べ替えて「町を離れる予定だけど、金曜日には戻ってくるよね？」という文を作ってください：",
@@ -1680,7 +1680,7 @@
       "moduleSlug": "will-vs-going-to",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -1738,7 +1738,7 @@
       "moduleSlug": "will-vs-going-to",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -1796,7 +1796,7 @@
       "moduleSlug": "will-vs-going-to",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -1923,7 +1923,7 @@
         "th": "เติมคำ: be going to สำหรับแผนที่คิดไว้แล้ว"
       },
       "tip": {
-        "zh-TW": "主語是複數 We，搭配 are going to + 原形動詞。",
+        "zh-TW": "主詞是複數 We，搭配 are going to + 原形動詞。",
         "zh-CN": "主语是复数 We，搭配 are going to + 原形动词。",
         "en": "Plural subject \"We\" pairs with \"are going to + base verb\".",
         "ja": "主語が We なので are going to ＋ 原形。",
@@ -1967,7 +1967,7 @@
         "am having"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.1 第一句！A 正在邀請朋友來參加「週五晚上已經計畫安排好的派對」，不是此刻才臨時決定要辦派對，所以不用 `will have`，應用現在進行式 `am having`（或 `am going to have`）。注意 `haveing` 拼寫錯誤（去 e 加 ing → `having`）。",
+        "zh-TW": "課本 Ex.1 第一句！A 正在邀請朋友來參加「週五晚上已經計畫安排好的派對」，不是此刻才臨時決定要辦派對，所以不用 `will have`，應用現在進行式 `am having`（或 `am going to have`）。注意 `haveing` 拼字錯誤（去 e 加 ing → `having`）。",
         "zh-CN": "课本 Ex.1 第一句！A 正在邀请朋友来参加“周五晚上已经计划安排好的派对”，不是此刻才临时决定要办派对，所以不用 `will have`，应用现在进行时 `am having`（或 `am going to have`）。注意 `haveing` 拼写错误（去 e 加 ing → `having`）。",
         "en": "Textbook Ex.1! A has already planned the Friday night party and is inviting B—not deciding on the spot—so Present Continuous \"am having\" fits best (note: drop -e in \"having\", not \"haveing\").",
         "ja": "教科書 Ex.1 の冒頭！金曜夜のパーティーはすでに計画して招待しているので、will ではなく現在進行形の am having（e を取って having）が正解です。",
@@ -2025,7 +2025,7 @@
         "am going"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.1 對話！B 委婉拒絕邀請是因為「週五晚上已經有看籃球賽的確定行程」，用現在進行式 `am going`（比累贅的 `am going to go` 更自然地道！）。",
+        "zh-TW": "課本 Ex.1 對話！B 委婉拒絕邀請是因為「週五晚上已經有看籃球賽的確定行程」，用現在進行式 `am going`（比累贅的 `am going to go` 更自然道地！）。",
         "zh-CN": "课本 Ex.1 对话！B 委婉拒绝邀请是因为“周五晚上已经有看篮球赛的确定行程”，用现在进行时 `am going`（比累赘的 `am going to go` 更自然地道！）。",
         "en": "Textbook Ex.1! B already has a fixed plan for Friday night, so \"am going\" is natural and avoids the clunky \"am going to go\".",
         "ja": "教科書 Ex.1！すでに金曜夜に試合へ行く予定があるため、現在進行形の am going を使います（going to go より自然）。",
@@ -2141,7 +2141,7 @@
         "starts"
       ],
       "explanation": {
-        "zh-TW": "課本 Ex.1 原句！球賽、電影、課程、列車等公開固定賽程／時刻表，按照課本規則（Use the simple present for schedules）應使用一般現在時 `starts`（主語單數加 `-s`）。",
+        "zh-TW": "課本 Ex.1 原句！球賽、電影、課程、列車等公開固定賽程／時刻表，按照課本規則（Use the simple present for schedules）應使用現在簡單式 `starts`（主詞單數加 `-s`）。",
         "zh-CN": "课本 Ex.1 原句！球赛、电影、课程、列车等公开固定赛程／时刻表，按照课本规则（Use the simple present for schedules）应使用一般现在时 `starts`（主语单数加 `-s`）。",
         "en": "Textbook Ex.1! Official game times, movies, classes, and trains follow fixed public schedules, so Simple Present \"starts\" is the textbook-standard form.",
         "ja": "教科書 Ex.1！試合・映画・授業などの公式スケジュールは現在形（starts）を使います。",
@@ -2286,7 +2286,7 @@
       "moduleSlug": "plans-and-schedules",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2344,7 +2344,7 @@
       "moduleSlug": "plans-and-schedules",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2373,7 +2373,7 @@
         "A"
       ],
       "explanation": {
-        "zh-TW": "博物館「每天（every day）」的固定營業時間屬於公開時刻表與規律事實，必須用一般現在時 `closes`（A 項）。D 項漏了單數 `-s`；B 項 `will close` 與 C 項 `is closing` 都不能搭配 `every day` 表示固定營業時間。",
+        "zh-TW": "博物館「每天（every day）」的固定營業時間屬於公開時刻表與規律事實，必須用現在簡單式 `closes`（A 項）。D 項漏了單數 `-s`；B 項 `will close` 與 C 項 `is closing` 都不能搭配 `every day` 表示固定營業時間。",
         "zh-CN": "博物馆“每天（every day）”的固定营业时间属于公开时刻表与规律事实，必须用一般现在时 `closes`（A 项）。D 项漏了单数 `-s`；B 项 `will close` 与 C 项 `is closing` 都不能搭配 `every day` 表示固定营业时间。",
         "en": "Fixed daily opening/closing hours (\"every day\") require Simple Present \"closes\" (A). D misses -s; B (\"will close\") and C (\"is closing\") clash with recurring \"every day\".",
         "ja": "「毎日（every day）」の固定閉館時間には現在形 closes（A）を使います。Dは三単現の -s 抜け、B・Cは every day と合いません。",
@@ -2465,7 +2465,7 @@
         "th": "จากหนังสือ Ex.2 Q5! ลงปฏิทินไว้แล้วจึงใช้ is starting ('s starting) ตามนัดหมาย หรือ starts ตามตารางเวลาก็ถูกต้องทั้งคู่"
       },
       "grammarPoint": {
-        "zh-TW": "行事曆與時刻表並用辨析",
+        "zh-TW": "行事曆與時刻表並用區分",
         "zh-CN": "日历与时刻表并用辨析",
         "en": "Calendar arrangement vs. schedule",
         "ja": "予定表の進行形と時刻表の現在形",
@@ -2487,7 +2487,7 @@
       "moduleSlug": "plans-and-schedules",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「我明天早上飛東京，班機九點十五分起飛。」：",
+        "zh-TW": "請點選下方詞塊，拼出「我明天早上飛東京，班機九點十五分起飛。」：",
         "zh-CN": "请点击下方词块，拼出“我明天早上飞东京，班机九点十五分起飞。”：",
         "en": "Arrange the blocks into two natural sentences contrasting your personal trip and the flight timetable:",
         "ja": "下のブロックを並べ替えて「明日の朝東京へ飛びます。フライトは9時15分発です。」という文を作ってください：",
@@ -2534,7 +2534,7 @@
         "I'm flying to Tokyo tomorrow morning. The flight leaves at 9:15."
       ],
       "explanation": {
-        "zh-TW": "黃金對照！個人的旅遊安排用現在進行式 `I'm flying to Tokyo tomorrow morning.`；航空公司的班機時刻表用一般現在時 `The flight leaves at 9:15.`。",
+        "zh-TW": "黃金對照！個人的旅遊安排用現在進行式 `I'm flying to Tokyo tomorrow morning.`；航空公司的班機時刻表用現在簡單式 `The flight leaves at 9:15.`。",
         "zh-CN": "黄金对照！个人的旅游安排用现在进行时 `I'm flying to Tokyo tomorrow morning.`；航空公司的班机时刻表用一般现在时 `The flight leaves at 9:15.`。",
         "en": "A textbook contrast: your personal booked trip uses Present Continuous (\"I'm flying to Tokyo tomorrow morning\"), while the airline timetable uses Simple Present (\"The flight leaves at 9:15\").",
         "ja": "黄金の対比！個人の旅行予定は現在進行形（I'm flying...）、フライト時刻は現在形（The flight leaves...）。",
@@ -2548,7 +2548,7 @@
         "th": "แผนบินส่วนตัว + ตารางสายการบิน"
       },
       "tip": {
-        "zh-TW": "主語是「我（人）」→ I'm flying；主語是「班機（時刻表）」→ The flight leaves。",
+        "zh-TW": "主詞是「我（人）」→ I'm flying；主詞是「班機（時刻表）」→ The flight leaves。",
         "zh-CN": "主语是“我（人）”→ I'm flying；主语是“班机（时刻表）”→ The flight leaves。",
         "en": "Subject = person → I'm flying; subject = flight/train → leaves.",
         "ja": "主語が「人」なら I'm flying、「便・電車」なら leaves！",
@@ -2563,7 +2563,7 @@
       "moduleSlug": "plans-and-schedules",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「我其實週五晚上要去看籃球賽，但賽後我會過去找你。」：",
+        "zh-TW": "請點選下方詞塊，拼出「我其實週五晚上要去看籃球賽，但賽後我會過去找你。」：",
         "zh-CN": "请点击下方词块，拼出“我其实周五晚上要去看篮球赛，但赛后我会过去找你。”：",
         "en": "Arrange the blocks into one sentence combining a fixed Friday plan with a fresh decision to stop by afterward:",
         "ja": "下のブロックを並べ替えて「金曜夜はバスケットボールの試合に行く予定だけど、試合後に行くよ。」という文を作ってください：",
@@ -2624,7 +2624,7 @@
         "th": "แผนเดิม + การตัดสินใจใหม่"
       },
       "tip": {
-        "zh-TW": "注意並列句兩個獨立主句中間用 \", but\" 連接。",
+        "zh-TW": "注意並列句兩個獨立子句中間用 \", but\" 連接。",
         "zh-CN": "注意并列句两个独立主句中间用 \", but\" 连接。",
         "en": "Two independent clauses joined by \", but\".",
         "ja": "2つの独立節は「, but」でつなぎます。",
@@ -2639,7 +2639,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2668,14 +2668,14 @@
         "B"
       ],
       "explanation": {
-        "zh-TW": "原句同時踩了兩個雷：① `comeing` 拼寫錯（以不發音 e 結尾要去 e 加 ing → `coming`）；② 聽到對方回答後說「Great! So...」是臨時決定，應用 `will come`（B 項）。A 項 `will` 後不能加 `-ing`；D 項漏了 `am`。",
+        "zh-TW": "原句同時踩了兩個雷：① `comeing` 拼字錯（以不發音 e 結尾要去 e 加 ing → `coming`）；② 聽到對方回答後說「Great! So...」是臨時決定，應用 `will come`（B 項）。A 項 `will` 後不能加 `-ing`；D 項漏了 `am`。",
         "zh-CN": "原句同时踩了两个雷：① `comeing` 拼写错（以不发音 e 结尾要去 e 加 ing → `coming`）；② 听到对方回答后说“Great! So...”是临时决定，应用 `will come`（B 项）。A 项 `will` 后不能加 `-ing`；D 项漏了 `am`。",
         "en": "The original makes two real errors: misspelling \"coming\" as \"comeing\" AND using Present Continuous for a spontaneous decision (\"Great! So...\"). B fixes both with \"will come\".",
         "ja": "元の文は①comeing（正しくは coming）のスペルミス、②「Great! So...」はその場の決定なのに進行形を使っている、の2重ミス。Bが正解です。",
         "th": "ประโยคเดิมพลาด 2 จุด: สะกด comeing ผิด (ต้องเป็น coming) และใช้ Continuous กับการตัดสินใจฉับพลัน (\"Great! So...\") ข้อ B แก้ถูกต้องครบถ้วน"
       },
       "grammarPoint": {
-        "zh-TW": "拼寫 + 臨時決定雙重排雷",
+        "zh-TW": "拼字 + 臨時決定雙重排雷",
         "zh-CN": "拼写 + 临时决定双重排雷",
         "en": "Spelling + instant decision fix",
         "ja": "スペル＋即決のダブル修正",
@@ -2697,7 +2697,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2726,7 +2726,7 @@
         "A"
       ],
       "explanation": {
-        "zh-TW": "`will not` 的正確縮寫是 **`won't`**（絕不是 `willn't`！），而且情態助動詞 `will / won't` 後面無論主語是不是第三人稱單數，永遠接**原形動詞**（`go`，絕不能加 `-s` 或 `to`）。",
+        "zh-TW": "`will not` 的正確縮寫是 **`won't`**（絕不是 `willn't`！），而且情態助動詞 `will / won't` 後面無論主詞是不是第三人稱單數，永遠接**原形動詞**（`go`，絕不能加 `-s` 或 `to`）。",
         "zh-CN": "`will not` 的正确缩写是 **`won't`**（绝不是 `willn't`！），而且情态助动词 `will / won't` 后面无论主语是不是第三人称单数，永远接**原形动词**（`go`，绝不能加 `-s` 或 `to`）。",
         "en": "The contraction of \"will not\" is \"won't\" (never \"willn't\"), and modal \"will / won't\" is ALWAYS followed by the base verb (\"go\", never \"goes\" or \"to go\").",
         "ja": "will not の短縮形は won't（❌ willn't）。さらに助動詞の後ろは三単現でも必ず動詞原形（go）です。",
@@ -2755,7 +2755,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2813,7 +2813,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -2842,7 +2842,7 @@
         "D"
       ],
       "explanation": {
-        "zh-TW": "`will` 本身就是助動詞，形成疑問句時直接把 `Will` 移到主語前面（`Will you join...?`），絕不能在前面多加 `Are` 或 `Do`！B 項漏了 `to`；A 項 `will` 後多加了 `to`。",
+        "zh-TW": "`will` 本身就是助動詞，形成疑問句時直接把 `Will` 移到主詞前面（`Will you join...?`），絕不能在前面多加 `Are` 或 `Do`！B 項漏了 `to`；A 項 `will` 後多加了 `to`。",
         "zh-CN": "`will` 本身就是助动词，形成疑问句时直接把 `Will` 移到主语前面（`Will you join...?`），绝不能在前面多加 `Are` 或 `Do`！B 项漏了 `to`；A 项 `will` 后多加了 `to`。",
         "en": "\"Will\" is already an auxiliary verb, so invert it directly (\"Will you join...?\", D)—never add \"Are\" or \"Do\".",
         "ja": "will は助動詞なので、疑問文はそのまま主語の前に出して Will you join...?（D）。Are や Do を足してはいけません。",
@@ -2871,14 +2871,14 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出時態與語法完全正確的一句：",
+        "zh-TW": "選出時態與文法完全正確的一句：",
         "zh-CN": "选出时态与语法完全正确的一句：",
         "en": "Choose the sentence that is completely correct in tense and grammar:",
         "ja": "時制と文法が完全に正しい文を選んでください：",
         "th": "เลือกประโยคที่ถูกต้องทั้งกาลและไวยากรณ์:"
       },
       "contextSentence": {
-        "zh-TW": "情境：你想自然地道地表達「我想這場比賽九點以前不會結束」。",
+        "zh-TW": "情境：你想自然道地地表達「我想這場比賽九點以前不會結束」。",
         "zh-CN": "情境：你想自然地道地表达“我想这场比赛九点以前不会结束”。",
         "en": "Scenario: Expressing naturally that you do not think the game will finish before 9:00.",
         "ja": "場面：「試合は9時前には終わらないと思う」と自然に伝える。",
@@ -2920,7 +2920,7 @@
         "th": "การปฏิเสธอย่างเป็นธรรมชาติ: I don't think ... will ..."
       },
       "tip": {
-        "zh-TW": "想說「我覺得不會下雨」，最地道說法是：I don't think it will rain!（別寫雙重否定！）",
+        "zh-TW": "想說「我覺得不會下雨」，最道地說法是：I don't think it will rain!（別寫雙重否定！）",
         "zh-CN": "想说“我觉得不会下雨”，最地道说法是：I don't think it will rain!（别写双重否定！）",
         "en": "Say \"I don't think it will rain\" (NOT \"I don't think it won't rain\").",
         "ja": "「雨が降らないと思う」＝ I don't think it will rain!",
@@ -2935,7 +2935,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "single_choice",
       "prompt": {
-        "zh-TW": "選出時態與語法完全正確的一句：",
+        "zh-TW": "選出時態與文法完全正確的一句：",
         "zh-CN": "选出时态与语法完全正确的一句：",
         "en": "Choose the sentence that is completely correct in tense and grammar:",
         "ja": "時制と文法が完全に正しい文を選んでください：",
@@ -2970,7 +2970,7 @@
         "A"
       ],
       "explanation": {
-        "zh-TW": "A 項完全正確：`What are you going to do...?`（be 動詞倒裝在 you 之前）+ `What time does the train leave?`（一般現在時時刻表疑問句用 `does + 原形動詞 leave`）。D 項沒倒裝；C 項漏 `to` 且誤用 `is leave`；B 項混用 `will` 與 `going to` 且 `does` 後多加 `-s`。",
+        "zh-TW": "A 項完全正確：`What are you going to do...?`（be 動詞倒裝在 you 之前）+ `What time does the train leave?`（現在簡單式時刻表疑問句用 `does + 原形動詞 leave`）。D 項沒倒裝；C 項漏 `to` 且誤用 `is leave`；B 項混用 `will` 與 `going to` 且 `does` 後多加 `-s`。",
         "zh-CN": "A 项完全正确：`What are you going to do...?`（be 动词倒装在 you 之前）+ `What time does the train leave?`（一般现在时时刻表疑问句用 `does + 原形动词 leave`）。D 项没倒装；C 项漏 `to` 且误用 `is leave`；B 项混用 `will` 与 `going to` 且 `does` 后多加 `-s`。",
         "en": "A gets both question structures right: \"What are you going to do...?\" and Simple Present schedule question \"What time does the train leave?\" (base verb after \"does\").",
         "ja": "Aのみ両方の疑問文が完璧です。be動詞の倒置（are you going to do）と、does の後ろの原形（does the train leave）。",
@@ -3063,7 +3063,7 @@
         "th": "เตรียมการทุกอย่างพร้อมแล้วสำหรับวันเสาร์นี้ จึงเติม are having (ตัด e ก่อนเติม ing!) หรือ are going to have ก็ถูกต้อง"
       },
       "grammarPoint": {
-        "zh-TW": "V-ing 去 e 拼寫：having",
+        "zh-TW": "V-ing 去 e 拼字：having",
         "zh-CN": "V-ing 去 e 拼写：having",
         "en": "-ing spelling: having",
         "ja": "V-ing のスペル：having",
@@ -3194,7 +3194,7 @@
         "th": "ยืนยันกับ Maya เรียบร้อยแล้วสำหรับพรุ่งนี้เช้า ใช้ is coming (ตัด e ออก ไม่ใช่ comeing!) หรือ is going to come"
       },
       "grammarPoint": {
-        "zh-TW": "V-ing 拼寫實戰：coming",
+        "zh-TW": "V-ing 拼字實戰：coming",
         "zh-CN": "V-ing 拼写实战：coming",
         "en": "Spelling check: coming",
         "ja": "スペル実践：coming",
@@ -3216,7 +3216,7 @@
       "moduleSlug": "forms-negatives-spelling",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出疑問句「你下週六打算邀請誰來參加派對？」：",
+        "zh-TW": "請點選下方詞塊，拼出疑問句「你下週六打算邀請誰來參加派對？」：",
         "zh-CN": "请点击下方词块，拼出疑问句“你下周六打算邀请谁来参加派对？”：",
         "en": "Arrange the blocks into a natural question asking whom someone plans to invite to Saturday's party:",
         "ja": "下のブロックを並べ替えて「来週の土曜のパーティーには誰を招待する予定ですか？」という疑問文を作ってください：",
@@ -3267,7 +3267,7 @@
         "Who are you going to invite to the party next Saturday?"
       ],
       "explanation": {
-        "zh-TW": "特殊疑問句正確語序：`疑問詞 (Who) + be 動詞 (are) + 主語 (you) + going to + 原形動詞 (invite) + 其他成分`。",
+        "zh-TW": "特殊疑問句正確語序：`疑問詞 (Who) + be 動詞 (are) + 主詞 (you) + going to + 原形動詞 (invite) + 其他成分`。",
         "zh-CN": "特殊疑问句正确语序：`疑问词 (Who) + be 动词 (are) + 主语 (you) + going to + 原形动词 (invite) + 其他成分`。",
         "en": "Correct Wh- question order: Who + are + you + going to + base verb (invite) + rest of sentence.",
         "ja": "疑問詞＋be動詞＋主語＋going to＋動詞原形 の語順：Who are you going to invite to the party next Saturday?",
@@ -3281,7 +3281,7 @@
         "th": "ลำดับคำถาม Be going to"
       },
       "tip": {
-        "zh-TW": "疑問句一定要把 be 動詞（am/is/are）放到主語前面！",
+        "zh-TW": "疑問句一定要把 be 動詞（am/is/are）放到主詞前面！",
         "zh-CN": "疑问句一定要把 be 动词（am/is/are）放到主语前面！",
         "en": "Always invert \"be\" before the subject in questions: \"Who are you going to...\"",
         "ja": "疑問文では必ず be動詞を主語の前に！",
@@ -3325,14 +3325,14 @@
         "lands"
       ],
       "explanation": {
-        "zh-TW": "經典「主將從現」考點！主句用未來式（`I will text you`），但在 `as soon as` 引導的時間狀語從句裡，即使指還沒發生的未來，也必須用**一般現在時** `lands`（單數主語 `my plane` 加 `-s`），絕不可用 `will land`！",
+        "zh-TW": "經典「主將從現」考點！主要子句用未來式（`I will text you`），但在 `as soon as` 引導的時間副詞子句裡，即使指還沒發生的未來，也必須用**現在簡單式** `lands`（單數主詞 `my plane` 加 `-s`），絕不可用 `will land`！",
         "zh-CN": "经典“主将从现”考点！主句用将来时（`I will text you`），但在 `as soon as` 引导的时间状语从句里，即使指还没发生的将来，也必须用**一般现在时** `lands`（单数主语 `my plane` 加 `-s`），绝不可用 `will land`！",
         "en": "Time clause rule! After \"as soon as\", use Simple Present (\"lands\") even when referring to the future—never \"will land\".",
         "ja": "「時・条件の副詞節は現在形」の鉄則！as soon as の中では未来のことでも現在形（lands）を使い、will は不可。",
         "th": "กฎสำคัญของอนุประโยคเวลา! หลัง as soon as ห้ามใช้ will แม้จะเป็นเรื่องอนาคต ให้ใช้ Simple Present (lands)"
       },
       "grammarPoint": {
-        "zh-TW": "時間從句「主將從現」：as soon as",
+        "zh-TW": "時間從屬子句「主將從現」：as soon as",
         "zh-CN": "时间从句“主将从现”：as soon as",
         "en": "Time clause: Present for future",
         "ja": "時の副詞節：as soon as ＋ 現在形",
@@ -3383,21 +3383,21 @@
         "rains"
       ],
       "explanation": {
-        "zh-TW": "第一類條件句「主將從現」：`if` 引導的條件從句不能用 `will`，要用一般現在時 `rains`（搭配主句 `we'll move`）。",
+        "zh-TW": "第一類條件句「主將從現」：`if` 引導的條件從屬子句不能用 `will`，要用現在簡單式 `rains`（搭配主要子句 `we'll move`）。",
         "zh-CN": "第一类条件句“主将从现”：`if` 引导的条件从句不能用 `will`，要用一般现在时 `rains`（搭配主句 `we'll move`）。",
         "en": "First conditional rule: use Simple Present (\"rains\") inside the \"if\" clause and \"will\" in the main clause.",
         "ja": "条件の if 節の中は未来のことでも現在形（rains）を使います（主節は will）。",
         "th": "เงื่อนไขแบบที่ 1: ในประโยค if ห้ามใช้ will ต้องใช้ Simple Present (rains) คู่กับประโยคหลักที่ใช้ will"
       },
       "grammarPoint": {
-        "zh-TW": "條件從句「主將從現」：if",
+        "zh-TW": "條件從屬子句「主將從現」：if",
         "zh-CN": "条件从句“主将从现”：if",
         "en": "Condition clause: if + Simple Present",
         "ja": "条件節：if ＋ 現在形",
         "th": "อนุประโยคเงื่อนไข: if + Present Simple"
       },
       "tip": {
-        "zh-TW": "看到 tomorrow 別被騙！只要在 if / when 從句裡，依然用一般現在時！",
+        "zh-TW": "看到 tomorrow 別被騙！只要在 if / when 從屬子句裡，依然用現在簡單式！",
         "zh-CN": "看到 tomorrow 别被骗！只要在 if / when 从句里，依然用一般现在时！",
         "en": "Don't let \"tomorrow\" fool you—inside an \"if\" or \"when\" clause, still use Simple Present!",
         "ja": "tomorrow があっても if / when 節の中なら現在形！",
@@ -3586,7 +3586,7 @@
       "moduleSlug": "time-clauses-and-nuances",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -3615,21 +3615,21 @@
         "C"
       ],
       "explanation": {
-        "zh-TW": "`until` 引導時間狀語從句，必須遵守「主將從現」：主句 `We will wait` 用未來式，從句 `until the last train arrives` 用一般現在時（單數加 `-s`）。B 項主從句顛倒了！",
+        "zh-TW": "`until` 引導時間副詞子句，必須遵守「主將從現」：主要子句 `We will wait` 用未來式，從屬子句 `until the last train arrives` 用現在簡單式（單數加 `-s`）。B 項主、從屬子句顛倒了！",
         "zh-CN": "`until` 引导时间状语从句，必须遵守“主将从现”：主句 `We will wait` 用将来时，从句 `until the last train arrives` 用一般现在时（单数加 `-s`）。B 项主从句颠倒了！",
         "en": "After \"until\", drop \"will\" and use Simple Present (\"arrives\", C). Note B reverses the rule by putting \"will\" in the wrong clause!",
         "ja": "until 節の中では現在形（arrives）を使い、主節に will を使います（C）。Bは主節と従属節が逆！",
         "th": "หลัง until ต้องใช้ Simple Present (arrives) และใช้ will ในประโยคหลัก (ข้อ C) ส่วนข้อ B สลับที่กันผิด"
       },
       "grammarPoint": {
-        "zh-TW": "主將從現：until 從句",
+        "zh-TW": "主將從現：until 從屬子句",
         "zh-CN": "主将从现：until 从句",
         "en": "Time clause: until + Simple Present",
         "ja": "時の副詞節：until ＋ 現在形",
         "th": "อนุประโยคเวลา: until + Present Simple"
       },
       "tip": {
-        "zh-TW": "別把主從句搞反！「主句」用 will，「when/if/until 從句」用現在式！",
+        "zh-TW": "別把主、從屬子句搞反！「主要子句」用 will，「when/if/until 從屬子句」用現在式！",
         "zh-CN": "别把主从句搞反！“主句”用 will，“when/if/until 从句”用现在式！",
         "en": "Main clause = will; time/condition clause (after when/if/until) = Simple Present.",
         "ja": "主節＝will、従属節（when/if/until の後）＝現在形！",
@@ -3644,7 +3644,7 @@
       "moduleSlug": "time-clauses-and-nuances",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -3673,21 +3673,21 @@
         "D"
       ],
       "explanation": {
-        "zh-TW": "即使 `Before` 從句放在句首，也一樣適用「主將從現」：從句去掉 `will` 改成第三人稱單數現在式 `Before she leaves...`，主句維持 `she will turn off...`（D 項）。",
+        "zh-TW": "即使 `Before` 從屬子句放在句首，也一樣適用「主將從現」：從屬子句去掉 `will` 改成第三人稱單數現在式 `Before she leaves...`，主要子句維持 `she will turn off...`（D 項）。",
         "zh-CN": "即使 `Before` 从句放在句首，也一样适用“主将从现”：从句去掉 `will` 改成第三人称单数现在时 `Before she leaves...`，主句维持 `she will turn off...`（D 项）。",
         "en": "Even when the \"before\" clause comes first, it still takes Simple Present (\"Before she leaves\", D), while the main clause takes \"will\".",
         "ja": "Before 節が文頭に来てもルールは同じ。従属節を現在形（Before she leaves）にして主節に will を置きます（D）。",
         "th": "แม้ประโยค Before จะอยู่ต้นประโยค ก็ยังต้องใช้ Present Simple (Before she leaves) และใช้ will ในประโยคหลัก (ข้อ D)"
       },
       "grammarPoint": {
-        "zh-TW": "句首時間從句：Before + 現在式",
+        "zh-TW": "句首時間從屬子句：Before + 現在式",
         "zh-CN": "句首时间从句：Before + 现在时",
         "en": "Fronted time clause: Before + Present",
         "ja": "文頭の時の副詞節：Before ＋ 現在形",
         "th": "อนุประโยคเวลาต้นประโยค: Before + Present"
       },
       "tip": {
-        "zh-TW": "不管時間從句在句首還是句尾，緊跟在 when/before/after/if 後面的動詞都不用 will！",
+        "zh-TW": "不管時間從屬子句在句首還是句尾，緊跟在 when/before/after/if 後面的動詞都不用 will！",
         "zh-CN": "不管时间从句在句首还是句尾，紧跟在 when/before/after/if 后面的动词都不用 will！",
         "en": "Front or back, the clause right after when/before/after/if NEVER takes \"will\".",
         "ja": "文頭でも文末でも、when/before/after/if 節の中は常に現在形！",
@@ -3702,7 +3702,7 @@
       "moduleSlug": "time-clauses-and-nuances",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -3731,14 +3731,14 @@
         "B"
       ],
       "explanation": {
-        "zh-TW": "高階綜合雷區（一次藏三個考點）！① `know` 是狀態動詞不能寫 `I'm not knowing`，改 `I don't know`；② 這裡的 `if` 意為「**是否**」（引導賓語從句，不是條件「如果」），因此 `if he will join us` 的 `will` 是**完全正確**的！③ 聽完才立刻決定打電話，用 `I'll call him now`（而且 `going to calling` 語法錯）。",
+        "zh-TW": "高階綜合雷區（一次藏三個考點）！① `know` 是狀態動詞不能寫 `I'm not knowing`，改 `I don't know`；② 這裡的 `if` 意為「**是否**」（引導名詞子句，不是條件「如果」），因此 `if he will join us` 的 `will` 是**完全正確**的！③ 聽完才立刻決定打電話，用 `I'll call him now`（而且 `going to calling` 文法錯）。",
         "zh-CN": "高阶综合雷区（一次藏三个考点）！① `know` 是状态动词不能写 `I'm not knowing`，改 `I don't know`；② 这里的 `if` 意为“**是否**”（引导宾语从句，不是条件“如果”），因此 `if he will join us` 的 `will` 是**完全正确**的！③ 听完才立刻决定打电话，用 `I'll call him now`（而且 `going to calling` 语法错）。",
         "en": "Advanced 3-in-1 fix! (1) Stative \"know\" → \"I don't know\"; (2) here \"if\" means \"whether\" (noun clause, NOT a condition!), so \"if he will join us\" is CORRECT; (3) instant decision right now → \"I'll call him now\" (B).",
         "ja": "上級3重ポイント！①knowは状態動詞なので I don't know、②ここの if は「〜かどうか」（名詞節）なので will join が正解、③今すぐ電話するのは即決の I'll call（B）。",
         "th": "จุดขั้นสูง 3 ต่อ! (1) know เป็นกริยาบอกสภาพใช้ I don't know (2) if ในที่นี้แปลว่า \"หรือไม่\" (นามานุประโยค ไม่ใช่เงื่อนไข) จึงใช้ will join ได้! (3) เพิ่งตัดสินใจโทรตอนนี้ใช้ I'll call (ข้อ B)"
       },
       "grammarPoint": {
-        "zh-TW": "高階辨析：if（是否）可用 will！",
+        "zh-TW": "高階區分：if（是否）可用 will！",
         "zh-CN": "高阶辨析：if（是否）可用 will！",
         "en": "Nuance: \"if\" (= whether) CAN take will",
         "ja": "発展：if（〜かどうか）の中は will OK！",
@@ -3760,7 +3760,7 @@
       "moduleSlug": "time-clauses-and-nuances",
       "type": "fill_blank",
       "prompt": {
-        "zh-TW": "根據語法規則，用動詞 finish 的正確形式填入空格：",
+        "zh-TW": "根據文法規則，用動詞 finish 的正確形式填入空格：",
         "zh-CN": "根据语法规则，用动词 finish 的正确形式填入空格：",
         "en": "Fill in the blank with the grammatically right form of \"finish\":",
         "ja": "文法ルールに従って、動詞 finish の正しい形を空欄に入力してください：",
@@ -3772,14 +3772,14 @@
         "finishes"
       ],
       "explanation": {
-        "zh-TW": "`Once`（一旦……）與 `when / as soon as` 一樣引導時間從句，適用「主將從現」！主語 `Mia` 是第三人稱單數，`finish` 加 `-es` → `finishes`。",
+        "zh-TW": "`Once`（一旦……）與 `when / as soon as` 一樣引導時間從屬子句，適用「主將從現」！主詞 `Mia` 是第三人稱單數，`finish` 加 `-es` → `finishes`。",
         "zh-CN": "`Once`（一旦……）与 `when / as soon as` 一样引导时间从句，适用“主将从现”！主语 `Mia` 是第三人称单数，`finish` 加 `-es` → `finishes`。",
         "en": "\"Once\" introduces a future time clause, so use Simple Present: singular \"Mia\" → \"finishes\".",
         "ja": "Once（いったん〜すると）も時の副詞節を導くため現在形を使います。Mia は三人称単数なので finishes。",
         "th": "Once เชื่อมอนุประโยคบอกเวลาเช่นเดียวกับ when / as soon as จึงใช้ Simple Present: Mia เอกพจน์เติม -es เป็น finishes"
       },
       "grammarPoint": {
-        "zh-TW": "時間從句：Once + 現在式",
+        "zh-TW": "時間從屬子句：Once + 現在式",
         "zh-CN": "时间从句：Once + 现在时",
         "en": "Time clause: Once + Simple Present",
         "ja": "時の副詞節：Once ＋ 現在形",
@@ -3858,7 +3858,7 @@
         "As soon as I get home, I'll call you."
       ],
       "explanation": {
-        "zh-TW": "標準寫法：`I'll call you as soon as I get home.` 或 `As soon as I get home, I'll call you.`。重點有二：① `as soon as` 後用現在式 `get`，絕不加 `will`；② 從句在前加逗號，主句在前不加逗號！",
+        "zh-TW": "標準寫法：`I'll call you as soon as I get home.` 或 `As soon as I get home, I'll call you.`。重點有二：① `as soon as` 後用現在式 `get`，絕不加 `will`；② 從屬子句在前加逗號，主要子句在前不加逗號！",
         "zh-CN": "标准写法：`I'll call you as soon as I get home.` 或 `As soon as I get home, I'll call you.`。重点有二：① `as soon as` 后用现在时 `get`，绝不加 `will`；② 从句在前加逗号，主句在前不加逗号！",
         "en": "Model answers: \"I'll call you as soon as I get home.\" or \"As soon as I get home, I'll call you.\" Keep Simple Present (\"get\") after \"as soon as\" and follow the comma rule.",
         "ja": "解答例：I'll call you as soon as I get home.／As soon as I get home, I'll call you.。as soon as の後は現在形、文頭ならカンマ！",
@@ -3872,7 +3872,7 @@
         "th": "การเขียน: as soon as + Present"
       },
       "tip": {
-        "zh-TW": "記得順便運用複雜句學過的逗號鐵律：從句放句首才加逗號！",
+        "zh-TW": "記得順便運用複雜句學過的逗號鐵律：從屬子句放句首才加逗號！",
         "zh-CN": "记得顺便运用复杂句学过的逗号铁律：从句放句首才加逗号！",
         "en": "Combine both skills: Simple Present in the time clause + comma only when the clause comes first!",
         "ja": "複文のカンマルール（従属節が先ならカンマ）も一緒に活用！",
@@ -3902,7 +3902,7 @@
         "We'll stay inside if it rains tomorrow."
       ],
       "explanation": {
-        "zh-TW": "標準寫法：`If it rains tomorrow, we will stay inside.` 或 `We will stay inside if it rains tomorrow.`。`if` 從句維持一般現在時 `rains`（不可寫 `will rain`），主句用 `will stay`。",
+        "zh-TW": "標準寫法：`If it rains tomorrow, we will stay inside.` 或 `We will stay inside if it rains tomorrow.`。`if` 從屬子句維持現在簡單式 `rains`（不可寫 `will rain`），主要子句用 `will stay`。",
         "zh-CN": "标准写法：`If it rains tomorrow, we will stay inside.` 或 `We will stay inside if it rains tomorrow.`。`if` 从句维持一般现在时 `rains`（不可写 `will rain`），主句用 `will stay`。",
         "en": "Keep Simple Present (\"rains\") inside the \"if\" clause and \"will stay\" in the main clause; add a comma only when the \"if\" clause comes first.",
         "ja": "if 節は現在形（rains）、主節は will stay。if 節が文頭に来るときはカンマを入れます。",
@@ -4134,7 +4134,7 @@
         "ends / am having"
       ],
       "explanation": {
-        "zh-TW": "雙空格精準配合！第一空「研討會 7:30 結束」是固定日程表 → 一般現在時 `ends`；第二空「八點已和指導教授約好共進晚餐」是個人已敲定行程 → 現在進行式 `am having`。",
+        "zh-TW": "雙空格精準配合！第一空「研討會 7:30 結束」是固定日程表 → 現在簡單式 `ends`；第二空「八點已和指導教授約好共進晚餐」是個人已敲定行程 → 現在進行式 `am having`。",
         "zh-CN": "双空格精准配合！第一空“研讨会 7:30 结束”是固定日程表 → 一般现在时 `ends`；第二空“八点已和指导教授约好共进晚餐”是个人已敲定行程 → 现在进行时 `am having`。",
         "en": "Double-blank precision: fixed seminar schedule → Simple Present \"ends\"; confirmed dinner appointment with your advisor at 8:00 → Present Continuous \"am having\".",
         "ja": "2つの空欄の完璧な使い分け！セミナーの終了時刻（スケジュール）＝ends、教授との約束の夕食（確定予定）＝am having。",
@@ -4148,7 +4148,7 @@
         "th": "จับคู่ตารางเวลา + นัดหมายส่วนตัว"
       },
       "tip": {
-        "zh-TW": "雙空格題先分別判斷每個分句的「主語性質」與「是否為時刻表／已約好／臨時決定」。",
+        "zh-TW": "雙空格題先分別判斷每個分句的「主詞性質」與「是否為時刻表／已約好／臨時決定」。",
         "zh-CN": "双空格题先分别判断每个分句的“主语性质”与“是否为时刻表／已约好／临时决定”。",
         "en": "Solve double-blank questions clause by clause: timetable vs. personal arrangement.",
         "ja": "空欄が2つあるときは節ごとに「時刻表か・確定予定か」を分けて判断！",
@@ -4163,7 +4163,7 @@
       "moduleSlug": "real-world-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -4192,21 +4192,21 @@
         "B"
       ],
       "explanation": {
-        "zh-TW": "一次修復兩個經典錯誤！① 飯店已經訂好（already booked）+ 明確時間（next weekend）→ 改用現在進行式 `we are staying`；② `when` 引導時間從句適用「主將從現」→ 去掉 `will`，改用一般現在時 `when the festival begins`（B 項）！",
+        "zh-TW": "一次修復兩個經典錯誤！① 飯店已經訂好（already booked）+ 明確時間（next weekend）→ 改用現在進行式 `we are staying`；② `when` 引導時間從屬子句適用「主將從現」→ 去掉 `will`，改用現在簡單式 `when the festival begins`（B 項）！",
         "zh-CN": "一次修复两个经典错误！① 酒店已经订好（already booked）+ 明确时间（next weekend）→ 改用现在进行时 `we are staying`；② `when` 引导时间从句适用“主将从现”→ 去掉 `will`，改用一般现在时 `when the festival begins`（B 项）！",
         "en": "Fixes two classic traps at once: (1) booked hotel for next weekend → Present Continuous \"are staying\"; (2) time clause after \"when\" → Simple Present \"begins\" (B).",
         "ja": "2つの定番ミスを一挙修正！①ホテル予約済み＋来週末＝are staying、②when節の中は現在形＝begins（B）。",
         "th": "แก้สองจุดฮิตพร้อมกัน: (1) จองโรงแรมไว้แล้วสำหรับสุดสัปดาห์หน้า = are staying (2) ในประโยค when ห้ามใช้ will ต้องเป็น begins (ข้อ B)"
       },
       "grammarPoint": {
-        "zh-TW": "已訂房進行式 + when 從句主將從現",
+        "zh-TW": "已訂房進行式 + when 從屬子句主將從現",
         "zh-CN": "已订房进行时 + when 从句主将从现",
         "en": "Booked stay + when time clause",
         "ja": "予約済み進行形＋when節現在形",
         "th": "การจองที่พัก + อนุประโยค when"
       },
       "tip": {
-        "zh-TW": "檢查長句子時，從頭到尾掃過每一個動詞：先看主句時態，再看從句有沒有誤加 will！",
+        "zh-TW": "檢查長句子時，從頭到尾掃過每一個動詞：先看主要子句時態，再看從屬子句有沒有誤加 will！",
         "zh-CN": "检查长句子时，从头到尾扫过每一个动词：先看主句时态，再看从句有没有误加 will！",
         "en": "Scan every verb in long sentences: check main clause form first, then check time clauses for stray \"will\".",
         "ja": "長い文は動詞ごとにチェック：主節の形→従属節に will が混ざっていないか！",
@@ -4221,7 +4221,7 @@
       "moduleSlug": "real-world-mastery",
       "type": "error_correction",
       "prompt": {
-        "zh-TW": "下面這句話在時態選擇、句型結構或拼寫上有錯誤，請選出修改後完全正確的一句：",
+        "zh-TW": "下面這句話在時態選擇、句型結構或拼字上有錯誤，請選出修改後完全正確的一句：",
         "zh-CN": "下面这句话在时态选择、句型结构或拼写上有错误，请选出修改后完全正确的一句：",
         "en": "The sentence below has an error in tense choice, structure, or spelling. Choose the correct revision:",
         "ja": "下の文には時制の選択・文構造・スペルの誤りがあります。正しく直した文を選んでください：",
@@ -4291,7 +4291,7 @@
         "leaves"
       ],
       "explanation": {
-        "zh-TW": "高鐵／快車的準點發車時刻屬於公開固定時刻表，主語 `the express train` 為單數，填入一般現在時 `leaves`。",
+        "zh-TW": "高鐵／快車的準點發車時刻屬於公開固定時刻表，主詞 `the express train` 為單數，填入現在簡單式 `leaves`。",
         "zh-CN": "高铁／快车的准点发车时刻属于公开固定时刻表，主语 `the express train` 为单数，填入一般现在时 `leaves`。",
         "en": "Fixed train timetable → Simple Present with 3rd-person singular -s: \"leaves\".",
         "ja": "特急列車の固定発車時刻なので、三単現の現在形 leaves が正解です。",
@@ -4305,7 +4305,7 @@
         "th": "เติมคำ: ตารางเวลารถไฟ"
       },
       "tip": {
-        "zh-TW": "看到 \"at 7:20 sharp\" + 火車／班機／課表 → 毫不猶豫用一般現在時！",
+        "zh-TW": "看到 \"at 7:20 sharp\" + 火車／班機／課表 → 毫不猶豫用現在簡單式！",
         "zh-CN": "看到 \"at 7:20 sharp\" + 火车／班机／课表 → 毫不犹豫用一般现在时！",
         "en": "Train/flight/class + exact clock time → Simple Present.",
         "ja": "列車・飛行機・授業＋正確な時刻＝現在形！",
@@ -4362,7 +4362,7 @@
       "moduleSlug": "real-world-mastery",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「看看那些烏雲，在我們到家之前恐怕就要下雨了。」：",
+        "zh-TW": "請點選下方詞塊，拼出「看看那些烏雲，在我們到家之前恐怕就要下雨了。」：",
         "zh-CN": "请点击下方词块，拼出“看看那些乌云，在我们到家之前恐怕就要下雨了。”：",
         "en": "Arrange the blocks into a sentence making an evidence-based prediction before getting home:",
         "ja": "下のブロックを並べ替えて「あの黒い雲を見て。家に着く前に雨が降りそうだよ。」という文を作ってください：",
@@ -4409,21 +4409,21 @@
         "Look at those dark clouds! It is going to rain before we get home."
       ],
       "explanation": {
-        "zh-TW": "一句串起兩大語法點！① 看見烏雲（眼前證據）→ `it is going to rain`；② `before` 時間從句遵守主將從現 → `before we get home`（不用 `will get`）。",
+        "zh-TW": "一句串起兩大文法點！① 看見烏雲（眼前證據）→ `it is going to rain`；② `before` 時間從屬子句遵守主將從現 → `before we get home`（不用 `will get`）。",
         "zh-CN": "一句串起两大语法点！① 看见乌云（眼前证据）→ `it is going to rain`；② `before` 时间从句遵守主将从现 → `before we get home`（不用 `will get`）。",
         "en": "Combines two key rules: visible evidence (\"it is going to rain\") + Simple Present inside the time clause (\"before we get home\").",
         "ja": "2大ルールの融合！目の前の証拠（it is going to rain）＋ before 節の現在形（before we get home）。",
         "th": "ผสาน 2 กฎสำคัญ: หลักฐานตรงหน้า (it is going to rain) + อนุประโยคเวลาใช้ Present Simple (before we get home)"
       },
       "grammarPoint": {
-        "zh-TW": "證據預測 + before 從句",
+        "zh-TW": "證據預測 + before 從屬子句",
         "zh-CN": "证据预测 + before 从句",
         "en": "Evidence prediction + before clause",
         "ja": "根拠予測＋before節",
         "th": "คาดการณ์จากหลักฐาน + ประโยค before"
       },
       "tip": {
-        "zh-TW": "注意主句在前接 before 從句時，before 前不需要逗號。",
+        "zh-TW": "注意主要子句在前接 before 從屬子句時，before 前不需要逗號。",
         "zh-CN": "注意主句在前接 before 从句时，before 前不需要逗号。",
         "en": "No comma before \"before\" when the main clause comes first.",
         "ja": "主節が先に来るとき、before の前にカンマは不要です。",
@@ -4438,7 +4438,7 @@
       "moduleSlug": "real-world-mastery",
       "type": "clause_order",
       "prompt": {
-        "zh-TW": "請點擊下方詞塊，拼出「我已經買好票了，這週末我要去看演唱會。」：",
+        "zh-TW": "請點選下方詞塊，拼出「我已經買好票了，這週末我要去看演唱會。」：",
         "zh-CN": "请点击下方词块，拼出“我已经买好票了，这周末我要去看演唱会。”：",
         "en": "Arrange the blocks into a sentence about a confirmed weekend concert with tickets already bought:",
         "ja": "下のブロックを並べ替えて「すでにチケットを買ったので、今週末はコンサートに行きます。」という文を作ってください：",
@@ -4485,7 +4485,7 @@
         "I've already bought the tickets, and I'm going to the concert this weekend."
       ],
       "explanation": {
-        "zh-TW": "已經買好票（confirmed arrangement）+ 明確未來時間（this weekend），用現在進行式 `I'm going to the concert this weekend.`，並以 `, and` 連接兩個獨立主句。",
+        "zh-TW": "已經買好票（confirmed arrangement）+ 明確未來時間（this weekend），用現在進行式 `I'm going to the concert this weekend.`，並以 `, and` 連接兩個獨立子句。",
         "zh-CN": "已经买好票（confirmed arrangement）+ 明确将来时间（this weekend），用现在进行时 `I'm going to the concert this weekend.`，并以 `, and` 连接两个独立主句。",
         "en": "Tickets already bought + \"this weekend\" calls for Present Continuous (\"I'm going to the concert this weekend\"), joined cleanly with \", and\".",
         "ja": "チケット購入済み＋今週末の確定予定なので現在進行形（I'm going...）。2つの独立節を「, and」でつなぎます。",
@@ -4584,7 +4584,7 @@
         "I'm going to see the dentist tomorrow at 3:00."
       ],
       "explanation": {
-        "zh-TW": "已預約好的明確行程，最道地的是現在進行式：`I'm seeing the dentist at 3:00 tomorrow.`（或 `tomorrow at 3:00`；寫 `I'm going to see...` 語法亦正確，唯獨絕不可寫成臨時決定的 `I will see...`！）。",
+        "zh-TW": "已預約好的明確行程，最道地的是現在進行式：`I'm seeing the dentist at 3:00 tomorrow.`（或 `tomorrow at 3:00`；寫 `I'm going to see...` 文法亦正確，唯獨絕不可寫成臨時決定的 `I will see...`！）。",
         "zh-CN": "已预约好的明确行程，最地道的是现在进行时：`I'm seeing the dentist at 3:00 tomorrow.`（或 `tomorrow at 3:00`；写 `I'm going to see...` 语法亦正确，唯独绝不可写成临时决定的 `I will see...`！）。",
         "en": "For a confirmed appointment, Present Continuous (\"I'm seeing the dentist at 3:00 tomorrow.\") is the most idiomatic choice (\"I'm going to see...\" is also accepted; avoid \"will see\" for a pre-booked appointment).",
         "ja": "予約済みの予定なので現在進行形「I'm seeing the dentist at 3:00 tomorrow.」が最も自然です（going to も可、will は不自然）。",
@@ -4598,7 +4598,7 @@
         "th": "การเขียน: นัดหมายที่ยืนยันแล้ว"
       },
       "tip": {
-        "zh-TW": "通關總結：臨時決定／純猜測＝will；早有打算／看證據＝be going to；已敲定安排＋時間＝Present Continuous；時刻表／when・if從句＝Simple Present！",
+        "zh-TW": "通關總結：臨時決定／純猜測＝will；早有打算／看證據＝be going to；已敲定安排＋時間＝Present Continuous；時刻表／when・if從屬子句＝Simple Present！",
         "zh-CN": "通关总结：临时决定／纯猜测＝will；早有打算／看证据＝be going to；已敲定安排＋时间＝Present Continuous；时刻表／when・if从句＝Simple Present！",
         "en": "Final recap: instant/guess = will | intention/evidence = be going to | booked plan = Present Continuous | timetable/time clause = Simple Present!",
         "ja": "総まとめ：即決・推測＝will｜意図・根拠＝be going to｜確定予定＝現在進行形｜時刻表・時条件節＝現在形！",
