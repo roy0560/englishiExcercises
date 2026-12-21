@@ -200,6 +200,17 @@ export function syncContentFromDisk() {
         }
       }
     }
+
+    // Archive any previously synced topic slugs no longer present on disk
+    const activeSlugs = topicObjects.map((t) => t.slug).filter(Boolean);
+    if (activeSlugs.length > 0) {
+      const placeholders = activeSlugs.map(() => '?').join(', ');
+      db.prepare(
+        `UPDATE topics SET status = 'archived', updated_at = datetime('now')
+         WHERE slug NOT IN (${placeholders}) AND status != 'archived'`
+      ).run(...activeSlugs);
+    }
+
     db.exec('COMMIT');
   } catch (err) {
     db.exec('ROLLBACK');

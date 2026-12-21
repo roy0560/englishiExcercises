@@ -1,0 +1,4338 @@
+{
+  "slug": "voice-inversion-comparison",
+  "title": {
+    "zh-TW": "被動語態、倒裝附和與 Like/As 區分",
+    "zh-CN": "被动语态、倒装附和与 Like/As 辨析",
+    "en": "Passive Voice, So/Neither & Like vs. As",
+    "ja": "受動態・So/Neither倒置・Like vs. As 攻略",
+    "th": "Passive Voice, การเห็นด้วย So/Neither และ Like vs. As"
+  },
+  "subtitle": {
+    "zh-TW": "Passive Voice（含疑問倒裝）· So / Neither / too / either · Like vs. As（6 大關卡）",
+    "zh-CN": "Passive Voice（含疑问倒装）· So / Neither / too / either · Like vs. As（6 大关卡）",
+    "en": "Passive Voice & WH-Questions · So/Neither Inversion · Like vs. As (6 Levels)",
+    "ja": "受動態（疑問倒置含む）· So / Neither 同意倒置 · Like vs. As（全6ステージ）",
+    "th": "Passive Voice (รวมคำถาม) · So/Neither/too/either · Like vs. As (6 ด่าน)"
+  },
+  "description": {
+    "zh-TW": "攻克三大「句構變形與詞性切換」高頻痛點：被動語態三時態與 WH-疑問句倒裝（Unit 10）、So/Neither 多助動詞對齊與隱藏否定（Unit 14），以及 Like（類比）vs. As（子句／真實身分／同等比較）（Unit 15）。",
+    "zh-CN": "攻克三大“句构变形与词性切换”高频痛点：被动语态三时态与 WH-疑问句倒装（Unit 10）、So/Neither 多助动词对齐与隐藏否定（Unit 14），以及 Like（类比）vs. As（从句／真实身份／同等比较）（Unit 15）。",
+    "en": "Conquer 3 high-impact structural shifts: Passive Voice & WH-question inversion (Unit 10), So/Neither auxiliary matching (Unit 14), and Like vs. As precision (Unit 15).",
+    "ja": "文構造と品詞切替の3大頻出ポイントを攻略！受動態＆WH疑問文（Unit 10）、So/Neitherの助動詞一致（Unit 14）、Like vs. Asの精密区別（Unit 15）。",
+    "th": "พิชิต 3 โครงสร้างที่มักพลาดบ่อย: Passive Voice และคำถาม (Unit 10), การเห็นด้วยแบบสลับรูป So/Neither (Unit 14) และความต่างละเอียดของ Like vs. As (Unit 15)"
+  },
+  "icon": "shuffle",
+  "color": "indigo",
+  "category": "grammar",
+  "status": "active",
+  "sortOrder": 5,
+  "grammarGuide": {
+    "overview": {
+      "zh-TW": "本專題聚焦英語最容易因「語序沒倒裝、助動詞抓錯、詞性混用」而失分的三大句構核心：①【被動語態】記住「保持原時態 + be + p.p.」，遇到 WH-疑問句必做夾心倒裝（`WH + be/will + 主詞 + p.p.?`），不及物動詞（happen / take place / react）絕不可用被動；②【So / Neither 附和】肯定用 `So`、否定（含 never/rarely）用 `Neither`（絕不雙重否定），**永遠只抓原句第一個助動詞**並配合新主詞單複數；③【Like vs. As】`Like` 是介系詞（+ 名詞／代名詞／V-ing 表相似類比）；`As` 可當連接詞（+ S + V = the way）、同等比較（`as ... as`）以及介系詞表**真實職業／身分**（`works as a teacher` / `as a friend`）！",
+      "zh-CN": "本专题聚焦英语最容易因“语序没倒装、助动词抓错、词性混用”而失分的三大句构核心：①【被动语态】记住“保持原时态 + be + p.p.”，遇到 WH-疑问句必做夹心倒装（`WH + be/will + 主语 + p.p.?`），不及物动词（happen / take place / react）绝不可用被动；②【So / Neither 附和】肯定用 `So`、否定（含 never/rarely）用 `Neither`（绝不双重否定），**永远只抓原句第一个助动词**并配合新主语单复数；③【Like vs. As】`Like` 是介词（+ 名词／代词／V-ing 表相似类比）；`As` 可当连词（+ S + V = the way）、同等比较（`as ... as`）以及介词表**真实职业／身份**（`works as a teacher` / `as a friend`）！",
+      "en": "Targets 3 high-error structural pillars: (1) Passive Voice: keep original tense + BE + p.p., use sandwich inversion in WH-questions (\"WH + be/will + S + p.p.?\"), and never passivize intransitive verbs (happen/take place/react). (2) So / Neither: So (positive), Neither (negative including never/rarely, NO double negative), echo ONLY Auxiliary #1 and match the NEW subject. (3) Like vs. As: Like = preposition (+ noun/pronoun/V-ing for similarity); As = conjunction (+ S+V = \"the way\"), \"as...as\" comparison, OR real job/role (\"works as a teacher\", \"as a friend\").",
+      "ja": "失点しやすい3大構造を集中整理：①【受動態】元の時制＋be＋過去分詞、WH疑問文は必ず倒置（WH＋be/will＋主語＋p.p.?）、自動詞（happen / take place / react）は受動態不可。②【So / Neither】肯定＝So、否定（never含む）＝Neither（二重否定NG）、常に最初の助動詞1語だけを拾い新主語に一致。③【Like vs. As】Like＝前置詞（名詞・代名詞・V-ingで類似）、As＝接続詞（S＋V）、as〜as比較、または実際の職業・立場（works as a teacher / as a friend）！",
+      "th": "รวม 3 โครงสร้างที่พลาดคะแนนบ่อย: (1) Passive Voice: คงกาลเดิม + be + V.3, คำถาม WH ต้องสลับกริยาช่วยหน้าประธาน และกริยาอกรรม (happen/take place/react) ห้ามใช้ Passive (2) So / Neither: บอกเล่าใช้ So, ปฏิเสธ (รวมถึง never/rarely) ใช้ Neither ห้ามปฏิเสธซ้อน ดึงเฉพาะกริยาช่วยตัวแรกสุดแล้วผันตามประธานใหม่ (3) Like vs. As: Like ตามด้วยนาม/สรรพนาม/V-ing เพื่อเปรียบเปรย ส่วน As ตามด้วยประโยค (= the way), เปรียบเทียบ as...as หรือบอกอาชีพ/บทบาทจริง (works as a teacher / as a friend)!"
+    },
+    "categories": [
+      {
+        "name": {
+          "zh-TW": "1. Passive Voice 三時態與疑問倒裝（Unit 10）",
+          "zh-CN": "1. 被动语态三时态与疑问倒装（Unit 10）",
+          "en": "1. Passive Voice & WH-Questions (Unit 10)",
+          "ja": "1. 受動態3時制＆WH疑問文（Unit 10）",
+          "th": "1. Passive Voice 3 กาลและคำถาม (Unit 10)"
+        },
+        "color": "sky",
+        "words": [
+          "am/is/are + p.p.",
+          "was/were + p.p.",
+          "will be / be going to be + p.p.",
+          "WH + be + S + p.p.?"
+        ],
+        "summary": {
+          "zh-TW": "當動作承受者更重要、不知道或不想提執行者時使用被動語態。WH-疑問句務必把 `be / will` 移到主詞前！",
+          "zh-CN": "当动作承受者更重要、不知道或不想提执行者时使用被动语态。WH-疑问句务必把 `be / will` 移到主语前！",
+          "en": "Use passive when the receiver matters more or the agent is unknown/unimportant. Always invert be/will before the subject in WH-questions!",
+          "ja": "受け手を強調したい・行為者が不明のときに使用。WH疑問文では必ず be/will を主語の前に倒置！",
+          "th": "ใช้เมื่อผู้ถูกกระทำสำคัญกว่าหรือไม่ทราบผู้กระทำ และในคำถาม WH ต้องสลับ be/will ไว้หน้าประธานเสมอ"
+        },
+        "examples": [
+          "The flowers are watered by the gardener every evening.",
+          "Who was this book written by? / By whom was this book written?",
+          "How was her car stolen by them? / The poor are helped by him."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "2. So vs. Neither 附和倒裝（Unit 14）",
+          "zh-CN": "2. So vs. Neither 附和倒装（Unit 14）",
+          "en": "2. So vs. Neither Inversion (Unit 14)",
+          "ja": "2. So vs. Neither 同意倒置（Unit 14）",
+          "th": "2. การเห็นด้วยแบบสลับรูป So vs. Neither (Unit 14)"
+        },
+        "color": "amber",
+        "words": [
+          "So + Aux/Be + S",
+          "Neither + Aux/Be + S",
+          "..., too",
+          "... not ... either"
+        ],
+        "summary": {
+          "zh-TW": "肯定附和用 `So + 助動詞 + S`（＝ `..., too`）；否定附和用 `Neither + 肯定助動詞 + S`（＝ `... not ... either`）。多助動詞時**只抓第一個**！",
+          "zh-CN": "肯定附和用 `So + 助动词 + S`（＝ `..., too`）；否定附和用 `Neither + 肯定助动词 + S`（＝ `... not ... either`）。多助动词时**只抓第一个**！",
+          "en": "Positive: \"So + Aux/Be + S\" (= \"..., too\"). Negative: \"Neither + POSITIVE Aux/Be + S\" (= \"...not...either\"). With multiple auxiliaries, grab ONLY the first one!",
+          "ja": "肯定＝So＋助動詞＋S（＝too）、否定＝Neither＋肯定助動詞＋S（＝not...either）。複数助動詞は最初の1語だけ！",
+          "th": "บอกเล่า: So + กริยาช่วย + ประธาน (= too); ปฏิเสธ: Neither + กริยาช่วยบอกเล่า + ประธาน (= not...either) ดึงเฉพาะตัวแรกสุด!"
+        },
+        "examples": [
+          "Sam should not have left so early. — Neither should Lillian.",
+          "Peter phoned Sarah. — So did Brian.",
+          "I have two sisters. — So do I.  vs.  I have visited Iceland. — So have I."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "3. Like vs. As 詞性與角色區分（Unit 15）",
+          "zh-CN": "3. Like vs. As 词性与角色区分（Unit 15）",
+          "en": "3. Like vs. As Precision (Unit 15)",
+          "ja": "3. Like vs. As の精密区別（Unit 15）",
+          "th": "3. แยกความต่าง Like vs. As (Unit 15)"
+        },
+        "color": "emerald",
+        "words": [
+          "like + N / Pron / V-ing",
+          "just like / a bit like",
+          "as + S + V",
+          "as + adj/adv + as",
+          "as + real role/job"
+        ],
+        "summary": {
+          "zh-TW": "`Like` 表相似類比（接名詞／代名詞／動名詞）；`As` 接完整子句（= the way）、構成 `as ... as` 同等比較，或當介系詞表**真實職業／身分**！",
+          "zh-CN": "`Like` 表相似类比（接名词／代词／动名词）；`As` 接完整从句（= the way）、构成 `as ... as` 同等比较，或当介词表**真实职业／身份**！",
+          "en": "\"Like\" = similarity (+ noun/pronoun/V-ing); \"As\" = conjunction (+ clause = \"the way\"), \"as ... as\" comparison, OR preposition for actual role/job!",
+          "ja": "Like＝類似比喩（名詞・代名詞・V-ing）、As＝接続詞（S＋V）、as〜as比較、または実際の職業・立場！",
+          "th": "Like = เปรียบเปรยความเหมือน (+ นาม/สรรพนาม/V-ing); As = สันธาน (+ ประโยค), เปรียบเทียบ as...as หรือบอกอาชีพ/บทบาทจริง"
+        },
+        "examples": [
+          "I'm your friend and, as a friend, I advise you to think again. (Real role → as)",
+          "I don't know you as well as he does, but, like your friend, I advise you to think again. (Similarity → like)",
+          "No one makes chocolate cake as my mother does. / She works as a teacher."
+        ]
+      }
+    ],
+    "commaRule": {
+      "title": {
+        "zh-TW": "三大結構速檢口訣",
+        "zh-CN": "三大结构速检口诀",
+        "en": "3 Quick Structural Checks",
+        "ja": "3大構造の即チェック手順",
+        "th": "3 กฎเช็กโครงสร้างแบบเร่งด่วน"
+      },
+      "rules": [
+        {
+          "pattern": {
+            "zh-TW": "被動疑問句夾心：WH + be/will + 主詞 + (be) + p.p.?",
+            "zh-CN": "被动疑问句夹心：WH + be/will + 主语 + (be) + p.p.?",
+            "en": "Passive question sandwich: WH + be/will + S + (be) + p.p.?",
+            "ja": "受動態疑問文：WH ＋ be/will ＋ 主語 ＋ 過去分詞?",
+            "th": "คำถาม Passive: WH + be/will + ประธาน + (be) + V.3?"
+          },
+          "example": "✅ How was her car stolen? (❌ How her car was stolen?)",
+          "note": {
+            "zh-TW": "先檢查有沒有倒裝，再檢查過去分詞（written / stolen / told / built）！",
+            "zh-CN": "先检查有没有倒装，再检查过去分词（written / stolen / told / built）！",
+            "en": "Check inversion first, then irregular past participle!",
+            "ja": "①倒置 ②過去分詞（written / stolen 等）の順で確認！",
+            "th": "เช็กการสลับที่ก่อน แล้วเช็กกริยาช่อง 3"
+          }
+        },
+        {
+          "pattern": {
+            "zh-TW": "So/Neither 四查：正反 → 第一個助動詞 → 時態 → 新主詞單複數",
+            "zh-CN": "So/Neither 四查：正反 → 第一个助动词 → 时态 → 新主语单复数",
+            "en": "So/Neither 4-check: Polarity → Aux #1 → Tense → New subject number",
+            "ja": "So/Neither 4点チェック：肯否→最初の助動詞→時制→新主語の単複",
+            "th": "เช็ก 4 จุด So/Neither: บอกเล่า/ปฏิเสธ → ตัวแรก → กาล → ประธานใหม่"
+          },
+          "example": "Sam should not have left → Neither should Lillian. / Peter phoned → So did Brian.",
+          "note": {
+            "zh-TW": "`have + 名詞` 與 `have to` 視為一般動詞（用 do/does/did）；`have + p.p.` 才用 have/has！",
+            "zh-CN": "`have + 名词` 与 `have to` 视为一般动词（用 do/does/did）；`have + p.p.` 才用 have/has！",
+            "en": "\"have + noun / have to\" → do/does/did; \"have + p.p.\" → have/has.",
+            "ja": "have＋名詞 / have to は do/does/did、have＋p.p. は have/has！",
+            "th": "have + คำนาม / have to ใช้ do/does/did; have + V.3 ใช้ have/has"
+          }
+        }
+      ]
+    },
+    "keyTraps": [
+      {
+        "title": {
+          "zh-TW": "高頻錯題 1：被動疑問句忘記倒裝（Unit 10 Q2 & Q4）",
+          "zh-CN": "高频错题 1：被动疑问句忘记倒装（Unit 10 Q2 & Q4）",
+          "en": "Trap 1: Forgetting inversion in Passive WH-questions",
+          "ja": "罠 1：受動態WH疑問文での倒置忘れ",
+          "th": "กับดัก 1: ลืมสลับประธานกับ be ในคำถาม Passive"
+        },
+        "detail": {
+          "zh-TW": "❌ Who this book is written by? → ✅ Who was this book written by? / By whom was this book written?\n❌ How her car was stolen by them? → ✅ How was her car stolen by them?",
+          "zh-CN": "❌ Who this book is written by? → ✅ Who was this book written by? / By whom was this book written?\n❌ How her car was stolen by them? → ✅ How was her car stolen by them?",
+          "en": "❌ Who this book is written by? → ✅ Who was this book written by?\n❌ How her car was stolen by them? → ✅ How was her car stolen by them?",
+          "ja": "❌ Who this book is written by? → ✅ Who was this book written by?\n❌ How her car was stolen by them? → ✅ How was her car stolen by them?",
+          "th": "❌ Who this book is written by? → ✅ Who was this book written by?\n❌ How her car was stolen by them? → ✅ How was her car stolen by them?"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "高頻錯題 2：So/Neither 抓錯助動詞或時態（Unit 14 Q3, Q7, Q8）",
+          "zh-CN": "高频错题 2：So/Neither 抓错助动词或时态（Unit 14 Q3, Q7, Q8）",
+          "en": "Trap 2: Picking the wrong auxiliary or tense in So/Neither",
+          "ja": "罠 2：So/Neither で助動詞・時制を間違える",
+          "th": "กับดัก 2: ดึงกริยาช่วยหรือกาลผิดใน So/Neither"
+        },
+        "detail": {
+          "zh-TW": "❌ Sam should not have left... Neither have Lillian. → ✅ Neither should Lillian.\n❌ Peter phoned Sarah. So does Brian. → ✅ So did Brian.\n⚠️ 正式寫作：Peter doesn't like carrots. → ✅ Neither do I.（Me neither 僅限非正式口語）",
+          "zh-CN": "❌ Sam should not have left... Neither have Lillian. → ✅ Neither should Lillian.\n❌ Peter phoned Sarah. So does Brian. → ✅ So did Brian.\n⚠️ 正式写作：Peter doesn't like carrots. → ✅ Neither do I.（Me neither 仅限非正式口语）",
+          "en": "❌ Sam should not have left... Neither have Lillian. → ✅ Neither should Lillian.\n❌ Peter phoned Sarah. So does Brian. → ✅ So did Brian.\n⚠️ Formal: \"Neither do I.\" (instead of informal \"me neither\")",
+          "ja": "❌ Neither have Lillian. → ✅ Neither should Lillian.\n❌ Peter phoned... So does Brian. → ✅ So did Brian.\n⚠️ フォーマル：Neither do I.（me neither は口語のみ）",
+          "th": "❌ Neither have Lillian. → ✅ Neither should Lillian.\n❌ Peter phoned... So does Brian. → ✅ So did Brian.\n⚠️ ทางการ: Neither do I. (me neither ใช้แค่ภาษาพูด)"
+        }
+      },
+      {
+        "title": {
+          "zh-TW": "高頻錯題 3：as a friend（真實身分）vs. like your friend（類比）",
+          "zh-CN": "高频错题 3：as a friend（真实身份）vs. like your friend（类比）",
+          "en": "Trap 3: \"as a friend\" (actual role) vs. \"like your friend\" (similarity)",
+          "ja": "罠 3：as a friend（実際の立場）vs. like your friend（比較）",
+          "th": "กับดัก 3: as a friend (บทบาทจริง) vs. like your friend (เปรียบเทียบ)"
+        },
+        "detail": {
+          "zh-TW": "✅ I'm your friend and, as a friend, I advise you...（我就是你的朋友）\n✅ I don't know you as well as he does, but, like your friend, I advise you...（像你朋友一樣）",
+          "zh-CN": "✅ I'm your friend and, as a friend, I advise you...（我就是你的朋友）\n✅ I don't know you as well as he does, but, like your friend, I advise you...（像你朋友一样）",
+          "en": "✅ I'm your friend and, as a friend, I advise you... (I AM your friend)\n✅ ...like your friend, I advise you... (similar to your friend)",
+          "ja": "✅ as a friend（友人本人として）\n✅ like your friend（ご友人と同様に）",
+          "th": "✅ as a friend (ในฐานะเพื่อนจริงๆ)\n✅ like your friend (เช่นเดียวกับเพื่อนของคุณ)"
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "slug": "passive-voice-core",
+      "title": {
+        "zh-TW": "Level 1 · 被動語態三大時態與單複數一致（Unit 10）",
+        "zh-CN": "Level 1 · 被动语态三大时态与单复数一致（Unit 10）",
+        "en": "Level 1 · Passive Voice Core Tenses (Unit 10)",
+        "ja": "Level 1 · 受動態3時制の基本マスター（Unit 10）",
+        "th": "Level 1 · พื้นฐาน Passive Voice 3 กาล (Unit 10)"
+      },
+      "description": {
+        "zh-TW": "精通現在／過去／未來（will be & be going to be）三種被動語態與 the poor 複數主詞陷阱。",
+        "zh-CN": "精通现在／过去／未来（will be & be going to be）三种被动语态与 the poor 复数主语陷阱。",
+        "en": "Master Simple Present, Past, and Future Passive (will be & be going to be) plus plural \"the poor\".",
+        "ja": "現在・過去・未来受動態（will be / be going to be）と the poor の複数扱いを完全攻略。",
+        "th": "ฝึก Passive Voice ปัจจุบัน อดีต อนาคต (will be / be going to be) และประธาน the poor"
+      },
+      "difficulty": 1,
+      "sortOrder": 1
+    },
+    {
+      "slug": "passive-voice-questions",
+      "title": {
+        "zh-TW": "Level 2 · 被動 WH-疑問句倒裝與不及物動詞排雷",
+        "zh-CN": "Level 2 · 被动 WH-疑问句倒装与不及物动词排雷",
+        "en": "Level 2 · Passive WH-Questions & Intransitive Traps",
+        "ja": "Level 2 · 受動態WH疑問文の倒置＆自動詞トラップ",
+        "th": "Level 2 · คำถาม Passive และกริยาอกรรมห้ามใช้ Passive"
+      },
+      "description": {
+        "zh-TW": "直攻 Unit 10 紅筆錯題（Who was this book written by? / How was her car stolen?）與禁用被動的 happen / take place！",
+        "zh-CN": "直攻 Unit 10 红笔错题（Who was this book written by? / How was her car stolen?）与禁用被动的 happen / take place！",
+        "en": "Target Unit 10 red-pen errors (Passive WH-question sandwich inversion) and intransitive verbs (happen / take place).",
+        "ja": "Unit 10 の赤ペン頻出ミス（WH疑問文の倒置）と受動態NGの自動詞（happen / take place）を徹底克服。",
+        "th": "แก้จุดผิดสำคัญ Unit 10 (คำถาม Passive สลับรูป) และกริยาอกรรม (happen / take place)"
+      },
+      "difficulty": 3,
+      "sortOrder": 2
+    },
+    {
+      "slug": "so-neither-core",
+      "title": {
+        "zh-TW": "Level 3 · So vs. Neither 核心倒裝與 too / either（Unit 14）",
+        "zh-CN": "Level 3 · So vs. Neither 核心倒装与 too / either（Unit 14）",
+        "en": "Level 3 · So vs. Neither & Too / Either (Unit 14)",
+        "ja": "Level 3 · So vs. Neither 基本倒置＆too / either（Unit 14）",
+        "th": "Level 3 · พื้นฐาน So vs. Neither และ too / either (Unit 14)"
+      },
+      "description": {
+        "zh-TW": "徹底區分肯定附和（So / too）與否定附和（Neither / either），杜絕雙重否定與正式度錯用。",
+        "zh-CN": "彻底区分肯定附和（So / too）与否定附和（Neither / either），杜绝双重否定与正式度错用。",
+        "en": "Master positive (So / too) vs. negative (Neither / either) agreement, avoiding double negatives and informal traps.",
+        "ja": "肯定（So / too）と否定（Neither / either）の同意表現、二重否定の回避とフォーマル表現を定着。",
+        "th": "แยกการเห็นด้วยบอกเล่า (So/too) กับปฏิเสธ (Neither/either) และหลีกเลี่ยงการปฏิเสธซ้อน"
+      },
+      "difficulty": 2,
+      "sortOrder": 3
+    },
+    {
+      "slug": "so-neither-aux-mastery",
+      "title": {
+        "zh-TW": "Level 4 · 多助動詞抓取、時態對齊與隱藏否定進階",
+        "zh-CN": "Level 4 · 多助动词抓取、时态对齐与隐藏否定进阶",
+        "en": "Level 4 · Auxiliary Matching & Hidden Negatives",
+        "ja": "Level 4 · 複数助動詞・時制一致・隠れ否定の特訓",
+        "th": "Level 4 · การดึงกริยาช่วย กาล และคำปฏิเสธซ่อนรูป"
+      },
+      "description": {
+        "zh-TW": "專攻 Unit 14 紅筆難點：`Neither should Lillian`（只抓第一個助動詞）、`So did Brian`、`have` 實義 vs. 助動詞、`never` 隱藏否定與 `'d` 縮寫！",
+        "zh-CN": "专攻 Unit 14 红笔难点：`Neither should Lillian`（只抓第一个助动词）、`So did Brian`、`have` 实义 vs. 助动词、`never` 隐藏否定与 `'d` 缩写！",
+        "en": "Conquer Unit 14 traps: first-auxiliary rule (\"Neither should\"), past tense (\"So did\"), main vs. aux \"have\", \"have to\", and hidden negatives (\"never\").",
+        "ja": "Unit 14 の難所を直撃：最初の助動詞ルール、have の2用法、have to、隠れ否定 never、'd 判別！",
+        "th": "เจาะลึกจุดยาก Unit 14: กฎดึงตัวแรกสุด (Neither should), กริยาแท้ vs กริยาช่วย have, have to และ never"
+      },
+      "difficulty": 3,
+      "sortOrder": 4
+    },
+    {
+      "slug": "like-vs-as-mastery",
+      "title": {
+        "zh-TW": "Level 5 · Like vs. As 詞性、職務與比較全區分（Unit 15）",
+        "zh-CN": "Level 5 · Like vs. As 词性、职务与比较全辨析（Unit 15）",
+        "en": "Level 5 · Like vs. As Precision Mastery (Unit 15)",
+        "ja": "Level 5 · Like vs. As 完全使い分け（Unit 15）",
+        "th": "Level 5 · แยกแยะ Like vs. As แบบแม่นยำ (Unit 15)"
+      },
+      "description": {
+        "zh-TW": "完整涵蓋 Unit 15 全部考點：類比（like + N/Pron/V-ing）vs. 子句（as = the way）、同等比較（as...as），以及金牌對照 `as a friend` vs. `like your friend`！",
+        "zh-CN": "完整涵盖 Unit 15 全部考点：类比（like + N/Pron/V-ing）vs. 从句（as = the way）、同等比较（as...as），以及金牌对照 `as a friend` vs. `like your friend`！",
+        "en": "Covers every Unit 15 nuance: similarity (like) vs. clauses (as = the way), \"as...as\", jobs (\"work as\"), and \"as a friend\" vs. \"like your friend\".",
+        "ja": "Unit 15 を完全網羅：類似の like、節をつなぐ as、as〜as比較、職業の work as、名対比 as a friend vs. like your friend！",
+        "th": "ครบทุกประเด็น Unit 15: เปรียบเปรย (like), หน้าประโยค (as), เปรียบเทียบ as...as, อาชีพ และ as a friend vs. like your friend"
+      },
+      "difficulty": 2,
+      "sortOrder": 5
+    },
+    {
+      "slug": "voice-inversion-comparison-finale",
+      "title": {
+        "zh-TW": "Level 6 · 被動 × 倒裝 × Like/As 三合一高階盲測",
+        "zh-CN": "Level 6 · 被动 × 倒装 × Like/As 三合一高阶盲测",
+        "en": "Level 6 · Passive, Inversion & Like/As Blind Finale",
+        "ja": "Level 6 · 受動態×倒置×Like/As 総合実力テスト",
+        "th": "Level 6 · แบบทดสอบรวม Passive × Inversion × Like/As"
+      },
+      "description": {
+        "zh-TW": "跨單元融合實戰（如未來被動＋Neither will、were impressed＋So was I、had to＋So did I），全面檢驗精準度！",
+        "zh-CN": "跨单元融合实战（如将来被动＋Neither will、were impressed＋So was I、had to＋So did I），全面检验精准度！",
+        "en": "Cross-unit blind synthesis combining passive voice with So/Neither inversion, had to traps, and Like vs. As.",
+        "ja": "受動態＋Neither will、had to＋So did I など複数単元の融合問題で実戦力を総仕上げ！",
+        "th": "แบบทดสอบผสมข้ามบท ทั้ง Passive + Neither will, had to + So did I และ Like vs. As"
+      },
+      "difficulty": 4,
+      "sortOrder": 6
+    }
+  ],
+  "questions": [
+    {
+      "id": "vic-m1-01",
+      "moduleSlug": "passive-voice-core",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這句話使用此結構的核心原因或功能：",
+        "zh-CN": "判断下面这句话使用此结构的核心原因或功能：",
+        "en": "Which grammatical function best explains the structure used below?",
+        "ja": "次の文で使われている構造の主な役割を選んでください：",
+        "th": "โครงสร้างที่ใช้ในประโยคด้านล่างทำหน้าที่หลักด้านใด?"
+      },
+      "contextSentence": "The flowers are watered by the gardener every evening.",
+      "options": [
+        {
+          "value": "Simple Past Passive",
+          "label": {
+            "zh-TW": "過去簡單式被動（Object + was/were + p.p.：過去已完成事件）",
+            "zh-CN": "一般过去时被动（Object + was/were + p.p.：过去已完成事件）",
+            "en": "Simple Past Passive (was/were + p.p.: completed past event)",
+            "ja": "過去受動態（was/were ＋ 過去分詞：過去の完了出来事）",
+            "th": "Simple Past Passive (was/were + V.3: เหตุการณ์ที่เกิดขึ้นในอดีต)"
+          }
+        },
+        {
+          "value": "Simple Present Passive",
+          "label": {
+            "zh-TW": "現在簡單式被動（Object + am/is/are + p.p.：經常性或一般事實）",
+            "zh-CN": "一般现在时被动（Object + am/is/are + p.p.：经常性或一般事实）",
+            "en": "Simple Present Passive (am/is/are + p.p.: routine or general fact)",
+            "ja": "現在受動態（am/is/are ＋ 過去分詞：習慣・一般事実）",
+            "th": "Simple Present Passive (am/is/are + V.3: กิจวัตรหรือข้อเท็จจริงทั่วไป)"
+          }
+        },
+        {
+          "value": "Simple Future Passive",
+          "label": {
+            "zh-TW": "未來簡單式被動（Object + will be / be going to be + p.p.：未來將被執行）",
+            "zh-CN": "一般将来时被动（Object + will be / be going to be + p.p.：将来将被执行）",
+            "en": "Simple Future Passive (will be / be going to be + p.p.: future action)",
+            "ja": "未来受動態（will be / be going to be ＋ 過去分詞：未来に行われる行為）",
+            "th": "Simple Future Passive (will be / be going to be + V.3: จะถูกกระทำในอนาคต)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Simple Present Passive"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 表格原例！時間副詞 `every evening`（每天傍晚的習慣）加上 `are watered`（`am/is/are + p.p.`），屬於現在簡單式被動語態！",
+        "zh-CN": "课本 Unit 10 表格原例！时间状语 `every evening`（每天傍晚的习惯）加上 `are watered`（`am/is/are + p.p.`），属于一般现在时被动语态！",
+        "en": "Unit 10 table example! \"Every evening\" + \"are watered\" (be + past participle) = Simple Present Passive.",
+        "ja": "Unit 10 表の例！every evening（習慣）＋ are watered なので現在受動態です。",
+        "th": "ตัวอย่างตาราง Unit 10! every evening + are watered เป็น Simple Present Passive"
+      },
+      "grammarPoint": {
+        "zh-TW": "現在簡單式被動 · am/is/are + p.p.",
+        "zh-CN": "一般现在时被动 · am/is/are + p.p.",
+        "en": "Simple Present Passive · am/is/are + p.p.",
+        "ja": "現在受動態・am/is/are＋p.p.",
+        "th": "Simple Present Passive · am/is/are + V.3"
+      },
+      "tip": {
+        "zh-TW": "被動語態萬用公式：`be 動詞（隨時態與主詞變化）+ 過去分詞（p.p.）`！",
+        "zh-CN": "被动语态万用公式：`be 动词（随时态与主语变化）+ 过去分词（p.p.）`！",
+        "en": "Universal passive formula: BE (matches tense & subject) + past participle!",
+        "ja": "受動態の万能公式：be動詞（時制と主語に一致）＋過去分詞！",
+        "th": "สูตร Passive สากล: be (ผันตามกาลและประธาน) + V.3"
+      },
+      "difficulty": 1,
+      "sortOrder": 1,
+      "sourceTag": "Unit 10 Table"
+    },
+    {
+      "id": "vic-m1-02",
+      "moduleSlug": "passive-voice-core",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這句話使用此結構的核心原因或功能：",
+        "zh-CN": "判断下面这句话使用此结构的核心原因或功能：",
+        "en": "Which grammatical function best explains the structure used below?",
+        "ja": "次の文で使われている構造の主な役割を選んでください：",
+        "th": "โครงสร้างที่ใช้ในประโยคด้านล่างทำหน้าที่หลักด้านใด?"
+      },
+      "contextSentence": "The horses will be taken to the stable before sunset.",
+      "options": [
+        {
+          "value": "Simple Present Passive",
+          "label": {
+            "zh-TW": "現在簡單式被動（Object + am/is/are + p.p.：經常性或一般事實）",
+            "zh-CN": "一般现在时被动（Object + am/is/are + p.p.：经常性或一般事实）",
+            "en": "Simple Present Passive (am/is/are + p.p.: routine or general fact)",
+            "ja": "現在受動態（am/is/are ＋ 過去分詞：習慣・一般事実）",
+            "th": "Simple Present Passive (am/is/are + V.3: กิจวัตรหรือข้อเท็จจริงทั่วไป)"
+          }
+        },
+        {
+          "value": "Simple Past Passive",
+          "label": {
+            "zh-TW": "過去簡單式被動（Object + was/were + p.p.：過去已完成事件）",
+            "zh-CN": "一般过去时被动（Object + was/were + p.p.：过去已完成事件）",
+            "en": "Simple Past Passive (was/were + p.p.: completed past event)",
+            "ja": "過去受動態（was/were ＋ 過去分詞：過去の完了出来事）",
+            "th": "Simple Past Passive (was/were + V.3: เหตุการณ์ที่เกิดขึ้นในอดีต)"
+          }
+        },
+        {
+          "value": "Simple Future Passive",
+          "label": {
+            "zh-TW": "未來簡單式被動（Object + will be / be going to be + p.p.：未來將被執行）",
+            "zh-CN": "一般将来时被动（Object + will be / be going to be + p.p.：将来将被执行）",
+            "en": "Simple Future Passive (will be / be going to be + p.p.: future action)",
+            "ja": "未来受動態（will be / be going to be ＋ 過去分詞：未来に行われる行為）",
+            "th": "Simple Future Passive (will be / be going to be + V.3: จะถูกกระทำในอนาคต)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Simple Future Passive"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 表格原例！`will be taken`（`will be + p.p.`）為未來簡單式被動語態（主動句為 `We will take the horses to the stable.`）。",
+        "zh-CN": "课本 Unit 10 表格原例！`will be taken`（`will be + p.p.`）为一般将来时被动语态（主动句为 `We will take the horses to the stable.`）。",
+        "en": "Unit 10 table example! \"will be taken\" (will be + p.p.) = Simple Future Passive.",
+        "ja": "Unit 10 表の例！will be taken（will be＋過去分詞）なので未来受動態です。",
+        "th": "ตัวอย่างตาราง Unit 10! will be taken (will be + V.3) เป็น Simple Future Passive"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來簡單式被動 · will be + p.p.",
+        "zh-CN": "一般将来时被动 · will be + p.p.",
+        "en": "Simple Future Passive · will be + p.p.",
+        "ja": "未来受動態・will be＋p.p.",
+        "th": "Simple Future Passive · will be + V.3"
+      },
+      "tip": {
+        "zh-TW": "未來被動切勿漏掉中間的 `be`：`will be taken` ✅（`will taken` ❌）！",
+        "zh-CN": "将来被动切勿漏掉中间的 `be`：`will be taken` ✅（`will taken` ❌）！",
+        "en": "Never drop \"be\" in future passive: will BE taken!",
+        "ja": "未来受動態で be を落とさない：will be taken！",
+        "th": "ห้ามลืม be ใน Future Passive: will be taken!"
+      },
+      "difficulty": 1,
+      "sortOrder": 2,
+      "sourceTag": "Unit 10 Table"
+    },
+    {
+      "id": "vic-m1-03",
+      "moduleSlug": "passive-voice-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"He helps the poor.\" → Choose the accurate passive version:",
+      "options": [
+        {
+          "value": "The poor are helped by him.",
+          "label": "The poor are helped by him."
+        },
+        {
+          "value": "The poor is helped by him.",
+          "label": "The poor is helped by him."
+        },
+        {
+          "value": "The poor are helped by he.",
+          "label": "The poor are helped by he."
+        },
+        {
+          "value": "The poor were helped by him.",
+          "label": "The poor were helped by him."
+        }
+      ],
+      "acceptedAnswers": [
+        "The poor are helped by him."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 5 題！三大考點一次檢查：① **`the + 形容詞`（`the poor / the rich / the elderly`）表「這一類人」，永遠視為複數** → 用 **`are`**（不用 `is`）；② 介系詞 `by` 後面用受格 `him`（不用主格 `he`）；③ 保持原句現在簡單式！",
+        "zh-CN": "课本 Unit 10 练习第 5 题！三大考点一次检查：① **`the + 形容词`（`the poor / the rich / the elderly`）表“这一类人”，永远视为复数** → 用 **`are`**（不用 `is`）；② 介词 `by` 后面用宾格 `him`（不用主格 `he`）；③ 保持原句一般现在时！",
+        "en": "Unit 10 Ex.1 Q5! Three checks: (1) \"The poor\" (= poor people) is ALWAYS plural → \"are\"; (2) use object pronoun \"him\" after \"by\"; (3) keep Simple Present tense!",
+        "ja": "Unit 10 演習5番！①「the＋形容詞（the poor＝貧しい人々）」は常に複数扱いなので are ②by の後は目的格 him ③現在形をキープ！",
+        "th": "Unit 10 ข้อ 5! 1) the poor (= คนยากจนทั้งกลุ่ม) เป็นพหูพจน์เสมอ ใช้ are; 2) หลัง by ใช้กรรม him; 3) คงกาล Present Simple!"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動主詞單複數 · the poor + are",
+        "zh-CN": "被动主语单复数 · the poor + are",
+        "en": "Subject agreement · the poor + are",
+        "ja": "主語と動詞の一致・the poor＋are",
+        "th": "ประธานพหูพจน์ · the poor + are"
+      },
+      "tip": {
+        "zh-TW": "記住：`the poor / the rich / the young / the elderly` 全都當作複數，配 `are / were`！",
+        "zh-CN": "记住：`the poor / the rich / the young / the elderly` 全都当作复数，配 `are / were`！",
+        "en": "\"The + adjective\" for a group of people is ALWAYS plural (are / were)!",
+        "ja": "「the＋形容詞（〜な人々）」は常に複数（are / were）！",
+        "th": "the + คำคุณศัพท์ (กลุ่มคน) เป็นพหูพจน์เสมอ ใช้ are / were"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Unit 10 Ex.1 Q5"
+    },
+    {
+      "id": "vic-m1-04",
+      "moduleSlug": "passive-voice-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"The teacher corrected the mistakes.\" → Passive: \"The mistakes ______ by the teacher.\"",
+      "options": [
+        {
+          "value": "was corrected",
+          "label": "was corrected"
+        },
+        {
+          "value": "are corrected",
+          "label": "are corrected"
+        },
+        {
+          "value": "were correcting",
+          "label": "were correcting"
+        },
+        {
+          "value": "were corrected",
+          "label": "were corrected"
+        }
+      ],
+      "acceptedAnswers": [
+        "were corrected"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 表格原例！原句 `corrected` 是過去簡單式，新主詞 `The mistakes` 是複數 → 過去簡單式被動 **`were corrected`**！",
+        "zh-CN": "课本 Unit 10 表格原例！原句 `corrected` 是一般过去时，新主语 `The mistakes` 是复数 → 一般过去时被动 **`were corrected`**！",
+        "en": "Unit 10 table example! Simple Past (\"corrected\") + plural subject (\"The mistakes\") → \"were corrected\".",
+        "ja": "Unit 10 表の例！過去形（corrected）＋複数主語（The mistakes）なので were corrected です。",
+        "th": "ตัวอย่าง Unit 10! อดีต (corrected) + ประธานพหูพจน์ (The mistakes) → were corrected"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去簡單式被動 · were + p.p.",
+        "zh-CN": "一般过去时被动 · were + p.p.",
+        "en": "Simple Past Passive · were + p.p.",
+        "ja": "過去受動態・were＋p.p.",
+        "th": "Simple Past Passive · were + V.3"
+      },
+      "tip": {
+        "zh-TW": "主動轉被動的第一原則：**絕對不能擅自改變原本的時態**！",
+        "zh-CN": "主动转被动的第一原则：**绝对不能擅自改变原本的时态**！",
+        "en": "Golden rule #1 of passive voice: KEEP the exact original tense!",
+        "ja": "受動態変換の第1鉄則：元の時制は絶対に変えない！",
+        "th": "กฎข้อ 1 ของการเปลี่ยนเป็น Passive: ห้ามเปลี่ยนกาลของประโยคเดิม!"
+      },
+      "difficulty": 1,
+      "sortOrder": 4,
+      "sourceTag": "Unit 10 Table"
+    },
+    {
+      "id": "vic-m1-05",
+      "moduleSlug": "passive-voice-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"They will tell you when the time comes.\" → Passive: \"You ______ when the time comes.\"",
+      "options": [
+        {
+          "value": "will be tell by them",
+          "label": "will be tell by them"
+        },
+        {
+          "value": "will be told by them",
+          "label": "will be told by them"
+        },
+        {
+          "value": "will told by them",
+          "label": "will told by them"
+        },
+        {
+          "value": "are told by them",
+          "label": "are told by them"
+        }
+      ],
+      "acceptedAnswers": [
+        "will be told by them"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 3 題！主動是未來式 `will tell`，轉被動維持未來式並使用不規則過去分詞 `tell – told – told` → **`will be told (by them)`**！",
+        "zh-CN": "课本 Unit 10 练习第 3 题！主动是将来时 `will tell`，转被动维持将来时并使用不规则过去分词 `tell – told – told` → **`will be told (by them)`**！",
+        "en": "Unit 10 Ex.1 Q3! Future passive keeps \"will be\" + irregular past participle \"told\" (tell – told – told).",
+        "ja": "Unit 10 演習3番！未来受動態は will be＋過去分詞（tell→told）で will be told by them です。",
+        "th": "Unit 10 ข้อ 3! Future Passive ใช้ will be + ช่อง 3 ของ tell (told) → will be told by them"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來被動 · will be told",
+        "zh-CN": "将来被动 · will be told",
+        "en": "Future Passive · will be told",
+        "ja": "未来受動態・will be told",
+        "th": "Future Passive · will be told"
+      },
+      "tip": {
+        "zh-TW": "實戰小知識：當主動者是泛指的 `they / people / someone` 時，日常英文裡 `by them` 通常可省略！",
+        "zh-CN": "实战小知识：当主动者是泛指的 `they / people / someone` 时，日常英语里 `by them` 通常可省略！",
+        "en": "In real-world English, vague agents like \"by them / by someone\" are usually omitted!",
+        "ja": "実用コツ：by them / by someone など曖昧な行為者は省略するのが自然！",
+        "th": "ในภาษาจริง มักละ by them / by someone ได้เลย"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 10 Ex.1 Q3"
+    },
+    {
+      "id": "vic-m1-06",
+      "moduleSlug": "passive-voice-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"They are going to build a new library here next year.\" → Passive: \"A new library ______ here next year.\"",
+      "options": [
+        {
+          "value": "is going to built",
+          "label": "is going to built"
+        },
+        {
+          "value": "are going to be built",
+          "label": "are going to be built"
+        },
+        {
+          "value": "is going to be built",
+          "label": "is going to be built"
+        },
+        {
+          "value": "will going to be built",
+          "label": "will going to be built"
+        }
+      ],
+      "acceptedAnswers": [
+        "is going to be built"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 表格第二種未來被動公式：`Object + be going to be + p.p.`！新主詞 `A new library` 為單數用 `is`，`build – built – built` → **`is going to be built`**！",
+        "zh-CN": "课本 Unit 10 表格第二种将来被动公式：`Object + be going to be + p.p.`！新主语 `A new library` 为单数用 `is`，`build – built – built` → **`is going to be built`**！",
+        "en": "Unit 10 table formula #2: \"Object + be going to be + p.p.\" Singular \"A new library\" → \"is going to be built\" (don't forget the second \"be\"!).",
+        "ja": "Unit 10 表のもう1つの未来受動態公式：be going to be＋過去分詞！単数主語なので is going to be built です。",
+        "th": "สูตรที่ 2 จากตาราง Unit 10: be going to be + V.3 ประธานเอกพจน์ A new library ใช้ is going to be built (อย่าลืม be ตัวที่สอง!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來被動 · be going to be + p.p.",
+        "zh-CN": "将来被动 · be going to be + p.p.",
+        "en": "Future Passive · be going to be + p.p.",
+        "ja": "未来受動態・be going to be＋p.p.",
+        "th": "Future Passive · be going to be + V.3"
+      },
+      "tip": {
+        "zh-TW": "千萬別漏掉 `to` 後面的 **`be`**：`is going to BE built`！",
+        "zh-CN": "千万别漏掉 `to` 后面的 **`be`**：`is going to BE built`！",
+        "en": "Keep BOTH be-verbs: IS going to BE built!",
+        "ja": "2つ目の be を絶対に落とさない：is going to be built！",
+        "th": "ต้องมี be ทั้งสองที่: IS going to BE built"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Unit 10 Table"
+    },
+    {
+      "id": "vic-m1-07",
+      "moduleSlug": "passive-voice-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "English and French ______ in many parts of Canada.",
+      "options": [
+        {
+          "value": "are spoken",
+          "label": "are spoken"
+        },
+        {
+          "value": "is spoken",
+          "label": "is spoken"
+        },
+        {
+          "value": "are spoke",
+          "label": "are spoke"
+        },
+        {
+          "value": "speak",
+          "label": "speak"
+        }
+      ],
+      "acceptedAnswers": [
+        "are spoken"
+      ],
+      "explanation": {
+        "zh-TW": "主詞 `English and French` 是「兩種語言（複數）」，且語言是「被說（被動）」，`speak – spoke – spoken` → **`are spoken`**！",
+        "zh-CN": "主语 `English and French` 是“两种语言（复数）”，且语言是“被说（被动）”，`speak – spoke – spoken` → **`are spoken`**！",
+        "en": "Plural subject (\"English and French\") + passive meaning + irregular p.p. (speak – spoke – spoken) → \"are spoken\".",
+        "ja": "主語が2言語（複数）＋受動の意味＋speak の過去分詞は spoken → are spoken！",
+        "th": "ประธาน 2 ภาษา (พหูพจน์) + ถูกพูด + ช่อง 3 ของ speak คือ spoken → are spoken"
+      },
+      "grammarPoint": {
+        "zh-TW": "現在被動 + 不規則分詞 spoken",
+        "zh-CN": "现在被动 + 不规则分词 spoken",
+        "en": "Present Passive · are spoken",
+        "ja": "現在受動態・are spoken",
+        "th": "Present Passive · are spoken"
+      },
+      "tip": {
+        "zh-TW": "`speak – spoke – spoken`（不是 `are spoke`！）",
+        "zh-CN": "`speak – spoke – spoken`（不是 `are spoke`！）",
+        "en": "Always past participle: speak – spoke – SPOKEN.",
+        "ja": "speak の過去分詞は spoken！",
+        "th": "กริยาช่อง 3 ของ speak คือ spoken (ไม่ใช่ spoke)"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m1-08",
+      "moduleSlug": "passive-voice-core",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "Active: \"She gathers flowers.\" → Passive: \"Flowers ______ (gather) by her.\"",
+      "options": [],
+      "acceptedAnswers": [
+        "are gathered"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 1 題！現在簡單式 + 複數主詞 `Flowers` → `are gathered`。",
+        "zh-CN": "课本 Unit 10 练习第 1 题！一般现在时 + 复数主语 `Flowers` → `are gathered`。",
+        "en": "Unit 10 Ex.1 Q1! Simple Present + plural \"Flowers\" → \"are gathered\".",
+        "ja": "Unit 10 演習1番！現在形＋複数主語 Flowers → are gathered。",
+        "th": "Unit 10 ข้อ 1! Present Simple + พหูพจน์ Flowers → are gathered"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動填空 · are gathered",
+        "zh-CN": "被动填空 · are gathered",
+        "en": "Fill-in · are gathered",
+        "ja": "穴埋め・are gathered",
+        "th": "เติมคำ · are gathered"
+      },
+      "tip": {
+        "zh-TW": "別漏了 `be` 動詞 `are` 與 `-ed`！",
+        "zh-CN": "别漏了 `be` 动词 `are` 与 `-ed`！",
+        "en": "Include both \"are\" and \"-ed\": are gathered.",
+        "ja": "are と -ed の両方を忘れずに！",
+        "th": "ใส่ให้ครบทั้ง are และ -ed"
+      },
+      "difficulty": 1,
+      "sortOrder": 8,
+      "sourceTag": "Unit 10 Ex.1 Q1"
+    },
+    {
+      "id": "vic-m1-09",
+      "moduleSlug": "passive-voice-core",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "Active: \"She will accept the offer.\" → Passive: \"The offer ______ (accept) by her.\"",
+      "options": [],
+      "acceptedAnswers": [
+        "will be accepted",
+        "'ll be accepted"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 6 題！未來簡單式被動：`will be accepted`（或 `'ll be accepted`）。",
+        "zh-CN": "课本 Unit 10 练习第 6 题！一般将来时被动：`will be accepted`（或 `'ll be accepted`）。",
+        "en": "Unit 10 Ex.1 Q6! Future Passive: \"will be accepted\".",
+        "ja": "Unit 10 演習6番！未来受動態は will be accepted。",
+        "th": "Unit 10 ข้อ 6! Future Passive: will be accepted"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來被動填空 · will be accepted",
+        "zh-CN": "将来被动填空 · will be accepted",
+        "en": "Fill-in · will be accepted",
+        "ja": "穴埋め・will be accepted",
+        "th": "เติมคำ · will be accepted"
+      },
+      "tip": {
+        "zh-TW": "三元件：`will + be + accepted`！",
+        "zh-CN": "三元件：`will + be + accepted`！",
+        "en": "3 parts: will + be + accepted.",
+        "ja": "will ＋ be ＋ accepted の3語！",
+        "th": "ครบ 3 ส่วน: will + be + accepted"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Unit 10 Ex.1 Q6"
+    },
+    {
+      "id": "vic-m1-10",
+      "moduleSlug": "passive-voice-core",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ This ancient bridge was build in 1895 by local craftsmen.",
+      "options": [
+        {
+          "value": "This ancient bridge built in 1895 by local craftsmen.",
+          "label": "This ancient bridge built in 1895 by local craftsmen."
+        },
+        {
+          "value": "This ancient bridge were built in 1895 by local craftsmen.",
+          "label": "This ancient bridge were built in 1895 by local craftsmen."
+        },
+        {
+          "value": "This ancient bridge is built in 1895 by local craftsmen.",
+          "label": "This ancient bridge is built in 1895 by local craftsmen."
+        },
+        {
+          "value": "This ancient bridge was built in 1895 by local craftsmen.",
+          "label": "This ancient bridge was built in 1895 by local craftsmen."
+        }
+      ],
+      "acceptedAnswers": [
+        "This ancient bridge was built in 1895 by local craftsmen."
+      ],
+      "explanation": {
+        "zh-TW": "`was` 後面必須接過去分詞 **`built`**（`build – built – built`，不可用原形 `build`），且 `in 1895` 為過去單數 → `was built`！",
+        "zh-CN": "`was` 后面必须接过去分词 **`built`**（`build – built – built`，不可用原形 `build`），且 `in 1895` 为过去单数 → `was built`！",
+        "en": "After \"was\", use the past participle \"built\" (not base \"build\"), keeping Simple Past singular for \"This ancient bridge\" in 1895.",
+        "ja": "was の後は過去分詞 built（build は不可）。1895年＋単数主語なので was built が正解！",
+        "th": "หลัง was ต้องใช้กริยาช่อง 3 (built) และปี 1895 + ประธานเอกพจน์ใช้ was built"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · be + 過去分詞 built",
+        "zh-CN": "错句诊断 · be + 过去分词 built",
+        "en": "Error fix · was built",
+        "ja": "誤文訂正・was built",
+        "th": "แก้ประโยคผิด · was built"
+      },
+      "tip": {
+        "zh-TW": "檢查被動兩要素：① 正確時態與單複數的 be；② 正確的過去分詞！",
+        "zh-CN": "检查被动两要素：① 正确时态与单复数的 be；② 正确的过去分词！",
+        "en": "Check both: (1) right tense/number of BE, (2) right past participle!",
+        "ja": "①beの時制・単複 ②過去分詞 の2点確認！",
+        "th": "เช็ก 2 จุด: 1) be ตรงกาลและเอกพจน์/พหูพจน์ 2) V.3 ถูกต้อง"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m1-11",
+      "moduleSlug": "passive-voice-core",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「園丁每天傍晚都會幫這些花澆水（被動句）。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“园丁每天傍晚都会帮这些花浇水（被动句）。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"The flowers are watered by the gardener every evening.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「花は毎晩庭師によって水やりされます。」という受動態の文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค Passive: \"ดอกไม้ถูกรดน้ำโดยคนสวนทุกเย็น\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：課本 Unit 10 表格原例被動語態。",
+        "zh-CN": "场景：课本 Unit 10 表格原例被动语态。",
+        "en": "Context: Unit 10 table example in Simple Present Passive.",
+        "ja": "場面：Unit 10 表の現在受動態。",
+        "th": "สถานการณ์: ตัวอย่าง Simple Present Passive จากตาราง Unit 10"
+      },
+      "options": [
+        {
+          "value": "are watered",
+          "label": "are watered"
+        },
+        {
+          "value": "every evening.",
+          "label": "every evening."
+        },
+        {
+          "value": "the flowers",
+          "label": "the flowers"
+        },
+        {
+          "value": "by the gardener",
+          "label": "by the gardener"
+        },
+        {
+          "value": "is watered",
+          "label": "is watered"
+        },
+        {
+          "value": "watering",
+          "label": "watering"
+        }
+      ],
+      "acceptedAnswers": [
+        "The flowers are watered by the gardener every evening."
+      ],
+      "explanation": {
+        "zh-TW": "複數主詞 `The flowers` 配 `are watered`（剔除單數 `is watered` 與 `watering`），接 `by the gardener every evening.`！",
+        "zh-CN": "复数主语 `The flowers` 配 `are watered`（剔除单数 `is watered` 与 `watering`），接 `by the gardener every evening.`！",
+        "en": "Plural \"The flowers\" takes \"are watered\" (not \"is watered\" or \"watering\"), followed by \"by the gardener every evening.\"",
+        "ja": "複数主語 the flowers に are watered を合わせ、by the gardener every evening. を続けます。",
+        "th": "ประธานพหูพจน์ the flowers ใช้ are watered (ตัด is watered และ watering ออก)"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · 現在被動語序",
+        "zh-CN": "语序拼装 · 现在被动语序",
+        "en": "Word order · Simple Present Passive",
+        "ja": "語順並べ替え・現在受動態",
+        "th": "เรียงประโยค · Simple Present Passive"
+      },
+      "tip": {
+        "zh-TW": "時間副詞（every evening）通常放在句尾（by + 行為者 之後）！",
+        "zh-CN": "时间状语（every evening）通常放在句尾（by + 行为者 之后）！",
+        "en": "Place time adverbs (\"every evening\") at the end after \"by + agent\".",
+        "ja": "時間表現（every evening）は by〜 の後ろ・文末へ！",
+        "th": "วางคำบอกเวลา (every evening) ไว้ท้ายประโยคหลัง by + ผู้กระทำ"
+      },
+      "difficulty": 1,
+      "sortOrder": 11,
+      "sourceTag": "Unit 10 Table"
+    },
+    {
+      "id": "vic-m1-12",
+      "moduleSlug": "passive-voice-core",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請將下列主動句改寫為被動句：「She will accept the offer.」",
+        "zh-CN": "请将下列主动句改写为被动句：“She will accept the offer.”",
+        "en": "Rewrite the active sentence in the Passive Voice: \"She will accept the offer.\"",
+        "ja": "次の能動態の文を受動態に書き換えてください：「She will accept the offer.」",
+        "th": "เปลี่ยนประโยคต่อไปนี้เป็น Passive Voice: \"She will accept the offer.\""
+      },
+      "contextSentence": "Active: She will accept the offer.",
+      "options": [],
+      "acceptedAnswers": [
+        "The offer will be accepted by her.",
+        "The offer will be accepted."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 6 題！原受詞 `The offer` 變主詞，動詞維持未來式改 `will be accepted`，`She` 轉受格放 `by her` 後！",
+        "zh-CN": "课本 Unit 10 练习第 6 题！原宾语 `The offer` 变主语，动词维持将来时改 `will be accepted`，`She` 转宾格放 `by her` 后！",
+        "en": "Unit 10 Ex.1 Q6! Move \"The offer\" to subject, keep future tense as \"will be accepted\", and change \"She\" to object pronoun \"by her\".",
+        "ja": "Unit 10 演習6番！The offer を主語にし、will be accepted by her. に変換します。",
+        "th": "Unit 10 ข้อ 6! นำ The offer เป็นประธาน ใช้ will be accepted และเปลี่ยน She เป็นกรรม by her"
+      },
+      "grammarPoint": {
+        "zh-TW": "主動轉被動實戰 · 未來被動",
+        "zh-CN": "主动转被动实战 · 将来被动",
+        "en": "Transformation · Active → Future Passive",
+        "ja": "書き換え・未来受動態",
+        "th": "แปลงประโยค · Active → Future Passive"
+      },
+      "tip": {
+        "zh-TW": "別忘記把主格代名詞換成受格：I→me、she→her、he→him、they→them、we→us！",
+        "zh-CN": "别忘记把主格代词换成宾格：I→me、she→her、he→him、they→them、we→us！",
+        "en": "Change subject pronouns after \"by\": she → her, he → him, they → them.",
+        "ja": "by の後ろは目的格に：she→her / he→him / they→them！",
+        "th": "หลัง by เปลี่ยนเป็นรูปกรรม: she → her, he → him, they → them"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 10 Ex.1 Q6"
+    },
+    {
+      "id": "vic-m2-01",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"Who wrote this book?\" → Choose the grammatically correct passive question:",
+      "options": [
+        {
+          "value": "Who this book was written by?",
+          "label": "Who this book was written by?"
+        },
+        {
+          "value": "Who was written this book by?",
+          "label": "Who was written this book by?"
+        },
+        {
+          "value": "Who was this book written by? (or By whom was this book written?)",
+          "label": "Who was this book written by? (or By whom was this book written?)"
+        },
+        {
+          "value": "Who is this book written by?",
+          "label": "Who is this book written by?"
+        }
+      ],
+      "acceptedAnswers": [
+        "Who was this book written by? (or By whom was this book written?)"
+      ],
+      "explanation": {
+        "zh-TW": "直接狙擊課本 Unit 10 練習第 2 題的老師紅筆錯題！① 原句 `wrote` 是過去簡單式，被動必須用 **`was`**（不是 `is`）；② **疑問句必須倒裝**，把 `was` 放到主詞 `this book` 前面：`Who was this book written by?` 或正式寫法 `By whom was this book written?`（絕不可寫成未倒裝的 `Who this book was written by?`）！",
+        "zh-CN": "直接狙击课本 Unit 10 练习第 2 题的老师红笔错题！① 原句 `wrote` 是一般过去时，被动必须用 **`was`**（不是 `is`）；② **疑问句必须倒装**，把 `was` 放到主语 `this book` 前面：`Who was this book written by?` 或正式写法 `By whom was this book written?`（绝不可写成未倒装的 `Who this book was written by?`）！",
+        "en": "Directly targets Unit 10 Ex.1 Q2! (1) Past \"wrote\" requires \"was\" (not \"is\"); (2) Questions MUST invert \"was\" before the subject \"this book\": \"Who was this book written by?\" or \"By whom was this book written?\"!",
+        "ja": "Unit 10 演習2番の重要ミス対策！①wrote は過去なので was ②疑問文なので be動詞を主語の前に倒置 → Who was this book written by? / By whom was this book written?！",
+        "th": "แก้จุดผิดจาก Unit 10 ข้อ 2! 1) wrote เป็นอดีตจึงใช้ was; 2) คำถามต้องสลับ was ไว้หน้าประธาน this book → Who was this book written by? หรือ By whom was this book written?"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動疑問句倒裝 · Who was this book written by?",
+        "zh-CN": "被动疑问句倒装 · Who was this book written by?",
+        "en": "Passive WH-question inversion · Who was ... written by?",
+        "ja": "受動態疑問文の倒置・Who was ... written by?",
+        "th": "คำถาม Passive แบบสลับประธาน · Who was ... written by?"
+      },
+      "tip": {
+        "zh-TW": "被動疑問句三步公式：`WH-疑問詞 + be/will + 主詞 + (be) + p.p. ...?` — 永遠把第一個助動詞放到主詞前面！",
+        "zh-CN": "被动疑问句三步公式：`WH-疑问词 + be/will + 主语 + (be) + p.p. ...?` — 永远把第一个助动词放到主语前面！",
+        "en": "Passive question formula: WH + be/will + SUBJECT + (be) + p.p. ...?",
+        "ja": "受動態疑問文の鉄則：疑問詞 ＋ be/will ＋ 主語 ＋ 過去分詞 ...?！",
+        "th": "สูตรคำถาม Passive: WH + be/will + ประธาน + (be) + V.3 ...?"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Unit 10 Ex.1 Q2"
+    },
+    {
+      "id": "vic-m2-02",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Active: \"How did they steal her car?\" → Choose the grammatically correct passive question:",
+      "options": [
+        {
+          "value": "How was her car stolen by them?",
+          "label": "How was her car stolen by them?"
+        },
+        {
+          "value": "How her car was stolen by them?",
+          "label": "How her car was stolen by them?"
+        },
+        {
+          "value": "How did her car stolen by them?",
+          "label": "How did her car stolen by them?"
+        },
+        {
+          "value": "How was her car stole by them?",
+          "label": "How was her car stole by them?"
+        }
+      ],
+      "acceptedAnswers": [
+        "How was her car stolen by them?"
+      ],
+      "explanation": {
+        "zh-TW": "直接狙擊課本 Unit 10 練習第 4 題的紅筆錯題！① 被動語態用 **`was`** 取代主動助動詞 `did`；② 疑問句必須倒裝把 `was` 放在 `her car` 之前：`How was her car stolen`（絕不可寫 `How her car was stolen`！）；③ `steal – stole – stolen`，過去分詞是 **`stolen`**！",
+        "zh-CN": "直接狙击课本 Unit 10 练习第 4 题的红笔错题！① 被动语态用 **`was`** 取代主动助动词 `did`；② 疑问句必须倒装把 `was` 放在 `her car` 之前：`How was her car stolen`（绝不可写 `How her car was stolen`！）；③ `steal – stole – stolen`，过去分词是 **`stolen`**！",
+        "en": "Directly targets Unit 10 Ex.1 Q4! Replace \"did\" with \"was\", INVERT \"was\" before \"her car\", and use past participle \"stolen\" (steal – stole – stolen): \"How was her car stolen by them?\"!",
+        "ja": "Unit 10 演習4番の重要ミス対策！did の代わりに was を使い、主語 her car の前に倒置＋過去分詞 stolen → How was her car stolen by them?！",
+        "th": "แก้จุดผิดจาก Unit 10 ข้อ 4! ใช้ was แทน did สลับไว้หน้า her car และใช้ช่อง 3 stolen → How was her car stolen by them?"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動疑問句倒裝 · How was her car stolen?",
+        "zh-CN": "被动疑问句倒装 · How was her car stolen?",
+        "en": "Passive WH-question · How was her car stolen?",
+        "ja": "受動態疑問文・How was her car stolen?",
+        "th": "คำถาม Passive · How was her car stolen?"
+      },
+      "tip": {
+        "zh-TW": "別把直述句語序 `her car was` 直接搬到 `How` 後面！疑問句一律倒裝成 `How was her car ...?`",
+        "zh-CN": "别把陈述句语序 `her car was` 直接搬到 `How` 后面！疑问句一律倒装成 `How was her car ...?`",
+        "en": "Never leave statement order after WH: \"How WAS her car stolen?\" (NOT \"How her car was\").",
+        "ja": "疑問詞の直後は必ず倒置：How was her car...?！",
+        "th": "หลัง How ต้องสลับ was มาก่อนประธานเสมอ: How was her car...?"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Unit 10 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m2-03",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A strange accident ______ near the intersection late last night.",
+      "options": [
+        {
+          "value": "was happened",
+          "label": "was happened"
+        },
+        {
+          "value": "is happened",
+          "label": "is happened"
+        },
+        {
+          "value": "was happening by",
+          "label": "was happening by"
+        },
+        {
+          "value": "happened",
+          "label": "happened"
+        }
+      ],
+      "acceptedAnswers": [
+        "happened"
+      ],
+      "explanation": {
+        "zh-TW": "超級經典陷阱！**`happen`（發生）是不及物動詞，沒有受詞，絕對不能用被動語態！** 所以是主動過去簡單式 `happened`，英語裡永遠沒有 `was happened` 這種寫法！",
+        "zh-CN": "超级经典陷阱！**`happen`（发生）是不及物动词，没有宾语，绝对不能用被动语态！** 所以是主动一般过去时 `happened`，英语里永远没有 `was happened` 这种写法！",
+        "en": "Classic trap! \"Happen\" is an intransitive verb (no object) and can NEVER be passive—ALWAYS \"happened\", NEVER \"was happened\"!",
+        "ja": "超定番トラップ！happen は自動詞なので受動態（was happened）には絶対できません。能動の happened が正解！",
+        "th": "กับดักสุดคลาสสิก! happen เป็นอกรรมกริยาทำเป็น Passive ไม่ได้เด็ดขาด ต้องใช้ happened เสมอ (ห้าม was happened!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "不及物動詞禁用被動 · happen（無 was happened）",
+        "zh-CN": "不及物动词禁用被动 · happen（无 was happened）",
+        "en": "Intransitive trap · Never \"was happened\"",
+        "ja": "自動詞は受動態不可・happen",
+        "th": "กริยาอกรรมห้ามใช้ Passive · happen"
+      },
+      "tip": {
+        "zh-TW": "記住五大「禁用被動」不及物動詞：`happen / occur / take place / arrive / disappear / react`！",
+        "zh-CN": "记住五大“禁用被动”不及物动词：`happen / occur / take place / arrive / disappear / react`！",
+        "en": "Top verbs that can NEVER be passive: happen, occur, take place, arrive, disappear, react!",
+        "ja": "受動態NGの自動詞リスト：happen / occur / take place / arrive / disappear / react！",
+        "th": "กริยาที่ห้ามทำเป็น Passive เด็ดขาด: happen, occur, take place, arrive, disappear, react"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Unit 10 + Unit 12 Link"
+    },
+    {
+      "id": "vic-m2-04",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "When ______ the new subway line ______ to the public?",
+      "options": [
+        {
+          "value": "will be / opened",
+          "label": "will be / opened"
+        },
+        {
+          "value": "will / be opened",
+          "label": "will / be opened"
+        },
+        {
+          "value": "is / open",
+          "label": "is / open"
+        },
+        {
+          "value": "will / opened",
+          "label": "will / opened"
+        }
+      ],
+      "acceptedAnswers": [
+        "will / be opened"
+      ],
+      "explanation": {
+        "zh-TW": "未來被動疑問句語序：`When + will + 主詞 (the new subway line) + be + p.p. (opened)?`！只把第一個助動詞 `will` 移到主詞前面，`be opened` 留在主詞後面！",
+        "zh-CN": "将来被动疑问句语序：`When + will + 主语 (the new subway line) + be + p.p. (opened)?`！只把第一个助动词 `will` 移到主语前面，`be opened` 留在主语后面！",
+        "en": "Future Passive question inverts ONLY \"will\" before the subject, leaving \"be opened\" after it: \"When will the new subway line be opened?\"",
+        "ja": "未来受動態の疑問文は最初の will だけを主語の前に出し、be opened は後ろに残します！",
+        "th": "คำถาม Future Passive ย้ายเฉพาะ will มาหน้าประธาน ส่วน be opened ไว้หลังประธาน"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來被動疑問語序 · When will S be + p.p.?",
+        "zh-CN": "将来被动疑问语序 · When will S be + p.p.?",
+        "en": "Future Passive question · When will S be + p.p.?",
+        "ja": "未来受動態の疑問語順",
+        "th": "คำถาม Future Passive"
+      },
+      "tip": {
+        "zh-TW": "對照 Unit 9 未來進行式問句，英語疑問句永遠只把「第一個助動詞」移到主詞前！",
+        "zh-CN": "对照 Unit 9 将来进行时问句，英语疑问句永远只把“第一个助动词”移到主语前！",
+        "en": "Universal English rule: invert ONLY the first auxiliary before the subject!",
+        "ja": "英語共通ルール：主語の前に出すのは常に最初の助動詞だけ！",
+        "th": "กฎสากลของภาษาอังกฤษ: ย้ายเฉพาะกริยาช่วยตัวแรกมาหน้าประธาน"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m2-05",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Where ______ these handmade ceramic mugs ______?",
+      "options": [
+        {
+          "value": "are / made",
+          "label": "are / made"
+        },
+        {
+          "value": "do / made",
+          "label": "do / made"
+        },
+        {
+          "value": "are / make",
+          "label": "are / make"
+        },
+        {
+          "value": "were / making",
+          "label": "were / making"
+        }
+      ],
+      "acceptedAnswers": [
+        "are / made"
+      ],
+      "explanation": {
+        "zh-TW": "問一般產地事實「這些手工陶瓷馬克杯是在哪裡製造的？」→ 現在簡單式被動疑問句：`Where are these handmade ceramic mugs made?`（被動問句用 `are`，絕不用 `do`！）。",
+        "zh-CN": "问一般产地事实“这些手工陶瓷马克杯是在哪里制造的？”→ 一般现在时被动疑问句：`Where are these handmade ceramic mugs made?`（被动问句用 `are`，绝不用 `do`！）。",
+        "en": "Asking where products are manufactured (general fact) uses Simple Present Passive: \"Where are ... made?\" (never \"do\" in passive questions!).",
+        "ja": "産地を尋ねる現在受動態の疑問文：Where are these ... made?（受動態疑問文に do は使わない！）。",
+        "th": "ถามแหล่งผลิตที่เป็นข้อเท็จจริงทั่วไปใช้ Simple Present Passive: Where are ... made? (ไม่ใช้ do)"
+      },
+      "grammarPoint": {
+        "zh-TW": "現在被動疑問句 · Where are ... made?",
+        "zh-CN": "现在被动疑问句 · Where are ... made?",
+        "en": "Present Passive question · Where are ... made?",
+        "ja": "現在受動態の疑問文・Where are ... made?",
+        "th": "คำถาม Present Passive · Where are ... made?"
+      },
+      "tip": {
+        "zh-TW": "被動語態已經自帶 `be` 動詞，所以疑問和否定句永遠直接用 `be`，絕不請 `do / does / did` 來幫忙！",
+        "zh-CN": "被动语态已经自带 `be` 动词，所以疑问和否定句永远直接用 `be`，绝不请 `do / does / did` 来帮忙！",
+        "en": "Passive already has BE, so never add do/does/did in questions or negatives!",
+        "ja": "受動態は be 動詞を使うので、do / does / did は一切不要！",
+        "th": "Passive มี verb to be อยู่แล้ว จึงห้ามใช้ do/does/did ในคำถามหรือปฏิเสธเด็ดขาด"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m2-06",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "The ceremony ______ at City Hall last Saturday, and over 300 guests attended.",
+      "options": [
+        {
+          "value": "was taken place",
+          "label": "was taken place"
+        },
+        {
+          "value": "was took place",
+          "label": "was took place"
+        },
+        {
+          "value": "took place",
+          "label": "took place"
+        },
+        {
+          "value": "is taken place",
+          "label": "is taken place"
+        }
+      ],
+      "acceptedAnswers": [
+        "took place"
+      ],
+      "explanation": {
+        "zh-TW": "再鞏固一次不及物動詞！`take place`（舉行、發生）跟 `happen` 一樣是不及物片語，**絕對不可用被動語態**，直接用主動過去式 `took place`！（若用動詞 `hold` 才需要被動 `was held`！）",
+        "zh-CN": "再巩固一次不及物动词！`take place`（举行、发生）跟 `happen` 一样是不及物短语，**绝对不可用被动语态**，直接用主动过去式 `took place`！（若用动词 `hold` 才需要被动 `was held`！）",
+        "en": "\"Take place\" (= happen) is strictly intransitive and NEVER passive → \"took place\"! (Only \"hold\" takes passive: \"was held\".)",
+        "ja": "take place（開催される）は自動詞表現なので受動態不可！took place が正解（hold なら受動態 was held）。",
+        "th": "take place เป็นกริยาอกรรมห้ามใช้ Passive ต้องใช้ took place (ถ้าใช้ hold ถึงจะเป็น was held)"
+      },
+      "grammarPoint": {
+        "zh-TW": "對比 · took place（主動）vs. was held（被動）",
+        "zh-CN": "对比 · took place（主动）vs. was held（被动）",
+        "en": "Contrast · took place (active) vs. was held (passive)",
+        "ja": "対比・took place（能動）vs was held（受動）",
+        "th": "เปรียบเทียบ · took place vs. was held"
+      },
+      "tip": {
+        "zh-TW": "絕佳寫作對照：`The ceremony took place...` ✅ ＝ `The ceremony was held...` ✅（`was taken place` ❌）！",
+        "zh-CN": "绝佳写作对照：`The ceremony took place...` ✅ ＝ `The ceremony was held...` ✅（`was taken place` ❌）！",
+        "en": "Equivalent pair: \"took place\" (active) = \"was held\" (passive).",
+        "ja": "言い換えペア：took place（能動）＝ was held（受動）！",
+        "th": "จำคู่เทียบเท่า: took place = was held (ห้าม was taken place)"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m2-07",
+      "moduleSlug": "passive-voice-questions",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Why ______ the contract ______ before the lawyer reviewed it?",
+      "options": [
+        {
+          "value": "did / signed",
+          "label": "did / signed"
+        },
+        {
+          "value": "was / signed",
+          "label": "was / signed"
+        },
+        {
+          "value": "was / signing",
+          "label": "was / signing"
+        },
+        {
+          "value": "had / sign",
+          "label": "had / sign"
+        }
+      ],
+      "acceptedAnswers": [
+        "was / signed"
+      ],
+      "explanation": {
+        "zh-TW": "問過去為何合約「被簽署」（被動），單數 `the contract` + 過去簡單式被動問句：`Why was the contract signed ...?`",
+        "zh-CN": "问过去为何合同“被签署”（被动），单数 `the contract` + 一般过去时被动问句：`Why was the contract signed ...?`",
+        "en": "Past Passive question for singular \"the contract\": \"Why was the contract signed...?\" (never \"did\" in passive!).",
+        "ja": "契約が「署名された」理由を尋ねる過去受動態疑問文：Why was the contract signed...?！",
+        "th": "คำถาม Past Passive ของประธานเอกพจน์ the contract: Why was the contract signed...?"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去被動疑問句 · Why was ... signed?",
+        "zh-CN": "过去被动疑问句 · Why was ... signed?",
+        "en": "Past Passive question · Why was ... signed?",
+        "ja": "過去受動態疑問文・Why was ... signed?",
+        "th": "คำถาม Past Passive · Why was ... signed?"
+      },
+      "tip": {
+        "zh-TW": "`did + 過去分詞`（`did ... signed`）是絕對錯誤結構，主動用 `did + 原形`，被動用 `was/were + p.p.`！",
+        "zh-CN": "`did + 过去分词`（`did ... signed`）是绝对错误结构，主动用 `did + 原形`，被动用 `was/were + p.p.`！",
+        "en": "Active: did + base verb; Passive: was/were + past participle!",
+        "ja": "能動＝did＋原形、受動＝was/were＋過去分詞！",
+        "th": "Active = did + V.1; Passive = was/were + V.3"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 10 Expansion"
+    },
+    {
+      "id": "vic-m2-08",
+      "moduleSlug": "passive-voice-questions",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "By whom ______ this famous novel ______ (write)?",
+      "options": [],
+      "acceptedAnswers": [
+        "was / written"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 2 題正式版！`By whom was this famous novel written?`（兩個空格填 `was / written`；`write – wrote – written` 雙 t！）。",
+        "zh-CN": "课本 Unit 10 练习第 2 题正式版！`By whom was this famous novel written?`（两个空格填 `was / written`；`write – wrote – written` 双 t！）。",
+        "en": "Formal version of Unit 10 Ex.1 Q2! \"By whom was this famous novel written?\" (type \"was / written\"—double \"t\" in \"written\"!).",
+        "ja": "Unit 10 演習2番のフォーマル形：By whom was this famous novel written?（was / written）。",
+        "th": "รูปแบบทางการของ Unit 10 ข้อ 2: By whom was this famous novel written? (พิมพ์ was / written)"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動疑問句填空 · By whom was ... written?",
+        "zh-CN": "被动疑问句填空 · By whom was ... written?",
+        "en": "Fill-in · By whom was ... written?",
+        "ja": "穴埋め・By whom was ... written?",
+        "th": "เติมคำ · By whom was ... written?"
+      },
+      "tip": {
+        "zh-TW": "`write – wrote – written`（雙 t！）；若是 `By` 放句首，後面用受格 `whom`！",
+        "zh-CN": "`write – wrote – written`（双 t！）；若是 `By` 放句首，后面用宾格 `whom`！",
+        "en": "written = double \"t\"; after \"By\" at the start, use \"whom\".",
+        "ja": "written は t が2つ！By の直後は whom！",
+        "th": "written มี t สองตัว และหลัง By ใช้ whom"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Unit 10 Ex.1 Q2"
+    },
+    {
+      "id": "vic-m2-09",
+      "moduleSlug": "passive-voice-questions",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "How ______ her car ______ (steal) from a locked garage?",
+      "options": [],
+      "acceptedAnswers": [
+        "was / stolen"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 10 練習第 4 題填空：`How was her car stolen ...?`（填 `was / stolen`；注意不規則三態 `steal – stole – stolen`）。",
+        "zh-CN": "课本 Unit 10 练习第 4 题填空：`How was her car stolen ...?`（填 `was / stolen`；注意不规则三态 `steal – stole – stolen`）。",
+        "en": "Unit 10 Ex.1 Q4! \"How was her car stolen...?\" (type \"was / stolen\"; steal – stole – stolen).",
+        "ja": "Unit 10 演習4番！How was her car stolen...?（was / stolen）と入力します。",
+        "th": "Unit 10 ข้อ 4! How was her car stolen...? (พิมพ์ was / stolen)"
+      },
+      "grammarPoint": {
+        "zh-TW": "被動疑問句填空 · How was ... stolen?",
+        "zh-CN": "被动疑问句填空 · How was ... stolen?",
+        "en": "Fill-in · How was ... stolen?",
+        "ja": "穴埋め・How was ... stolen?",
+        "th": "เติมคำ · How was ... stolen?"
+      },
+      "tip": {
+        "zh-TW": "`steal – stole – stolen`，別誤填 `stole`！",
+        "zh-CN": "`steal – stole – stolen`，别误填 `stole`！",
+        "en": "steal – stole – STOLEN.",
+        "ja": "steal の過去分詞は stolen！",
+        "th": "กริยาช่อง 3 ของ steal คือ stolen"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 10 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m2-10",
+      "moduleSlug": "passive-voice-questions",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ How her car was stolen from the parking lot last night?",
+      "options": [
+        {
+          "value": "How did her car stolen from the parking lot last night?",
+          "label": "How did her car stolen from the parking lot last night?"
+        },
+        {
+          "value": "How her car stolen from the parking lot last night?",
+          "label": "How her car stolen from the parking lot last night?"
+        },
+        {
+          "value": "How was stolen her car from the parking lot last night?",
+          "label": "How was stolen her car from the parking lot last night?"
+        },
+        {
+          "value": "How was her car stolen from the parking lot last night?",
+          "label": "How was her car stolen from the parking lot last night?"
+        }
+      ],
+      "acceptedAnswers": [
+        "How was her car stolen from the parking lot last night?"
+      ],
+      "explanation": {
+        "zh-TW": "直接複習課本 Unit 10 第 4 題錯句！疑問句必須把 `was` 倒裝到主詞 `her car` 前面，且主詞夾在 `was` 與 `stolen` 中間：**`How was her car stolen ...?`**！",
+        "zh-CN": "直接复习课本 Unit 10 第 4 题错句！疑问句必须把 `was` 倒装到主语 `her car` 前面，且主语夹在 `was` 与 `stolen` 中间：**`How was her car stolen ...?`**！",
+        "en": "Reviewing Unit 10 Ex.1 Q4! Invert \"was\" before the subject \"her car\", keeping the subject between \"was\" and \"stolen\": \"How was her car stolen...?\"",
+        "ja": "Unit 10 演習4番の復習！was を主語 her car の前に倒置し、主語を was と stolen で挟みます：How was her car stolen...?!",
+        "th": "ทบทวน Unit 10 ข้อ 4! สลับ was ไว้หน้าประธาน her car และวางประธานคั่นระหว่าง was กับ stolen: How was her car stolen...?"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · 被動疑問句主詞夾心結構",
+        "zh-CN": "错句诊断 · 被动疑问句主语夹心结构",
+        "en": "Error fix · Passive question sandwich order",
+        "ja": "誤文訂正・受動態疑問文の語順",
+        "th": "แก้ประโยคผิด · โครงสร้างคำถาม Passive"
+      },
+      "tip": {
+        "zh-TW": "記住夾心語序：`WH + be + [主詞] + p.p.?`（主詞夾在 be 和 p.p. 中間！）",
+        "zh-CN": "记住夹心语序：`WH + be + [主语] + p.p.?`（主语夹在 be 和 p.p. 中间！）",
+        "en": "Sandwich rule: WH + be + [SUBJECT] + p.p.?",
+        "ja": "サンドイッチ語順：WH ＋ be ＋ [主語] ＋ 過去分詞?！",
+        "th": "กฎแซนด์วิช: WH + be + [ประธาน] + V.3?"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 10 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m2-11",
+      "moduleSlug": "passive-voice-questions",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「這本書是誰寫的？（被動問句）」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“这本书是谁写的？（被动问句）”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"Who was this book written by?\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「この本は誰によって書かれましたか？」という受動態の疑問文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นคำถาม Passive: \"หนังสือเล่มนี้ถูกเขียนโดยใคร?\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：將 \"Who wrote this book?\" 轉成正確倒裝的被動問句。",
+        "zh-CN": "场景：将 \"Who wrote this book?\" 转成正确倒装的被动问句。",
+        "en": "Context: Turning \"Who wrote this book?\" into a properly inverted passive question.",
+        "ja": "場面：「Who wrote this book?」を正しい語順の受動態疑問文にする。",
+        "th": "สถานการณ์: เปลี่ยน \"Who wrote this book?\" เป็นคำถาม Passive ที่สลับรูปถูกต้อง"
+      },
+      "options": [
+        {
+          "value": "written",
+          "label": "written"
+        },
+        {
+          "value": "was",
+          "label": "was"
+        },
+        {
+          "value": "this book",
+          "label": "this book"
+        },
+        {
+          "value": "who",
+          "label": "who"
+        },
+        {
+          "value": "by?",
+          "label": "by?"
+        },
+        {
+          "value": "is",
+          "label": "is"
+        },
+        {
+          "value": "wrote",
+          "label": "wrote"
+        }
+      ],
+      "acceptedAnswers": [
+        "Who was this book written by?"
+      ],
+      "explanation": {
+        "zh-TW": "夾心倒裝：`Who + was + this book + written + by?`（剔除現在式 `is` 與過去式 `wrote`）。",
+        "zh-CN": "夹心倒装：`Who + was + this book + written + by?`（剔除现在时 `is` 与过去式 `wrote`）。",
+        "en": "Inverted sandwich order: \"Who + was + this book + written + by?\" (excluding \"is\" and \"wrote\").",
+        "ja": "倒置サンドイッチ語順：Who was this book written by?（is と wrote を除外）。",
+        "th": "ลำดับที่ถูกต้อง: Who was this book written by? (ตัด is และ wrote ออก)"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · Who was this book written by?",
+        "zh-CN": "语序拼装 · Who was this book written by?",
+        "en": "Word order · Passive WH-question",
+        "ja": "語順並べ替え・受動態疑問文",
+        "th": "เรียงประโยค · คำถาม Passive"
+      },
+      "tip": {
+        "zh-TW": "別忘記句尾的介系詞 `by?`！沒有 `by` 句子就缺了「被誰」的介系詞。",
+        "zh-CN": "别忘记句尾的介词 `by?`！没有 `by` 句子就缺了“被谁”的介词。",
+        "en": "Don't forget trailing \"by?\" when starting with \"Who\"!",
+        "ja": "Who で始めるときは文末の by? を忘れずに！",
+        "th": "เมื่อขึ้นต้นด้วย Who อย่าลืม by? ท้ายประโยค"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 10 Ex.1 Q2"
+    },
+    {
+      "id": "vic-m2-12",
+      "moduleSlug": "passive-voice-questions",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請將下列疑問句改寫為被動疑問句：「How did they steal her car?」（可省略或保留 by them）：",
+        "zh-CN": "请将下列疑问句改写为被动疑问句：“How did they steal her car?”（可省略或保留 by them）：",
+        "en": "Rewrite this active question in the Passive Voice: \"How did they steal her car?\"",
+        "ja": "次の能動態の疑問文を受動態に書き換えてください：「How did they steal her car?」",
+        "th": "เปลี่ยนคำถามนี้เป็น Passive Voice: \"How did they steal her car?\""
+      },
+      "contextSentence": "Active: How did they steal her car?",
+      "options": [],
+      "acceptedAnswers": [
+        "How was her car stolen by them?",
+        "How was her car stolen?"
+      ],
+      "explanation": {
+        "zh-TW": "標準寫法：`How was her car stolen by them?` 或簡潔版 `How was her car stolen?`——牢記倒裝 `was her car` 與過去分詞 `stolen`！",
+        "zh-CN": "标准写法：`How was her car stolen by them?` 或简洁版 `How was her car stolen?`——牢记倒装 `was her car` 与过去分词 `stolen`！",
+        "en": "Model answers: \"How was her car stolen by them?\" or \"How was her car stolen?\" (inverted \"was her car\" + p.p. \"stolen\").",
+        "ja": "解答例：How was her car stolen (by them)?（was her car の倒置＋stolen）。",
+        "th": "คำตอบ: How was her car stolen by them? หรือ How was her car stolen?"
+      },
+      "grammarPoint": {
+        "zh-TW": "改寫實戰 · 主動問句轉被動問句",
+        "zh-CN": "改写实战 · 主动问句转被动问句",
+        "en": "Writing · Active → Passive question",
+        "ja": "英作文・疑問文の受動態変換",
+        "th": "การเขียน · คำถาม Active → Passive"
+      },
+      "tip": {
+        "zh-TW": "寫完再默念檢查：`How + was + her car + stolen?`",
+        "zh-CN": "写完再默念检查：`How + was + her car + stolen?`",
+        "en": "Read aloud to verify: \"How + was + her car + stolen?\"",
+        "ja": "書いてから音読確認：How was her car stolen?!",
+        "th": "อ่านทวนหลังเขียน: How was her car stolen?"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Unit 10 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m3-01",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"I can speak four languages.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So can I",
+          "label": "So can I"
+        },
+        {
+          "value": "So I can",
+          "label": "So I can"
+        },
+        {
+          "value": "Neither can I",
+          "label": "Neither can I"
+        },
+        {
+          "value": "So do I",
+          "label": "So do I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So can I"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 表格原例！肯定附和公式：**`So + 助動詞/be/情態動詞 + 主詞`**！原句有情態動詞 `can`，因此照搬 `can` 並倒裝成 **`So can I`**（絕不寫 `So I can` 或改用 `do`）！",
+        "zh-CN": "课本 Unit 14 表格原例！肯定附和公式：**`So + 助动词/be/情态动词 + 主语`**！原句有情态动词 `can`，因此照搬 `can` 并倒装成 **`So can I`**（绝不写 `So I can` 或改用 `do`）！",
+        "en": "Unit 14 table example! Positive agreement formula: \"So + Aux/Modal/Be + Subject\". Mirror \"can\" with inversion → \"So can I\" (not \"So I can\" or \"So do I\").",
+        "ja": "Unit 14 表の例！肯定への同意は「So＋助動詞/be＋主語」。元の can をそのまま倒置して So can I！",
+        "th": "ตัวอย่างตาราง Unit 14! เห็นด้วยกับประโยคบอกเล่า: So + กริยาช่วย/be + ประธาน ยก can มาสลับที่ → So can I"
+      },
+      "grammarPoint": {
+        "zh-TW": "肯定附和倒裝 · So + Modal + S",
+        "zh-CN": "肯定附和倒装 · So + Modal + S",
+        "en": "Positive agreement · So can I",
+        "ja": "肯定の同意・So can I",
+        "th": "เห็นด้วยบอกเล่า · So can I"
+      },
+      "tip": {
+        "zh-TW": "口訣：肯定用 `So`，否定用 `Neither`，後面一律「先助動詞、後主詞」倒裝！",
+        "zh-CN": "口诀：肯定用 `So`，否定用 `Neither`，后面一律“先助动词、后主语”倒装！",
+        "en": "Positive → So; Negative → Neither; ALWAYS invert Aux BEFORE Subject!",
+        "ja": "肯定＝So、否定＝Neither、後ろは必ず「助動詞＋主語」の倒置！",
+        "th": "บอกเล่า = So; ปฏิเสธ = Neither และวางกริยาช่วยไว้หน้าประธานเสมอ"
+      },
+      "difficulty": 1,
+      "sortOrder": 1,
+      "sourceTag": "Unit 14 Table"
+    },
+    {
+      "id": "vic-m3-02",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"You haven't finished your homework.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "Neither haven't you",
+          "label": "Neither haven't you"
+        },
+        {
+          "value": "So have you",
+          "label": "So have you"
+        },
+        {
+          "value": "Neither have you",
+          "label": "Neither have you"
+        },
+        {
+          "value": "Neither did you",
+          "label": "Neither did you"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither have you"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 表格原例！① 原句為否定（`haven't finished`），附和否定用 **`Neither`**；② **`Neither` 本身已含否定，後面助動詞必須用肯定 `have`**（絕不可雙重否定寫成 `Neither haven't you`！）；③ 照搬現在完成式助動詞 `have` → **`Neither have you`**！",
+        "zh-CN": "课本 Unit 14 表格原例！① 原句为否定（`haven't finished`），附和否定用 **`Neither`**；② **`Neither` 本身已含否定，后面助动词必须用肯定 `have`**（绝不可双重否定写成 `Neither haven't you`！）；③ 照搬现在完成时助动词 `have` → **`Neither have you`**！",
+        "en": "Unit 14 table example! (1) Negative statement → \"Neither\"; (2) NEVER double-negate (\"Neither haven't\" is wrong—keep positive \"have\"); (3) mirror Present Perfect auxiliary \"have\" → \"Neither have you\"!",
+        "ja": "Unit 14 表の例！否定文への同意は Neither＋肯定の助動詞（二重否定 Neither haven't は絶対NG！）→ Neither have you！",
+        "th": "ตัวอย่างตาราง Unit 14! เห็นด้วยกับประโยคปฏิเสธใช้ Neither + กริยาช่วยรูปบอกเล่า (ห้ามปฏิเสธซ้อน Neither haven't!) → Neither have you"
+      },
+      "grammarPoint": {
+        "zh-TW": "否定附和鐵律 · Neither + 肯定助動詞 + S",
+        "zh-CN": "否定附和铁律 · Neither + 肯定助动词 + S",
+        "en": "Negative agreement · No double negative",
+        "ja": "否定の同意・二重否定NG",
+        "th": "เห็นด้วยปฏิเสธ · ห้ามปฏิเสธซ้อน"
+      },
+      "tip": {
+        "zh-TW": "`Neither` 裡面已經藏了「不（not）」，所以後面的 `do / did / have / will / can` 永遠保持肯定形！",
+        "zh-CN": "`Neither` 里面已经藏了“不（not）”，所以后面的 `do / did / have / will / can` 永远保持肯定形！",
+        "en": "\"Neither\" already carries \"not\", so the auxiliary after it is ALWAYS positive!",
+        "ja": "Neither 自体が否定なので後ろの助動詞は常に肯定形！",
+        "th": "Neither มีความหมายปฏิเสธอยู่แล้ว กริยาช่วยที่ตามมาต้องเป็นรูปบอกเล่าเสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 14 Table"
+    },
+    {
+      "id": "vic-m3-03",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Nolan studied in the U.S.A. ______ Henry.",
+      "options": [
+        {
+          "value": "So does",
+          "label": "So does"
+        },
+        {
+          "value": "So did",
+          "label": "So did"
+        },
+        {
+          "value": "Neither did",
+          "label": "Neither did"
+        },
+        {
+          "value": "So was",
+          "label": "So was"
+        }
+      ],
+      "acceptedAnswers": [
+        "So did"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 1 題！原句是一般動詞過去簡單式肯定 `studied`，沒有 be 動詞或情態動詞，因此請過去助動詞 `did` 幫忙 → **`So did Henry.`**！",
+        "zh-CN": "课本 Unit 14 练习第 1 题！原句是一般动词一般过去时肯定 `studied`，没有 be 动词或情态动词，因此请过去助动词 `did` 帮忙 → **`So did Henry.`**！",
+        "en": "Unit 14 Ex.1 Q1! Affirmative Simple Past action verb (\"studied\") takes auxiliary \"did\" → \"So did Henry.\"",
+        "ja": "Unit 14 演習1番！一般動詞の過去肯定（studied）なので助動詞 did を使い So did Henry.！",
+        "th": "Unit 14 ข้อ 1! กริยาแท้รูปอดีต (studied) ใช้กริยาช่วย did → So did Henry."
+      },
+      "grammarPoint": {
+        "zh-TW": "過去一般動詞肯定附和 · So did + S",
+        "zh-CN": "过去一般动词肯定附和 · So did + S",
+        "en": "Simple Past agreement · So did + S",
+        "ja": "過去一般動詞の同意・So did",
+        "th": "เห็นด้วยอดีต · So did + ประธาน"
+      },
+      "tip": {
+        "zh-TW": "原句有一般動詞過去式（studied / went / phoned）→ 附和一律用 `did`！",
+        "zh-CN": "原句有一般动词过去式（studied / went / phoned）→ 附和一律用 `did`！",
+        "en": "Simple Past action verb → ALWAYS \"did\"!",
+        "ja": "一般動詞の過去形には常に did！",
+        "th": "กริยาแท้ช่อง 2 ใช้ did เสมอ"
+      },
+      "difficulty": 1,
+      "sortOrder": 3,
+      "sourceTag": "Unit 14 Ex.1 Q1"
+    },
+    {
+      "id": "vic-m3-04",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "They must obey the safety instructions. ______ we.",
+      "options": [
+        {
+          "value": "So do",
+          "label": "So do"
+        },
+        {
+          "value": "Neither must",
+          "label": "Neither must"
+        },
+        {
+          "value": "So have",
+          "label": "So have"
+        },
+        {
+          "value": "So must",
+          "label": "So must"
+        }
+      ],
+      "acceptedAnswers": [
+        "So must"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 4 題！原句有情態動詞 `must`（肯定），直接重複同一個情態動詞 `must` → **`So must we.`**！",
+        "zh-CN": "课本 Unit 14 练习第 4 题！原句有情态动词 `must`（肯定），直接重复同一个情态动词 `must` → **`So must we.`**！",
+        "en": "Unit 14 Ex.1 Q4! Mirror the modal \"must\" directly in positive inversion → \"So must we.\"",
+        "ja": "Unit 14 演習4番！元の助動詞 must をそのまま倒置して So must we.！",
+        "th": "Unit 14 ข้อ 4! ยก modal must มาใช้ซ้ำในรูปสลับประธาน → So must we."
+      },
+      "grammarPoint": {
+        "zh-TW": "情態動詞附和 · So must we",
+        "zh-CN": "情态动词附和 · So must we",
+        "en": "Modal agreement · So must we",
+        "ja": "助動詞の同意・So must we",
+        "th": "เห็นด้วยกับ Modal · So must we"
+      },
+      "tip": {
+        "zh-TW": "看到 `can / will / must / should / would`，附和句直接把同一個情態動詞搬過來！",
+        "zh-CN": "看到 `can / will / must / should / would`，附和句直接把同一个情态动词搬过来！",
+        "en": "Modals (can/will/must/should/would) always echo themselves!",
+        "ja": "法助動詞（can/will/must/should）はそのまま繰り返すだけ！",
+        "th": "เห็น can/will/must/should ยกตัวเดิมมาใช้ได้เลย"
+      },
+      "difficulty": 1,
+      "sortOrder": 4,
+      "sourceTag": "Unit 14 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m3-05",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "We won't be long at the post office. ______ they.",
+      "options": [
+        {
+          "value": "Neither will",
+          "label": "Neither will"
+        },
+        {
+          "value": "Neither won't",
+          "label": "Neither won't"
+        },
+        {
+          "value": "Neither are",
+          "label": "Neither are"
+        },
+        {
+          "value": "So will",
+          "label": "So will"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither will"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 5 題！原句是未來否定 `won't`（= `will not`），用 `Neither` 吸收掉否定，後面照搬肯定情態動詞 **`will`** → **`Neither will they.`**！",
+        "zh-CN": "课本 Unit 14 练习第 5 题！原句是将来否定 `won't`（= `will not`），用 `Neither` 吸收掉否定，后面照搬肯定情态动词 **`will`** → **`Neither will they.`**！",
+        "en": "Unit 14 Ex.1 Q5! Negative \"won't\" (= will not) flips to \"Neither\" + positive \"will\" → \"Neither will they.\"",
+        "ja": "Unit 14 演習5番！否定 won't（will not）に対して Neither＋肯定の will → Neither will they.！",
+        "th": "Unit 14 ข้อ 5! ปฏิเสธ won't เปลี่ยนเป็น Neither + will → Neither will they."
+      },
+      "grammarPoint": {
+        "zh-TW": "未來否定附和 · won't → Neither will",
+        "zh-CN": "将来否定附和 · won't → Neither will",
+        "en": "Future negative agreement · Neither will",
+        "ja": "未来否定の同意・Neither will",
+        "th": "เห็นด้วยปฏิเสธอนาคต · Neither will"
+      },
+      "tip": {
+        "zh-TW": "`won't` 拆開是 `will + not`，`not` 交給 `Neither`，剩下 `will`！",
+        "zh-CN": "`won't` 拆开是 `will + not`，`not` 交给 `Neither`，剩下 `will`！",
+        "en": "Split won't → will + not: \"not\" goes into Neither, leaving \"will\"!",
+        "ja": "won't＝will＋not。not を Neither に渡して will を残す！",
+        "th": "แยก won't = will + not เอา not ไปรวมใน Neither เหลือ will"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 14 Ex.1 Q5"
+    },
+    {
+      "id": "vic-m3-06",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Mike doesn't like mathematics, and we don't like mathematics ______.",
+      "options": [
+        {
+          "value": "too",
+          "label": "too"
+        },
+        {
+          "value": "neither",
+          "label": "neither"
+        },
+        {
+          "value": "either",
+          "label": "either"
+        },
+        {
+          "value": "also",
+          "label": "also"
+        }
+      ],
+      "acceptedAnswers": [
+        "either"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 表格與練習第 10 題！否定句尾表達「也不」必須用 **`either`**（`we don't like mathematics either.` ＝ `Neither do we.`），絕不可在否定句尾用 `too`！",
+        "zh-CN": "课本 Unit 14 表格与练习第 10 题！否定句尾表达“也不”必须用 **`either`**（`we don't like mathematics either.` ＝ `Neither do we.`），绝不可在否定句尾用 `too`！",
+        "en": "Unit 14 Ex.1 Q10! At the end of a negative sentence (\"don't like\"), use \"either\" (NEVER \"too\"!). \"We don't like it either\" = \"Neither do we.\"",
+        "ja": "Unit 14 演習10番！否定文の文末の「〜もまた…ない」は too ではなく either！",
+        "th": "Unit 14 ข้อ 10! ท้ายประโยคปฏิเสธที่แปลว่า \"เหมือนกัน\" ต้องใช้ either เท่านั้น ห้ามใช้ too!"
+      },
+      "grammarPoint": {
+        "zh-TW": "句尾附和對比 · too（肯定）vs. either（否定）",
+        "zh-CN": "句尾附和对比 · too（肯定）vs. either（否定）",
+        "en": "End-of-sentence · too (pos) vs. either (neg)",
+        "ja": "文末対比・too（肯定）vs either（否定）",
+        "th": "ท้ายประโยค · too (บอกเล่า) vs. either (ปฏิเสธ)"
+      },
+      "tip": {
+        "zh-TW": "兩組完全等價轉換：`So do we.` = `We do, too.`；`Neither do we.` = `We don't either.`！",
+        "zh-CN": "两组完全等价转换：`So do we.` = `We do, too.`；`Neither do we.` = `We don't either.`！",
+        "en": "Equivalents: \"So do we\" = \"We do, too\"; \"Neither do we\" = \"We don't either\"!",
+        "ja": "言い換え：So do we＝We do, too／Neither do we＝We don't either！",
+        "th": "จำคู่เทียบเท่า: So do we = We do, too; Neither do we = We don't either"
+      },
+      "difficulty": 1,
+      "sortOrder": 6,
+      "sourceTag": "Unit 14 Ex.1 Q10"
+    },
+    {
+      "id": "vic-m3-07",
+      "moduleSlug": "so-neither-core",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Dany loves travelling, and ______.",
+      "options": [
+        {
+          "value": "so does I",
+          "label": "so does I"
+        },
+        {
+          "value": "so do I",
+          "label": "so do I"
+        },
+        {
+          "value": "so am I",
+          "label": "so am I"
+        },
+        {
+          "value": "neither do I",
+          "label": "neither do I"
+        }
+      ],
+      "acceptedAnswers": [
+        "so do I"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 6 題！雖然前句主詞 `Dany` 是單數第三人稱（`loves`），但後句附和的主詞換成了 **`I`**，助動詞必須配合「後句新主詞 `I`」選 **`do`**（不是 `does`！）→ **`so do I`**！",
+        "zh-CN": "课本 Unit 14 练习第 6 题！虽然前句主语 `Dany` 是单数第三人称（`loves`），但后句附和的主语换成了 **`I`**，助动词必须配合“后句新主语 `I`”选 **`do`**（不是 `does`！）→ **`so do I`**！",
+        "en": "Unit 14 Ex.1 Q6! Even though \"Dany loves\" is 3rd-person singular, the new subject is \"I\", so match the auxiliary to \"I\": \"so do I\" (not \"does\")!",
+        "ja": "Unit 14 演習6番！前の主語は Dany でも新しい主語が I なので、I に合わせて so do I にします！",
+        "th": "Unit 14 ข้อ 6! แม้ประโยคหน้าประธานเป็น Dany แต่ประธานใหม่คือ I จึงต้องผันกริยาช่วยตาม I → so do I"
+      },
+      "grammarPoint": {
+        "zh-TW": "新主詞單複數一致 · Dany loves → So do I",
+        "zh-CN": "新主语单复数一致 · Dany loves → So do I",
+        "en": "Match NEW subject · Dany loves → So do I",
+        "ja": "新しい主語に一致・So do I",
+        "th": "ผันตามประธานใหม่ · So do I"
+      },
+      "tip": {
+        "zh-TW": "時態跟「前句」一致，單複數跟「自己後面的新主詞」一致！",
+        "zh-CN": "时态跟“前句”一致，单复数跟“自己后面的新主语”一致！",
+        "en": "Match TENSE to the first clause, and NUMBER to the NEW subject!",
+        "ja": "時制は前の文、単数・複数は後ろの新主語に一致させる！",
+        "th": "กาลตามประโยคหน้า ส่วนเอกพจน์/พหูพจน์ตามประธานใหม่ด้านหลัง!"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 14 Ex.1 Q6"
+    },
+    {
+      "id": "vic-m3-08",
+      "moduleSlug": "so-neither-core",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "You didn't see him at the station. ______ (Neither / I).",
+      "options": [],
+      "acceptedAnswers": [
+        "Neither did I"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 2 題！否定過去式 `didn't see` → `Neither did I`（別忘記去掉 `n't` 用肯定 `did`）。",
+        "zh-CN": "课本 Unit 14 练习第 2 题！否定过去式 `didn't see` → `Neither did I`（别忘记去掉 `n't` 用肯定 `did`）。",
+        "en": "Unit 14 Ex.1 Q2! Negative Simple Past (\"didn't see\") → \"Neither did I\".",
+        "ja": "Unit 14 演習2番！過去否定（didn't）なので Neither did I。",
+        "th": "Unit 14 ข้อ 2! ปฏิเสธอดีต (didn't see) → Neither did I"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去否定附和填空 · Neither did I",
+        "zh-CN": "过去否定附和填空 · Neither did I",
+        "en": "Fill-in · Neither did I",
+        "ja": "穴埋め・Neither did I",
+        "th": "เติมคำ · Neither did I"
+      },
+      "tip": {
+        "zh-TW": "記住三字倒裝：`Neither + did + I`！",
+        "zh-CN": "记住三字倒装：`Neither + did + I`！",
+        "en": "3-word inversion: Neither + did + I.",
+        "ja": "Neither＋did＋I の3語倒置！",
+        "th": "3 คำสลับที่: Neither + did + I"
+      },
+      "difficulty": 1,
+      "sortOrder": 8,
+      "sourceTag": "Unit 14 Ex.1 Q2"
+    },
+    {
+      "id": "vic-m3-09",
+      "moduleSlug": "so-neither-core",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "You went to Australia last year. ______ (So / she).",
+      "options": [],
+      "acceptedAnswers": [
+        "So did she"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 9 題！前句過去簡單式肯定 `went` → 附和句用過去助動詞 `did`：`So did she`。",
+        "zh-CN": "课本 Unit 14 练习第 9 题！前句一般过去时肯定 `went` → 附和句用过去助动词 `did`：`So did she`。",
+        "en": "Unit 14 Ex.1 Q9! Simple Past \"went\" → \"So did she\".",
+        "ja": "Unit 14 演習9番！過去肯定 went なので So did she。",
+        "th": "Unit 14 ข้อ 9! กริยาอดีต went → So did she"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去肯定附和填空 · So did she",
+        "zh-CN": "过去肯定附和填空 · So did she",
+        "en": "Fill-in · So did she",
+        "ja": "穴埋め・So did she",
+        "th": "เติมคำ · So did she"
+      },
+      "tip": {
+        "zh-TW": "不管新主詞是 I / she / they，過去簡單式助動詞一律是 `did`！",
+        "zh-CN": "不管新主语是 I / she / they，一般过去时助动词一律是 `did`！",
+        "en": "Simple Past uses \"did\" for ALL subjects (I/she/they).",
+        "ja": "過去形の助動詞はどの主語でも一律 did！",
+        "th": "กริยาช่วยอดีตใช้ did กับประธานทุกตัว"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Unit 14 Ex.1 Q9"
+    },
+    {
+      "id": "vic-m3-10",
+      "moduleSlug": "so-neither-core",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ She isn't ready for the trip yet, and neither isn't her brother.",
+      "options": [
+        {
+          "value": "She isn't ready for the trip yet, and neither does her brother.",
+          "label": "She isn't ready for the trip yet, and neither does her brother."
+        },
+        {
+          "value": "She isn't ready for the trip yet, and so is her brother.",
+          "label": "She isn't ready for the trip yet, and so is her brother."
+        },
+        {
+          "value": "She isn't ready for the trip yet, and neither her brother is.",
+          "label": "She isn't ready for the trip yet, and neither her brother is."
+        },
+        {
+          "value": "She isn't ready for the trip yet, and neither is her brother.",
+          "label": "She isn't ready for the trip yet, and neither is her brother."
+        }
+      ],
+      "acceptedAnswers": [
+        "She isn't ready for the trip yet, and neither is her brother."
+      ],
+      "explanation": {
+        "zh-TW": "雙重否定錯誤！`neither` 本身已經是否定詞，後面的 be 動詞必須用肯定形 `is` 並倒裝：**`neither is her brother`**！",
+        "zh-CN": "双重否定错误！`neither` 本身已经是否定词，后面的 be 动词必须用肯定形 `is` 并倒装：**`neither is her brother`**！",
+        "en": "Avoid double negatives! \"Neither\" is already negative, so pair it with positive inverted \"is\": \"neither is her brother.\"",
+        "ja": "二重否定はNG！neither の後ろは肯定の be 動詞を倒置して neither is her brother に直します。",
+        "th": "ห้ามปฏิเสธซ้อน! หลัง neither ใช้ verb to be รูปบอกเล่าและสลับที่: neither is her brother"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · 避免 Neither + 否定助動詞",
+        "zh-CN": "错句诊断 · 避免 Neither + 否定助动词",
+        "en": "Error fix · Avoiding double negative with Neither",
+        "ja": "誤文訂正・Neither＋否定動詞の禁止",
+        "th": "แก้ประโยคผิด · ห้ามใช้ Neither + ปฏิเสธซ้อน"
+      },
+      "tip": {
+        "zh-TW": "原句是 be 動詞（isn't），附和就用 be 動詞（is），千萬別改成 does！",
+        "zh-CN": "原句是 be 动词（isn't），附和就用 be 动词（is），千万别改成 does！",
+        "en": "Mirror BE with BE (\"isn't\" → \"neither is\"), never switch to \"does\"!",
+        "ja": "be動詞には be動詞で返す（does にしない）！",
+        "th": "ประโยคหน้าเป็น verb to be ก็ต้องตอบด้วย verb to be (ไม่ใช้ does)"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 14 Expansion"
+    },
+    {
+      "id": "vic-m3-11",
+      "moduleSlug": "so-neither-core",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「Mike 不喜歡數學，我們也不喜歡（使用 Neither 倒裝）。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“Mike 不喜欢数学，我们也不喜欢（使用 Neither 倒装）。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"Mike doesn't like mathematics, and neither do we.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「マイクは数学が嫌いで、私たちもそうです。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"Mike ไม่ชอบคณิตศาสตร์ และพวกเราก็ไม่ชอบเหมือนกัน\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：附和對方不喜歡數學的說法。",
+        "zh-CN": "场景：附和对方不喜欢数学的说法。",
+        "en": "Context: Agreeing with a negative statement about mathematics.",
+        "ja": "場面：数学が嫌いという否定文に同意する。",
+        "th": "สถานการณ์: เห็นด้วยกับประโยคปฏิเสธเรื่องไม่ชอบคณิตศาสตร์"
+      },
+      "options": [
+        {
+          "value": "and neither",
+          "label": "and neither"
+        },
+        {
+          "value": "do we.",
+          "label": "do we."
+        },
+        {
+          "value": "Mike doesn't like",
+          "label": "Mike doesn't like"
+        },
+        {
+          "value": "mathematics,",
+          "label": "mathematics,"
+        },
+        {
+          "value": "does we.",
+          "label": "does we."
+        },
+        {
+          "value": "don't we.",
+          "label": "don't we."
+        }
+      ],
+      "acceptedAnswers": [
+        "Mike doesn't like mathematics, and neither do we."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 10 題！新主詞是複數 `we` 且 `neither` 後用肯定助動詞，故選 `do we.`（剔除單數 `does we.` 與雙重否定 `don't we.`）。",
+        "zh-CN": "课本 Unit 14 练习第 10 题！新主语是复数 `we` 且 `neither` 后用肯定助动词，故选 `do we.`（剔除单数 `does we.` 与双重否定 `don't we.`）。",
+        "en": "Unit 14 Ex.1 Q10! Plural new subject \"we\" + positive auxiliary after \"neither\" → \"do we.\" (excluding \"does we.\" and double-negative \"don't we.\").",
+        "ja": "Unit 14 演習10番！複数 we に合わせて肯定の do we. を選びます。",
+        "th": "Unit 14 ข้อ 10! ประธานใหม่ we (พหูพจน์) + รูปบอกเล่าหลัง neither → do we."
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · and neither do we",
+        "zh-CN": "语序拼装 · and neither do we",
+        "en": "Word order · and neither do we",
+        "ja": "語順並べ替え・and neither do we",
+        "th": "เรียงประโยค · and neither do we"
+      },
+      "tip": {
+        "zh-TW": "複習雙檢查：① 新主詞單複數（we → do）；② 沒有雙重否定！",
+        "zh-CN": "复习双检查：① 新主语单复数（we → do）；② 没有双重否定！",
+        "en": "Double-check: (1) new subject number (we → do), (2) no double negative!",
+        "ja": "①新主語の単複（we→do）②二重否定なし！",
+        "th": "เช็ก 2 จุด: 1) เอกพจน์/พหูพจน์ของประธานใหม่ 2) ไม่ปฏิเสธซ้อน"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 14 Ex.1 Q10"
+    },
+    {
+      "id": "vic-m3-12",
+      "moduleSlug": "so-neither-core",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請用正式的 `Neither` 倒裝句回覆下面這句話（主詞為 `I`）：「Peter doesn't like carrots.」",
+        "zh-CN": "请用正式的 `Neither` 倒装句回复下面这句话（主语为 `I`）：“Peter doesn't like carrots.”",
+        "en": "Reply formally using \"Neither\" inversion (subject: I): \"Peter doesn't like carrots.\"",
+        "ja": "「Peter doesn't like carrots.」に対し、フォーマルな Neither の倒置文（主語：I）で返答してください：",
+        "th": "ตอบกลับประโยค \"Peter doesn't like carrots.\" ด้วยรูป Neither แบบทางการ (ประธาน: I):"
+      },
+      "contextSentence": "Statement: Peter doesn't like carrots.  (Your subject: I — formal inversion)",
+      "options": [],
+      "acceptedAnswers": [
+        "Neither do I.",
+        "Neither do I"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 8 題的老師紅筆叮嚀！雖然日常非常隨意的口語會說 `Me neither`，但課堂與正式寫作應使用標準倒裝 **`Neither do I.`**（或完整句 `I don't like carrots either.`）！",
+        "zh-CN": "课本 Unit 14 练习第 8 题的老师红笔叮咛！虽然日常非常随意的口语会说 `Me neither`，但课堂与正式写作应使用标准倒装 **`Neither do I.`**（或完整句 `I don't like carrots either.`）！",
+        "en": "Directly echoes the teacher's red-pen note on Unit 14 Ex.1 Q8! \"Me neither\" is very informal—formal standard English uses \"Neither do I.\"",
+        "ja": "Unit 14 演習8番の先生の赤ペン指摘！Me neither は非常にインフォーマルなので、標準形 Neither do I. をマスターしましょう！",
+        "th": "ตรงกับโน้ตครูใน Unit 14 ข้อ 8! \"Me neither\" เป็นภาษาพูดไม่เป็นทางการ ควรใช้รูปมาตรฐานว่า Neither do I."
+      },
+      "grammarPoint": {
+        "zh-TW": "正式附和 · Neither do I（vs. 非正式 Me neither）",
+        "zh-CN": "正式附和 · Neither do I（vs. 非正式 Me neither）",
+        "en": "Formal inversion · Neither do I",
+        "ja": "フォーマル同意・Neither do I",
+        "th": "รูปทางการ · Neither do I"
+      },
+      "tip": {
+        "zh-TW": "考試與正式場合寫 `Neither do I.`，輕鬆跟朋友聊天才偶爾用 `Me neither`！",
+        "zh-CN": "考试与正式场合写 `Neither do I.`，轻松跟朋友聊天才偶尔用 `Me neither`！",
+        "en": "Use \"Neither do I.\" in formal/exam writing; save \"Me neither\" for casual chat.",
+        "ja": "試験・フォーマルでは Neither do I.、気さくな会話のみ Me neither！",
+        "th": "ใช้ Neither do I. ในข้อสอบและทางการ ส่วน Me neither ใช้คุยเล่นเท่านั้น"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 14 Ex.1 Q8"
+    },
+    {
+      "id": "vic-m4-01",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Sam should not have left school so early. ______ Lillian.",
+      "options": [
+        {
+          "value": "Neither have",
+          "label": "Neither have"
+        },
+        {
+          "value": "Neither should",
+          "label": "Neither should"
+        },
+        {
+          "value": "Neither did",
+          "label": "Neither did"
+        },
+        {
+          "value": "Neither has",
+          "label": "Neither has"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither should"
+      ],
+      "explanation": {
+        "zh-TW": "直接狙擊課本 Unit 14 練習第 3 題的紅筆錯題！當原句同時有多個助動詞（`should not have left`）時，附和倒裝句**永遠只抓「第一個」助動詞／情態動詞**（也就是 **`should`**），絕不是第二個 `have`！因此唯一正解是 **`Neither should Lillian.`**！",
+        "zh-CN": "直接狙击课本 Unit 14 练习第 3 题的红笔错题！当原句同时有多个助动词（`should not have left`）时，附和倒装句**永远只抓“第一个”助动词／情态动词**（也就是 **`should`**），绝不是第二个 `have`！因此唯一正解是 **`Neither should Lillian.`**！",
+        "en": "Directly targets Unit 14 Ex.1 Q3! When a verb phrase has MULTIPLE auxiliaries (\"should not have left\"), ALWAYS echo ONLY the FIRST auxiliary (\"should\")—NEVER the second (\"have\") → \"Neither should Lillian.\"!",
+        "ja": "Unit 14 演習3番の赤ペン超重要ポイント！助動詞が複数並ぶとき（should not have left）、倒置で拾うのは常に「最初の1語（should）」だけ！have を拾わず Neither should Lillian. が正解！",
+        "th": "แก้จุดผิดสำคัญจาก Unit 14 ข้อ 3! เมื่อมีกริยาช่วยหลายตัว (should not have left) ให้ดึงเฉพาะ \"ตัวแรกสุด\" (should) มาใช้เท่านั้น (ห้ามดึง have!) → Neither should Lillian."
+      },
+      "grammarPoint": {
+        "zh-TW": "多助動詞黃金鐵律 · 只取第一個助動詞（should）",
+        "zh-CN": "多助动词黄金铁律 · 只取第一个助动词（should）",
+        "en": "Multi-auxiliary rule · Echo ONLY the 1st auxiliary",
+        "ja": "複数助動詞の鉄則・最初の1語だけ拾う",
+        "th": "กฎกริยาช่วยหลายตัว · ดึงเฉพาะตัวแรกสุด"
+      },
+      "tip": {
+        "zh-TW": "不管後面多長：`should not have left` → 抓 `should`；`will have finished` → 抓 `will`；`would have been` → 抓 `would`！",
+        "zh-CN": "不管后面多长：`should not have left` → 抓 `should`；`will have finished` → 抓 `will`；`would have been` → 抓 `would`！",
+        "en": "Always grab Auxiliary #1: \"should not have...\" → should; \"will have...\" → will; \"has been...\" → has!",
+        "ja": "どれほど長くても最初の1語だけ：should not have→should／will have→will！",
+        "th": "ยาวแค่ไหนก็ดึงแค่ตัวแรก: should not have → should; will have → will; has been → has"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Unit 14 Ex.1 Q3"
+    },
+    {
+      "id": "vic-m4-02",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Peter phoned Sarah yesterday afternoon. ______ Brian.",
+      "options": [
+        {
+          "value": "So does",
+          "label": "So does"
+        },
+        {
+          "value": "So was",
+          "label": "So was"
+        },
+        {
+          "value": "Neither did",
+          "label": "Neither did"
+        },
+        {
+          "value": "So did",
+          "label": "So did"
+        }
+      ],
+      "acceptedAnswers": [
+        "So did"
+      ],
+      "explanation": {
+        "zh-TW": "直接狙擊課本 Unit 14 練習第 7 題的紅筆錯題！細看原句動詞 **`phoned`** 是過去簡單式（不是現在式 `phones`！），因此附和句必須配過去助動詞 **`did`** → **`So did Brian.`**（絕不可寫 `So does Brian.`）！",
+        "zh-CN": "直接狙击课本 Unit 14 练习第 7 题的红笔错题！细看原句动词 **`phoned`** 是一般过去时（不是现在时 `phones`！），因此附和句必须配过去助动词 **`did`** → **`So did Brian.`**（绝不可写 `So does Brian.`）！",
+        "en": "Directly targets Unit 14 Ex.1 Q7! Look closely at the \"-ed\" on \"phoned\" (Simple Past) → must echo with \"did\": \"So did Brian.\" (NOT \"So does Brian.\"!).",
+        "ja": "Unit 14 演習7番の赤ペン指摘！元の動詞 phoned は過去形なので does ではなく必ず did → So did Brian.！",
+        "th": "แก้จุดผิดจาก Unit 14 ข้อ 7! กริยา phoned เป็นอดีต (-ed) จึงต้องใช้ did → So did Brian. (ไม่ใช่ So does!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "時態掃描 · phoned（過去）→ So did",
+        "zh-CN": "时态扫描 · phoned（过去）→ So did",
+        "en": "Tense check · phoned → So did",
+        "ja": "時制チェック・phoned → So did",
+        "th": "เช็กกาล · phoned → So did"
+      },
+      "tip": {
+        "zh-TW": "做 So/Neither 題前先圈出原句動詞的詞尾：有 `-ed` 或不規則過去式 → 100% 用 `did`！",
+        "zh-CN": "做 So/Neither 题前先圈出原句动词的词尾：有 `-ed` 或不规则过去式 → 100% 用 `did`！",
+        "en": "Circle the verb ending first: \"-ed\" or past irregular → 100% \"did\"!",
+        "ja": "まず元の動詞の語尾（-ed 等）を確認！過去なら100% did！",
+        "th": "วงกลมดูท้ายกริยาก่อนเสมอ: มี -ed หรือเป็น V.2 → ใช้ did 100%"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 14 Ex.1 Q7"
+    },
+    {
+      "id": "vic-m4-03",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"I have two older sisters.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So do I",
+          "label": "So do I"
+        },
+        {
+          "value": "So have I",
+          "label": "So have I"
+        },
+        {
+          "value": "So am I",
+          "label": "So am I"
+        },
+        {
+          "value": "So did I",
+          "label": "So did I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So do I"
+      ],
+      "explanation": {
+        "zh-TW": "高難度魔鬼題！這裡的 `have` 是「**擁有（實義動詞）**」，不是現在完成式助動詞（後面沒有過去分詞）！所以在美式與標準現代英語裡，附和實義動詞 `have` 要用 **`do`** → **`So do I`**！對比下一題就能一目了然！",
+        "zh-CN": "高难度魔鬼题！这里的 `have` 是“**拥有（实义动词）**”，不是现在完成时助动词（后面没有过去分词）！所以在美式与标准现代英语里，附和实义动词 `have` 要用 **`do`** → **`So do I`**！对比下一题就能一目了然！",
+        "en": "Devil-level trap! Here \"have\" is a MAIN verb meaning \"own/possess\" (no past participle after it), so in standard modern/US English it echoes with \"do\" → \"So do I\"!",
+        "ja": "上級トラップ！ここでの have は「持っている」という一般動詞（後ろに過去分詞がない）なので、標準英語では So do I と返します！",
+        "th": "กับดักระดับสูง! have ในประโยคนี้เป็นกริยาแท้แปลว่า \"มี\" (ไม่มี V.3 ตามหลัง) จึงใช้กริยาช่วย do → So do I!"
+      },
+      "grammarPoint": {
+        "zh-TW": "魔鬼對比 · have（實義動詞「擁有」）→ So do I",
+        "zh-CN": "魔鬼对比 · have（实义动词“拥有”）→ So do I",
+        "en": "Devil trap · Main verb \"have\" → So do I",
+        "ja": "上級対比・一般動詞 have → So do I",
+        "th": "กับดักขั้นสูง · กริยาแท้ have → So do I"
+      },
+      "tip": {
+        "zh-TW": "分辨 `have` 的身分：後接名詞（have a car / have to go）→ 用 `do/does/did`；後接過去分詞（have seen）→ 用 `have/has`！",
+        "zh-CN": "分辨 `have` 的身份：后接名词（have a car / have to go）→ 用 `do/does/did`；后接过去分词（have seen）→ 用 `have/has`！",
+        "en": "\"have + noun / have to\" → do/does/did; \"have + p.p.\" → have/has!",
+        "ja": "have＋名詞／have to＝do、have＋過去分詞＝have！",
+        "th": "have + คำนาม / have to → ใช้ do/does/did; have + V.3 → ใช้ have/has"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Unit 14 High-ROI Contrast"
+    },
+    {
+      "id": "vic-m4-04",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"I have visited Iceland twice.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So do I",
+          "label": "So do I"
+        },
+        {
+          "value": "So did I",
+          "label": "So did I"
+        },
+        {
+          "value": "So have I",
+          "label": "So have I"
+        },
+        {
+          "value": "So am I",
+          "label": "So am I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So have I"
+      ],
+      "explanation": {
+        "zh-TW": "立刻跟上一題雙胞胎對照！這裡 `have visited` 的 `have` 後面接著過去分詞 `visited`（現在完成式助動詞！），所以直接照搬 `have` → **`So have I`**！",
+        "zh-CN": "立刻跟上一题双胞胎对照！这里 `have visited` 的 `have` 后面接着过去分词 `visited`（现在完成时助动词！），所以直接照搬 `have` → **`So have I`**！",
+        "en": "Twin contrast with Q3! Here \"have\" is followed by past participle \"visited\" (Present Perfect auxiliary), so echo \"have\" directly → \"So have I\"!",
+        "ja": "問3と双子対比！今度は後ろに過去分詞 visited がある現在完了形の助動詞 have なので So have I が正解！",
+        "th": "คู่เทียบกับข้อ 3! ข้อนี้ have ตามด้วย V.3 (visited) เป็นกริยาช่วยของ Present Perfect จึงยก have มาใช้ตรงๆ → So have I!"
+      },
+      "grammarPoint": {
+        "zh-TW": "雙胞胎對照 · have + p.p. → So have I",
+        "zh-CN": "双胞胎对照 · have + p.p. → So have I",
+        "en": "Twin contrast · Auxiliary \"have\" → So have I",
+        "ja": "双子対比・助動詞 have → So have I",
+        "th": "คู่เปรียบเทียบ · กริยาช่วย have → So have I"
+      },
+      "tip": {
+        "zh-TW": "這組雙胞胎記一輩子：`I have two sisters → So do I` vs `I have visited Iceland → So have I`！",
+        "zh-CN": "这组双胞胎记一辈子：`I have two sisters → So do I` vs `I have visited Iceland → So have I`！",
+        "en": "Twin pair: \"I have two sisters → So do I\" vs. \"I have visited Iceland → So have I\"!",
+        "ja": "名ペア：I have 2 sisters→So do I／I have visited→So have I！",
+        "th": "จำคู่แฝดนี้: I have 2 sisters → So do I ต่างจาก I have visited → So have I"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 14 High-ROI Contrast"
+    },
+    {
+      "id": "vic-m4-05",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"I have to wake up at 5:30 tomorrow.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So have I",
+          "label": "So have I"
+        },
+        {
+          "value": "So do I",
+          "label": "So do I"
+        },
+        {
+          "value": "So must I",
+          "label": "So must I"
+        },
+        {
+          "value": "So will I",
+          "label": "So will I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So do I"
+      ],
+      "explanation": {
+        "zh-TW": "`have to`（必須）在文法上表現得像一般動詞（否定是 `don't have to`，疑問是 `Do you have to?`），因此附和句用 **`So do I`**（絕不可寫 `So have I`）！",
+        "zh-CN": "`have to`（必须）在语法上表现得像一般动词（否定是 `don't have to`，疑问是 `Do you have to?`），因此附和句用 **`So do I`**（绝不可写 `So have I`）！",
+        "en": "\"Have to\" behaves like a regular action verb (negative: \"don't have to\"), so it takes \"do\" → \"So do I\" (never \"So have I\")!",
+        "ja": "have to は一般動詞扱い（否定は don't have to）なので So do I が正解です！",
+        "th": "have to ทำงานเหมือนกริยาแท้ (ปฏิเสธคือ don't have to) จึงใช้ do → So do I (ไม่ใช่ So have I!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "半情態動詞陷阱 · have to → So do I",
+        "zh-CN": "半情态动词陷阱 · have to → So do I",
+        "en": "Semi-modal trap · have to → So do I",
+        "ja": "have to の罠・So do I",
+        "th": "กับดัก have to → So do I"
+      },
+      "tip": {
+        "zh-TW": "口訣：`must` → `So must I`；`have to` → `So do I`；`had to` → `So did I`！",
+        "zh-CN": "口诀：`must` → `So must I`；`have to` → `So do I`；`had to` → `So did I`！",
+        "en": "must → So must I; have to → So do I; had to → So did I!",
+        "ja": "must→So must I／have to→So do I／had to→So did I！",
+        "th": "must → So must I; have to → So do I; had to → So did I"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Unit 14 High-ROI Contrast"
+    },
+    {
+      "id": "vic-m4-06",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"Emma has never been to South America.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So has Daniel",
+          "label": "So has Daniel"
+        },
+        {
+          "value": "Neither does Daniel",
+          "label": "Neither does Daniel"
+        },
+        {
+          "value": "Neither has been Daniel",
+          "label": "Neither has been Daniel"
+        },
+        {
+          "value": "Neither has Daniel",
+          "label": "Neither has Daniel"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither has Daniel"
+      ],
+      "explanation": {
+        "zh-TW": "高頻隱藏否定陷阱！原句裡沒有 `not`，但有否定副詞 **`never`**（從未），整句屬於**否定語意**，因此附和必須用 **`Neither`**（不可用 `So`！）+ 第一個助動詞 `has` → **`Neither has Daniel`**！",
+        "zh-CN": "高频隐藏否定陷阱！原句里没有 `not`，但有否定副词 **`never`**（从未），整句属于**否定语义**，因此附和必须用 **`Neither`**（不可用 `So`！）+ 第一个助动词 `has` → **`Neither has Daniel`**！",
+        "en": "Hidden-negative trap! Even without \"not\", \"never\" makes the statement NEGATIVE, so use \"Neither\" (not \"So\") + first auxiliary \"has\" → \"Neither has Daniel\"!",
+        "ja": "隠れ否定の罠！not がなくても never は否定語なので So ではなく Neither＋最初の助動詞 has → Neither has Daniel！",
+        "th": "กับดักคำปฏิเสธซ่อนรูป! แม้ไม่มี not แต่ never มีความหมายปฏิเสธ จึงต้องใช้ Neither + กริยาช่วยตัวแรก has → Neither has Daniel!"
+      },
+      "grammarPoint": {
+        "zh-TW": "隱藏否定詞 · never / rarely / hardly → Neither",
+        "zh-CN": "隐藏否定词 · never / rarely / hardly → Neither",
+        "en": "Hidden negative · never → Neither",
+        "ja": "隠れ否定語・never → Neither",
+        "th": "คำปฏิเสธซ่อนรูป · never → Neither"
+      },
+      "tip": {
+        "zh-TW": "遇到 `never / seldom / rarely / hardly / nobody` 均視為否定句，附和一律用 **`Neither`**！",
+        "zh-CN": "遇到 `never / seldom / rarely / hardly / nobody` 均视为否定句，附和一律用 **`Neither`**！",
+        "en": "Words like never / rarely / seldom / hardly count as NEGATIVE → use \"Neither\"!",
+        "ja": "never / rarely / hardly は否定扱い → 同意は Neither！",
+        "th": "คำว่า never / rarely / seldom / hardly ถือเป็นปฏิเสธ ใช้ Neither เสมอ"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Unit 14 High-ROI Contrast"
+    },
+    {
+      "id": "vic-m4-07",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"I'd love to visit Kyoto in autumn.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So would I",
+          "label": "So would I"
+        },
+        {
+          "value": "So had I",
+          "label": "So had I"
+        },
+        {
+          "value": "So do I",
+          "label": "So do I"
+        },
+        {
+          "value": "Neither would I",
+          "label": "Neither would I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So would I"
+      ],
+      "explanation": {
+        "zh-TW": "考 `'d` 縮寫辨識！`I'd love to` 後面接原形動詞 `love`，所以 `'d` 代表 **`would`**（不是 `had`！），附和句照搬 **`would`** → **`So would I`**！",
+        "zh-CN": "考 `'d` 缩写识别！`I'd love to` 后面接原形动词 `love`，所以 `'d` 代表 **`would`**（不是 `had`！），附和句照搬 **`would`** → **`So would I`**！",
+        "en": "Testing \"'d\" decoding! Because \"love\" is a base verb, \"I'd\" = \"I would\" (not \"I had\"), so echo with \"would\" → \"So would I\"!",
+        "ja": "'d の見分け！後ろが原形 love なので 'd＝would。したがって So would I が正解です！",
+        "th": "แยก 'd: หลัง 'd เป็นกริยาช่อง 1 (love) แสดงว่า 'd = would จึงตอบว่า So would I!"
+      },
+      "grammarPoint": {
+        "zh-TW": "'d 縮寫搭配附和 · I'd love → So would I",
+        "zh-CN": "'d 缩写搭配附和 · I'd love → So would I",
+        "en": "'d decoding · I'd love → So would I",
+        "ja": "'d の判別・So would I",
+        "th": "ถอดรหัส 'd · I'd love → So would I"
+      },
+      "tip": {
+        "zh-TW": "`I'd love to` → `So would I`；`I'd already eaten`（'d + p.p.）→ `So had I`！",
+        "zh-CN": "`I'd love to` → `So would I`；`I'd already eaten`（'d + p.p.）→ `So had I`！",
+        "en": "'d + base verb → So would I; 'd + past participle → So had I!",
+        "ja": "'d＋原形＝So would I、'd＋過去分詞＝So had I！",
+        "th": "'d + V.1 → So would I; 'd + V.3 → So had I"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Unit 14 + Unit 18 Link"
+    },
+    {
+      "id": "vic-m4-08",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "Sam should not have left school so early. ______ (Neither / Lillian).",
+      "options": [],
+      "acceptedAnswers": [
+        "Neither should Lillian"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 3 題填空實戰：抓住第一個情態動詞 `should` → `Neither should Lillian`！",
+        "zh-CN": "课本 Unit 14 练习第 3 题填空实战：抓住第一个情态动词 `should` → `Neither should Lillian`！",
+        "en": "Unit 14 Ex.1 Q3! Grab the FIRST auxiliary (\"should\") → \"Neither should Lillian\".",
+        "ja": "Unit 14 演習3番！最初の助動詞 should を拾って Neither should Lillian！",
+        "th": "Unit 14 ข้อ 3! ดึงกริยาช่วยตัวแรก (should) มาใช้ → Neither should Lillian"
+      },
+      "grammarPoint": {
+        "zh-TW": "多助動詞填空 · Neither should Lillian",
+        "zh-CN": "多助动词填空 · Neither should Lillian",
+        "en": "Fill-in · Neither should Lillian",
+        "ja": "穴埋め・Neither should Lillian",
+        "th": "เติมคำ · Neither should Lillian"
+      },
+      "tip": {
+        "zh-TW": "只取第一個助動詞 `should`，絕不寫 `have`！",
+        "zh-CN": "只取第一个助动词 `should`，绝不写 `have`！",
+        "en": "First auxiliary ONLY: \"should\" (not \"have\")!",
+        "ja": "最初の助動詞 should のみ！",
+        "th": "ดึงเฉพาะตัวแรก should เท่านั้น (ไม่ใช้ have)"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Unit 14 Ex.1 Q3"
+    },
+    {
+      "id": "vic-m4-09",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "Peter phoned Sarah last night. ______ (So / Brian).",
+      "options": [],
+      "acceptedAnswers": [
+        "So did Brian"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 14 練習第 7 題填空實戰：`phoned` 為過去簡單式 → `So did Brian`！",
+        "zh-CN": "课本 Unit 14 练习第 7 题填空实战：`phoned` 为一般过去时 → `So did Brian`！",
+        "en": "Unit 14 Ex.1 Q7! Past tense \"phoned\" → \"So did Brian\".",
+        "ja": "Unit 14 演習7番！過去形 phoned なので So did Brian！",
+        "th": "Unit 14 ข้อ 7! อดีต phoned → So did Brian"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去時態對齊填空 · So did Brian",
+        "zh-CN": "过去时态对齐填空 · So did Brian",
+        "en": "Fill-in · So did Brian",
+        "ja": "穴埋め・So did Brian",
+        "th": "เติมคำ · So did Brian"
+      },
+      "tip": {
+        "zh-TW": "看清 `-ed` 結尾，立刻用 `did`！",
+        "zh-CN": "看清 `-ed` 结尾，立刻用 `did`！",
+        "en": "Spot \"-ed\" → immediately use \"did\"!",
+        "ja": "-ed を見たら迷わず did！",
+        "th": "เห็น -ed ใช้ did ทันที"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 14 Ex.1 Q7"
+    },
+    {
+      "id": "vic-m4-10",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ A: \"I haven't been sleeping well lately.\"  B: \"Neither am I.\"",
+      "options": [
+        {
+          "value": "Neither been I.",
+          "label": "Neither been I."
+        },
+        {
+          "value": "Neither haven't I.",
+          "label": "Neither haven't I."
+        },
+        {
+          "value": "Neither have I.",
+          "label": "Neither have I."
+        },
+        {
+          "value": "So have I.",
+          "label": "So have I."
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither have I."
+      ],
+      "explanation": {
+        "zh-TW": "複習「只抓第一個助動詞」！原句是現在完成進行式 `haven't been sleeping`，第一個助動詞是 **`have`**（不是 `be`），所以必須回答 **`Neither have I.`**！",
+        "zh-CN": "复习“只抓第一个助动词”！原句是现在完成进行时 `haven't been sleeping`，第一个助动词是 **`have`**（不是 `be`），所以必须回答 **`Neither have I.`**！",
+        "en": "Echo Auxiliary #1! In \"haven't been sleeping\", the FIRST auxiliary is \"have\" (not \"be\"), so reply \"Neither have I.\"!",
+        "ja": "最初の1語ルール！haven't been sleeping の最初の助動詞は have なので Neither have I. が正解！",
+        "th": "กฎตัวแรกสุด! ใน haven't been sleeping กริยาช่วยตัวแรกคือ have จึงต้องตอบ Neither have I."
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · haven't been sleeping → Neither have I",
+        "zh-CN": "错句诊断 · haven't been sleeping → Neither have I",
+        "en": "Error fix · Echo first auxiliary \"have\"",
+        "ja": "誤文訂正・最初の助動詞 have を拾う",
+        "th": "แก้ประโยคผิด · ดึงกริยาช่วยตัวแรก have"
+      },
+      "tip": {
+        "zh-TW": "別被後面的 `-ing` 騙去選 `am`！永遠從左往右看第一個助動詞：`haven't` → `have`！",
+        "zh-CN": "别被后面的 `-ing` 骗去选 `am`！永远从左往右看第一个助动词：`haven't` → `have`！",
+        "en": "Don't let \"-ing\" trick you into \"am\"—read left-to-right and pick the FIRST auxiliary (\"have\")!",
+        "ja": "-ing に釣られて am にしない！左から最初の助動詞 have を拾う！",
+        "th": "อย่าโดน -ing หลอกให้ใช้ am! อ่านจากซ้ายแล้วดึงตัวแรก (have) เสมอ"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Unit 14 Expansion"
+    },
+    {
+      "id": "vic-m4-11",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「Sam 不該這麼早離開學校，Lillian 也不應該。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“Sam 不该这么早离开学校，Lillian 也不应该。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"Sam should not have left school so early, and neither should Lillian.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「サムはあんなに早く学校を出るべきではなかったし、リリアンもそうです。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"Sam ไม่น่าออกจากโรงเรียนเร็วขนาดนั้น และ Lillian ก็ไม่ควรเหมือนกัน\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：Unit 14 經典紅筆錯題，練習抓取第一個助動詞 should。",
+        "zh-CN": "场景：Unit 14 经典红笔错题，练习抓取第一个助动词 should。",
+        "en": "Context: Unit 14 Ex.1 Q3 practicing grabbing the first modal \"should\".",
+        "ja": "場面：Unit 14 演習3番。最初の助動詞 should を拾う練習。",
+        "th": "สถานการณ์: Unit 14 ข้อ 3 ฝึกดึงกริยาช่วยตัวแรก should"
+      },
+      "options": [
+        {
+          "value": "should not have left",
+          "label": "should not have left"
+        },
+        {
+          "value": "school so early,",
+          "label": "school so early,"
+        },
+        {
+          "value": "Sam",
+          "label": "Sam"
+        },
+        {
+          "value": "and neither should",
+          "label": "and neither should"
+        },
+        {
+          "value": "Lillian.",
+          "label": "Lillian."
+        },
+        {
+          "value": "and neither have",
+          "label": "and neither have"
+        },
+        {
+          "value": "and so should",
+          "label": "and so should"
+        }
+      ],
+      "acceptedAnswers": [
+        "Sam should not have left school so early, and neither should Lillian."
+      ],
+      "explanation": {
+        "zh-TW": "抓取第一個助動詞 `should` 並以 `neither` 對應否定：`and neither should Lillian.`（剔除 `and neither have` 與 `and so should`）。",
+        "zh-CN": "抓取第一个助动词 `should` 并以 `neither` 对应否定：`and neither should Lillian.`（剔除 `and neither have` 与 `and so should`）。",
+        "en": "Pick first modal \"should\" with negative \"neither\": \"and neither should Lillian.\" (excluding \"neither have\" and \"so should\").",
+        "ja": "最初の助動詞 should＋否定 neither で and neither should Lillian.！",
+        "th": "เลือก modal ตัวแรก should คู่กับ neither: and neither should Lillian."
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · 多助動詞倒裝 Neither should",
+        "zh-CN": "语序拼装 · 多助动词倒装 Neither should",
+        "en": "Word order · Multi-aux Neither should",
+        "ja": "語順並べ替え・Neither should",
+        "th": "เรียงประโยค · Neither should"
+      },
+      "tip": {
+        "zh-TW": "這題把 Unit 13（`should not have left`）和 Unit 14（`neither should Lillian`）完美串連在一起！",
+        "zh-CN": "这题把 Unit 13（`should not have left`）和 Unit 14（`neither should Lillian`）完美串联在一起！",
+        "en": "Notice how Unit 13 (\"should not have left\") connects directly to Unit 14 (\"neither should\")!",
+        "ja": "Unit 13 と Unit 14 が1文でつながる名問題！",
+        "th": "เชื่อมความรู้ Unit 13 (should not have left) กับ Unit 14 (neither should) เข้าด้วยกันอย่างลงตัว"
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Unit 14 Ex.1 Q3"
+    },
+    {
+      "id": "vic-m4-12",
+      "moduleSlug": "so-neither-aux-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請將下列兩句合併，第二句改用 `So` 倒裝句：「Nolan studied in the U.S.A. Henry also studied in the U.S.A.」",
+        "zh-CN": "请将下列两句合并，第二句改用 `So` 倒装句：“Nolan studied in the U.S.A. Henry also studied in the U.S.A.”",
+        "en": "Rewrite cleanly using \"So\" inversion for Henry: \"Nolan studied in the U.S.A. Henry also studied in the U.S.A.\"",
+        "ja": "2文目を So の倒置文にしてまとめてください：「Nolan studied in the U.S.A. Henry also studied in the U.S.A.」",
+        "th": "เขียนใหม่โดยใช้รูป So กลับประธานสำหรับ Henry: \"Nolan studied in the U.S.A. Henry also studied in the U.S.A.\""
+      },
+      "contextSentence": "Prompt: Nolan studied in the U.S.A. + Henry (use: So + Aux + Henry)",
+      "options": [],
+      "acceptedAnswers": [
+        "Nolan studied in the U.S.A., and so did Henry.",
+        "Nolan studied in the U.S.A. So did Henry.",
+        "Nolan studied in the USA, and so did Henry.",
+        "Nolan studied in the USA. So did Henry."
+      ],
+      "explanation": {
+        "zh-TW": "標準寫法：`Nolan studied in the U.S.A., and so did Henry.` 或兩句 `Nolan studied in the U.S.A. So did Henry.`。",
+        "zh-CN": "标准写法：`Nolan studied in the U.S.A., and so did Henry.` 或两句 `Nolan studied in the U.S.A. So did Henry.`。",
+        "en": "Model answers: \"Nolan studied in the U.S.A., and so did Henry.\" or \"Nolan studied in the U.S.A. So did Henry.\"",
+        "ja": "解答例：Nolan studied in the U.S.A., and so did Henry.（2文に分けても可）。",
+        "th": "คำตอบ: Nolan studied in the U.S.A., and so did Henry. หรือแยก 2 ประโยคก็ได้"
+      },
+      "grammarPoint": {
+        "zh-TW": "造句實戰 · and so did + S",
+        "zh-CN": "造句实战 · and so did + S",
+        "en": "Writing · and so did + S",
+        "ja": "英作文・and so did",
+        "th": "การเขียน · and so did"
+      },
+      "tip": {
+        "zh-TW": "合寫成一句時，記得加 `, and`（否則會變成逗號拼接錯誤！）",
+        "zh-CN": "合写成一句时，记得加 `, and`（否则会变成逗号拼接错误！）",
+        "en": "Join with \", and so did Henry.\" (never just a bare comma \", so did Henry.\")!",
+        "ja": "1文でつなぐときは必ず「, and so did Henry.」と and を入れる！",
+        "th": "ถ้ารวมเป็นประโยคเดียวต้องมี , and เสมอ (, and so did Henry.)"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 14 Ex.1 Q1"
+    },
+    {
+      "id": "vic-m5-01",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "______ I told you earlier, the car was parked right behind a tall oak tree.",
+      "options": [
+        {
+          "value": "Like",
+          "label": "Like"
+        },
+        {
+          "value": "As",
+          "label": "As"
+        },
+        {
+          "value": "Just like",
+          "label": "Just like"
+        },
+        {
+          "value": "Such as",
+          "label": "Such as"
+        }
+      ],
+      "acceptedAnswers": [
+        "As"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 1 題！空格後面是完整的「主詞＋動詞」子句（`I told you earlier`），表達「正如我告訴你的」，在標準正式文法裡必須用連接詞 **`As`**！（`Like` 作為介系詞後接名詞／代名詞／動名詞）。",
+        "zh-CN": "课本 Unit 15 练习第 1 题！空格后面是完整的“主语＋动词”从句（`I told you earlier`），表达“正如我告诉你的”，在标准正式语法里必须用连词 **`As`**！（`Like` 作为介词后接名词／代词／动名词）。",
+        "en": "Unit 15 Ex.1 Q1! Followed by a full clause (\"I told you earlier\") meaning \"in the way that / just as\" → conjunction \"As\"!",
+        "ja": "Unit 15 演習1番！後ろが節（I told you earlier）で「言った通りに」を表すので接続詞 As が正解です！",
+        "th": "Unit 15 ข้อ 1! ตามด้วยประโยคสมบูรณ์ (I told you earlier) แปลว่า \"ตามที่ฉันบอก\" ใช้คำสันธาน As!"
+      },
+      "grammarPoint": {
+        "zh-TW": "As（連接詞）+ 完整子句",
+        "zh-CN": "As（连词）+ 完整从句",
+        "en": "As (conjunction) + S + V",
+        "ja": "接続詞 As＋節",
+        "th": "สันธาน As + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "課本超實用記憶：`As I told you / As we thought / As we agreed`（後面有 S + V → 一律用 `As`）！",
+        "zh-CN": "课本超实用记忆：`As I told you / As we thought / As we agreed`（后面有 S + V → 一律用 `As`）！",
+        "en": "Fixed clause openers: As I told you / As we thought / As we agreed!",
+        "ja": "定番節フレーズ：As I told you / As we thought / As we agreed！",
+        "th": "จำวลีฮิต: As I told you / As we thought / As we agreed"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Unit 15 Ex.1 Q1"
+    },
+    {
+      "id": "vic-m5-02",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "We could take a trip to the coast this weekend, just ______ old times.",
+      "options": [
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "as if",
+          "label": "as if"
+        },
+        {
+          "value": "the way",
+          "label": "the way"
+        },
+        {
+          "value": "like",
+          "label": "like"
+        }
+      ],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 2 題！① 空格前有副詞修飾語 `just`（課本明確指出 `Like` 可搭配 `just like`、`a bit like`）；② 空格後是名詞片語 `old times`（無動詞）→ 唯一正解 **`like`**！",
+        "zh-CN": "课本 Unit 15 练习第 2 题！① 空格前有副词修饰语 `just`（课本明确指出 `Like` 可搭配 `just like`、`a bit like`）；② 空格后是名词短语 `old times`（无动词）→ 唯一正解 **`like`**！",
+        "en": "Unit 15 Ex.1 Q2! Modified by \"just\" + followed by noun phrase \"old times\" (similarity, not role) → \"like\" (\"just like old times\")!",
+        "ja": "Unit 15 演習2番！just の後ろ＋名詞句 old times（類似の比喩）なので just like old times が正解です！",
+        "th": "Unit 15 ข้อ 2! มีคำขยาย just + นามวลี old times (เปรียบเปรยความเหมือน) ใช้ just like old times"
+      },
+      "grammarPoint": {
+        "zh-TW": "just like / a bit like + 名詞",
+        "zh-CN": "just like / a bit like + 名词",
+        "en": "just like + noun phrase",
+        "ja": "just like＋名詞句",
+        "th": "just like + นามวลี"
+      },
+      "tip": {
+        "zh-TW": "看到 `just ___` 或 `a bit ___` + 名詞／代名詞／V-ing → 秒選 **`like`**！",
+        "zh-CN": "看到 `just ___` 或 `a bit ___` + 名词／代词／V-ing → 秒选 **`like`**！",
+        "en": "\"just like\" & \"a bit like\" + noun/pronoun/V-ing!",
+        "ja": "just like / a bit like ＋名詞・代名詞・V-ing！",
+        "th": "เห็น just ___ หรือ a bit ___ + คำนาม/V-ing เลือก like ทันที"
+      },
+      "difficulty": 1,
+      "sortOrder": 2,
+      "sourceTag": "Unit 15 Ex.1 Q2"
+    },
+    {
+      "id": "vic-m5-03",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "I'm your friend and, ______ a friend, I strongly advise you to think again.",
+      "options": [
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "such as",
+          "label": "such as"
+        },
+        {
+          "value": "just like",
+          "label": "just like"
+        }
+      ],
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 5 題（必背金題！）：說話者明講「我**就是**你的朋友（`I'm your friend`）」，表達「**以朋友的真實身分**勸你」，介系詞必須用 **`as`**（`as a friend` / `works as a teacher`）！緊接著看下一題的絕妙對比！",
+        "zh-CN": "课本 Unit 15 练习第 5 题（必背金题！）：说话者明讲“我**就是**你的朋友（`I'm your friend`）”，表达“**以朋友的真实身份**劝你”，介词必须用 **`as`**（`as a friend` / `works as a teacher`）！紧接着看下一题的绝妙对比！",
+        "en": "Unit 15 Ex.1 Q5 (Gold contrast!): The speaker literally IS your friend (\"in the real role of a friend\"), so preposition \"as\" is required (\"as a friend\", like \"works as a teacher\")! Compare directly with Q4 next!",
+        "ja": "Unit 15 演習5番（超重要！）：「私はあなたの友人であり、友人として（実際の立場・役割）」忠告するので前置詞 as が正解！次の問題と対比しましょう！",
+        "th": "Unit 15 ข้อ 5 (ข้อทองคำ!): ผู้พูดเป็นเพื่อนจริงๆ (\"ในฐานะเพื่อน\") จึงต้องใช้ as (เหมือน works as a teacher) เทียบกับข้อถัดไปทันที!"
+      },
+      "grammarPoint": {
+        "zh-TW": "金牌對比（上）· as a friend（真實身分／職務）",
+        "zh-CN": "金牌对比（上）· as a friend（真实身份／职务）",
+        "en": "Gold contrast (1/2) · as = actual role/job",
+        "ja": "名対比①・as＝実際の立場・職業",
+        "th": "คู่ทองคำ (1/2) · as = บทบาท/ตำแหน่งจริง"
+      },
+      "tip": {
+        "zh-TW": "「本身就是那個身分／職業」→ 用 `as`（`works as a teacher` / `as a friend`）！",
+        "zh-CN": "“本身就是那个身份／职业”→ 用 `as`（`works as a teacher` / `as a friend`）！",
+        "en": "Actual role / job / identity = AS (\"works as a doctor\", \"as your friend\").",
+        "ja": "実際の職業・立場＝as（works as a teacher / as a friend）！",
+        "th": "บทบาทหรืออาชีพจริงๆ = as (works as a teacher / as a friend)"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Unit 15 Ex.1 Q5"
+    },
+    {
+      "id": "vic-m5-04",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "I don't know you as well as he does, but, ______ your friend, I advise you to think again.",
+      "options": [
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "same as",
+          "label": "same as"
+        },
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "as much",
+          "label": "as much"
+        }
+      ],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 9 題（跟上一題形成全書最神對比！）：說話者說「我沒有『他（你那位朋友）』那麼了解你，但**就像你朋友一樣**，我也勸你再想想」——這裡不是扮演你朋友的身分，而是**拿自己跟你朋友做類比（similarity）**，因此必須選 **`like`**！",
+        "zh-CN": "课本 Unit 15 练习第 9 题（跟上一题形成全书最神对比！）：说话者说“我没有‘他（你那位朋友）’那么了解你，但**就像你朋友一样**，我也劝你再想想”——这里不是扮演你朋友的身份，而是**拿自己跟你朋友做类比（similarity）**，因此必须选 **`like`**！",
+        "en": "Unit 15 Ex.1 Q9 (Twin contrast with Q5!): The speaker is NOT claiming to be that friend—they are comparing their advice TO your friend's advice (\"just like your friend does\") → \"like\"!",
+        "ja": "Unit 15 演習9番（問5と究極の対比！）：話者はその友人本人ではなく、「あなたのご友人と同様に（比較・類似）」私も忠告する、という意味なので like が正解です！",
+        "th": "Unit 15 ข้อ 9 (คู่เทียบสุดยอดกับข้อ 5!): ผู้พูดไม่ได้เป็นเพื่อนคนนั้น แต่เปรียบเทียบว่า \"เช่นเดียวกับเพื่อนของคุณ\" ฉันก็ขอแนะนำเหมือนกัน จึงใช้ like!"
+      },
+      "grammarPoint": {
+        "zh-TW": "金牌對比（下）· like your friend（與某人相似類比）",
+        "zh-CN": "金牌对比（下）· like your friend（与某人相似类比）",
+        "en": "Gold contrast (2/2) · like = similarity to someone else",
+        "ja": "名対比②・like＝別の人との類似比較",
+        "th": "คู่ทองคำ (2/2) · like = เปรียบเทียบความเหมือนกับอีกคน"
+      },
+      "tip": {
+        "zh-TW": "對照記法：`I work as a chef.`（我職業就是廚師）vs. `My dad cooks like a chef.`（我爸不是廚師，但廚藝像廚師）！",
+        "zh-CN": "对照记法：`I work as a chef.`（我职业就是厨师）vs. `My dad cooks like a chef.`（我爸不是厨师，但厨艺像厨师）！",
+        "en": "Classic test: \"works AS a chef\" (IS a chef) vs. \"cooks LIKE a chef\" (resembles a chef)!",
+        "ja": "定番テスト：work as a chef（本当にシェフ）vs. cook like a chef（シェフみたいに上手）！",
+        "th": "เทียบชัดๆ: work as a chef (เป็นเชฟจริงๆ) vs. cook like a chef (ทำอาหารเก่งเหมือนเชฟ)"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 15 Ex.1 Q9"
+    },
+    {
+      "id": "vic-m5-05",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "I was sure, ______ was everybody else, that you would do well in this job.",
+      "options": [
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        },
+        {
+          "value": "such as",
+          "label": "such as"
+        }
+      ],
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 6 題！空格後面接著倒裝動詞＋主詞 **`was everybody else`**（這是一個有動詞的完整子句！），表示「就像其他所有人一樣確信」，必須用連接詞 **`as`**（`as was everybody else`）！",
+        "zh-CN": "课本 Unit 15 练习第 6 题！空格后面接着倒装动词＋主语 **`was everybody else`**（这是一个有动词的完整从句！），表示“就像其他所有人一样确信”，必须用连词 **`as`**（`as was everybody else`）！",
+        "en": "Unit 15 Ex.1 Q6! Look after the blank: \"was everybody else\" contains a verb (inverted clause), so ONLY conjunction \"as\" works here (\"as was everybody else\")!",
+        "ja": "Unit 15 演習6番！後ろに動詞（was everybody else）を伴う倒置節が続いているため、接続詞 as が正解です！",
+        "th": "Unit 15 ข้อ 6! หลังช่องว่างมีกริยา (was everybody else) เป็นอนุประโยค จึงต้องใช้สันธาน as"
+      },
+      "grammarPoint": {
+        "zh-TW": "As + 倒裝子句 · as was everybody else",
+        "zh-CN": "As + 倒装从句 · as was everybody else",
+        "en": "As + inverted clause · as was everybody else",
+        "ja": "接続詞 as＋倒置節",
+        "th": "as + อนุประโยคกลับรูป"
+      },
+      "tip": {
+        "zh-TW": "別被倒裝騙了！只要空格後面出現了 `was / did / does` 等動詞 → 立刻選 **`as`**！",
+        "zh-CN": "别被倒装骗了！只要空格后面出现了 `was / did / does` 等动词 → 立刻选 **`as`**！",
+        "en": "Spot a verb (\"was / did / does\") after the blank → pick \"as\"!",
+        "ja": "空欄の後ろに was / did などの動詞が見えたら即座に as！",
+        "th": "เห็นกริยา (was/did/does) หลังช่องว่างเมื่อไร เลือก as ทันที"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Unit 15 Ex.1 Q6"
+    },
+    {
+      "id": "vic-m5-06",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "You have to unwrap that porcelain vase ______ you can—it is extremely fragile.",
+      "options": [
+        {
+          "value": "like carefully like",
+          "label": "like carefully like"
+        },
+        {
+          "value": "as careful as",
+          "label": "as careful as"
+        },
+        {
+          "value": "so carefully like",
+          "label": "so carefully like"
+        },
+        {
+          "value": "as carefully as",
+          "label": "as carefully as"
+        }
+      ],
+      "acceptedAnswers": [
+        "as carefully as"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 表格原例！同等比較結構永遠用 **`as + 形容詞／副詞 + as`**（絕不用 `like`），且這裡修飾動詞 `unwrap`（拆封），必須用副詞 **`carefully`** → **`as carefully as`**！",
+        "zh-CN": "课本 Unit 15 表格原例！同等比较结构永远用 **`as + 形容词／副词 + as`**（绝不用 `like`），且这里修饰动词 `unwrap`（拆封），必须用副词 **`carefully`** → **`as carefully as`**！",
+        "en": "Unit 15 table example! Equal comparison ALWAYS uses \"as ... as\" (never \"like\"), and modifying the verb \"unwrap\" requires the adverb \"carefully\" → \"as carefully as\".",
+        "ja": "Unit 15 表の例！同等比較は常に as〜as、動詞 unwrap を修飾するので副詞 carefully → as carefully as！",
+        "th": "ตัวอย่างตาราง Unit 15! การเปรียบเทียบเท่ากันใช้ as...as เสมอ และขยายกริยา unwrap ต้องใช้กริยาวิเศษณ์ carefully → as carefully as"
+      },
+      "grammarPoint": {
+        "zh-TW": "同等比較 · as + 副詞 + as",
+        "zh-CN": "同等比较 · as + 副词 + as",
+        "en": "Equal comparison · as + adverb + as",
+        "ja": "同等比較・as＋副詞＋as",
+        "th": "เปรียบเทียบเท่ากัน · as + กริยาวิเศษณ์ + as"
+      },
+      "tip": {
+        "zh-TW": "`be` 動詞後用形容詞（`as tall as`）；一般動詞後用副詞（`as carefully as` / `as loudly as`）！",
+        "zh-CN": "`be` 动词后用形容词（`as tall as`）；一般动词后用副词（`as carefully as` / `as loudly as`）！",
+        "en": "With BE → as + adjective + as (\"as tall as\"); with action verb → as + adverb + as (\"as carefully as\").",
+        "ja": "be動詞＝as＋形容詞＋as、一般動詞＝as＋副詞＋as！",
+        "th": "กับ be ใช้คุณศัพท์ (as tall as); กับกริยาแท้ใช้กริยาวิเศษณ์ (as carefully as)"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m5-07",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Watching English movies with subtitles is ______ having your own private tutor.",
+      "options": [
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "as if",
+          "label": "as if"
+        },
+        {
+          "value": "so",
+          "label": "so"
+        }
+      ],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 表格原例！空格後面是動名詞片語 **`having your own private tutor`（V-ing）**，表達形象類比「就像擁有一位專屬家教」，必須用介系詞 **`like`**！",
+        "zh-CN": "课本 Unit 15 表格原例！空格后面是动名词短语 **`having your own private tutor`（V-ing）**，表达形象类比“就像拥有一位专属家教”，必须用介词 **`like`**！",
+        "en": "Unit 15 table example! \"Like + gerund (V-ing)\" compares one activity to another (\"is like having your own private tutor\").",
+        "ja": "Unit 15 表の例！動名詞（having...）を後ろに取って比喩を表すのは前置詞 like です！",
+        "th": "ตัวอย่างตาราง Unit 15! เปรียบเปรยตามด้วย V-ing (having...) ใช้ like"
+      },
+      "grammarPoint": {
+        "zh-TW": "Like + 動名詞 V-ing",
+        "zh-CN": "Like + 动名词 V-ing",
+        "en": "Like + gerund (V-ing)",
+        "ja": "Like＋動名詞 V-ing",
+        "th": "Like + V-ing"
+      },
+      "tip": {
+        "zh-TW": "`like` 後面可以接三種東西：名詞（like his father）、代名詞（like me / like you）、動名詞（like skiing / like having）！",
+        "zh-CN": "`like` 后面可以接三种东西：名词（like his father）、代词（like me / like you）、动名词（like skiing / like having）！",
+        "en": "3 objects after \"like\": noun, pronoun, or gerund (-ing)!",
+        "ja": "like の後ろ3パターン：名詞・代名詞・動名詞（-ing）！",
+        "th": "3 อย่างที่ตามหลัง like ได้: คำนาม สรรพนาม และ V-ing"
+      },
+      "difficulty": 1,
+      "sortOrder": 7,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m5-08",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "I have done the work exactly ______ (as / like) we agreed.",
+      "options": [],
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 7 題！後面是完整子句 `we agreed`（＝ `the way we agreed`），填 **`as`**！",
+        "zh-CN": "课本 Unit 15 练习第 7 题！后面是完整从句 `we agreed`（＝ `the way we agreed`），填 **`as`**！",
+        "en": "Unit 15 Ex.1 Q7! Before full clause \"we agreed\" (= \"the way we agreed\"), fill in \"as\".",
+        "ja": "Unit 15 演習7番！後ろが節（we agreed）なので as を入れます。",
+        "th": "Unit 15 ข้อ 7! หน้าประโยค we agreed (= the way we agreed) เติม as"
+      },
+      "grammarPoint": {
+        "zh-TW": "As = the way · as we agreed",
+        "zh-CN": "As = the way · as we agreed",
+        "en": "Fill-in · as we agreed",
+        "ja": "穴埋め・as we agreed",
+        "th": "เติมคำ · as we agreed"
+      },
+      "tip": {
+        "zh-TW": "試試看能不能代換成 `the way`：`done the work the way we agreed` 通順 → 選 `as`！",
+        "zh-CN": "试试看能不能代换成 `the way`：`done the work the way we agreed` 通顺 → 选 `as`！",
+        "en": "Replacement test: if \"the way\" fits cleanly before S+V → use \"as\"!",
+        "ja": "「the way」に置き換えて自然なら as！",
+        "th": "ลองแทนด้วย the way ถ้าอ่านลื่นหู → ใช้ as"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 15 Ex.1 Q7"
+    },
+    {
+      "id": "vic-m5-09",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "We are late for the train! We'll have to run ______ (as / like) the wind.",
+      "options": [],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 4 題！後面是名詞 `the wind`（比喻跑得像風一樣快，不是真的成為風），填 **`like`**！（同理第 10 題 `She sings like an angel.` 也填 `like`！）",
+        "zh-CN": "课本 Unit 15 练习第 4 题！后面是名词 `the wind`（比喻跑得像风一样快，不是真的成为风），填 **`like`**！（同理第 10 題 `She sings like an angel.` 也填 `like`！）",
+        "en": "Unit 15 Ex.1 Q4! Vivid simile before a noun (\"run like the wind\", \"sings like an angel\") → \"like\".",
+        "ja": "Unit 15 演習4番！名詞 the wind を使った比喩なので like（run like the wind / sings like an angel）！",
+        "th": "Unit 15 ข้อ 4! เปรียบเปรยหน้าคำนาม (วิ่งเร็วเหมือนสายลม / ร้องเพลงเหมือนนางฟ้า) เติม like"
+      },
+      "grammarPoint": {
+        "zh-TW": "比喻類比填空 · run like the wind",
+        "zh-CN": "比喻类比填空 · run like the wind",
+        "en": "Fill-in · simile with like",
+        "ja": "穴埋め・比喩の like",
+        "th": "เติมคำ · เปรียบเปรยใช้ like"
+      },
+      "tip": {
+        "zh-TW": "`run like the wind` / `sing like an angel` / `a leader like you` 全都是 `like + 名詞/代名詞`！",
+        "zh-CN": "`run like the wind` / `sing like an angel` / `a leader like you` 全都是 `like + 名词/代词`！",
+        "en": "Similes & examples + noun/pronoun → \"like\"!",
+        "ja": "比喩や例示＋名詞・代名詞＝like！",
+        "th": "การเปรียบเปรยหรือยกตัวอย่าง + นาม/สรรพนาม ใช้ like"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Unit 15 Ex.1 Q4"
+    },
+    {
+      "id": "vic-m5-10",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ After graduating from college, she worked like a high school teacher for five years.",
+      "options": [
+        {
+          "value": "After graduating from college, she worked such as a high school teacher for five years.",
+          "label": "After graduating from college, she worked such as a high school teacher for five years."
+        },
+        {
+          "value": "After graduating from college, she worked just like a high school teacher for five years.",
+          "label": "After graduating from college, she worked just like a high school teacher for five years."
+        },
+        {
+          "value": "After graduating from college, she worked as a high school teacher for five years.",
+          "label": "After graduating from college, she worked as a high school teacher for five years."
+        },
+        {
+          "value": "After graduating from college, she was worked as a high school teacher for five years.",
+          "label": "After graduating from college, she was worked as a high school teacher for five years."
+        }
+      ],
+      "acceptedAnswers": [
+        "After graduating from college, she worked as a high school teacher for five years."
+      ],
+      "explanation": {
+        "zh-TW": "超容易鬧笑話的錯誤！說 `worked like a teacher` 意思是她並不是老師，只是舉止像老師；要表達「**擔任高中老師這份職業**」，必須用 **`worked as a high school teacher`**！（課本表格原例：`She works as a teacher.`）",
+        "zh-CN": "超容易闹笑话的错误！说 `worked like a teacher` 意思是她并不是老师，只是举止像老师；要表达“**担任高中老师这份职业**”，必须用 **`worked as a high school teacher`**！（课本表格原例：`She works as a teacher.`）",
+        "en": "Classic meaning slip! \"Worked as a teacher\" = her actual job was being a teacher (Unit 15 table: \"She works as a teacher\"); \"like a teacher\" only means resembling one.",
+        "ja": "定番の誤用！実際の職業を表すときは work like ではなく work as（She works as a teacher.）！",
+        "th": "จุดผิดที่เปลี่ยนความหมาย! บอกอาชีพจริงต้องใช้ work as (works as a teacher) ไม่ใช่ work like"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · 職業身分用 work as",
+        "zh-CN": "错句诊断 · 职业身份用 work as",
+        "en": "Error fix · Job role uses \"work as\"",
+        "ja": "誤文訂正・職業は work as",
+        "th": "แก้ประโยคผิด · อาชีพใช้ work as"
+      },
+      "tip": {
+        "zh-TW": "`work as + 職業`（擔任……工作）；`act / look / sing like + 名詞`（表現得像……）！",
+        "zh-CN": "`work as + 职业`（担任……工作）；`act / look / sing like + 名词`（表现得像……）！",
+        "en": "work AS + job; look / act / sing LIKE + noun!",
+        "ja": "work as＋職業、look / sing like＋名詞！",
+        "th": "work as + อาชีพ; look / act / sing like + คำนาม"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m5-11",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「沒有人能像我媽媽一樣做出那麼好吃的巧克力蛋糕。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“没有人能像我妈妈一样做出那么好吃的巧克力蛋糕。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"No one makes chocolate cake as my mother does.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「母のようにチョコレートケーキを作れる人は誰もいません。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"ไม่มีใครทำเค้กช็อกโกแลตได้แบบที่แม่ฉันทำ\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：課本 Unit 15 表格原例，練習 as (= the way) 連接完整子句。",
+        "zh-CN": "场景：课本 Unit 15 表格原例，练习 as (= the way) 连接完整从句。",
+        "en": "Context: Unit 15 table example using \"as\" (= the way) before a clause.",
+        "ja": "場面：Unit 15 表の例。節をつなぐ as（＝the way）を定着させる。",
+        "th": "สถานการณ์: ตัวอย่างตาราง Unit 15 ใช้ as (= the way) หน้าประโยค"
+      },
+      "options": [
+        {
+          "value": "chocolate cake",
+          "label": "chocolate cake"
+        },
+        {
+          "value": "no one makes",
+          "label": "no one makes"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "my mother does.",
+          "label": "my mother does."
+        },
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "as my mother.",
+          "label": "as my mother."
+        }
+      ],
+      "acceptedAnswers": [
+        "No one makes chocolate cake as my mother does."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 原例：後面有主詞和動詞 `my mother does.`，所以選連接詞 `as`（剔除介系詞 `like` 與少了動詞的 `as my mother.`）。",
+        "zh-CN": "课本 Unit 15 原例：后面有主语和动词 `my mother does.`，所以选连词 `as`（剔除介词 `like` 与少了动词的 `as my mother.`）。",
+        "en": "Unit 15 table example: full clause \"my mother does\" takes conjunction \"as\" (excluding \"like\" and verb-less \"as my mother.\").",
+        "ja": "Unit 15 表の例！後ろに動詞 does があるので接続詞 as を使います。",
+        "th": "ตัวอย่างตาราง Unit 15: ตามด้วยประโยค my mother does จึงใช้สันธาน as"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · as + S + does",
+        "zh-CN": "语序拼装 · as + S + does",
+        "en": "Word order · as my mother does",
+        "ja": "語順並べ替え・as my mother does",
+        "th": "เรียงประโยค · as my mother does"
+      },
+      "tip": {
+        "zh-TW": "比較兩句：`like my mother`（名詞，無 does）vs `as my mother does`（子句，有 does）！",
+        "zh-CN": "比较两句：`like my mother`（名词，无 does）vs `as my mother does`（从句，有 does）！",
+        "en": "Contrast: \"like my mother\" (no verb) vs. \"as my mother does\" (verb)!",
+        "ja": "比較：like my mother（動詞なし）vs. as my mother does（動詞あり）！",
+        "th": "เปรียบเทียบ: like my mother (ไม่มีกริยา) vs. as my mother does (มีกริยา)"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m5-12",
+      "moduleSlug": "like-vs-as-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請寫出完整英文句子，表達「這沒有我想像的那麼重。」（使用 It is not / heavy / I thought）：",
+        "zh-CN": "请写出完整英文句子，表达“这没有我想象的那么重。”（使用 It is not / heavy / I thought）：",
+        "en": "Write a complete sentence using \"not as ... as\": \"It is not as heavy as I thought.\"",
+        "ja": "「それは私が思っていたほど重くありません。」という英文を書いてください（It is not / heavy / I thought）：",
+        "th": "เขียนประโยคภาษาอังกฤษว่า \"มันไม่ได้หนักอย่างที่ฉันคิด\" (ใช้ It is not / heavy / I thought):"
+      },
+      "contextSentence": "Prompt: It is not / heavy / I thought (use: not as ... as)",
+      "options": [],
+      "acceptedAnswers": [
+        "It is not as heavy as I thought.",
+        "It's not as heavy as I thought.",
+        "It isn't as heavy as I thought."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 表格原例！`It's not as heavy as I thought.`（`not as + 形容詞 + as`）。",
+        "zh-CN": "课本 Unit 15 表格原例！`It's not as heavy as I thought.`（`not as + 形容词 + as`）。",
+        "en": "Unit 15 table example: \"It's not as heavy as I thought.\" (\"not as + adj + as\").",
+        "ja": "Unit 15 表の例：It's not as heavy as I thought.。",
+        "th": "ตัวอย่างจากตาราง Unit 15: It's not as heavy as I thought."
+      },
+      "grammarPoint": {
+        "zh-TW": "造句實戰 · not as + adj + as",
+        "zh-CN": "造句实战 · not as + adj + as",
+        "en": "Writing · not as + adj + as",
+        "ja": "英作文・not as〜as",
+        "th": "การเขียน · not as + adj + as"
+      },
+      "tip": {
+        "zh-TW": "別漏掉第二個 **`as`**：`not as heavy AS I thought`！",
+        "zh-CN": "别漏掉第二个 **`as`**：`not as heavy AS I thought`！",
+        "en": "Keep BOTH \"as\" words: not AS heavy AS I thought!",
+        "ja": "2つ目の as を忘れずに：not as heavy as I thought！",
+        "th": "อย่าลืม as ตัวที่สอง: not as heavy as I thought"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m6-01",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"The new hospital won't be completed until December.\"  B: \"______ the subway station next door.\"",
+      "options": [
+        {
+          "value": "Neither is",
+          "label": "Neither is"
+        },
+        {
+          "value": "Neither be",
+          "label": "Neither be"
+        },
+        {
+          "value": "Neither will",
+          "label": "Neither will"
+        },
+        {
+          "value": "Neither won't",
+          "label": "Neither won't"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither will"
+      ],
+      "explanation": {
+        "zh-TW": "超棒的跨單元融合題（被動語態 × Neither 倒裝）！原句是未來否定被動 `won't be completed`，依「只抓第一個助動詞」鐵律，`won't` 的第一個情態助動詞是 **`will`**，因此答 **`Neither will the subway station next door.`**！",
+        "zh-CN": "超棒的跨单元融合题（被动语态 × Neither 倒装）！原句是将来否定被动 `won't be completed`，依“只抓第一个助动词”铁律，`won't` 的第一个情态助动词是 **`will`**，因此答 **`Neither will the subway station next door.`**！",
+        "en": "Awesome Unit 10 × Unit 14 fusion! In negative future passive \"won't be completed\", Auxiliary #1 is \"will\", so echo with \"Neither will\"!",
+        "ja": "Unit 10×Unit 14 の融合問題！未来否定受動態 won't be completed の最初の助動詞は will なので Neither will が正解！",
+        "th": "ผสาน Unit 10 × Unit 14! ใน won't be completed กริยาช่วยตัวแรกคือ will จึงตอบ Neither will!"
+      },
+      "grammarPoint": {
+        "zh-TW": "跨單元融合 · 未來被動 + Neither will",
+        "zh-CN": "跨单元融合 · 将来被动 + Neither will",
+        "en": "Fusion · Future Passive + Neither will",
+        "ja": "融合問題・未来受動態＋Neither will",
+        "th": "ผสมผสาน · Future Passive + Neither will"
+      },
+      "tip": {
+        "zh-TW": "被動句裡只要有 `will / can / should / must`，附和依然只抓第一個情態動詞（`will`），不抓 `be`！",
+        "zh-CN": "被动句里只要有 `will / can / should / must`，附和依然只抓第一个情态动词（`will`），不抓 `be`！",
+        "en": "Even in passive sentences, echo ONLY the first auxiliary (\"won't be completed\" → \"Neither will\")!",
+        "ja": "受動態でも最初の助動詞だけ（won't be completed → Neither will）！",
+        "th": "แม้เป็น Passive ก็ดึงเฉพาะกริยาช่วยตัวแรกสุด (won't be completed → Neither will)"
+      },
+      "difficulty": 3,
+      "sortOrder": 1,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-02",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "We need a decisive leader ______ you to guide the department through this transition.",
+      "options": [
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "so as",
+          "label": "so as"
+        },
+        {
+          "value": "alike",
+          "label": "alike"
+        }
+      ],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 8 題！空格後為代名詞 `you`，表達「像你這樣果斷的領導者（舉例／相似）」，選介系詞 **`like`**！",
+        "zh-CN": "课本 Unit 15 练习第 8 题！空格后为代词 `you`，表达“像你这样果断的领导者（举例／相似）”，选介词 **`like`**！",
+        "en": "Unit 15 Ex.1 Q8! Before pronoun \"you\" expressing similarity/example (\"a leader like you\") → \"like\"!",
+        "ja": "Unit 15 演習8番！代名詞 you の前で「あなたのようなリーダー」を表すのは like！",
+        "th": "Unit 15 ข้อ 8! หน้าสรรพนาม you แปลว่า \"ผู้นำแบบคุณ\" ใช้ like"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測對比 · like + 代名詞（like you）",
+        "zh-CN": "盲测对比 · like + 代词（like you）",
+        "en": "Blind test · like + pronoun",
+        "ja": "実力テスト・like＋代名詞",
+        "th": "ทดสอบรวม · like + สรรพนาม"
+      },
+      "tip": {
+        "zh-TW": "`someone like you` / `a leader like you` / `don't act like me` 一律用 `like`！",
+        "zh-CN": "`someone like you` / `a leader like you` / `don't act like me` 一律用 `like`！",
+        "en": "someone like you / don't act like me → ALWAYS \"like\"!",
+        "ja": "someone like you / act like me は常に like！",
+        "th": "someone like you / act like me ใช้ like เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 15 Ex.1 Q8"
+    },
+    {
+      "id": "vic-m6-03",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "______ we expected, the concert tickets sold out within five minutes.",
+      "options": [
+        {
+          "value": "Like",
+          "label": "Like"
+        },
+        {
+          "value": "Just like",
+          "label": "Just like"
+        },
+        {
+          "value": "Such as",
+          "label": "Such as"
+        },
+        {
+          "value": "As",
+          "label": "As"
+        }
+      ],
+      "acceptedAnswers": [
+        "As"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 3 題變體（`As we thought / As we expected`）：後面是完整子句 `we expected`，選連接詞 **`As`**！",
+        "zh-CN": "课本 Unit 15 练习第 3 题变体（`As we thought / As we expected`）：后面是完整从句 `we expected`，选连词 **`As`**！",
+        "en": "Variant of Unit 15 Ex.1 Q3! Before the full clause \"we expected\" (= \"just as we thought\"), use conjunction \"As\".",
+        "ja": "Unit 15 演習3番の応用！後ろが節（we expected）なので接続詞 As が正解です。",
+        "th": "ปรับจาก Unit 15 ข้อ 3! หน้าประโยค we expected ใช้สันธาน As"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測對比 · As we expected",
+        "zh-CN": "盲测对比 · As we expected",
+        "en": "Blind test · As + clause",
+        "ja": "実力テスト・As＋節",
+        "th": "ทดสอบรวม · As + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "`As we thought / As we expected / As I told you` 都是 `As + S + V`！",
+        "zh-CN": "`As we thought / As we expected / As I told you` 都是 `As + S + V`！",
+        "en": "Clause openers: As we thought / As we expected / As I told you.",
+        "ja": "As＋S＋V の定番セット！",
+        "th": "จำชุดยอดฮิต: As we thought / As we expected / As I told you"
+      },
+      "difficulty": 1,
+      "sortOrder": 3,
+      "sourceTag": "Unit 15 Ex.1 Q3"
+    },
+    {
+      "id": "vic-m6-04",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "Who ______ the championship trophy ______ to at last night's ceremony?",
+      "options": [
+        {
+          "value": "did / award",
+          "label": "did / award"
+        },
+        {
+          "value": "was / awarded",
+          "label": "was / awarded"
+        },
+        {
+          "value": "was / awarding",
+          "label": "was / awarding"
+        },
+        {
+          "value": "is / awarded",
+          "label": "is / awarded"
+        }
+      ],
+      "acceptedAnswers": [
+        "was / awarded"
+      ],
+      "explanation": {
+        "zh-TW": "過去簡單式被動疑問句（`last night's ceremony`）+ 夾心倒裝：`Who + was + the championship trophy + awarded + to?`（獎盃是「被頒發」給誰）！",
+        "zh-CN": "一般过去时被动疑问句（`last night's ceremony`）+ 夹心倒装：`Who + was + the championship trophy + awarded + to?`（奖杯是“被颁发”给谁）！",
+        "en": "Past Passive WH-question (\"last night\") with sandwich inversion: \"Who + was + the trophy + awarded + to?\"",
+        "ja": "昨夜（last night）の過去受動態疑問文：Who was the trophy awarded to?！",
+        "th": "คำถาม Past Passive (last night) แบบสลับที่: Who was the championship trophy awarded to?"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測對比 · 過去被動疑問句夾心倒裝",
+        "zh-CN": "盲测对比 · 过去被动疑问句夹心倒装",
+        "en": "Blind test · Past Passive WH-question",
+        "ja": "実力テスト・過去受動態疑問文",
+        "th": "ทดสอบรวม · คำถาม Past Passive"
+      },
+      "tip": {
+        "zh-TW": "先看時間（last night → was）再看語態（獎盃被頒發 → awarded）！",
+        "zh-CN": "先看时间（last night → was）再看语态（奖杯被颁发 → awarded）！",
+        "en": "Check time (last night → was) + voice (trophy awarded → passive)!",
+        "ja": "時制（last night→was）＋受動（awarded）を確認！",
+        "th": "เช็กเวลา (last night → was) + ถูกกระทำ (awarded)"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-05",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"My parents were really impressed by the exhibition.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So was I",
+          "label": "So was I"
+        },
+        {
+          "value": "So were I",
+          "label": "So were I"
+        },
+        {
+          "value": "So did I",
+          "label": "So did I"
+        },
+        {
+          "value": "Neither was I",
+          "label": "Neither was I"
+        }
+      ],
+      "acceptedAnswers": [
+        "So was I"
+      ],
+      "explanation": {
+        "zh-TW": "同時考被動語態 `were impressed` + `So` 倒裝 + **新主詞單複數切換**！原句有 be 動詞 `were`（搭配複數 `My parents`），但新主詞換成單數 **`I`**，所以 be 動詞改用單數過去式 **`was`** → **`So was I`**！",
+        "zh-CN": "同时考被动语态 `were impressed` + `So` 倒装 + **新主语单复数切换**！原句有 be 动词 `were`（搭配复数 `My parents`），但新主语换成单数 **`I`**，所以 be 动词改用单数过去式 **`was`** → **`So was I`**！",
+        "en": "Tests passive \"were impressed\" + new-subject agreement! \"My parents\" took plural \"were\", but new subject \"I\" shifts to singular \"was\" → \"So was I\"!",
+        "ja": "受動態＋新主語の一致！My parents には were でしたが、新主語 I に合わせて単数過去 was → So was I！",
+        "th": "ผสาน Passive + ผันตามประธานใหม่! My parents ใช้ were แต่ประธานใหม่ I ต้องเปลี่ยนเป็น was → So was I!"
+      },
+      "grammarPoint": {
+        "zh-TW": "跨單元對比 · were impressed → So was I",
+        "zh-CN": "跨单元对比 · were impressed → So was I",
+        "en": "Fusion · were → So was I",
+        "ja": "融合問題・were → So was I",
+        "th": "ผสมผสาน · were → So was I"
+      },
+      "tip": {
+        "zh-TW": "永遠檢查新主詞單複數：`My parents were...` → `So was I.`！",
+        "zh-CN": "永远检查新主语单复数：`My parents were...` → `So was I.`！",
+        "en": "Always adjust be-verb to the NEW subject: \"They were\" → \"So was I\"!",
+        "ja": "新主語に合わせて were→was に調整！",
+        "th": "ปรับ were เป็น was ให้ตรงกับประธานใหม่ I เสมอ"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-06",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "She speaks Spanish fluently and works ______ a medical interpreter at the local hospital.",
+      "options": [
+        {
+          "value": "like",
+          "label": "like"
+        },
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "just like",
+          "label": "just like"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        }
+      ],
+      "acceptedAnswers": [
+        "as"
+      ],
+      "explanation": {
+        "zh-TW": "醫療口譯員是她在醫院的**真實職務與身分**，搭配 `works` 一律用 **`as`**（`works as a medical interpreter`）！",
+        "zh-CN": "医疗口译员是她在医院的**真实职务与身份**，搭配 `works` 一律用 **`as`**（`works as a medical interpreter`）！",
+        "en": "Her actual job at the hospital is being a medical interpreter → \"works as a medical interpreter\".",
+        "ja": "病院での実際の職業・役割なので works as a medical interpreter が正解です！",
+        "th": "ล่ามการแพทย์เป็นอาชีพจริงของเธอที่โรงพยาบาล ใช้ works as a medical interpreter"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測對比 · 真實職務 work as",
+        "zh-CN": "盲测对比 · 真实职务 work as",
+        "en": "Blind test · Actual job work as",
+        "ja": "実力テスト・職業 work as",
+        "th": "ทดสอบรวม · อาชีพจริง work as"
+      },
+      "tip": {
+        "zh-TW": "看到 `work ___ a [職業]`，99% 都是 `as`！",
+        "zh-CN": "看到 `work ___ a [职业]`，99% 都是 `as`！",
+        "en": "\"work ___ a [job]\" → 99% \"as\"!",
+        "ja": "work ___ a [職業] はほぼ常に as！",
+        "th": "เห็น work ___ a [อาชีพ] ใช้ as แน่นอน"
+      },
+      "difficulty": 1,
+      "sortOrder": 6,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-07",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與句子結構，選出文法最準確的選項：",
+        "zh-CN": "根据语境与句子结构，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and sentence structure:",
+        "ja": "文脈と文構造から、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและโครงสร้างประโยค:"
+      },
+      "contextSentence": "A: \"Lucas rarely drinks soda anymore.\"  B: \"______.\"",
+      "options": [
+        {
+          "value": "So does Mia",
+          "label": "So does Mia"
+        },
+        {
+          "value": "Neither is Mia",
+          "label": "Neither is Mia"
+        },
+        {
+          "value": "Neither does Mia",
+          "label": "Neither does Mia"
+        },
+        {
+          "value": "Neither did Mia",
+          "label": "Neither did Mia"
+        }
+      ],
+      "acceptedAnswers": [
+        "Neither does Mia"
+      ],
+      "explanation": {
+        "zh-TW": "隱藏否定 `rarely`（極少）+ 現在簡單式一般動詞 `drinks` + 單數新主詞 `Mia` → **`Neither does Mia`**！",
+        "zh-CN": "隐藏否定 `rarely`（极少）+ 一般现在时一般动词 `drinks` + 单数新主语 `Mia` → **`Neither does Mia`**！",
+        "en": "Hidden negative \"rarely\" + Simple Present verb \"drinks\" + singular \"Mia\" → \"Neither does Mia\".",
+        "ja": "隠れ否定 rarely ＋ 現在一般動詞 drinks ＋ 単数 Mia → Neither does Mia！",
+        "th": "คำปฏิเสธซ่อนรูป rarely + กริยาปัจจุบัน drinks + ประธานเอกพจน์ Mia → Neither does Mia"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測對比 · 隱藏否定 rarely → Neither does",
+        "zh-CN": "盲测对比 · 隐藏否定 rarely → Neither does",
+        "en": "Blind test · rarely → Neither does",
+        "ja": "実力テスト・rarely → Neither does",
+        "th": "ทดสอบรวม · rarely → Neither does"
+      },
+      "tip": {
+        "zh-TW": "三步檢查：① `rarely` 是否定 → `Neither`；② 現在式一般動詞 → `do/does`；③ 單數 `Mia` → `does`！",
+        "zh-CN": "三步检查：① `rarely` 是否定 → `Neither`；② 现在时一般动词 → `do/does`；③ 单数 `Mia` → `does`！",
+        "en": "3 steps: (1) rarely = neg → Neither; (2) Present verb → do/does; (3) Mia → does!",
+        "ja": "3ステップ：①rarely＝否定 ②現在一般動詞 ③Mia＝does！",
+        "th": "3 ขั้น: 1) rarely = ปฏิเสธ (Neither) 2) กริยาแท้ปัจจุบัน 3) Mia เอกพจน์ → does"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-08",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "She has such a clear voice—she sings ______ (as / like) an angel!",
+      "options": [],
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 練習第 10 題！比喻唱歌像天使一樣（名詞 `an angel`）→ 填 `like`！",
+        "zh-CN": "课本 Unit 15 练习第 10 题！比喻唱歌像天使一样（名词 `an angel`）→ 填 `like`！",
+        "en": "Unit 15 Ex.1 Q10! Simile before noun \"an angel\" → \"like\".",
+        "ja": "Unit 15 演習10番！天使のような比喩なので like！",
+        "th": "Unit 15 ข้อ 10! เปรียบเปรยหน้าคำนาม an angel เติม like"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測填空 · sings like an angel",
+        "zh-CN": "盲测填空 · sings like an angel",
+        "en": "Blind fill-in · sings like an angel",
+        "ja": "実力穴埋め・sings like an angel",
+        "th": "เติมคำ · sings like an angel"
+      },
+      "tip": {
+        "zh-TW": "她不是真的天使，只是歌聲「像」天使 → `like`！",
+        "zh-CN": "她不是真的天使，只是歌声“像”天使 → `like`！",
+        "en": "Not literally an angel, just similar to one → \"like\"!",
+        "ja": "本当に天使ではなく「〜のように」なので like！",
+        "th": "ไม่ใช่นางฟ้าจริงๆ แค่ร้องเพลงเหมือนนางฟ้า → like"
+      },
+      "difficulty": 1,
+      "sortOrder": 8,
+      "sourceTag": "Unit 15 Ex.1 Q10"
+    },
+    {
+      "id": "vic-m6-09",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入正確的英文詞語或動詞形式：",
+        "zh-CN": "请根据语境，在下方填入正确的英文词语或动词形式：",
+        "en": "Type the accurate English word or verb form for the blank:",
+        "ja": "文脈に合わせて、空欄に入る正しい英語表現を入力してください：",
+        "th": "พิมพ์คำหรือรูปกริยาภาษาอังกฤษที่ถูกต้องลงในช่องว่าง:"
+      },
+      "contextSentence": "All the guest rooms ______ (clean) every morning before 11 a.m.",
+      "options": [],
+      "acceptedAnswers": [
+        "are cleaned"
+      ],
+      "explanation": {
+        "zh-TW": "`every morning` 為現在簡單式日常規律，複數主詞 `All the guest rooms` 是「被打掃（被動）」→ `are cleaned`！",
+        "zh-CN": "`every morning` 为一般现在时日常规律，复数主语 `All the guest rooms` 是“被打扫（被动）”→ `are cleaned`！",
+        "en": "Daily routine (\"every morning\") + plural passive subject (\"All the guest rooms\") → \"are cleaned\".",
+        "ja": "毎日の習慣（every morning）＋複数主語の受動なので are cleaned！",
+        "th": "กิจวัตรทุกเช้า (every morning) + ประธานพหูพจน์ถูกทำความสะอาด → are cleaned"
+      },
+      "grammarPoint": {
+        "zh-TW": "盲測填空 · 現在被動 are cleaned",
+        "zh-CN": "盲测填空 · 现在被动 are cleaned",
+        "en": "Blind fill-in · are cleaned",
+        "ja": "実力穴埋め・are cleaned",
+        "th": "เติมคำ · are cleaned"
+      },
+      "tip": {
+        "zh-TW": "房間不會自己打掃自己 → 主詞是動作承受者時立刻想到被動 `be + p.p.`！",
+        "zh-CN": "房间不会自己打扫自己 → 主语是动作承受者时立刻想到被动 `be + p.p.`！",
+        "en": "Rooms can't clean themselves → passive \"are cleaned\"!",
+        "ja": "部屋は掃除される側 → 受動態 are cleaned！",
+        "th": "ห้องทำความสะอาดตัวเองไม่ได้ จึงใช้ Passive: are cleaned"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-10",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在語態、助動詞倒裝或詞性搭配上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在语态、助动词倒装或词性搭配上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a voice, inversion, or usage error. Choose the completely correct revision:",
+        "ja": "次の文には態・倒置・語法の誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องวาจก การกลับรูปกริยาช่วย หรือการใช้คำ จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ A: \"I had to reschedule my flight.\"  B: \"So had I.\"",
+      "options": [
+        {
+          "value": "So have I.",
+          "label": "So have I."
+        },
+        {
+          "value": "So did I.",
+          "label": "So did I."
+        },
+        {
+          "value": "Neither did I.",
+          "label": "Neither did I."
+        },
+        {
+          "value": "So was I.",
+          "label": "So was I."
+        }
+      ],
+      "acceptedAnswers": [
+        "So did I."
+      ],
+      "explanation": {
+        "zh-TW": "魔鬼級壓軸除錯！原句 `had to reschedule` 是 **`have to`（必須）的過去簡單式**，並不是過去完成式（後面是 `to reschedule` 而不是過去分詞！），因此附和句必須用過去助動詞 **`did`** → **`So did I.`**！",
+        "zh-CN": "魔鬼级压轴除错！原句 `had to reschedule` 是 **`have to`（必须）的一般过去时**，并不是过去完成时（后面是 `to reschedule` 而不是过去分词！），因此附和句必须用过去助动词 **`did`** → **`So did I.`**！",
+        "en": "Boss-level error fix! \"Had to reschedule\" is the Simple Past of \"have to\" (NOT Past Perfect—followed by \"to + verb\", not a past participle!), so echo with \"did\" → \"So did I.\"!",
+        "ja": "ボス級の誤文訂正！had to reschedule は過去完了ではなく have to の過去形なので、So had I ではなく So did I. が正解です！",
+        "th": "แก้ประโยคระดับบอส! had to reschedule เป็นรูปอดีตของ have to (ไม่ใช่ Past Perfect เพราะตามด้วย to + V.1) จึงต้องใช้ did → So did I.!"
+      },
+      "grammarPoint": {
+        "zh-TW": "終極錯句 · had to + V → So did I",
+        "zh-CN": "终极错句 · had to + V → So did I",
+        "en": "Boss error fix · had to → So did I",
+        "ja": "上級誤文訂正・had to → So did I",
+        "th": "แก้ประโยคขั้นสุด · had to → So did I"
+      },
+      "tip": {
+        "zh-TW": "比較：`I had finished...`（過去完成）→ `So had I.`；`I had to finish...`（必須的過去式）→ `So did I.`！",
+        "zh-CN": "比较：`I had finished...`（过去完成）→ `So had I.`；`I had to finish...`（必须的过去式）→ `So did I.`！",
+        "en": "\"I had finished\" → So had I; \"I had to finish\" → So did I!",
+        "ja": "had finished→So had I／had to finish→So did I！",
+        "th": "had finished → So had I; had to finish → So did I"
+      },
+      "difficulty": 4,
+      "sortOrder": 10,
+      "sourceTag": "Cross-Unit Blind Test"
+    },
+    {
+      "id": "vic-m6-11",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「她唱得沒有她所能唱的那麼大聲。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“她唱得没有她所能唱的那么大声。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"She is not singing as loudly as she can.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「彼女は出せる限りの大きな声では歌っていません。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"เธอไม่ได้ร้องเพลงดังเท่าที่เธอทำได้\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：課本 Unit 15 表格原例，練習 not as + 副詞 + as。",
+        "zh-CN": "场景：课本 Unit 15 表格原例，练习 not as + 副词 + as。",
+        "en": "Context: Unit 15 table example practicing \"not as + adverb + as\".",
+        "ja": "場面：Unit 15 表の例。not as＋副詞＋as の形を定着させる。",
+        "th": "สถานการณ์: ตัวอย่างตาราง Unit 15 ฝึกโครงสร้าง not as + กริยาวิเศษณ์ + as"
+      },
+      "options": [
+        {
+          "value": "as loudly",
+          "label": "as loudly"
+        },
+        {
+          "value": "she is not singing",
+          "label": "she is not singing"
+        },
+        {
+          "value": "as",
+          "label": "as"
+        },
+        {
+          "value": "she can.",
+          "label": "she can."
+        },
+        {
+          "value": "as loud",
+          "label": "as loud"
+        },
+        {
+          "value": "like",
+          "label": "like"
+        }
+      ],
+      "acceptedAnswers": [
+        "She is not singing as loudly as she can."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 15 表格原例：修飾動作 `singing` 用副詞 `loudly`（剔除形容詞 `as loud`），且同等比較用 `as ... as`（剔除 `like`）。",
+        "zh-CN": "课本 Unit 15 表格原例：修饰动作 `singing` 用副词 `loudly`（剔除形容词 `as loud`），且同等比较用 `as ... as`（剔除 `like`）。",
+        "en": "Unit 15 table example: adverb \"loudly\" modifies \"singing\" inside \"as ... as\" (excluding \"as loud\" and \"like\").",
+        "ja": "Unit 15 表の例：singing を修飾する副詞 loudly と同等比較 as...as を選びます。",
+        "th": "ตัวอย่างตาราง Unit 15: ใช้กริยาวิเศษณ์ loudly ขยาย singing ในโครงสร้าง as ... as"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · not as + 副詞 + as",
+        "zh-CN": "语序拼装 · not as + 副词 + as",
+        "en": "Word order · not as + adverb + as",
+        "ja": "語順並べ替え・not as＋副詞＋as",
+        "th": "เรียงประโยค · not as + adverb + as"
+      },
+      "tip": {
+        "zh-TW": "`sing` 是一般動詞 → 配副詞 `loudly`！",
+        "zh-CN": "`sing` 是一般动词 → 配副词 `loudly`！",
+        "en": "Action verb \"singing\" → adverb \"loudly\".",
+        "ja": "一般動詞 singing には副詞 loudly！",
+        "th": "กริยาแท้ singing คู่กับกริยาวิเศษณ์ loudly"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 15 Table"
+    },
+    {
+      "id": "vic-m6-12",
+      "moduleSlug": "voice-inversion-comparison-finale",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請將下列疑問句改寫為被動疑問句：「Who wrote this book?」（兩種正確寫法任選其一）：",
+        "zh-CN": "请将下列疑问句改写为被动疑问句：“Who wrote this book?”（两种正确写法任选其一）：",
+        "en": "Rewrite this active question in the Passive Voice: \"Who wrote this book?\"",
+        "ja": "次の能動態の疑問文を受動態に書き換えてください：「Who wrote this book?」",
+        "th": "เปลี่ยนคำถามนี้เป็น Passive Voice: \"Who wrote this book?\""
+      },
+      "contextSentence": "Active: Who wrote this book?",
+      "options": [],
+      "acceptedAnswers": [
+        "Who was this book written by?",
+        "By whom was this book written?"
+      ],
+      "explanation": {
+        "zh-TW": "兩種完全標準的被動問句：`Who was this book written by?`（日常與考試皆通用）或 `By whom was this book written?`（正式書面）！",
+        "zh-CN": "两种完全标准的被动问句：`Who was this book written by?`（日常与考试皆通用）或 `By whom was this book written?`（正式书面）！",
+        "en": "Both standard passive questions are accepted: \"Who was this book written by?\" or formal \"By whom was this book written?\"",
+        "ja": "標準形2パターンとも正解：Who was this book written by? ／ By whom was this book written?！",
+        "th": "ถูกต้องทั้งสองแบบ: Who was this book written by? หรือแบบทางการ By whom was this book written?"
+      },
+      "grammarPoint": {
+        "zh-TW": "終極改寫 · Who wrote... → 被動問句",
+        "zh-CN": "终极改写 · Who wrote... → 被动问句",
+        "en": "Final writing · Who wrote → Passive question",
+        "ja": "総仕上げ英作文・Who受動態疑問文",
+        "th": "การเขียนขั้นสุด · คำถาม Passive ของ Who"
+      },
+      "tip": {
+        "zh-TW": "牢記三要素：過去式 `was` + 倒裝在 `this book` 前 + 雙 t 過去分詞 `written`！",
+        "zh-CN": "牢记三要素：过去式 `was` + 倒装在 `this book` 前 + 双 t 过去分词 `written`！",
+        "en": "3 essentials: past \"was\" + inverted before \"this book\" + double-t \"written\"!",
+        "ja": "①was ②this book の前に倒置 ③written（t2つ）！",
+        "th": "3 สิ่งสำคัญ: was (อดีต) + สลับไว้หน้า this book + written (t สองตัว)"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Unit 10 Ex.1 Q2"
+    }
+  ]
+}

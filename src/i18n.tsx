@@ -294,7 +294,7 @@ const messages = {
       grammar: {
         name: '文法',
         fullTitle: '文法板塊',
-        level1Desc: '系統攻克英語核心文法結構與高頻易錯點，從複雜句連接詞到時態精細區分。',
+        level1Desc: '按對比邏輯整合五大核心專題：過去與完成時態、未來全景、條件句與過去情態、連接詞複合句，以及被動與倒裝句構。',
         includedHeading: '收錄文法專題',
         enterPillarCta: '進入文法板塊',
         level2Desc: '選擇下方任一文法專題開始分級闖關，每個專題均配備文法速查卡、錯句診斷與個人錯題本。',
@@ -622,7 +622,7 @@ const messages = {
       grammar: {
         name: '语法',
         fullTitle: '语法板块',
-        level1Desc: '系统攻克英语核心语法结构与高频易错点，从复杂句连接词到时态精细辨析。',
+        level1Desc: '按对比逻辑整合五大核心专题：过去与完成时态、将来全景、条件句与过去情态、连接词复合句，以及被动与倒装句构。',
         includedHeading: '收录语法专题',
         enterPillarCta: '进入语法板块',
         level2Desc: '选择下方任一语法专题开始分级闯关，每个专题均配备语法速查卡、错句诊断与个人错题本。',
@@ -953,7 +953,7 @@ const messages = {
       grammar: {
         name: 'Grammar',
         fullTitle: 'Grammar Hub',
-        level1Desc: 'Master core English structures and high-frequency traps—from complex conjunctions to future tenses.',
+        level1Desc: '5 comparative grammar tracks: Past & Perfect Tenses, Future Panorama, Conditionals & Past Modals, Linking Words, and Passive / Inversion / Like vs. As.',
         includedHeading: 'Grammar Topics',
         enterPillarCta: 'Explore Grammar',
         level2Desc: 'Select a grammar topic below for progressive drills, quick cheat sheets, and automatic mistake tracking.',
@@ -1282,7 +1282,7 @@ const messages = {
       grammar: {
         name: '文法',
         fullTitle: '文法カテゴリー',
-        level1Desc: '複文・接続詞や未来表現の使い分けなど、英語の核心文法と頻出ミスを体系的に攻略。',
+        level1Desc: '過去・完了・未来時制、条件文＆過去助動詞、接続表現、受動態・倒置・Like/As の5大テーマを横断比較で攻略。',
         includedHeading: '収録文法トピック',
         enterPillarCta: '文法カテゴリーへ',
         level2Desc: '下の文法トピックを選んで段階別演習を始めましょう。各トピックに早見表と間違いノートを完備。',
@@ -1611,7 +1611,7 @@ const messages = {
       grammar: {
         name: 'ไวยากรณ์',
         fullTitle: 'หมวดไวยากรณ์',
-        level1Desc: 'เจาะลึกโครงสร้างไวยากรณ์หลักและจุดผิดพลาดบ่อย ตั้งแต่ประโยคความซ้อน คำสันธาน ไปจนถึงอนาคตกาล',
+        level1Desc: '5 หมวดเปรียบเทียบเข้มข้น: อดีตและ Perfect, ภาพรวมอนาคต, If-Clause และกริยาช่วยอดีต, คำเชื่อม, Passive/So-Neither/Like-As',
         includedHeading: 'หัวข้อไวยากรณ์ทั้งหมด',
         enterPillarCta: 'เข้าสู่หมวดไวยากรณ์',
         level2Desc: 'เลือกหัวข้อไวยากรณ์ด้านล่างเพื่อเริ่มฝึกทีละด่าน พร้อมคู่มือสรุปและสมุดเก็บข้อผิดพลาดอัตโนมัติ',

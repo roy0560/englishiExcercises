@@ -1,30 +1,30 @@
 {
   "slug": "complex-sentences",
   "title": {
-    "zh-TW": "複雜句連接詞精練",
-    "zh-CN": "复杂句连接词精练",
-    "en": "Complex Sentences & Conjunctions",
-    "ja": "複文と接続詞マスター",
-    "th": "ประโยคความซ้อนและคำสันธาน"
+    "zh-TW": "連接詞、轉折因果與複合句精練",
+    "zh-CN": "连接词、转折因果与复合句精练",
+    "en": "Conjunctions, Linking Words & Complex Sentences",
+    "ja": "接続詞・つなぎ表現・複文マスター",
+    "th": "คำสันธาน คำเชื่อม และประโยคความซ้อน"
   },
   "subtitle": {
-    "zh-TW": "從屬與並列連接詞 · 逗號規則 · 複合複雜句（8 大關卡）",
-    "zh-CN": "从属与并列连词 · 逗号规则 · 复合复杂句（8 大关卡）",
-    "en": "Subordinating & Coordinating Conjunctions · Commas · Compound-Complex (8 Levels)",
-    "ja": "従属・等位接続詞 · カンマ規則 · 重複文（全8ステージ）",
-    "th": "คำสันธานรองและเชื่อมความ · กฎจุลภาค · Compound-Complex (8 ด่าน)"
+    "zh-TW": "FANBOYS · 從屬連接詞 · Despite/Whereas/Unlike · 目的因果連接詞 · 逗號規則（11 大關卡）",
+    "zh-CN": "FANBOYS · 从属连词 · Despite/Whereas/Unlike · 目的因果连接词 · 逗号规则（11 大关卡）",
+    "en": "FANBOYS · Subordinators · Despite/Whereas/Unlike · Purpose/Result/Reason (11 Levels)",
+    "ja": "FANBOYS · 従属接続詞 · Despite/Unlike · 目的・結果・理由（全11ステージ）",
+    "th": "FANBOYS · คำสันธานรอง · Despite/Unlike · จุดประสงค์/ผล/เหตุผล (11 ด่าน)"
   },
   "description": {
-    "zh-TW": "系統攻克從屬連接詞（時間、條件、轉折、原因）與對等連接詞（FANBOYS），精準突破 if/unless、since/when、逗號規則與複合複雜句合併。",
-    "zh-CN": "系统攻克从属连词（时间、条件、转折、原因）与并列连词（FANBOYS），精准突破 if/unless、since/when、逗号规则与复合复杂句合并。",
-    "en": "Master subordinating conjunctions (Time, Condition, Contrast, Reason) and FANBOYS, conquering if/unless, since/when, comma rules, and compound-complex writing.",
-    "ja": "4大従属接続詞（時間・条件・対比・理由）と FANBOYS を体系的に攻略し、カンマ規則や重複文まで徹底習得します。",
-    "th": "ฝึกคำสันธานรองทั้ง 4 หมวดและ FANBOYS อย่างเป็นระบบ พร้อมเจาะลึก if/unless, since/when, กฎจุลภาค และประโยค Compound-Complex"
+    "zh-TW": "一站打通英語所有邏輯銜接武器！整合從屬連接詞、對等連接詞（FANBOYS）、轉折對比（Despite / In spite of / Whereas / Unlike）與目的／結果／原因片語（in order to / so that / therefore / due to / for fear of），徹底分清「接名詞、接 V-ing、接子句、接分號」四大結構。",
+    "zh-CN": "一站打通英语所有逻辑衔接武器！整合从属连词、并列连词（FANBOYS）、转折对比（Despite / In spite of / Whereas / Unlike）与目的／结果／原因短语（in order to / so that / therefore / due to / for fear of），彻底分清“接名词、接 V-ing、接从句、接分号”四大结构。",
+    "en": "Master every English linking tool in one integrated hub: FANBOYS, subordinating conjunctions, contrast prepositions (despite/in spite of/unlike), and purpose/result/reason connectors (in order to, so that, therefore, due to, for fear of).",
+    "ja": "英語の論理接続を完全網羅！FANBOYS・従属接続詞に加え、Despite/Unlike・目的（in order to/so that）・結果（therefore）・理由（due to/for fear of）まで後ろの品詞ごとに徹底攻略。",
+    "th": "รวมคำเชื่อมภาษาอังกฤษครบทุกมิติในที่เดียว: FANBOYS, คำสันธานรอง, Despite/In spite of/Unlike และคำเชื่อมจุดประสงค์/ผลลัพธ์/เหตุผล แยกโครงสร้างตามหลังได้แม่นยำ"
   },
-  "icon": "git-branch",
+  "icon": "link",
   "color": "indigo",
   "status": "active",
-  "sortOrder": 1,
+  "sortOrder": 4,
   "grammarGuide": {
     "overview": {
       "zh-TW": "複雜句（Complex Sentence）由 1 個主要子句（Independent Clause）和 1 個或多個從屬子句（Dependent / Subordinate Clause）透過從屬連接詞（Subordinating Conjunction）連接而成。做題時請先判斷兩個分句之間的【邏輯關係】，再選連接詞，最後檢查【逗號規則】。",
@@ -221,6 +221,62 @@
         "examples": [
           "She practiced for weeks, yet she still felt nervous.",
           "He did not call, nor did he reply to my message."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "5. 介系詞型轉折與對比（後接名詞／V-ing）",
+          "zh-CN": "5. 介词型转折与对比（后接名词／V-ing）",
+          "en": "5. Prepositional Contrast (Noun / V-ing)",
+          "ja": "5. 前置詞型の譲歩・対比（名詞／動名詞）",
+          "th": "5. คำบุพบทแสดงความขัดแย้ง (ตามด้วยนาม/V-ing)"
+        },
+        "color": "rose",
+        "words": [
+          "despite / in spite of",
+          "despite the fact that",
+          "unlike",
+          "whereas / while"
+        ],
+        "summary": {
+          "zh-TW": "`Despite`（絕不加 of）＝ `In spite of`，後接名詞或 V-ing；要接完整子句須加 `the fact that`。`Unlike` 後接名詞/代名詞對比；`While / Whereas` 後接完整子句對比。",
+          "zh-CN": "`Despite`（绝不加 of）＝ `In spite of`，后接名词或 V-ing；要接完整从句须加 `the fact that`。`Unlike` 后接名词/代词对比；`While / Whereas` 后接完整从句对比。",
+          "en": "\"Despite\" (NO \"of\") = \"In spite of\" + noun/V-ing (add \"the fact that\" before a clause). \"Unlike\" + noun/pronoun vs. \"while/whereas\" + full clause.",
+          "ja": "Despite（ofなし）＝In spite of＋名詞/V-ing（節の前は the fact that を追加）。Unlike＋名詞 vs. While/Whereas＋節。",
+          "th": "Despite (ไม่มี of) = In spite of + นาม/V-ing (หน้าประโยคเติม the fact that); Unlike + นาม เทียบกับ While/Whereas + ประโยค"
+        },
+        "examples": [
+          "We won the game despite having two fewer players.",
+          "She passed the exam despite the fact that she had not studied much.",
+          "New York City has many cultural events, unlike my hometown."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "6. 目的、結果與原因進階家族（Unit 17）",
+          "zh-CN": "6. 目的、结果与原因进阶家族（Unit 17）",
+          "en": "6. Purpose, Result & Reason Family (Unit 17)",
+          "ja": "6. 目的・結果・理由の上級表現（Unit 17）",
+          "th": "6. กลุ่มคำเชื่อมจุดประสงค์ ผลลัพธ์ และเหตุผล (Unit 17)"
+        },
+        "color": "indigo",
+        "words": [
+          "in order (not) to / so as to",
+          "so that",
+          "therefore / consequently / as a result",
+          "due to / on account of / out of / for fear of / seeing that"
+        ],
+        "summary": {
+          "zh-TW": "先看邏輯再看詞性：目的（`in order to / so as to + V` vs `for sb. (not) to + V` vs `so that + 子句`）；結果副詞（`; therefore / as a result / consequently,`）；原因（`because of / due to / on account of / out of / for fear of` + 名詞/V-ing vs `seeing that / since / as` + 子句）。",
+          "zh-CN": "先看逻辑再看词性：目的（`in order to / so as to + V` vs `for sb. (not) to + V` vs `so that + 从句`）；结果副词（`; therefore / as a result / consequently,`）；原因（`because of / due to / on account of / out of / for fear of` + 名词/V-ing vs `seeing that / since / as` + 从句）。",
+          "en": "Check logic + grammar together: Purpose (in order to + V / for sb not to + V / so that + clause); Result adverbs (; therefore / as a result / consequently,); Reason (due to / out of / for fear of + noun/V-ing vs. seeing that + clause).",
+          "ja": "意味と品詞の2軸整理：目的（in order to＋V / so that＋節）、結果副詞（; therefore / consequently,）、理由（due to / out of / for fear of＋名詞・V-ing vs. seeing that＋節）。",
+          "th": "ดูความหมาย + โครงสร้าง: จุดประสงค์ (in order to + V.1 / so that + ประโยค), ผลลัพธ์ (; therefore / as a result / consequently,), เหตุผล (due to / out of / for fear of + นาม/V-ing vs. seeing that + ประโยค)"
+        },
+        "examples": [
+          "I moved to France so that I could improve my French.",
+          "He missed the early train; as a result, he was late for the interview.",
+          "He gave him his jacket out of pity. / She spoke softly for fear of waking the baby."
         ]
       }
     ],
@@ -491,6 +547,63 @@
       },
       "difficulty": 4,
       "sortOrder": 8
+    },
+    {
+      "slug": "contrast-despite-whereas-unlike",
+      "title": {
+        "zh-TW": "Level 9 · 轉折與對比進階：Despite / In spite of / Whereas / Unlike（Unit 16）",
+        "zh-CN": "Level 9 · 转折与对比进阶：Despite / In spite of / Whereas / Unlike（Unit 16）",
+        "en": "Level 9 · Contrast Connectors: Despite, In Spite Of, Whereas & Unlike",
+        "ja": "Level 9 · 譲歩・対比表現：Despite / In spite of / Whereas / Unlike（Unit 16）",
+        "th": "Level 9 · คำเชื่อมความขัดแย้ง: Despite / In spite of / Whereas / Unlike (Unit 16)"
+      },
+      "description": {
+        "zh-TW": "專攻 Unit 16 高頻結構陷阱：區分接名詞／動名詞的 despite / in spite of / unlike 與接完整子句的 despite the fact that / while / whereas！",
+        "zh-CN": "专攻 Unit 16 高频结构陷阱：区分接名词／动名词的 despite / in spite of / unlike 与接完整从句的 despite the fact that / while / whereas！",
+        "en": "Master Unit 16 structure contrasts: noun/gerund prepositions (despite, in spite of, unlike) vs. full-clause connectors (despite the fact that, while, whereas).",
+        "ja": "Unit 16 の重要構造対比！名詞・動名詞を取る despite / in spite of / unlike と節を取る while / whereas / despite the fact that を完全区別。",
+        "th": "เจาะลึก Unit 16: แยกคำที่ตามด้วยนาม/V-ing (despite, in spite of, unlike) กับคำที่ตามด้วยประโยค (despite the fact that, while, whereas)"
+      },
+      "difficulty": 3,
+      "sortOrder": 9
+    },
+    {
+      "slug": "purpose-result-reason-connectors",
+      "title": {
+        "zh-TW": "Level 10 · 目的、結果與原因高階連接詞（Unit 17）",
+        "zh-CN": "Level 10 · 目的、结果与原因高阶连接词（Unit 17）",
+        "en": "Level 10 · Purpose, Result & Reason Connectors (Unit 17)",
+        "ja": "Level 10 · 目的・結果・理由の接続表現マスター（Unit 17）",
+        "th": "Level 10 · คำเชื่อมจุดประสงค์ ผลลัพธ์ และเหตุผล (Unit 17)"
+      },
+      "description": {
+        "zh-TW": "全面掌握目的（in order to / so as to / for sb. not to / so that）、結果（therefore / as a result / consequently）與原因（because of / due to / out of / for fear of / seeing that）。",
+        "zh-CN": "全面掌握目的（in order to / so as to / for sb. not to / so that）、结果（therefore / as a result / consequently）与原因（because of / due to / out of / for fear of / seeing that）。",
+        "en": "Master Unit 17 connectors for Purpose (in order to/so as to/so that), Result (therefore/as a result/consequently), and Reason (because of/due to/out of/for fear of/seeing that).",
+        "ja": "Unit 17 の目的（in order to / so that）・結果（therefore / as a result）・理由（due to / out of / seeing that）を網羅演習。",
+        "th": "ฝึกครบทั้งคำเชื่อมจุดประสงค์ (in order to/so that) ผลลัพธ์ (therefore/as a result) และเหตุผล (because of/due to/out of/seeing that)"
+      },
+      "difficulty": 3,
+      "sortOrder": 10
+    },
+    {
+      "slug": "linking-words-structure-finale",
+      "title": {
+        "zh-TW": "Level 11 · 介系詞 vs. 連接詞 vs. 副詞終極大盲測",
+        "zh-CN": "Level 11 · 介词 vs. 连词 vs. 副词终极大盲测",
+        "en": "Level 11 · Preposition vs. Conjunction vs. Transition Adverb Finale",
+        "ja": "Level 11 · 前置詞 vs. 接続詞 vs. 接続副詞 総仕上げ実力テスト",
+        "th": "Level 11 · บททดสอบขั้นสุดยอด: บุพบท vs สันธาน vs กริยาวิเศษณ์เชื่อมความ"
+      },
+      "description": {
+        "zh-TW": "把所有轉折、因果、目的、對比連接詞混在一起盲測，從「語意邏輯＋後方詞性＋標點位置」三維度徹底根治混淆！",
+        "zh-CN": "把所有转折、因果、目的、对比连接词混在一起盲测，从“语义逻辑＋后方词性＋标点位置”三维度彻底根治混淆！",
+        "en": "Ultimate blind synthesis contrasting prepositions (despite/because of/unlike), conjunctions (although/because/whereas/so that), and adverbs (therefore/however).",
+        "ja": "すべての接続表現をシャッフル出題！「意味・後ろの品詞・句読点」の3軸で迷いを完全解消します。",
+        "th": "สุ่มผสมคำเชื่อมทุกหมวด วัดความแม่นยำทั้งความหมาย โครงสร้างหลังคำเชื่อม และเครื่องหมายวรรคตอน"
+      },
+      "difficulty": 4,
+      "sortOrder": 11
     }
   ],
   "questions": [
@@ -5772,6 +5885,2051 @@
       "difficulty": 4,
       "sortOrder": 10,
       "sourceTag": "Unit 4 Mastery"
+    },
+    {
+      "id": "cs-m9-01",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "He followed his dream of being an actor ______ his parents wanted him to be an engineer.",
+      "options": [
+        {
+          "value": "in spite of",
+          "label": "in spite of"
+        },
+        {
+          "value": "despite the fact that",
+          "label": "despite the fact that"
+        },
+        {
+          "value": "unlike",
+          "label": "unlike"
+        },
+        {
+          "value": "despite",
+          "label": "despite"
+        }
+      ],
+      "acceptedAnswers": [
+        "despite the fact that"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 1 題！空格後面是完整的「主詞＋動詞」子句（`his parents wanted...`），因此絕不能用只能接名詞／V-ing 的 `in spite of / despite / unlike`，必須用後接子句的 **`despite the fact that`**！",
+        "zh-CN": "课本 Unit 16 练习第 1 题！空格后面是完整的“主语＋动词”从句（`his parents wanted...`），因此绝不能用只能接名词／V-ing 的 `in spite of / despite / unlike`，必须用后接从句的 **`despite the fact that`**！",
+        "en": "Unit 16 Ex.1 Q1! Look after the blank: \"his parents wanted...\" is a full clause (S + V). \"In spite of\", \"despite\", and \"unlike\" only take nouns/gerunds—only \"despite the fact that\" introduces a clause!",
+        "ja": "Unit 16 演習1番！後ろが節（his parents wanted...）なので名詞用の in spite of / despite / unlike は不可。節を取れる despite the fact that が正解！",
+        "th": "Unit 16 ข้อ 1! หลังช่องว่างเป็นประโยคสมบูรณ์ (his parents wanted...) จึงใช้ได้เฉพาะ despite the fact that (despite / in spite of / unlike ตามด้วยคำนามหรือ V-ing เท่านั้น)"
+      },
+      "grammarPoint": {
+        "zh-TW": "despite the fact that + 完整子句",
+        "zh-CN": "despite the fact that + 完整从句",
+        "en": "despite the fact that + S + V",
+        "ja": "despite the fact that＋節",
+        "th": "despite the fact that + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "必考黃金結構：名詞／V-ing → `despite / in spite of`；主詞＋動詞 → `despite / in spite of the fact that`（或 `although`）！",
+        "zh-CN": "必考黄金结构：名词／V-ing → `despite / in spite of`；主语＋动词 → `despite / in spite of the fact that`（或 `although`）！",
+        "en": "Noun/V-ing → despite / in spite of; Subject + Verb → despite the fact that / although!",
+        "ja": "名詞・V-ing＝despite/in spite of、S＋V＝despite the fact that / although！",
+        "th": "นาม/V-ing = despite / in spite of; ประธาน+กริยา = despite the fact that / although"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Unit 16 Ex.1 Q1"
+    },
+    {
+      "id": "cs-m9-02",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "The disease is spreading ______ efforts to control it.",
+      "options": [
+        {
+          "value": "but",
+          "label": "but"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "although",
+          "label": "although"
+        },
+        {
+          "value": "in spite of",
+          "label": "in spite of"
+        }
+      ],
+      "acceptedAnswers": [
+        "in spite of"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 2 題！空格後面是名詞片語 `efforts to control it`（沒有主要動詞），不能用連接子句的 `but / whereas / although`，必須選介系詞片語 **`in spite of`**（相當於 `despite`）！",
+        "zh-CN": "课本 Unit 16 练习第 2 题！空格后面是名词短语 `efforts to control it`（没有主要动词），不能用连接从句的 `but / whereas / although`，必须选介词短语 **`in spite of`**（相当于 `despite`）！",
+        "en": "Unit 16 Ex.1 Q2! \"Efforts to control it\" is a noun phrase (no finite verb), so conjunctions (\"but/whereas/although\") fail—only preposition \"in spite of\" fits!",
+        "ja": "Unit 16 演習2番！後ろは名詞句（efforts to control it）なので接続詞は不可。前置詞句 in spite of が正解です！",
+        "th": "Unit 16 ข้อ 2! \"efforts to control it\" เป็นนามวลี (ไม่ใช่ประโยค) จึงต้องใช้คำบุพบท in spite of"
+      },
+      "grammarPoint": {
+        "zh-TW": "in spite of + 名詞片語",
+        "zh-CN": "in spite of + 名词短语",
+        "en": "in spite of + noun phrase",
+        "ja": "in spite of＋名詞句",
+        "th": "in spite of + นามวลี"
+      },
+      "tip": {
+        "zh-TW": "別被不定詞 `to control` 騙成動詞！`efforts to control it` 整個是一個名詞片語（控制它的努力）。",
+        "zh-CN": "别被不定式 `to control` 骗成动词！`efforts to control it` 整个是一个名词短语（控制它的努力）。",
+        "en": "Don't mistake \"to control\" for a main verb—\"efforts to control it\" is a noun phrase!",
+        "ja": "to control に惑わされない！全体が名詞句なので前置詞 in spite of。",
+        "th": "อย่าหลงกล to control! ทั้งก้อน \"efforts to control it\" เป็นนามวลี จึงใช้ in spite of"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 16 Ex.1 Q2"
+    },
+    {
+      "id": "cs-m9-03",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "New York City has a lot of interesting cultural events, ______ my hometown.",
+      "options": [
+        {
+          "value": "unlike",
+          "label": "unlike"
+        },
+        {
+          "value": "while",
+          "label": "while"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "although",
+          "label": "although"
+        }
+      ],
+      "acceptedAnswers": [
+        "unlike"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 3 題！空格後面只有一個名詞片語 `my hometown`（沒有動詞！），表達「與我的家鄉不同」，只能用介系詞 **`unlike`**！（若改成 `whereas my hometown has very few`，有動詞才改用 `whereas / while`！）",
+        "zh-CN": "课本 Unit 16 练习第 3 题！空格后面只有一个名词短语 `my hometown`（没有动词！），表达“与我的家乡不同”，只能用介词 **`unlike`**！（若改成 `whereas my hometown has very few`，有动词才改用 `whereas / while`！）",
+        "en": "Unit 16 Ex.1 Q3! Only a noun phrase (\"my hometown\", no verb) follows the blank → preposition \"unlike\". (\"While/whereas\" need a full clause!)",
+        "ja": "Unit 16 演習3番！後ろが名詞句（my hometown）だけなので前置詞 unlike が正解（while / whereas には動詞が必要！）。",
+        "th": "Unit 16 ข้อ 3! หลังช่องว่างมีแค่นามวลี (my hometown ไม่มีกริยา) จึงใช้คำบุพบท unlike (while/whereas ต้องตามด้วยประโยค)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Unlike + 名詞/代名詞 vs. Whereas + 子句",
+        "zh-CN": "Unlike + 名词/代词 vs. Whereas + 从句",
+        "en": "Unlike + noun vs. Whereas + clause",
+        "ja": "Unlike＋名詞 vs Whereas＋節",
+        "th": "Unlike + นาม vs. Whereas + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "一秒速判對比詞：後面只有名詞/代名詞（`unlike her sister / unlike mine`）→ `unlike`；後面有主詞＋動詞 → `whereas / while`！",
+        "zh-CN": "一秒速判对比词：后面只有名词/代词（`unlike her sister / unlike mine`）→ `unlike`；后面有主语＋动词 → `whereas / while`！",
+        "en": "Contrast test: noun/pronoun only → unlike; Subject + Verb → whereas/while!",
+        "ja": "名詞・代名詞だけ＝unlike、S＋Vあり＝whereas / while！",
+        "th": "ตามด้วยนาม/สรรพนามอย่างเดียว = unlike; มีประธาน+กริยา = whereas/while"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Unit 16 Ex.1 Q3"
+    },
+    {
+      "id": "cs-m9-04",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "You need only one year of training to be a technician, ______ you need more than seven years of study to be a doctor.",
+      "options": [
+        {
+          "value": "even though",
+          "label": "even though"
+        },
+        {
+          "value": "in spite of",
+          "label": "in spite of"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "unlike",
+          "label": "unlike"
+        }
+      ],
+      "acceptedAnswers": [
+        "whereas"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 4 題！這裡把兩種職業（技師只要 1 年 vs. 醫生要 7 年以上）做直接的「平行對比（A 是這樣，而 B 卻是那樣）」，且後面是完整子句 `you need...`，最精準的對比連接詞是 **`whereas`**（或 `while`）！`even though` 表「雖然（出乎意料的讓步）」，在此不自然。",
+        "zh-CN": "课本 Unit 16 练习第 4 题！这里把两种职业（技师只要 1 年 vs. 医生要 7 年以上）做直接的“平行对比（A 是这样，而 B 却是那样）”，且后面是完整从句 `you need...`，最精准的对比连词是 **`whereas`**（或 `while`）！`even though` 表“虽然（出乎意料的让步）”，在此不自然。",
+        "en": "Unit 16 Ex.1 Q4! Directly contrasting two parallel facts (technician: 1 year vs. doctor: 7+ years) with a full clause calls for \"whereas\" (not \"even though\", which expresses unexpected concession, nor prepositions \"in spite of/unlike\").",
+        "ja": "Unit 16 演習4番！技術者（1年）と医師（7年以上）という2つの事実の直接対比＋節なので whereas が最適です！",
+        "th": "Unit 16 ข้อ 4! เปรียบเทียบข้อเท็จจริงสองฝั่งตรงข้ามกัน (ช่าง 1 ปี vs หมอ 7 ปี+) และตามด้วยประโยคสมบูรณ์ ใช้ whereas"
+      },
+      "grammarPoint": {
+        "zh-TW": "直接對比 vs. 意外讓步 · whereas vs. even though",
+        "zh-CN": "直接对比 vs. 意外让步 · whereas vs. even though",
+        "en": "Direct contrast vs. concession · whereas",
+        "ja": "直接対比 whereas vs 譲歩 even though",
+        "th": "เปรียบเทียบตรงข้าม · whereas vs. even though"
+      },
+      "tip": {
+        "zh-TW": "比較 A 與 B 兩種不同事物的差異 → `whereas / while`；同一件事發生意外結果 → `although / even though`！",
+        "zh-CN": "比较 A 与 B 两种不同事物的差异 → `whereas / while`；同一件事发生意外结果 → `although / even though`！",
+        "en": "Comparing two things (A vs. B) → whereas/while; surprising twist → although/even though.",
+        "ja": "AとBの対比＝whereas / while、意外な結果＝although / even though！",
+        "th": "เทียบ A กับ B = whereas/while; ผลขัดความคาดหมาย = although/even though"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 16 Ex.1 Q4"
+    },
+    {
+      "id": "cs-m9-05",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ being very tired, she continued working until midnight.",
+      "options": [
+        {
+          "value": "Whereas",
+          "label": "Whereas"
+        },
+        {
+          "value": "Despite",
+          "label": "Despite"
+        },
+        {
+          "value": "Unlike",
+          "label": "Unlike"
+        },
+        {
+          "value": "Although",
+          "label": "Although"
+        }
+      ],
+      "acceptedAnswers": [
+        "Despite"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 6 題！空格後面是動名詞片語 **`being very tired`（V-ing）**，表達「儘管非常疲累」，只有介系詞 **`Despite`**（或 `In spite of`）可以直接接動名詞 V-ing！`Although` 與 `Whereas` 須接完整子句，`Unlike` 用於對比兩者。",
+        "zh-CN": "课本 Unit 16 练习第 6 题！空格后面是动名词短语 **`being very tired`（V-ing）**，表达“尽管非常疲累”，只有介词 **`Despite`**（或 `In spite of`）可以直接接动名词 V-ing！`Although` 与 `Whereas` 须接完整从句，`Unlike` 用于对比两者。",
+        "en": "Unit 16 Ex.1 Q6! Followed by a gerund (\"being very tired\") for unexpected concession → \"Despite\" (or \"In spite of\").",
+        "ja": "Unit 16 演習6番！後ろが動名詞（being very tired）で「〜にもかかわらず」を表すのは Despite（または In spite of）！",
+        "th": "Unit 16 ข้อ 6! ตามด้วย V-ing (being very tired) เพื่อแสดงความขัดแย้ง ใช้ Despite (หรือ In spite of)"
+      },
+      "grammarPoint": {
+        "zh-TW": "Despite + 動名詞 V-ing",
+        "zh-CN": "Despite + 动名词 V-ing",
+        "en": "Despite + gerund (V-ing)",
+        "ja": "Despite＋動名詞 V-ing",
+        "th": "Despite + V-ing"
+      },
+      "tip": {
+        "zh-TW": "對照記法：`Despite being tired, ...` ✅ ＝ `Although she was tired, ...` ✅！",
+        "zh-CN": "对照记法：`Despite being tired, ...` ✅ ＝ `Although she was tired, ...` ✅！",
+        "en": "Equivalent pair: \"Despite being tired,\" = \"Although she was tired,\"!",
+        "ja": "言い換えペア：Despite being tired, ＝ Although she was tired,！",
+        "th": "จำคู่เทียบเท่า: Despite being tired, = Although she was tired,"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 16 Ex.1 Q6"
+    },
+    {
+      "id": "cs-m9-06",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ I understand your point of view, I still don't agree with you.",
+      "options": [
+        {
+          "value": "However",
+          "label": "However"
+        },
+        {
+          "value": "In spite of",
+          "label": "In spite of"
+        },
+        {
+          "value": "Despite",
+          "label": "Despite"
+        },
+        {
+          "value": "While",
+          "label": "While"
+        }
+      ],
+      "acceptedAnswers": [
+        "While"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 5 題！① 空格後面是完整子句 `I understand your point of view`，且兩個分句只用一個逗號隔開，需要真正的**從屬連接詞 `While`**（表「雖然」）；② **`However` 是轉折副詞不是連接詞**，不能用逗號把兩個子句黏在一起（否則造成逗號拼接錯誤！）。",
+        "zh-CN": "课本 Unit 16 练习第 5 题！① 空格后面是完整从句 `I understand your point of view`，且两个分句只用一个逗号隔开，需要真正的**从属连词 `While`**（表“虽然”）；② **`However` 是转折副词不是连词**，不能用逗号把两个从句黏在一起（否则造成逗号拼接错误！）。",
+        "en": "Unit 16 Ex.1 Q5! Two clauses joined by a single comma require a subordinating conjunction (\"While\" = although). \"However\" is a transition adverb (not a conjunction) and cannot link two clauses with a comma!",
+        "ja": "Unit 16 演習5番！2つの節をカンマでつなぐには従属接続詞 While（〜だが）が必要。However は副詞なので2節を接続できません！",
+        "th": "Unit 16 ข้อ 5! การเชื่อมสองประโยคด้วยจุลภาคต้องใช้คำสันธานรอง While (However เป็นกริยาวิเศษณ์ไม่สามารถเชื่อมสองประโยคด้วยจุลภาคได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "While（連接詞）vs. However（副詞）",
+        "zh-CN": "While（连词）vs. However（副词）",
+        "en": "Conjunction While vs. Adverb However",
+        "ja": "接続詞 While vs 副詞 However",
+        "th": "สันธาน While vs. กริยาวิเศษณ์ However"
+      },
+      "tip": {
+        "zh-TW": "`While I understand..., I still disagree.` ✅；`I understand...; however, I still disagree.` ✅！",
+        "zh-CN": "`While I understand..., I still disagree.` ✅；`I understand...; however, I still disagree.` ✅！",
+        "en": "Conjunction: \"While S+V, S+V.\" Adverb: \"S+V; however, S+V.\"",
+        "ja": "接続詞＝While S+V, S+V.／副詞＝S+V; however, S+V.！",
+        "th": "สันธาน: While S+V, S+V. / กริยาวิเศษณ์: S+V; however, S+V."
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Unit 16 Ex.1 Q5"
+    },
+    {
+      "id": "cs-m9-07",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "His new job is quite stressful, ______ his previous job was much more relaxed.",
+      "options": [
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "despite",
+          "label": "despite"
+        },
+        {
+          "value": "unlike",
+          "label": "unlike"
+        },
+        {
+          "value": "in spite of",
+          "label": "in spite of"
+        }
+      ],
+      "acceptedAnswers": [
+        "whereas"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 10 題！後面有主詞 `his previous job` 和動詞 `was`（完整子句），對比新工作與舊工作的差異，只能選連接詞 **`whereas`**（若刪掉 `was much more relaxed` 只剩 `his previous job`，才會選 `unlike`！）。",
+        "zh-CN": "课本 Unit 16 练习第 10 题！后面有主语 `his previous job` 和动词 `was`（完整从句），对比新工作与旧工作的差异，只能选连词 **`whereas`**（若删掉 `was much more relaxed` 只剩 `his previous job`，才会选 `unlike`！）。",
+        "en": "Unit 16 Ex.1 Q10! A full contrasting clause (\"his previous job was...\") requires conjunction \"whereas\" (not prepositions \"unlike/despite/in spite of\").",
+        "ja": "Unit 16 演習10番！後ろが節（his previous job was...）なので対比の接続詞 whereas が正解です！",
+        "th": "Unit 16 ข้อ 10! หลังช่องว่างเป็นประโยคสมบูรณ์ (his previous job was...) จึงต้องใช้สันธาน whereas"
+      },
+      "grammarPoint": {
+        "zh-TW": "whereas + 完整對比子句",
+        "zh-CN": "whereas + 完整对比从句",
+        "en": "whereas + contrasting clause",
+        "ja": "whereas＋対比節",
+        "th": "whereas + ประโยคเปรียบเทียบ"
+      },
+      "tip": {
+        "zh-TW": "看後面有沒有動詞：`unlike his previous job`（無動詞）vs `whereas his previous job was...`（有動詞）！",
+        "zh-CN": "看后面有没有动词：`unlike his previous job`（无动词）vs `whereas his previous job was...`（有动词）！",
+        "en": "No verb → unlike; Has verb → whereas/while!",
+        "ja": "動詞なし＝unlike、動詞あり＝whereas / while！",
+        "th": "ไม่มีกริยา = unlike; มีกริยา = whereas / while"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 16 Ex.1 Q10"
+    },
+    {
+      "id": "cs-m9-08",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "______ the heavy traffic, we arrived at the airport right on time. (Use a 1-word or 3-word preposition)",
+      "options": [],
+      "acceptedAnswers": [
+        "Despite",
+        "In spite of"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 8 題！後面是名詞片語 `the heavy traffic`，填 `Despite` 或 `In spite of` 皆完全正確（切記絕不可寫 `Despite of`！）。",
+        "zh-CN": "课本 Unit 16 练习第 8 题！后面是名词短语 `the heavy traffic`，填 `Despite` 或 `In spite of` 皆完全正确（切记绝不可写 `Despite of`！）。",
+        "en": "Unit 16 Ex.1 Q8! Before the noun phrase \"the heavy traffic\", both \"Despite\" and \"In spite of\" are 100% correct (never \"Despite of\"!).",
+        "ja": "Unit 16 演習8番！名詞句 the heavy traffic の前には Despite または In spite of を入れます（Despite of は絶対NG！）。",
+        "th": "Unit 16 ข้อ 8! หน้านามวลี the heavy traffic ใช้ได้ทั้ง Despite และ In spite of (ห้ามเขียน Despite of!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "名詞片語前 · Despite / In spite of",
+        "zh-CN": "名词短语前 · Despite / In spite of",
+        "en": "Fill-in · Despite / In spite of",
+        "ja": "穴埋め・Despite / In spite of",
+        "th": "เติมคำ · Despite / In spite of"
+      },
+      "tip": {
+        "zh-TW": "鐵律公式：`Despite`（沒 of）＝ `In spite of`（有 of）！",
+        "zh-CN": "铁律公式：`Despite`（没 of）＝ `In spite of`（有 of）！",
+        "en": "Formula: Despite (NO \"of\") = In spite OF!",
+        "ja": "公式：Despite（ofなし）＝ In spite of（ofあり）！",
+        "th": "สูตรจำ: Despite (ไม่มี of) = In spite of (มี of)"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 16 Ex.1 Q8"
+    },
+    {
+      "id": "cs-m9-09",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "My brother enjoys working outdoors, ______ I prefer working in a quiet office.",
+      "options": [],
+      "acceptedAnswers": [
+        "while",
+        "whereas"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 練習第 7 題！對比「我哥喜歡戶外工作」與「我偏好辦公室」，後面是完整子句 `I prefer...`，填 `while` 或 `whereas` 皆完全正確！",
+        "zh-CN": "课本 Unit 16 练习第 7 题！对比“我哥喜欢户外工作”与“我偏好办公室”，后面是完整从句 `I prefer...`，填 `while` 或 `whereas` 皆完全正确！",
+        "en": "Unit 16 Ex.1 Q7! Contrasting two preferences with a full clause (\"I prefer...\") → \"while\" or \"whereas\".",
+        "ja": "Unit 16 演習7番！2人の好みの対比＋節なので while または whereas が正解です。",
+        "th": "Unit 16 ข้อ 7! เปรียบเทียบความชอบของสองคนและตามด้วยประโยคสมบูรณ์ เติม while หรือ whereas"
+      },
+      "grammarPoint": {
+        "zh-TW": "對比填空 · while / whereas",
+        "zh-CN": "对比填空 · while / whereas",
+        "en": "Fill-in · while / whereas",
+        "ja": "穴埋め・while / whereas",
+        "th": "เติมคำ · while / whereas"
+      },
+      "tip": {
+        "zh-TW": "表達兩個事物直接對比時，在 `while / whereas` 前面要加上逗號！",
+        "zh-CN": "表达两个事物直接对比时，在 `while / whereas` 前面要加上逗号！",
+        "en": "Use a comma before contrastive \"while / whereas\"!",
+        "ja": "対比の while / whereas の前にはカンマを置く！",
+        "th": "ใส่จุลภาคหน้า while / whereas เมื่อใช้เปรียบเทียบความต่าง"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 16 Ex.1 Q7"
+    },
+    {
+      "id": "cs-m9-10",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在連接詞結構、介系詞搭配或標點上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在连接词结构、介词搭配或标点上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below has a linking-word structure or preposition error. Choose the completely correct revision:",
+        "ja": "次の文には接続表現や前置詞の使い方に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องโครงสร้างคำเชื่อมหรือคำบุพบท จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ Despite of she had not studied very much, she passed the exam.",
+      "options": [
+        {
+          "value": "Despite of not studying very much, she passed the exam.",
+          "label": "Despite of not studying very much, she passed the exam."
+        },
+        {
+          "value": "In spite of she had not studied very much, she passed the exam.",
+          "label": "In spite of she had not studied very much, she passed the exam."
+        },
+        {
+          "value": "Despite the fact that she had not studied very much, she passed the exam.",
+          "label": "Despite the fact that she had not studied very much, she passed the exam."
+        },
+        {
+          "value": "Unlike she had not studied very much, she passed the exam.",
+          "label": "Unlike she had not studied very much, she passed the exam."
+        }
+      ],
+      "acceptedAnswers": [
+        "Despite the fact that she had not studied very much, she passed the exam."
+      ],
+      "explanation": {
+        "zh-TW": "一次清除兩大經典錯題！① 英語裡**絕對沒有 `Despite of`**（`Despite` 不加 `of`，`In spite of` 才加 `of`）；② 後面是完整子句 `she had not studied...`，不能直接跟在 `Despite` 或 `In spite of` 後面，必須加上 **`the fact that`**（或改寫成 `Despite not studying...` / `Although she had not studied...`）！",
+        "zh-CN": "一次清除两大经典错题！① 英语里**绝对没有 `Despite of`**（`Despite` 不加 `of`，`In spite of` 才加 `of`）；② 后面是完整从句 `she had not studied...`，不能直接跟在 `Despite` 或 `In spite of` 后面，必须加上 **`the fact that`**（或改写成 `Despite not studying...` / `Although she had not studied...`）！",
+        "en": "Fixes TWO classic traps from Unit 16 Ex.1 Q9: (1) \"Despite of\" NEVER exists; (2) before a full clause (\"she had not studied\"), you MUST add \"the fact that\" (\"Despite the fact that...\").",
+        "ja": "2大定番ミスを一掃！①Despite of は存在しない ②後ろが節なので Despite the fact that にします！",
+        "th": "แก้ 2 จุดผิดยอดฮิต: 1) ไม่มีคำว่า Despite of ในภาษาอังกฤษ 2) หน้าประโยคสมบูรณ์ต้องใช้ Despite the fact that!"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · 禁用 Despite of & 接子句加 the fact that",
+        "zh-CN": "错句诊断 · 禁用 Despite of & 接从句加 the fact that",
+        "en": "Error fix · No \"despite of\" + \"the fact that\"",
+        "ja": "誤文訂正・Despite of 禁止＆the fact that",
+        "th": "แก้ประโยคผิด · ห้าม Despite of + ใช้ the fact that"
+      },
+      "tip": {
+        "zh-TW": "把 `Despite of` 從腦中徹底刪除！只有 `Despite` 或 `In spite of`！",
+        "zh-CN": "把 `Despite of` 从脑中彻底删除！只有 `Despite` 或 `In spite of`！",
+        "en": "Erase \"despite of\" forever—ONLY \"despite\" OR \"in spite of\"!",
+        "ja": "Despite of は永遠に封印！Despite か In spite of のどちらか！",
+        "th": "ลบคำว่า Despite of ทิ้งไปเลย ใช้แค่ Despite หรือ In spite of เท่านั้น"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Unit 16 Ex.1 Q9"
+    },
+    {
+      "id": "cs-m9-11",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「儘管我們少了兩名球員，我們還是贏了這場比賽。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“尽管我们少了两名球员，我们还是赢了这场比赛。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"We won the game despite having two fewer players.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「選手が2人少なかったにもかかわらず、私たちは試合に勝ちました。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"เราชนะการแข่งขันแม้จะมีผู้เล่นน้อยกว่า 2 คน\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：課本 Unit 16 表格原例，練習 despite + 動名詞結構。",
+        "zh-CN": "场景：课本 Unit 16 表格原例，练习 despite + 动名词结构。",
+        "en": "Context: Unit 16 table example practicing \"despite + gerund\".",
+        "ja": "場面：Unit 16 表の例。despite＋動名詞の形を定着させる。",
+        "th": "สถานการณ์: ตัวอย่างจากตาราง Unit 16 ฝึกโครงสร้าง despite + V-ing"
+      },
+      "options": [
+        {
+          "value": "despite",
+          "label": "despite"
+        },
+        {
+          "value": "we won",
+          "label": "we won"
+        },
+        {
+          "value": "having",
+          "label": "having"
+        },
+        {
+          "value": "the game",
+          "label": "the game"
+        },
+        {
+          "value": "two fewer players.",
+          "label": "two fewer players."
+        },
+        {
+          "value": "despite of",
+          "label": "despite of"
+        },
+        {
+          "value": "had",
+          "label": "had"
+        }
+      ],
+      "acceptedAnswers": [
+        "We won the game despite having two fewer players."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 原例：`We won the game despite having two fewer players.`（剔除錯誤的 `despite of` 與過去式動詞 `had`——`despite` 後面接動名詞 `having`！）。",
+        "zh-CN": "课本 Unit 16 原例：`We won the game despite having two fewer players.`（剔除错误的 `despite of` 与过去式动词 `had`——`despite` 后面接动名词 `having`！）。",
+        "en": "Unit 16 table example: \"despite\" (not \"despite of\") + gerund \"having\" (not past verb \"had\").",
+        "ja": "Unit 16 の例：despite＋動名詞 having（despite of と had はダミー）。",
+        "th": "ตัวอย่าง Unit 16: despite + V-ing (having) โดยตัด despite of และ had ออก"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · despite + V-ing",
+        "zh-CN": "语序拼装 · despite + V-ing",
+        "en": "Word order · despite + gerund",
+        "ja": "語順並べ替え・despite＋動名詞",
+        "th": "เรียงประโยค · despite + V-ing"
+      },
+      "tip": {
+        "zh-TW": "`despite` 是介系詞，介系詞後面如果接動詞，動詞一律改成動名詞 V-ing！",
+        "zh-CN": "`despite` 是介词，介词后面如果接动词，动词一律改成动名词 V-ing！",
+        "en": "Preposition + verb → ALWAYS V-ing (\"despite having\", \"in spite of studying\").",
+        "ja": "前置詞の後ろの動詞は必ず動名詞（-ing）！",
+        "th": "หลังคำบุพบทถ้าตามด้วยกริยา ต้องเปลี่ยนเป็น V-ing เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 16 Table"
+    },
+    {
+      "id": "cs-m9-12",
+      "moduleSlug": "contrast-despite-whereas-unlike",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請用 `in spite of the fact that`（或 `despite the fact that`）將下面兩句合併為一句完整英文（「儘管班機晚起飛了 30 分鐘，我們的飛機還是準時抵達了。」）：",
+        "zh-CN": "请用 `in spite of the fact that`（或 `despite the fact that`）将下面两句合并为一句完整英文（“尽管航班晚起飞了 30 分钟，我们的飞机还是准时抵达了。”）：",
+        "en": "Combine into one sentence using \"in spite of the fact that\" or \"despite the fact that\":",
+        "ja": "in spite of the fact that（または despite the fact that）を使って1文にまとめてください：",
+        "th": "รวมสองประโยคนี้ด้วย \"in spite of the fact that\" หรือ \"despite the fact that\":"
+      },
+      "contextSentence": "1) Our plane arrived on time.  2) It left 30 minutes late.",
+      "options": [],
+      "acceptedAnswers": [
+        "Our plane arrived on time in spite of the fact that it left 30 minutes late.",
+        "Our plane arrived on time despite the fact that it left 30 minutes late.",
+        "In spite of the fact that it left 30 minutes late, our plane arrived on time.",
+        "Despite the fact that it left 30 minutes late, our plane arrived on time."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 16 原例！`Our plane arrived on time in spite of the fact that it left 30 minutes late.`（也可用 `despite the fact that` 或置於句首加逗號）。",
+        "zh-CN": "课本 Unit 16 原例！`Our plane arrived on time in spite of the fact that it left 30 minutes late.`（也可用 `despite the fact that` 或置于句首加逗号）。",
+        "en": "Unit 16 textbook example: \"Our plane arrived on time in spite of / despite the fact that it left 30 minutes late.\"",
+        "ja": "Unit 16 の代表例！節をつなぐときは必ず the fact that を挟みます。",
+        "th": "ตัวอย่างจาก Unit 16: ใส่ the fact that คั่นก่อนตามด้วยประโยค it left 30 minutes late"
+      },
+      "grammarPoint": {
+        "zh-TW": "句子合併 · in spite of the fact that",
+        "zh-CN": "句子合并 · in spite of the fact that",
+        "en": "Combining · in spite of the fact that",
+        "ja": "英作文・in spite of the fact that",
+        "th": "รวมประโยค · in spite of the fact that"
+      },
+      "tip": {
+        "zh-TW": "別漏了 `the fact that` 三個字！少了它們就不能接 `it left 30 minutes late`！",
+        "zh-CN": "别漏了 `the fact that` 三个字！少了它们就不能接 `it left 30 minutes late`！",
+        "en": "Don't drop \"the fact that\" before a Subject + Verb clause!",
+        "ja": "節の前では the fact that の3語を絶対に落とさない！",
+        "th": "ห้ามตัด the fact that ออกก่อนตามด้วยประโยคสมบูรณ์"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Unit 16 Table"
+    },
+    {
+      "id": "cs-m10-01",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷句中連接表現所傳達的邏輯功能屬於哪一類：",
+        "zh-CN": "判断句中连接表现所传达的逻辑功能属于哪一类：",
+        "en": "Which logical function does the linking expression in the sentence convey?",
+        "ja": "次の文の接続表現が表す論理機能を選んでください：",
+        "th": "คำเชื่อมในประโยคด้านล่างทำหน้าที่สื่อความหมายด้านใด?"
+      },
+      "contextSentence": "We had a meeting today so as to discuss next year's program.",
+      "options": [
+        {
+          "value": "Result",
+          "label": {
+            "zh-TW": "結果 Result（therefore / as a result / consequently / as a consequence / if...then：因此、結果）",
+            "zh-CN": "结果 Result（therefore / as a result / consequently / as a consequence / if...then：因此、结果）",
+            "en": "Result (therefore / as a result / consequently / as a consequence / if...then)",
+            "ja": "結果 Result（therefore / as a result / consequently / as a consequence / if...then）",
+            "th": "ผลลัพธ์ Result (therefore / as a result / consequently / as a consequence / if...then)"
+          }
+        },
+        {
+          "value": "Reason",
+          "label": {
+            "zh-TW": "原因 Reason（because of / due to / on account of / out of / for fear of / seeing that：由於、出於）",
+            "zh-CN": "原因 Reason（because of / due to / on account of / out of / for fear of / seeing that：由于、出于）",
+            "en": "Reason (because of / due to / on account of / out of / for fear of / seeing that)",
+            "ja": "理由 Reason（because of / due to / on account of / out of / for fear of / seeing that）",
+            "th": "เหตุผล Reason (because of / due to / on account of / out of / for fear of / seeing that)"
+          }
+        },
+        {
+          "value": "Purpose",
+          "label": {
+            "zh-TW": "目的 Purpose（in order to / so as to / for sb. (not) to / so that：為了……）",
+            "zh-CN": "目的 Purpose（in order to / so as to / for sb. (not) to / so that：为了……）",
+            "en": "Purpose (in order to / so as to / for sb. (not) to / so that)",
+            "ja": "目的 Purpose（in order to / so as to / for sb. (not) to / so that）",
+            "th": "จุดประสงค์ Purpose (in order to / so as to / for sb. (not) to / so that)"
+          }
+        },
+        {
+          "value": "Contrast",
+          "label": {
+            "zh-TW": "轉折與對比 Contrast（despite / in spite of / while / whereas / unlike：儘管、然而、不同於）",
+            "zh-CN": "转折与对比 Contrast（despite / in spite of / while / whereas / unlike：尽管、然而、不同于）",
+            "en": "Contrast (despite / in spite of / while / whereas / unlike)",
+            "ja": "対比・譲歩 Contrast（despite / in spite of / while / whereas / unlike）",
+            "th": "ความขัดแย้ง/เปรียบเทียบ Contrast (despite / in spite of / while / whereas / unlike)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Purpose"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！`so as to + 原形動詞`（與 `in order to` 同義）表示開會的**目的（Purpose）**：「為了討論明年的計畫」。",
+        "zh-CN": "课本 Unit 17 原例！`so as to + 原形动词`（与 `in order to` 同义）表示开会的**目的（Purpose）**：“为了讨论明年的计划”。",
+        "en": "Unit 17 textbook example! \"So as to + base verb\" (like \"in order to\") expresses Purpose.",
+        "ja": "Unit 17 の例！so as to＋原形（＝in order to）は「〜するために」という目的（Purpose）を表します。",
+        "th": "ตัวอย่าง Unit 17! so as to + กริยาช่อง 1 (เหมือน in order to) แสดงจุดประสงค์ (Purpose)"
+      },
+      "grammarPoint": {
+        "zh-TW": "目的 Purpose · so as to / in order to",
+        "zh-CN": "目的 Purpose · so as to / in order to",
+        "en": "Purpose · so as to / in order to",
+        "ja": "目的・so as to / in order to",
+        "th": "จุดประสงค์ · so as to / in order to"
+      },
+      "tip": {
+        "zh-TW": "目的四天王：`in order to + V`、`so as to + V`、`for sb. (not) to + V`、`so that + 子句`！",
+        "zh-CN": "目的四天王：`in order to + V`、`so as to + V`、`for sb. (not) to + V`、`so that + 从句`！",
+        "en": "4 Purpose frames: in order to + V, so as to + V, for sb (not) to + V, so that + clause.",
+        "ja": "目的4表現：in order to / so as to / for sb (not) to / so that！",
+        "th": "4 โครงสร้างบอกจุดประสงค์: in order to / so as to / for sb (not) to / so that"
+      },
+      "difficulty": 1,
+      "sortOrder": 1,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-02",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷句中連接表現所傳達的邏輯功能屬於哪一類：",
+        "zh-CN": "判断句中连接表现所传达的逻辑功能属于哪一类：",
+        "en": "Which logical function does the linking expression in the sentence convey?",
+        "ja": "次の文の接続表現が表す論理機能を選んでください：",
+        "th": "คำเชื่อมในประโยคด้านล่างทำหน้าที่สื่อความหมายด้านใด?"
+      },
+      "contextSentence": "He gave the homeless man his jacket out of pity.",
+      "options": [
+        {
+          "value": "Reason",
+          "label": {
+            "zh-TW": "原因 Reason（because of / due to / on account of / out of / for fear of / seeing that：由於、出於）",
+            "zh-CN": "原因 Reason（because of / due to / on account of / out of / for fear of / seeing that：由于、出于）",
+            "en": "Reason (because of / due to / on account of / out of / for fear of / seeing that)",
+            "ja": "理由 Reason（because of / due to / on account of / out of / for fear of / seeing that）",
+            "th": "เหตุผล Reason (because of / due to / on account of / out of / for fear of / seeing that)"
+          }
+        },
+        {
+          "value": "Purpose",
+          "label": {
+            "zh-TW": "目的 Purpose（in order to / so as to / for sb. (not) to / so that：為了……）",
+            "zh-CN": "目的 Purpose（in order to / so as to / for sb. (not) to / so that：为了……）",
+            "en": "Purpose (in order to / so as to / for sb. (not) to / so that)",
+            "ja": "目的 Purpose（in order to / so as to / for sb. (not) to / so that）",
+            "th": "จุดประสงค์ Purpose (in order to / so as to / for sb. (not) to / so that)"
+          }
+        },
+        {
+          "value": "Result",
+          "label": {
+            "zh-TW": "結果 Result（therefore / as a result / consequently / as a consequence / if...then：因此、結果）",
+            "zh-CN": "结果 Result（therefore / as a result / consequently / as a consequence / if...then：因此、结果）",
+            "en": "Result (therefore / as a result / consequently / as a consequence / if...then)",
+            "ja": "結果 Result（therefore / as a result / consequently / as a consequence / if...then）",
+            "th": "ผลลัพธ์ Result (therefore / as a result / consequently / as a consequence / if...then)"
+          }
+        },
+        {
+          "value": "Contrast",
+          "label": {
+            "zh-TW": "轉折與對比 Contrast（despite / in spite of / while / whereas / unlike：儘管、然而、不同於）",
+            "zh-CN": "转折与对比 Contrast（despite / in spite of / while / whereas / unlike：尽管、然而、不同于）",
+            "en": "Contrast (despite / in spite of / while / whereas / unlike)",
+            "ja": "対比・譲歩 Contrast（despite / in spite of / while / whereas / unlike）",
+            "th": "ความขัดแย้ง/เปรียบเทียบ Contrast (despite / in spite of / while / whereas / unlike)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Reason"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！`out of + 情緒／動機名詞`（`out of pity` 出於同情、`out of curiosity` 出於好奇）表示做某件事背後的內心**原因（Reason）**！",
+        "zh-CN": "课本 Unit 17 原例！`out of + 情绪／动机名词`（`out of pity` 出于同情、`out of curiosity` 出于好奇）表示做某件事背后的内心**原因（Reason）**！",
+        "en": "Unit 17 textbook example! \"Out of + emotion/motive noun\" (\"out of pity\", \"out of curiosity\") gives the internal Reason behind an action.",
+        "ja": "Unit 17 の例！out of＋感情名詞（out of pity＝同情から）は行動の動機・理由（Reason）を表します。",
+        "th": "ตัวอย่าง Unit 17! out of + คำนามบอกอารมณ์ (out of pity = ด้วยความสงสาร) บอกเหตุผล/แรงจูงใจ (Reason)"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因 Reason · out of + 動機名詞",
+        "zh-CN": "原因 Reason · out of + 动机名词",
+        "en": "Reason · out of + motive noun",
+        "ja": "理由・out of＋感情名詞",
+        "th": "เหตุผล · out of + คำนามอารมณ์"
+      },
+      "tip": {
+        "zh-TW": "超道地進階片語：`out of pity`（出於同情）、`out of curiosity`（出於好奇）、`out of respect`（出於尊重）！",
+        "zh-CN": "超地道进阶短语：`out of pity`（出于同情）、`out of curiosity`（出于好奇）、`out of respect`（出于尊重）！",
+        "en": "Natural phrases: out of pity / curiosity / respect / habit.",
+        "ja": "定番表現：out of pity / curiosity / respect！",
+        "th": "วลีใช้บ่อย: out of pity / curiosity / respect"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-03",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "I moved to France ______ I could improve my French and experience the local culture.",
+      "options": [
+        {
+          "value": "in order to",
+          "label": "in order to"
+        },
+        {
+          "value": "so as to",
+          "label": "so as to"
+        },
+        {
+          "value": "because of",
+          "label": "because of"
+        },
+        {
+          "value": "so that",
+          "label": "so that"
+        }
+      ],
+      "acceptedAnswers": [
+        "so that"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！空格後面是完整子句 `I could improve...`（主詞＋情態動詞＋原形動詞），表目的時必須選 **`so that`**！`in order to` 和 `so as to` 後面只能接原形動詞，不能接主詞 `I`！",
+        "zh-CN": "课本 Unit 17 原例！空格后面是完整从句 `I could improve...`（主语＋情态动词＋原形动词），表目的时必须选 **`so that`**！`in order to` 和 `so as to` 后面只能接原形动词，不能接主语 `I`！",
+        "en": "Unit 17 textbook example! Because a full clause (\"I could improve...\") follows, ONLY \"so that\" works—never \"in order to\" or \"so as to\" before a subject!",
+        "ja": "Unit 17 の例！後ろが節（I could improve...）なので目的の接続詞 so that が正解。in order to / so as to は原形動詞しか取れません！",
+        "th": "Unit 17! ตามด้วยประโยคสมบูรณ์ (I could improve...) จึงต้องใช้ so that (in order to / so as to ตามด้วยกริยาช่อง 1 เท่านั้น)"
+      },
+      "grammarPoint": {
+        "zh-TW": "目的結構區分 · so that + 子句 vs. in order to + V",
+        "zh-CN": "目的结构区分 · so that + 从句 vs. in order to + V",
+        "en": "Purpose contrast · so that + clause vs. in order to + V",
+        "ja": "目的構造対比・so that＋節 vs in order to＋原形",
+        "th": "แยกโครงสร้างจุดประสงค์ · so that + ประโยค vs. in order to + V.1"
+      },
+      "tip": {
+        "zh-TW": "比較兩句：`I moved to France in order to improve...`（接動詞）vs `I moved to France so that I could improve...`（接子句）！",
+        "zh-CN": "比较两句：`I moved to France in order to improve...`（接动词）vs `I moved to France so that I could improve...`（接从句）！",
+        "en": "Base verb → in order to / so as to; Subject + can/could/will + V → so that!",
+        "ja": "原形動詞＝in order to / so as to、S＋can/could＝so that！",
+        "th": "กริยาช่อง 1 = in order to / so as to; ประธาน + can/could = so that"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-04",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "He did everything he could ______ her not to worry while he was away.",
+      "options": [
+        {
+          "value": "so that",
+          "label": "so that"
+        },
+        {
+          "value": "for",
+          "label": "for"
+        },
+        {
+          "value": "in order",
+          "label": "in order"
+        },
+        {
+          "value": "because",
+          "label": "because"
+        }
+      ],
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！`for + 受格（sb.）+ (not) to + V` 是極精煉的目的結構：`for her not to worry`（為了讓她不擔心），否定詞 `not` 放在 `to` 前面！",
+        "zh-CN": "课本 Unit 17 原例！`for + 宾格（sb.）+ (not) to + V` 是极精炼的目的结构：`for her not to worry`（为了让她不担心），否定词 `not` 放在 `to` 前面！",
+        "en": "Unit 17 textbook example! Purpose structure with a different subject: \"for + object pronoun + (not) to + base verb\" → \"for her not to worry\".",
+        "ja": "Unit 17 の例！別の人のための目的を表す「for＋人＋(not) to＋原形」構文：for her not to worry！",
+        "th": "ตัวอย่าง Unit 17! โครงสร้างจุดประสงค์เมื่อประธานต่างกัน: for + กรรม + (not) to + V.1 → for her not to worry"
+      },
+      "grammarPoint": {
+        "zh-TW": "異主詞目的 · for sb. (not) to + V",
+        "zh-CN": "异主语目的 · for sb. (not) to + V",
+        "en": "Purpose · for sb. (not) to + V",
+        "ja": "目的構文・for sb. (not) to＋V",
+        "th": "จุดประสงค์ · for sb. (not) to + V.1"
+      },
+      "tip": {
+        "zh-TW": "注意否定位置：是 `for her NOT to worry`（not 在 to 前），絕不是 `for her to not worry` 較不正式寫法！",
+        "zh-CN": "注意否定位置：是 `for her NOT to worry`（not 在 to 前），绝不是 `for her to not worry` 较不正式写法！",
+        "en": "Place \"not\" right before \"to\": \"for her NOT to worry\" / \"in order NOT to miss\".",
+        "ja": "不定詞の否定は to の直前に not：for her not to worry！",
+        "th": "วาง not ไว้หน้า to เสมอ: for her not to worry"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-05",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ the heavy storm, all ferry services were suspended until morning.",
+      "options": [
+        {
+          "value": "Due to",
+          "label": "Due to"
+        },
+        {
+          "value": "Seeing that",
+          "label": "Seeing that"
+        },
+        {
+          "value": "Since",
+          "label": "Since"
+        },
+        {
+          "value": "Because",
+          "label": "Because"
+        }
+      ],
+      "acceptedAnswers": [
+        "Due to"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原因家族對照！空格後面是名詞片語 `the heavy storm`（沒有動詞），只能用介系詞片語 **`Due to`**（與 `Because of`、`On account of` 同類）；`Seeing that / Since / Because` 都是連接詞，後面必須接完整子句！",
+        "zh-CN": "课本 Unit 17 原因家族对照！空格后面是名词短语 `the heavy storm`（没有动词），只能用介词短语 **`Due to`**（与 `Because of`、`On account of` 同类）；`Seeing that / Since / Because` 都是连词，后面必须接完整从句！",
+        "en": "Unit 17 Reason contrast! \"The heavy storm\" is a noun phrase, so ONLY prepositional \"Due to\" (= Because of / On account of) works—conjunctions \"Seeing that / Since / Because\" require a clause!",
+        "ja": "Unit 17 理由表現の対比！後ろが名詞句（the heavy storm）なので前置詞句 Due to が正解。Seeing that / Since / Because には節が必要です。",
+        "th": "เทียบคำเชื่อมเหตุผล Unit 17! ตามด้วยนามวลี (the heavy storm) ต้องใช้ Due to (Seeing that / Since / Because ต้องตามด้วยประโยค)"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因介系詞 · Due to / Because of / On account of",
+        "zh-CN": "原因介词 · Due to / Because of / On account of",
+        "en": "Reason prepositions · Due to / Because of",
+        "ja": "理由の前置詞・Due to / Because of",
+        "th": "บุพบทบอกเหตุผล · Due to / Because of"
+      },
+      "tip": {
+        "zh-TW": "名詞前原因三劍客：`Because of` / `Due to` / `On account of` + 名詞；子句前原因四天王：`Because` / `Since` / `As` / `Seeing that` + S + V！",
+        "zh-CN": "名词前原因三剑客：`Because of` / `Due to` / `On account of` + 名词；从句前原因四天王：`Because` / `Since` / `As` / `Seeing that` + S + V！",
+        "en": "Noun reasons: because of / due to / on account of. Clause reasons: because / since / as / seeing that.",
+        "ja": "名詞＝because of / due to / on account of、節＝because / since / as / seeing that！",
+        "th": "หน้านาม = because of / due to / on account of; หน้าประโยค = because / since / as / seeing that"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-06",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "She spoke in a whisper ______ waking the sleeping baby in the next room.",
+      "options": [
+        {
+          "value": "in order to",
+          "label": "in order to"
+        },
+        {
+          "value": "due to",
+          "label": "due to"
+        },
+        {
+          "value": "for fear of",
+          "label": "for fear of"
+        },
+        {
+          "value": "consequently",
+          "label": "consequently"
+        }
+      ],
+      "acceptedAnswers": [
+        "for fear of"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 精選片語！`for fear of + 名詞／V-ing` 表示「唯恐、生怕……」（生怕吵醒隔壁熟睡的寶寶），既精準傳達擔憂的原因，又完美搭配後方的動名詞 `waking`！",
+        "zh-CN": "课本 Unit 17 精选短语！`for fear of + 名词／V-ing` 表示“唯恐、生怕……”（生怕吵醒隔壁熟睡的宝宝），既精准传达担忧的原因，又完美搭配后方的动名词 `waking`！",
+        "en": "Unit 17 gem! \"For fear of + V-ing / noun\" means \"in order to avoid the risk of\" (\"for fear of waking the baby\") and naturally takes the gerund \"waking\".",
+        "ja": "Unit 17 の洗練表現！for fear of＋V-ing（〜するのを恐れて）は動名詞 waking にぴったりつながります！",
+        "th": "วลีเด็ดจาก Unit 17! for fear of + V-ing แปลว่า \"เพราะกลัวว่าจะ...\" ใช้คู่กับ waking ได้ลงตัว"
+      },
+      "grammarPoint": {
+        "zh-TW": "高階原因片語 · for fear of + V-ing",
+        "zh-CN": "高阶原因短语 · for fear of + V-ing",
+        "en": "Reason phrase · for fear of + V-ing",
+        "ja": "上級表現・for fear of＋動名詞",
+        "th": "วลีบอกเหตุผล · for fear of + V-ing"
+      },
+      "tip": {
+        "zh-TW": "`of` 是介系詞，所以 `for fear of` 後面若接動詞一定要用 V-ing（`for fear of waking / failing`）！",
+        "zh-CN": "`of` 是介词，所以 `for fear of` 后面若接动词一定要用 V-ing（`for fear of waking / failing`）！",
+        "en": "Because \"of\" is a preposition, follow \"for fear of\" with a noun or V-ing!",
+        "ja": "of は前置詞なので後ろは名詞か動名詞（-ing）！",
+        "th": "เพราะ of เป็นคำบุพบท หลัง for fear of ต้องตามด้วยคำนามหรือ V-ing"
+      },
+      "difficulty": 3,
+      "sortOrder": 6,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-07",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "He missed the early train; ______, he arrived thirty minutes late for the job interview.",
+      "options": [
+        {
+          "value": "because of",
+          "label": "because of"
+        },
+        {
+          "value": "as a result",
+          "label": "as a result"
+        },
+        {
+          "value": "in order to",
+          "label": "in order to"
+        },
+        {
+          "value": "despite",
+          "label": "despite"
+        }
+      ],
+      "acceptedAnswers": [
+        "as a result"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例改編！前面是原因（錯過早班火車），分號後面引出**結果**（面試遲到 30 分鐘），應用結果轉折副詞 **`as a result`**（與 `therefore / consequently / as a consequence` 同類）！",
+        "zh-CN": "课本 Unit 17 原例改编！前面是原因（错过早班火车），分号后面引出**结果**（面试迟到 30 分钟），应用结果转折副词 **`as a result`**（与 `therefore / consequently / as a consequence` 同类）！",
+        "en": "Unit 17 example! Cause (\"missed the early train\") followed by a semicolon + Result (\"arrived late\") → \"as a result\" (same family as therefore / consequently).",
+        "ja": "Unit 17 の例！原因（電車に乗り遅れた）の後にセミコロンで結果（遅刻した）をつなぐので as a result が正解！",
+        "th": "ตัวอย่าง Unit 17! เหตุ (ตกรถไฟ) ตามด้วยอัฒภาคและผลลัพธ์ (ไปสัมภาษณ์สาย) จึงใช้ as a result"
+      },
+      "grammarPoint": {
+        "zh-TW": "結果副詞 · ; as a result, / ; consequently,",
+        "zh-CN": "结果副词 · ; as a result, / ; consequently,",
+        "en": "Result transition · ; as a result,",
+        "ja": "結果の接続副詞・as a result",
+        "th": "คำเชื่อมผลลัพธ์ · as a result"
+      },
+      "tip": {
+        "zh-TW": "標準正式標點：句子 1 `; therefore / as a result / consequently,` 句子 2（分號＋副詞＋逗號）！",
+        "zh-CN": "标准正式标点：句子 1 `; therefore / as a result / consequently,` 句子 2（分号＋副词＋逗号）！",
+        "en": "Formal punctuation: Clause 1; therefore / as a result / consequently, Clause 2.",
+        "ja": "正式な句読点：文1; therefore / as a result, 文2！",
+        "th": "เครื่องหมายทางการ: ประโยค 1; therefore / as a result, ประโยค 2"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-08",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "David worked a second job to earn extra money; ______, he was able to take a wonderful vacation this year.",
+      "options": [
+        {
+          "value": "on account of",
+          "label": "on account of"
+        },
+        {
+          "value": "so as to",
+          "label": "so as to"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "consequently",
+          "label": "consequently"
+        }
+      ],
+      "acceptedAnswers": [
+        "consequently"
+      ],
+      "explanation": {
+        "zh-TW": "結合課本 Unit 17 Ex.1 第 4 組因果配對（打第二份工賺外快 → 因此能享受美好假期）！分號與逗號之間需要表達「因此、結果」的副詞 **`consequently`**（相當於 `therefore / as a consequence`）。",
+        "zh-CN": "结合课本 Unit 17 Ex.1 第 4 组因果配对（打第二份工赚外快 → 因此能享受美好假期）！分号与逗号之间需要表达“因此、结果”的副词 **`consequently`**（相当于 `therefore / as a consequence`）。",
+        "en": "From Unit 17 Ex.1 Cause-Effect pair #4! Between a semicolon and comma introducing a logical outcome, transition adverb \"consequently\" (= therefore) fits perfectly.",
+        "ja": "Unit 17 演習の因果ペアより！セミコロンとカンマの間で「その結果」を表す接続副詞 consequently が正解です。",
+        "th": "จากคู่เหตุและผล Unit 17 ข้อ 4! คั่นระหว่าง ; และ , เพื่อบอกผลลัพธ์ ใช้ consequently"
+      },
+      "grammarPoint": {
+        "zh-TW": "因果連結 · consequently（因此、結果）",
+        "zh-CN": "因果连接 · consequently（因此、结果）",
+        "en": "Cause & Effect · consequently",
+        "ja": "因果表現・consequently",
+        "th": "เหตุและผล · consequently"
+      },
+      "tip": {
+        "zh-TW": "`consequently` = `as a consequence` = `as a result` = `therefore`，這四個都是寫作高分結果連接副詞！",
+        "zh-CN": "`consequently` = `as a consequence` = `as a result` = `therefore`，这四个都是写作高分结果连接副词！",
+        "en": "4 high-scoring Result adverbs: therefore / as a result / consequently / as a consequence.",
+        "ja": "ライティング高得点の4兄弟：therefore / as a result / consequently / as a consequence！",
+        "th": "4 คำเชื่อมผลลัพธ์ระดับสูง: therefore / as a result / consequently / as a consequence"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 17 Ex.1"
+    },
+    {
+      "id": "cs-m10-09",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "Everyone did their best ______ (in order / finish) the work ahead of schedule.",
+      "options": [],
+      "acceptedAnswers": [
+        "in order to finish",
+        "so as to finish",
+        "to finish"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！表示目的「為了提前完成工作」，填入 `in order to finish`（也接受 `so as to finish` / `to finish`）。",
+        "zh-CN": "课本 Unit 17 原例！表示目的“为了提前完成工作”，填入 `in order to finish`（也接受 `so as to finish` / `to finish`）。",
+        "en": "Unit 17 textbook example! Expressing purpose before a base verb: \"in order to finish\" (also accepts \"so as to finish\" / \"to finish\").",
+        "ja": "Unit 17 の例！目的の不停止表現 in order to finish（so as to finish も可）を入れます。",
+        "th": "ตัวอย่าง Unit 17! เติม in order to finish (หรือ so as to finish)"
+      },
+      "grammarPoint": {
+        "zh-TW": "目的填空 · in order to + V",
+        "zh-CN": "目的填空 · in order to + V",
+        "en": "Fill-in · in order to + base verb",
+        "ja": "穴埋め・in order to＋原形",
+        "th": "เติมคำ · in order to + V.1"
+      },
+      "tip": {
+        "zh-TW": "別忘了 `in order to` 裡面的 **`to`**，後面直接接原形動詞！",
+        "zh-CN": "别忘了 `in order to` 里面的 **`to`**，后面直接接原形动词！",
+        "en": "Include \"to\" + base verb: in order TO finish.",
+        "ja": "in order to＋原形 の to を落とさない！",
+        "th": "อย่าลืม to: in order to + กริยาช่อง 1"
+      },
+      "difficulty": 1,
+      "sortOrder": 9,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-10",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "______ (Because / ...) his lack of training, he had difficulties finding a job.",
+      "options": [],
+      "acceptedAnswers": [
+        "Because of",
+        "Due to",
+        "On account of"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例！後面是名詞片語 `his lack of training`（缺少訓練），絕不可只填 `Because`，必須填介系詞片語 `Because of`（`Due to` / `On account of` 亦正確）！",
+        "zh-CN": "课本 Unit 17 原例！后面是名词短语 `his lack of training`（缺少训练），绝不可只填 `Because`，必须填介词短语 `Because of`（`Due to` / `On account of` 亦正确）！",
+        "en": "Unit 17 textbook example! Followed by a noun phrase (\"his lack of training\"), use \"Because of\" (also accepts \"Due to\" / \"On account of\")—never bare \"Because\"!",
+        "ja": "Unit 17 の例！後ろが名詞句（his lack of training）なので Because 単独は不可。Because of（Due to / On account of）を入れます。",
+        "th": "ตัวอย่าง Unit 17! หน้านามวลี (his lack of training) ต้องเติม Because of (หรือ Due to / On account of) ห้ามใช้ Because เฉยๆ"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因填空 · Because of + 名詞片語",
+        "zh-CN": "原因填空 · Because of + 名词短语",
+        "en": "Fill-in · Because of + noun phrase",
+        "ja": "穴埋め・Because of＋名詞句",
+        "th": "เติมคำ · Because of + นามวลี"
+      },
+      "tip": {
+        "zh-TW": "永遠先檢查後面有沒有動詞：沒有動詞 → `Because of`！",
+        "zh-CN": "永远先检查后面有没有动词：没有动词 → `Because of`！",
+        "en": "Check for a verb after the blank: no verb → \"Because of\"!",
+        "ja": "後ろに動詞がなければ Because of！",
+        "th": "เช็กหลังช่องว่าง: ถ้าไม่มีกริยาต้องมี of → Because of"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m10-11",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在連接詞結構、介系詞搭配或標點上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在连接词结构、介词搭配或标点上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below has a linking-word structure or preposition error. Choose the completely correct revision:",
+        "ja": "次の文には接続表現や前置詞の使い方に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องโครงสร้างคำเชื่อมหรือคำบุพบท จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ Seeing that the bad weather, we decided to cancel the outdoor concert.",
+      "options": [
+        {
+          "value": "Because of the bad weather, we decided to cancel the outdoor concert.",
+          "label": "Because of the bad weather, we decided to cancel the outdoor concert."
+        },
+        {
+          "value": "Since the bad weather, we decided to cancel the outdoor concert.",
+          "label": "Since the bad weather, we decided to cancel the outdoor concert."
+        },
+        {
+          "value": "Seeing that the bad weather was, we decided to cancel the outdoor concert.",
+          "label": "Seeing that the bad weather was, we decided to cancel the outdoor concert."
+        },
+        {
+          "value": "Therefore the bad weather, we decided to cancel the outdoor concert.",
+          "label": "Therefore the bad weather, we decided to cancel the outdoor concert."
+        }
+      ],
+      "acceptedAnswers": [
+        "Because of the bad weather, we decided to cancel the outdoor concert."
+      ],
+      "explanation": {
+        "zh-TW": "`Seeing that`（鑑於、既然）跟 `Since / As / Because` 一樣，都是**連接詞**，後面必須接完整的「主詞＋動詞」子句（例如 `Seeing that the weather was bad,`）！若後面只有名詞片語 `the bad weather`，就必須改用 **`Because of` / `Due to`**！",
+        "zh-CN": "`Seeing that`（鉴于、既然）跟 `Since / As / Because` 一样，都是**连词**，后面必须接完整的“主语＋动词”从句（例如 `Seeing that the weather was bad,`）！若后面只有名词短语 `the bad weather`，就必须改用 **`Because of` / `Due to`**！",
+        "en": "\"Seeing that\" (like \"since/because\") is a conjunction requiring a full Subject + Verb clause! Before a noun phrase (\"the bad weather\"), switch to \"Because of\" / \"Due to\".",
+        "ja": "Seeing that は接続詞なので節（S＋V）が必要！名詞句 the bad weather の前には Because of / Due to を使います。",
+        "th": "Seeing that เป็นคำสันธานต้องตามด้วยประโยคสมบูรณ์ เมื่อตามด้วยนามวลี (the bad weather) ต้องแก้เป็น Because of"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · Seeing that + 子句 vs. Because of + 名詞",
+        "zh-CN": "错句诊断 · Seeing that + 从句 vs. Because of + 名词",
+        "en": "Error fix · Seeing that + clause vs. Because of + noun",
+        "ja": "誤文訂正・Seeing that＋節 vs Because of＋名詞",
+        "th": "แก้ประโยคผิด · Seeing that + ประโยค vs. Because of + นาม"
+      },
+      "tip": {
+        "zh-TW": "凡是帶 **`that`** 結尾的連接詞（`seeing that / so that / despite the fact that`），後面 100% 必接完整子句！",
+        "zh-CN": "凡是带 **`that`** 结尾的连接词（`seeing that / so that / despite the fact that`），后面 100% 必接完整从句！",
+        "en": "Super shortcut: ANY connector ending in \"that\" (seeing that, so that, despite the fact that) ALWAYS takes a full S+V clause!",
+        "ja": "超時短テク：that で終わる接続表現（seeing that / so that / despite the fact that）の後ろは100%「S＋Vの節」！",
+        "th": "สูตรลัด: คำเชื่อมที่ลงท้ายด้วย that ทุกตัว (seeing that, so that, despite the fact that) ตามด้วยประโยคสมบูรณ์ 100%!"
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Unit 17 Deep Contrast"
+    },
+    {
+      "id": "cs-m10-12",
+      "moduleSlug": "purpose-result-reason-connectors",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請將課本 Unit 17 因果配對合併為一句完整英文（「因為她的車在修車廠，Sue 下週將搭公車上班。」；使用 `Because` 或 `Since` 或 `so`）：",
+        "zh-CN": "请将课本 Unit 17 因果配对合并为一句完整英文（“因为她的车在修车厂，Sue 下周将坐公交车上班。”；使用 `Because` 或 `Since` 或 `so`）：",
+        "en": "Combine the Unit 17 Cause-Effect pair into one natural sentence (using because, since, or so):",
+        "ja": "Unit 17 の因果ペアを1文にまとめてください（because / since / so を使用）：",
+        "th": "รวมคู่เหตุและผลจาก Unit 17 เป็นประโยคเดียวที่สมบูรณ์ (ใช้ because, since หรือ so):"
+      },
+      "contextSentence": "Effect: Sue will be taking the bus to work next week.  Cause: Her car is in the shop.",
+      "options": [],
+      "acceptedAnswers": [
+        "Sue will be taking the bus to work next week because her car is in the shop.",
+        "Sue will be taking the bus to work next week since her car is in the shop.",
+        "Because her car is in the shop, Sue will be taking the bus to work next week.",
+        "Since her car is in the shop, Sue will be taking the bus to work next week.",
+        "Her car is in the shop, so Sue will be taking the bus to work next week."
+      ],
+      "explanation": {
+        "zh-TW": "因果方向絕不能寫反！原因是 `her car is in the shop`，結果是 `Sue will be taking the bus to work next week`：用 `because / since` 接原因（子句在前加逗號），或用 `, so` 接結果！",
+        "zh-CN": "因果方向绝不能写反！原因是 `her car is in the shop`，结果是 `Sue will be taking the bus to work next week`：用 `because / since` 接原因（从句在前加逗号），或用 `, so` 接结果！",
+        "en": "Keep cause vs. effect straight: \"because/since\" introduces the cause (\"her car is in the shop\"), while \", so\" introduces the effect (\"Sue will be taking the bus...\").",
+        "ja": "因果の向きに注意！because / since は原因（her car is in the shop）を導き、, so は結果（Sue will be taking...）を導きます。",
+        "th": "ระวังทิศทางเหตุ-ผล: because/since นำหน้าเหตุ (her car is in the shop) ส่วน , so นำหน้าผล (Sue will be taking...)"
+      },
+      "grammarPoint": {
+        "zh-TW": "因果合併寫作 · Cause vs. Effect",
+        "zh-CN": "因果合并写作 · Cause vs. Effect",
+        "en": "Writing · Cause & Effect combining",
+        "ja": "英作文・因果の結合",
+        "th": "การเขียนรวมประโยคเหตุและผล"
+      },
+      "tip": {
+        "zh-TW": "同時檢驗逗號規則：主要子句在前不加逗號，從屬子句在前加逗號，FANBOYS `, so` 前加逗號！",
+        "zh-CN": "同时检验逗号规则：主句在前不加逗号，从句在前加逗号，FANBOYS `, so` 前加逗号！",
+        "en": "Check commas too: front because-clause → comma; \", so\" → comma!",
+        "ja": "カンマも確認：文頭 Because 節はカンマ、, so の前もカンマ！",
+        "th": "เช็กจุลภาคด้วย: Because ขึ้นต้นต้องมีจุลภาค และหน้า , so ต้องมีจุลภาค"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 17 Ex.1 Q1"
+    },
+    {
+      "id": "cs-m11-01",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ the project faced unexpected budget cuts, the engineers still launched the app on schedule.",
+      "options": [
+        {
+          "value": "Despite",
+          "label": "Despite"
+        },
+        {
+          "value": "In spite of",
+          "label": "In spite of"
+        },
+        {
+          "value": "Although",
+          "label": "Although"
+        },
+        {
+          "value": "Because of",
+          "label": "Because of"
+        }
+      ],
+      "acceptedAnswers": [
+        "Although"
+      ],
+      "explanation": {
+        "zh-TW": "三維速判：① 邏輯＝讓步轉折（預算被砍卻仍準時上線）；② 後方結構＝完整子句（`the project faced...`）；③ 排除介系詞 `Despite / In spite of / Because of` → 唯一正解 **`Although`**！",
+        "zh-CN": "三维速判：① 逻辑＝让步转折（预算被砍却仍准时上线）；② 后方结构＝完整从句（`the project faced...`）；③ 排除介词 `Despite / In spite of / Because of` → 唯一正解 **`Although`**！",
+        "en": "3-check filter: (1) unexpected concession; (2) full clause (\"the project faced...\"); (3) eliminate prepositions → \"Although\"!",
+        "ja": "3軸判定：①譲歩 ②後ろが節（the project faced...）③前置詞を除外 → Although！",
+        "th": "กรอง 3 ชั้น: 1) ขัดความคาดหมาย 2) ตามด้วยประโยค (the project faced...) 3) ตัดบุพบทออก → Although"
+      },
+      "grammarPoint": {
+        "zh-TW": "三維盲測 · Although vs. Despite",
+        "zh-CN": "三维盲测 · Although vs. Despite",
+        "en": "3D blind test · Although vs. Despite",
+        "ja": "3軸テスト・Although vs Despite",
+        "th": "ทดสอบ 3 มิติ · Although vs. Despite"
+      },
+      "tip": {
+        "zh-TW": "只要把 `the project faced` 改成名詞 `unexpected budget cuts`，答案就會立刻反轉成 `Despite`！",
+        "zh-CN": "只要把 `the project faced` 改成名词 `unexpected budget cuts`，答案就会立刻反转成 `Despite`！",
+        "en": "Change the clause to a noun phrase (\"unexpected budget cuts\") and the answer flips to \"Despite\"!",
+        "ja": "後ろが名詞句だけになれば即座に Despite に逆転します！",
+        "th": "ถ้าตัดกริยาออกเหลือแค่นามวลี คำตอบจะเปลี่ยนเป็น Despite ทันที"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Linking Words Finale"
+    },
+    {
+      "id": "cs-m11-02",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "We left twenty minutes early ______ get stuck in rush-hour traffic.",
+      "options": [
+        {
+          "value": "so that not",
+          "label": "so that not"
+        },
+        {
+          "value": "in order not to",
+          "label": "in order not to"
+        },
+        {
+          "value": "for fear of",
+          "label": "for fear of"
+        },
+        {
+          "value": "not in order to",
+          "label": "not in order to"
+        }
+      ],
+      "acceptedAnswers": [
+        "in order not to"
+      ],
+      "explanation": {
+        "zh-TW": "高頻否定目的陷阱！空格後是原形動詞 `get stuck`，表達「為了不塞在尖峰車陣裡」→ **`in order not to`**（或 `so as not to`）！注意 `not` 放在 `to` 之前，絕不可寫 `not in order to`；而 `for fear of` 後面必須接 V-ing（`getting stuck`）！",
+        "zh-CN": "高频否定目的陷阱！空格后是原形动词 `get stuck`，表达“为了不堵在高峰车流里”→ **`in order not to`**（或 `so as not to`）！注意 `not` 放在 `to` 之前，绝不可写 `not in order to`；而 `for fear of` 后面必须接 V-ing（`getting stuck`）！",
+        "en": "High-frequency negative purpose trap! Before base verb \"get stuck\", use \"in order not to\" (or \"so as not to\")—place \"not\" right before \"to\". (\"For fear of\" requires V-ing \"getting\".)",
+        "ja": "否定目的の頻出トラップ！原形 get stuck の前なので in order not to（not は to の直前！）。for fear of なら getting にする必要があります。",
+        "th": "กับดักจุดประสงค์เชิงปฏิเสธ! หน้ากริยาช่อง 1 (get stuck) ใช้ in order not to (วาง not หน้า to เสมอ ส่วน for fear of ต้องตามด้วย getting)"
+      },
+      "grammarPoint": {
+        "zh-TW": "否定目的 · in order not to + V vs. for fear of + V-ing",
+        "zh-CN": "否定目的 · in order not to + V vs. for fear of + V-ing",
+        "en": "Negative purpose · in order not to vs. for fear of",
+        "ja": "否定目的・in order not to vs for fear of",
+        "th": "จุดประสงค์ปฏิเสธ · in order not to vs. for fear of"
+      },
+      "tip": {
+        "zh-TW": "絕佳對比：`in order not to get stuck`（+ 原形）＝ `for fear of getting stuck`（+ V-ing）！",
+        "zh-CN": "绝佳对比：`in order not to get stuck`（+ 原形）＝ `for fear of getting stuck`（+ V-ing）！",
+        "en": "Pair: \"in order not to get stuck\" (+ V) = \"for fear of getting stuck\" (+ V-ing).",
+        "ja": "対比暗記：in order not to get（原形）＝ for fear of getting（動名詞）！",
+        "th": "จำคู่เทียบ: in order not to get (+ V.1) = for fear of getting (+ V-ing)"
+      },
+      "difficulty": 3,
+      "sortOrder": 2,
+      "sourceTag": "Linking Words Finale"
+    },
+    {
+      "id": "cs-m11-03",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "The construction is taking much longer than expected, and ______ costing the city millions of extra dollars.",
+      "options": [
+        {
+          "value": "therefore",
+          "label": "therefore"
+        },
+        {
+          "value": "because of",
+          "label": "because of"
+        },
+        {
+          "value": "whereas",
+          "label": "whereas"
+        },
+        {
+          "value": "so that",
+          "label": "so that"
+        }
+      ],
+      "acceptedAnswers": [
+        "therefore"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 表格原例結構！`and therefore costing...`（且因此讓城市多花數百萬美元）表示順承的因果結果，選 **`therefore`**！",
+        "zh-CN": "课本 Unit 17 表格原例结构！`and therefore costing...`（且因此让城市多花数百万美元）表示顺承的因果结果，选 **`therefore`**！",
+        "en": "From Unit 17 table! \"and therefore costing...\" links a cause to its direct consequence using transition adverb \"therefore\".",
+        "ja": "Unit 17 表の例！and therefore costing... で「その結果〜の費用がかかっている」という論理的帰結を示します。",
+        "th": "จากตาราง Unit 17! \"and therefore costing...\" เชื่อมเหตุไปสู่ผลลัพธ์โดยตรง ใช้ therefore"
+      },
+      "grammarPoint": {
+        "zh-TW": "結果副詞 · and therefore",
+        "zh-CN": "结果副词 · and therefore",
+        "en": "Result adverb · and therefore",
+        "ja": "結果副詞・and therefore",
+        "th": "คำเชื่อมผลลัพธ์ · and therefore"
+      },
+      "tip": {
+        "zh-TW": "`therefore` 前面配 `and` 或 `;` 就完全合法（絕不可只用逗號 `, therefore,` 連接兩個完整子句！）",
+        "zh-CN": "`therefore` 前面配 `and` 或 `;` 就完全合法（绝不可只用逗号 `, therefore,` 连接两个完整从句！）",
+        "en": "\"and therefore\" or \"; therefore,\" are grammatical—never a bare comma splice \", therefore,\"!",
+        "ja": "and therefore または ; therefore, はOK（カンマ単独の接続はNG）！",
+        "th": "ใช้ and therefore หรือ ; therefore, ได้ถูกต้อง (ห้ามเชื่อมสองประโยคด้วยจุลภาคเดี่ยวๆ)"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m11-04",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ her older sister, who loves loud concerts, Maya prefers quiet afternoons at the library.",
+      "options": [
+        {
+          "value": "Whereas",
+          "label": "Whereas"
+        },
+        {
+          "value": "While",
+          "label": "While"
+        },
+        {
+          "value": "Despite",
+          "label": "Despite"
+        },
+        {
+          "value": "Unlike",
+          "label": "Unlike"
+        }
+      ],
+      "acceptedAnswers": [
+        "Unlike"
+      ],
+      "explanation": {
+        "zh-TW": "進階結構辨識！別被非限定關係子句 `who loves loud concerts` 騙過去——空格直接接的核心受詞是名詞片語 `her older sister`（對比「姊姊」與「Maya」兩個人），所以只能用介系詞 **`Unlike`**！",
+        "zh-CN": "进阶结构识别！别被非限定定语从句 `who loves loud concerts` 骗过去——空格直接接的核心宾语是名词短语 `her older sister`（对比“姐姐”与“Maya”两个人），所以只能用介词 **`Unlike`**！",
+        "en": "Advanced structure trap! Ignore the descriptive \"who...\" clause—the core object after the blank is the noun \"her older sister\" contrasted with Maya → preposition \"Unlike\"!",
+        "ja": "上級構造トラップ！who 節は修飾にすぎず、空欄の直後は名詞 her older sister なので前置詞 Unlike が正解です！",
+        "th": "กับดักโครงสร้างขั้นสูง! ส่วน who... เป็นแค่ส่วนขยาย หัวใจหลังช่องว่างคือคำนาม her older sister เทียบกับ Maya จึงใช้ Unlike!"
+      },
+      "grammarPoint": {
+        "zh-TW": "進階結構辨識 · Unlike + 名詞（帶關係子句修飾）",
+        "zh-CN": "进阶结构识别 · Unlike + 名词（带定语从句修饰）",
+        "en": "Advanced trap · Unlike + noun (+ relative clause)",
+        "ja": "上級トラップ・Unlike＋名詞（関係節付き）",
+        "th": "โครงสร้างขั้นสูง · Unlike + นามที่มีส่วนขยาย"
+      },
+      "tip": {
+        "zh-TW": "遇到超長片語時先把 `who / which` 修飾語遮起來看主幹：`___ her older sister, Maya prefers...` → 一秒看出 `Unlike`！",
+        "zh-CN": "遇到超长短语时先把 `who / which` 修饰语遮起来看主干：`___ her older sister, Maya prefers...` → 一秒看出 `Unlike`！",
+        "en": "Hide the \"who/which\" modifier to expose the skeleton: \"___ her older sister, Maya prefers...\" → Unlike!",
+        "ja": "who 節を隠すと骨格「___ her older sister, Maya prefers...」が一目瞭然！",
+        "th": "ลองปิดส่วนขยาย who... ไว้ จะเห็นโครงชัดทันที: ___ her older sister, Maya prefers... → Unlike!"
+      },
+      "difficulty": 4,
+      "sortOrder": 4,
+      "sourceTag": "Linking Words Finale"
+    },
+    {
+      "id": "cs-m11-05",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "______ you already have a valid ticket, you don't need to wait in the box-office line.",
+      "options": [
+        {
+          "value": "Due to",
+          "label": "Due to"
+        },
+        {
+          "value": "Seeing that",
+          "label": "Seeing that"
+        },
+        {
+          "value": "On account of",
+          "label": "On account of"
+        },
+        {
+          "value": "Despite the fact that",
+          "label": "Despite the fact that"
+        }
+      ],
+      "acceptedAnswers": [
+        "Seeing that"
+      ],
+      "explanation": {
+        "zh-TW": "邏輯為「既然／鑑於你已經有有效門票，就不必在售票口排隊」（原因），且後方是完整子句 `you already have...`，唯一同時滿足「原因＋子句」的選項就是 **`Seeing that`**（相當於 `Since / As`）！",
+        "zh-CN": "逻辑为“既然／鉴于你已经有有效门票，就不必在售票口排队”（原因），且后方是完整从句 `you already have...`，唯一同时满足“原因＋从句”的选项就是 **`Seeing that`**（相当于 `Since / As`）！",
+        "en": "Reason logic + full clause (\"you already have...\") → conjunction \"Seeing that\" (= Since/As). \"Due to / On account of\" only take nouns, and \"Despite the fact that\" flips the logic to contrast!",
+        "ja": "理由の論理＋節（you already have...）なので接続詞 Seeing that（〜である以上は）が唯一正解！",
+        "th": "ความหมายบอกเหตุผล + ประโยคสมบูรณ์ (you already have...) คำเดียวที่ตรงทั้งความหมายและโครงสร้างคือ Seeing that"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因連接詞 · Seeing that + 子句",
+        "zh-CN": "原因连词 · Seeing that + 从句",
+        "en": "Reason conjunction · Seeing that + clause",
+        "ja": "理由の接続詞・Seeing that＋節",
+        "th": "สันธานบอกเหตุผล · Seeing that + ประโยค"
+      },
+      "tip": {
+        "zh-TW": "`Seeing that` 語氣比 `because` 更自然流暢，常用來指雙方都知道的明顯事實（「既然……」）。",
+        "zh-CN": "`Seeing that` 语气比 `because` 更自然流畅，常用来指双方都知道的明显事实（“既然……”）。",
+        "en": "\"Seeing that\" = \"given that / since\" for an obvious known fact.",
+        "ja": "Seeing that は「〜という事実からして（既然〜なので）」と自然に使えます！",
+        "th": "Seeing that แปลว่า \"ในเมื่อ...\" ใช้กับข้อเท็จจริงที่รู้กันอยู่แล้ว"
+      },
+      "difficulty": 3,
+      "sortOrder": 5,
+      "sourceTag": "Unit 17 + Finale"
+    },
+    {
+      "id": "cs-m11-06",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "The speaker used a microphone ______ everyone in the back row could hear her clearly.",
+      "options": [
+        {
+          "value": "in order to",
+          "label": "in order to"
+        },
+        {
+          "value": "for fear of",
+          "label": "for fear of"
+        },
+        {
+          "value": "so that",
+          "label": "so that"
+        },
+        {
+          "value": "therefore",
+          "label": "therefore"
+        }
+      ],
+      "acceptedAnswers": [
+        "so that"
+      ],
+      "explanation": {
+        "zh-TW": "邏輯為「目的（為了讓後排每個人都聽得清楚）」，且空格後是完整子句 `everyone in the back row could hear her clearly`，因此唯一正確的連接詞是 **`so that`**！`in order to` 只能接原形動詞，`for fear of` 只能接名詞／V-ing，`therefore` 表結果。",
+        "zh-CN": "逻辑为“目的（为了让后排每个人都听得清楚）”，且空格后是完整从句 `everyone in the back row could hear her clearly`，因此唯一正确的连词是 **`so that`**！`in order to` 只能接原形动词，`for fear of` 只能接名词／V-ing，`therefore` 表结果。",
+        "en": "Purpose logic + full clause (\"everyone ... could hear\") → ONLY \"so that\" works! (\"in order to\" takes base verb, \"for fear of\" takes noun/V-ing, \"therefore\" expresses result.)",
+        "ja": "目的の論理＋完全な節（everyone ... could hear）なので so that のみが正解です！",
+        "th": "ความหมายบอกจุดประสงค์ + ประโยคสมบูรณ์ (everyone ... could hear) ใช้ได้เฉพาะ so that เท่านั้น"
+      },
+      "grammarPoint": {
+        "zh-TW": "三維盲測 · 異主詞目的子句 so that",
+        "zh-CN": "三维盲测 · 异主语目的从句 so that",
+        "en": "3D blind test · Different-subject purpose so that",
+        "ja": "3軸テスト・異主語の目的節 so that",
+        "th": "ทดสอบ 3 มิติ · จุดประสงค์ต่างประธาน so that"
+      },
+      "tip": {
+        "zh-TW": "當目的句的主詞換人了（The speaker → everyone），用 `so that + 新主詞 + can/could` 最自然！",
+        "zh-CN": "当目的句的主语换人了（The speaker → everyone），用 `so that + 新主语 + can/could` 最自然！",
+        "en": "When the subject changes (speaker → everyone), \"so that + S + can/could\" is the clearest choice!",
+        "ja": "主語が変わるとき（speaker→everyone）は so that 節が最も自然！",
+        "th": "เมื่อประธานเปลี่ยนคน (speaker → everyone) ใช้ so that + ประธานใหม่ + can/could ชัดเจนที่สุด"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Linking Words Finale"
+    },
+    {
+      "id": "cs-m11-07",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "All domestic flights were canceled ______ the volcanic ash cloud spreading across the airport.",
+      "options": [
+        {
+          "value": "on account of",
+          "label": "on account of"
+        },
+        {
+          "value": "as a consequence",
+          "label": "as a consequence"
+        },
+        {
+          "value": "seeing that",
+          "label": "seeing that"
+        },
+        {
+          "value": "even though",
+          "label": "even though"
+        }
+      ],
+      "acceptedAnswers": [
+        "on account of"
+      ],
+      "explanation": {
+        "zh-TW": "後方的 `the volcanic ash cloud spreading across the airport` 是一個帶分詞修飾的**名詞片語**（沒有主要動詞），表達取消航班的原因，選介系詞片語 **`on account of`**（＝ `due to / because of`）！",
+        "zh-CN": "后方的 `the volcanic ash cloud spreading across the airport` 是一个带分词修饰的**名词短语**（没有主要动词），表达取消航班的原因，选介词短语 **`on account of`**（＝ `due to / because of`）！",
+        "en": "\"The volcanic ash cloud spreading across the airport\" is a noun phrase (participle modifier, no finite verb), so prepositional \"on account of\" (= due to / because of) is required!",
+        "ja": "the volcanic ash cloud spreading... は分詞修飾付きの名詞句なので前置詞句 on account of（＝due to / because of）が正解です！",
+        "th": "\"the volcanic ash cloud spreading...\" เป็นนามวลีที่มีคำขยาย (ไม่มีกริยาแท้) จึงต้องใช้บุพบท on account of (= due to / because of)"
+      },
+      "grammarPoint": {
+        "zh-TW": "正式原因片語 · on account of + 名詞片語",
+        "zh-CN": "正式原因短语 · on account of + 名词短语",
+        "en": "Formal reason · on account of + noun phrase",
+        "ja": "フォーマル理由・on account of＋名詞句",
+        "th": "เหตุผลทางการ · on account of + นามวลี"
+      },
+      "tip": {
+        "zh-TW": "別把現在分詞 `spreading` 當成主要動詞（它前面沒有 `is / was`）！",
+        "zh-CN": "别把现在分词 `spreading` 当成主要动词（它前面没有 `is / was`）！",
+        "en": "Watch out: \"spreading\" without \"is/was\" is just a modifier, NOT a finite verb!",
+        "ja": "be動詞のない spreading はただの修飾語！名詞句として扱う。",
+        "th": "spreading ที่ไม่มี is/was นำหน้าเป็นแค่คำขยาย ไม่ใช่กริยาแท้!"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Unit 17 + Finale"
+    },
+    {
+      "id": "cs-m11-08",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語意邏輯與後方詞性（名詞／V-ing／完整子句），選出文法最準確的連接詞或片語：",
+        "zh-CN": "根据语义逻辑与后方词性（名词／V-ing／完整从句），选出语法最准确的连接词或短语：",
+        "en": "Choose the most accurate linking word or phrase based on BOTH logic and grammatical structure:",
+        "ja": "論理関係と後ろに続く形（名詞／動名詞／節）の両方を見て、最も正確な選択肢を選んでください：",
+        "th": "เลือกคำเชื่อมหรือวลีที่ถูกต้องที่สุดโดยดูทั้งความหมายและโครงสร้างหลังช่องว่าง (คำนาม / V-ing / ประโยค):"
+      },
+      "contextSentence": "We kept silent during the entire meeting ______ offending the visiting clients.",
+      "options": [
+        {
+          "value": "so as not to",
+          "label": "so as not to"
+        },
+        {
+          "value": "in order not to",
+          "label": "in order not to"
+        },
+        {
+          "value": "because",
+          "label": "because"
+        },
+        {
+          "value": "for fear of",
+          "label": "for fear of"
+        }
+      ],
+      "acceptedAnswers": [
+        "for fear of"
+      ],
+      "explanation": {
+        "zh-TW": "超經典結構秒殺題！語意上 `for fear of` 和 `so as not to / in order not to` 都表示「避免冒犯客戶」，但看空格後面是動名詞 **`offending`（V-ing）**——只有介系詞結尾的 **`for fear of`** 才能接 V-ing！`so as not to` 與 `in order not to` 後面必須接原形 `offend`！",
+        "zh-CN": "超经典结构秒杀题！语义上 `for fear of` 和 `so as not to / in order not to` 都表示“避免冒犯客户”，但看空格后面是动名词 **`offending`（V-ing）**——只有介词结尾的 **`for fear of`** 才能接 V-ing！`so as not to` 与 `in order not to` 后面必须接原形 `offend`！",
+        "en": "Pure structure precision! Meaning-wise all three avoid offending clients, but \"offending\" is a GERUND (V-ing) → ONLY \"for fear of\" takes V-ing (\"in order not to / so as not to\" require base \"offend\")!",
+        "ja": "意味は似ていても後ろが動名詞 offending なので、前置詞 of で終わる for fear of のみが文法的に正解です！",
+        "th": "ความหมายใกล้เคียงกันมาก แต่หลังช่องว่างเป็น V-ing (offending) จึงใช้ได้แค่ for fear of เท่านั้น (in order not to / so as not to ต้องตามด้วย offend)!"
+      },
+      "grammarPoint": {
+        "zh-TW": "終極結構對比 · for fear of V-ing vs. so as not to V",
+        "zh-CN": "终极结构对比 · for fear of V-ing vs. so as not to V",
+        "en": "Structure showdown · for fear of V-ing vs. so as not to V",
+        "ja": "構造決戦・for fear of V-ing vs so as not to V",
+        "th": "เปรียบเทียบโครงสร้าง · for fear of V-ing vs. so as not to V.1"
+      },
+      "tip": {
+        "zh-TW": "一秒看後方詞形：`offending` (-ing) → `for fear of`；`offend` (原形) → `in order not to / so as not to`！",
+        "zh-CN": "一秒看后方词形：`offending` (-ing) → `for fear of`；`offend` (原形) → `in order not to / so as not to`！",
+        "en": "Instant check: V-ing → for fear of; base verb → in order not to / so as not to!",
+        "ja": "1秒判定：V-ing＝for fear of、原形＝in order not to / so as not to！",
+        "th": "เช็กใน 1 วินาที: V-ing → for fear of; V.1 → in order not to / so as not to"
+      },
+      "difficulty": 3,
+      "sortOrder": 8,
+      "sourceTag": "Linking Words Finale"
+    },
+    {
+      "id": "cs-m11-09",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "He apologized immediately ______ (out / ...) respect for the senior team members.",
+      "options": [],
+      "acceptedAnswers": [
+        "out of"
+      ],
+      "explanation": {
+        "zh-TW": "固定搭配：`out of respect`（出於尊重），與課本 Unit 17 的 `out of pity`（出於同情）屬同一原因片語結構！",
+        "zh-CN": "固定搭配：`out of respect`（出于尊重），与课本 Unit 17 的 `out of pity`（出于同情）属同一原因短语结构！",
+        "en": "Idiomatic reason phrase: \"out of respect\" (parallel to Unit 17's \"out of pity\").",
+        "ja": "定番表現：out of respect（敬意から）。Unit 17 の out of pity と同じ型です！",
+        "th": "สำนวนบอกเหตุผล: out of respect (ด้วยความเคารพ) โครงสร้างเดียวกับ out of pity ใน Unit 17"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因片語填空 · out of respect",
+        "zh-CN": "原因短语填空 · out of respect",
+        "en": "Fill-in · out of respect",
+        "ja": "穴埋め・out of respect",
+        "th": "เติมคำ · out of respect"
+      },
+      "tip": {
+        "zh-TW": "記住結構：`out of + 抽象名詞`（pity / respect / curiosity / love / habit）！",
+        "zh-CN": "记住结构：`out of + 抽象名词`（pity / respect / curiosity / love / habit）！",
+        "en": "Pattern: out of + abstract noun (pity, respect, curiosity, habit).",
+        "ja": "型：out of＋抽象名詞（pity / respect / curiosity）！",
+        "th": "โครงสร้าง: out of + คำนามนามธรรม (pity / respect / curiosity)"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 17 + Finale"
+    },
+    {
+      "id": "cs-m11-10",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語意邏輯與後方結構，在下方填入恰當的英文連接詞或片語：",
+        "zh-CN": "请根据语义逻辑与后方结构，在下方填入恰当的英文连接词或短语：",
+        "en": "Type the appropriate English linking word or phrase for the blank:",
+        "ja": "文脈と後ろの構造に合わせて、空欄に入る適切な接続表現を入力してください：",
+        "th": "พิมพ์คำเชื่อมหรือวลีภาษาอังกฤษที่เหมาะสมลงในช่องว่าง:"
+      },
+      "contextSentence": "She was fined $200 ______ (for / ...) speeding in a school zone.",
+      "options": [],
+      "acceptedAnswers": [
+        "for"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原因家族的 `for + V-ing` 用法！表「因為做了某事（而受罰／受表揚／被感謝）」，直接填介系詞 **`for`**（`fined for speeding` / `thanked for helping`）！",
+        "zh-CN": "课本 Unit 17 原因家族的 `for + V-ing` 用法！表“因为做了某事（而受罚／受表扬／被感谢）”，直接填介词 **`for`**（`fined for speeding` / `thanked for helping`）！",
+        "en": "Unit 17 Reason table: \"for + V-ing\" states the reason for punishment, praise, or thanks (\"fined for speeding\").",
+        "ja": "Unit 17 理由表の「for＋V-ing」！罰・称賛・感謝の理由を表す for（fined for speeding）が正解です。",
+        "th": "จากตารางเหตุผล Unit 17: for + V-ing ใช้บอกเหตุผลของการลงโทษ/ขอบคุณ/ชมเชย (fined for speeding)"
+      },
+      "grammarPoint": {
+        "zh-TW": "原因介系詞 · for + V-ing",
+        "zh-CN": "原因介词 · for + V-ing",
+        "en": "Reason · for + V-ing",
+        "ja": "理由・for＋動名詞",
+        "th": "เหตุผล · for + V-ing"
+      },
+      "tip": {
+        "zh-TW": "`thank sb. for V-ing` / `apologize for V-ing` / `be fined for V-ing` 都是同一個 `for + V-ing` 原因結構！",
+        "zh-CN": "`thank sb. for V-ing` / `apologize for V-ing` / `be fined for V-ing` 都是同一个 `for + V-ing` 原因结构！",
+        "en": "Same structure: thank / apologize / punish / fine + FOR + V-ing!",
+        "ja": "thank / apologize / fine の後ろはすべて for＋V-ing！",
+        "th": "thank / apologize / fine ใช้โครงสร้างเดียวกันทั้งหมด: for + V-ing"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 17 Table"
+    },
+    {
+      "id": "cs-m11-11",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在連接詞結構、介系詞搭配或標點上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在连接词结构、介词搭配或标点上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below has a linking-word structure or preposition error. Choose the completely correct revision:",
+        "ja": "次の文には接続表現や前置詞の使い方に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องโครงสร้างคำเชื่อมหรือคำบุพบท จงเลือกประโยคที่ถูกต้อง:"
+      },
+      "contextSentence": "❌ He missed the early train, therefore he was too late for the job interview.",
+      "options": [
+        {
+          "value": "He missed the early train, therefore, he was too late for the job interview.",
+          "label": "He missed the early train, therefore, he was too late for the job interview."
+        },
+        {
+          "value": "He missed the early train; therefore, he was too late for the job interview.",
+          "label": "He missed the early train; therefore, he was too late for the job interview."
+        },
+        {
+          "value": "He missed the early train, because of he was too late for the job interview.",
+          "label": "He missed the early train, because of he was too late for the job interview."
+        },
+        {
+          "value": "Therefore he missed the early train, he was too late for the job interview.",
+          "label": "Therefore he missed the early train, he was too late for the job interview."
+        }
+      ],
+      "acceptedAnswers": [
+        "He missed the early train; therefore, he was too late for the job interview."
+      ],
+      "explanation": {
+        "zh-TW": "寫作與考試必殺標點修正！`therefore`（與 `however / consequently / as a result` 相同）是**轉折副詞**，不是 FANBOYS 連接詞，絕不能只用逗號把兩個獨立子句黏在一起！必須用分號 `; therefore,`（或改成句點 `. Therefore,` 或改用 `, so`）！",
+        "zh-CN": "写作与考试必杀标点修正！`therefore`（与 `however / consequently / as a result` 相同）是**转折副词**，不是 FANBOYS 连词，绝不能只用逗号把两个独立主句黏在一起！必须用分号 `; therefore,`（或改成句号 `. Therefore,` 或改用 `, so`）！",
+        "en": "Essential punctuation fix! \"Therefore\" is a transition adverb (NOT a FANBOYS conjunction), so linking two clauses with only a comma creates a comma splice. Use a semicolon: \"; therefore,\" (or \". Therefore,\" / \", so\").",
+        "ja": "ライティング必須の句読点修正！therefore は接続副詞なのでカンマ単独では2節をつなげません。セミコロン＋カンマ「; therefore,」にします！",
+        "th": "แก้จุดผิดเรื่องเครื่องหมายวรรคตอนที่สำคัญมาก! therefore เป็นกริยาวิเศษณ์เชื่อมความ (ไม่ใช่ FANBOYS) ห้ามเชื่อมสองประโยคด้วยจุลภาคเดี่ยว ต้องใช้ ; therefore,"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · therefore 標點防逗號拼接",
+        "zh-CN": "错句诊断 · therefore 标点防逗号拼接",
+        "en": "Error fix · Avoiding comma splice with therefore",
+        "ja": "誤文訂正・therefore のカンマスプライス対策",
+        "th": "แก้ประโยคผิด · ใช้เครื่องหมายกับ therefore ให้ถูก"
+      },
+      "tip": {
+        "zh-TW": "對照記法：`..., so ...`（FANBOYS 用逗號）vs. `...; therefore, ...`（轉折副詞用分號＋逗號）！",
+        "zh-CN": "对照记法：`..., so ...`（FANBOYS 用逗号）vs. `...; therefore, ...`（转折副词用分号＋逗号）！",
+        "en": "FANBOYS: \", so\"; Transition adverb: \"; therefore,\"!",
+        "ja": "FANBOYS＝「, so」、接続副詞＝「; therefore,」！",
+        "th": "FANBOYS ใช้ \", so\" ส่วนกริยาวิเศษณ์เชื่อมความใช้ \"; therefore,\""
+      },
+      "difficulty": 3,
+      "sortOrder": 11,
+      "sourceTag": "Unit 17 Punctuation Upgrade"
+    },
+    {
+      "id": "cs-m11-12",
+      "moduleSlug": "linking-words-structure-finale",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「我搬到法國是為了能提升我的法語。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“我搬到法国是为了能提升我的法语。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"I moved to France so that I could improve my French.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「フランス語を上達させるためにフランスへ引っ越しました。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"ฉันย้ายไปฝรั่งเศสเพื่อที่จะได้พัฒนาภาษาฝรั่งเศสของฉัน\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：用完整目的子句說明移居法國的目的。",
+        "zh-CN": "场景：用完整目的从句说明移居法国的目的。",
+        "en": "Context: Explaining the purpose of moving to France with a full purpose clause.",
+        "ja": "場面：フランス移住の目的を節（S＋V）で表す。",
+        "th": "สถานการณ์: อธิบายจุดประสงค์การย้ายไปฝรั่งเศสด้วยอนุประโยคจุดประสงค์"
+      },
+      "options": [
+        {
+          "value": "so that",
+          "label": "so that"
+        },
+        {
+          "value": "I moved to France",
+          "label": "I moved to France"
+        },
+        {
+          "value": "I could improve",
+          "label": "I could improve"
+        },
+        {
+          "value": "my French.",
+          "label": "my French."
+        },
+        {
+          "value": "in order to",
+          "label": "in order to"
+        },
+        {
+          "value": "improving",
+          "label": "improving"
+        }
+      ],
+      "acceptedAnswers": [
+        "I moved to France so that I could improve my French."
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 17 原例：`I moved to France so that I could improve my French.`（因後面有 `I could improve` 完整子句，選 `so that`，剔除 `in order to` 與 `improving`）。",
+        "zh-CN": "课本 Unit 17 原例：`I moved to France so that I could improve my French.`（因后面有 `I could improve` 完整从句，选 `so that`，剔除 `in order to` 与 `improving`）。",
+        "en": "Unit 17 example: full clause \"I could improve\" pairs with \"so that\" (excluding \"in order to\" and \"improving\").",
+        "ja": "Unit 17 の例：節（I could improve）を導く so that を選び、in order to と improving を除外します。",
+        "th": "ตัวอย่าง Unit 17: ตามด้วยประโยค (I could improve) จึงใช้ so that และตัด in order to กับ improving ออก"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · so that 目的子句",
+        "zh-CN": "语序拼装 · so that 目的从句",
+        "en": "Word order · so that purpose clause",
+        "ja": "語順並べ替え・so that 目的節",
+        "th": "เรียงประโยค · อนุประโยคจุดประสงค์ so that"
+      },
+      "tip": {
+        "zh-TW": "`so that` 後面常搭配過去式 `could`（配合 `moved`）或現在式 `can`（配合 `move`）！",
+        "zh-CN": "`so that` 后面常搭配过去式 `could`（配合 `moved`）或现在时 `can`（配合 `move`）！",
+        "en": "Match tense with \"so that\": moved → could; move → can!",
+        "ja": "時制の一致：moved→could、move→can！",
+        "th": "ผันให้ตรงกาล: moved → could; move → can"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 17 Table"
     }
   ],
   "category": "grammar"

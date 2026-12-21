@@ -25,36 +25,7 @@
     "icon": "link",
     "color": "emerald",
     "status": "coming_soon",
-    "sortOrder": 3,
-    "category": "grammar"
-  },
-  {
-    "slug": "tenses-and-conditionals",
-    "title": {
-      "zh-TW": "時態進階與假設語氣",
-      "zh-CN": "时态进阶与虚拟语气",
-      "en": "Advanced Tenses & Conditionals",
-      "ja": "時制の応用と仮定法・条件文",
-      "th": "กาลขั้นสูงและประโยคเงื่อนไข"
-    },
-    "subtitle": {
-      "zh-TW": "即將推出 · Perfect Tenses & Conditionals",
-      "zh-CN": "即将推出 · Perfect Tenses & Conditionals",
-      "en": "Upcoming · Perfect Tenses & Conditionals",
-      "ja": "近日公開 · Perfect Tenses & Conditionals",
-      "th": "เร็วๆ นี้ · Perfect Tenses & Conditionals"
-    },
-    "description": {
-      "zh-TW": "預留擴展板塊：支援隨時按學習進度新增現在完成式、過去完成式與各類條件句專題訓練。",
-      "zh-CN": "预留扩展板块：支持随时按学习进度新增现在完成时、过去完成时与各类条件句专题训练。",
-      "en": "Reserved expansion slot: ready to expand with Perfect Tenses and Zero/1st/2nd/3rd Conditionals as your study progresses.",
-      "ja": "拡張予定スロット：学習進度に合わせて現在完了・過去完了・条件文の演習をいつでも追加できます。",
-      "th": "ช่องขยายบทเรียนสำรอง: พร้อมเพิ่มแบบฝึกหัด Perfect Tenses และ Conditionals ตามความก้าวหน้าการเรียน"
-    },
-    "icon": "clock",
-    "color": "amber",
-    "status": "coming_soon",
-    "sortOrder": 4,
+    "sortOrder": 90,
     "category": "grammar"
   },
   {
@@ -83,7 +54,7 @@
     "icon": "plus-circle",
     "color": "violet",
     "status": "coming_soon",
-    "sortOrder": 5,
+    "sortOrder": 91,
     "category": "grammar"
   }
 ]

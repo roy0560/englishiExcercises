@@ -8,8 +8,11 @@ import {
   Clock,
   GitBranch,
   Headphones,
+  History,
   Layers,
+  Link2,
   MessageSquareText,
+  Shuffle,
   Trophy,
 } from 'lucide-react';
 import { CATEGORY_THEMES } from '../categories';
@@ -36,8 +39,14 @@ function getCategoryIcon(cat: TopicCategory, cls = 'h-6 w-6') {
 
 function getTopicIcon(icon: string) {
   switch (icon) {
+    case 'history':
+      return <History className="h-5 w-5" />;
     case 'git-branch':
       return <GitBranch className="h-5 w-5" />;
+    case 'link':
+      return <Link2 className="h-5 w-5" />;
+    case 'shuffle':
+      return <Shuffle className="h-5 w-5" />;
     case 'clock':
       return <Clock className="h-5 w-5" />;
     case 'message-square':

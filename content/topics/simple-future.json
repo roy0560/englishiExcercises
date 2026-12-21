@@ -1,25 +1,25 @@
 {
   "slug": "simple-future",
   "title": {
-    "zh-TW": "未來簡單式與三大用法區分",
-    "zh-CN": "一般将来时与三大用法辨析",
-    "en": "Simple Future Tense Mastery",
-    "ja": "未来表現（Simple Future）完全マスター",
-    "th": "การใช้อนาคตกาล (Simple Future)"
+    "zh-TW": "未來時態全景對比",
+    "zh-CN": "将来时态全景对比",
+    "en": "Future Tenses Panorama",
+    "ja": "未来表現パノラマ完全比較",
+    "th": "ภาพรวมอนาคตกาลครบทุกมิติ"
   },
   "subtitle": {
-    "zh-TW": "Will · Be going to · Present Continuous · 時刻表與主將從現（6 大關卡）",
-    "zh-CN": "Will · Be going to · Present Continuous · 时刻表与主将从现（6 大关卡）",
-    "en": "Will · Be going to · Present Continuous · Schedules & Time Clauses (6 Levels)",
-    "ja": "Will · Be going to · 現在進行形 · 時刻表と時条件節（全6ステージ）",
-    "th": "Will · Be going to · Present Continuous · ตารางเวลาและอนุประโยค (6 ด่าน)"
+    "zh-TW": "Will · Be going to · Present Continuous · Future Continuous/Perfect · Future in the Past（9 大關卡）",
+    "zh-CN": "Will · Be going to · Present Continuous · Future Continuous/Perfect · Future in the Past（9 大关卡）",
+    "en": "Simple Future · Future Continuous & Perfect · Future in the Past (9 Levels)",
+    "ja": "単純未来 · 未来進行形＆完了形 · 過去未来（全9ステージ）",
+    "th": "Simple Future · Future Continuous & Perfect · Future in the Past (9 ด่าน)"
   },
   "description": {
-    "zh-TW": "徹底告別萬事都用 will 的習慣！專攻臨時決定 vs. 事先打算、主觀猜測 vs. 眼前證據、已敲定安排 vs. 固定時刻表，以及時間與條件子句「主將從現」。",
-    "zh-CN": "彻底告别万事都用 will 的习惯！专攻临时决定 vs. 事先打算、主观猜测 vs. 眼前证据、已敲定安排 vs. 固定时刻表，以及时间条件从句“主将从现”。",
-    "en": "Stop defaulting every future sentence to \"will\"! Master instant decisions vs. prior intentions, guesses vs. visible evidence, fixed plans vs. timetables, and time clauses.",
-    "ja": "「未来は全部 will」から卒業！その場の決定 vs. 事前の意図、推測 vs. 目の前の証拠、確定予定 vs. 時刻表、時・条件節まで徹底演習。",
-    "th": "เลิกใช้ will กับทุกประโยคอนาคต! แยกให้ชัดระหว่างตัดสินใจทันที vs แผนเดิม การเดา vs หลักฐานตรงหน้า ตารางเวลา และอนุประโยคเวลา"
+    "zh-TW": "將全部 6 種未來表達放在同一條時間軸上橫向比較：臨時決定 vs. 計畫 vs. 已敲定安排、固定時刻表、未來某刻進行中 vs. 截止前已完成，以及站在過去看未來（Unit 8 + 9 + 12 整合）。",
+    "zh-CN": "将全部 6 种将来表达放在同一条时间轴上横向比较：临时决定 vs. 计划 vs. 已敲定安排、固定时刻表、将来某刻进行中 vs. 截止前已完成，以及站在过去看将来（Unit 8 + 9 + 12 整合）。",
+    "en": "Compare all 6 English future structures on one timeline: instant decisions vs. intentions vs. fixed bookings, timetables, Future Continuous vs. Perfect, and Future in the Past (Units 8, 9 & 12).",
+    "ja": "6種類の未来表現を1本の時間軸で完全比較！will / be going to / 現在進行形 / 時刻表に加え、未来進行形・未来完了形・過去未来まで一気に攻略（Unit 8＋9＋12統合）。",
+    "th": "เปรียบเทียบอนาคตกาลทั้ง 6 รูปแบบบนเส้นเวลาเดียว: will / be going to / Present Continuous / ตารางเวลา / Future Continuous & Perfect และ Future in the Past (รวม Unit 8, 9 และ 12)"
   },
   "icon": "clock",
   "color": "indigo",
@@ -143,6 +143,62 @@
           "My class ends at 7:00, and the basketball game starts at 8:00.",
           "I'll call you as soon as I get home.",
           "We'll stay inside if it rains tomorrow."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "5. Future Continuous vs. Future Perfect（未來進行 vs. 未來完成）",
+          "zh-CN": "5. 将来进行时 vs. 将来完成时（进行中 vs. 截止前完成）",
+          "en": "5. Future Continuous vs. Future Perfect",
+          "ja": "5. 未来進行形 vs. 未来完了形",
+          "th": "5. Future Continuous vs. Future Perfect"
+        },
+        "color": "rose",
+        "words": [
+          "will be + V-ing",
+          "this time next week",
+          "will have + p.p.",
+          "by / in"
+        ],
+        "summary": {
+          "zh-TW": "Future Continuous（will be + V-ing）表未來某刻「正在進行中」（this time tomorrow / at 4:00）；Future Perfect（will have + p.p.）表未來截止點「之前已完成」（by + 時間點 / in + 時間段）。",
+          "zh-CN": "Future Continuous（will be + V-ing）表将来某刻“正在进行中”（this time tomorrow / at 4:00）；Future Perfect（will have + p.p.）表将来截止点“之前已完成”（by + 时间点 / in + 时间段）。",
+          "en": "Future Continuous (will be + V-ing) = in progress at a specific future time; Future Perfect (will have + p.p.) = finished BEFORE a deadline (\"by\" + point / \"in\" + period).",
+          "ja": "未来進行形（will be + V-ing）＝未来の特定時点で進行中。未来完了形（will have + p.p.）＝期限（by＋時点 / in＋期間）までに完了。",
+          "th": "Future Continuous (will be + V-ing) = กำลังทำ ณ จุดหนึ่งในอนาคต; Future Perfect (will have + V.3) = เสร็จก่อนกำหนด (by + จุดเวลา / in + ช่วงเวลา)"
+        },
+        "examples": [
+          "This time next week I will be lying on a beach.",
+          "I promise I will have done all the work by next Saturday.",
+          "In two years' time, I will have finished my studies."
+        ]
+      },
+      {
+        "name": {
+          "zh-TW": "6. Future in the Past（過去未來式：would vs. was/were going to）",
+          "zh-CN": "6. 过去将来时（would vs. was/were going to）",
+          "en": "6. Future in the Past (would vs. was/were going to)",
+          "ja": "6. 過去未来（would vs. was/were going to）",
+          "th": "6. Future in the Past (would vs. was/were going to)"
+        },
+        "color": "indigo",
+        "words": [
+          "would + V",
+          "was / were going to + V",
+          "I knew you would...",
+          "..., but"
+        ],
+        "summary": {
+          "zh-TW": "站在過去時間點看當時的未來：`would + V` 用於過去的預測、承諾與轉述（I knew / promised / wondered）；`was/were going to + V` 用於過去原本的計畫或證據預測（常後來改變未實現）。",
+          "zh-CN": "站在过去时间点看当时的未来：`would + V` 用于过去的预测、承诺与转述（I knew / promised / wondered）；`was/were going to + V` 用于过去原本的计划或证据预测（常后来改变未实现）。",
+          "en": "Viewing the future from the past: \"would + V\" for past predictions, promises, and reports; \"was/were going to + V\" for past plans/intentions (often unfulfilled) or past evidence.",
+          "ja": "過去から見た未来：would＋V＝過去の予測・約束・伝聞、was/were going to＋V＝過去の予定・意図（途中で中止になりやすい）。",
+          "th": "มองอนาคตจากอดีต: would + V.1 สำหรับคำสัญญา/คาดการณ์/เล่าต่อ ส่วน was/were going to + V.1 สำหรับแผนเดิมในอดีตที่อาจเปลี่ยนภายหลัง"
+        },
+        "examples": [
+          "I wondered how she would react when she heard the news.",
+          "I was going to call you last night, but my phone battery died.",
+          "He promised he would send me the slides before Monday."
         ]
       }
     ],
@@ -438,6 +494,63 @@
       },
       "difficulty": 3,
       "sortOrder": 6
+    },
+    {
+      "slug": "future-continuous-vs-perfect",
+      "title": {
+        "zh-TW": "第 7 關：未來進行式 vs. 未來完成式（Unit 9）",
+        "zh-CN": "第 7 关：将来进行时 vs. 将来完成时（Unit 9）",
+        "en": "Level 7: Future Continuous vs. Future Perfect",
+        "ja": "ステージ 7：未来進行形 vs. 未来完了形（Unit 9）",
+        "th": "ด่านที่ 7: Future Continuous vs. Future Perfect (Unit 9)"
+      },
+      "description": {
+        "zh-TW": "精準對比「未來某刻正在做（will be + V-ing）」與「未來截止前已完成（will have + p.p.）」；徹底攻克 by / in 與高頻拼字錯題。",
+        "zh-CN": "精准对比“将来某刻正在做（will be + V-ing）”与“将来截止前已完成（will have + p.p.）”；彻底攻克 by / in 与高频拼写错题。",
+        "en": "Contrast actions in progress at a future point (will be V-ing) vs. completed before a deadline (will have p.p.), plus by vs. in and error fixes.",
+        "ja": "「未来の特定時点で進行中（will be V-ing）」と「期限までに完了（will have p.p.）」、by と in の使い分けを徹底攻略。",
+        "th": "แยกให้ชัดระหว่างกำลังทำในอนาคต (will be V-ing) กับทำเสร็จก่อนกำหนด (will have V.3) พร้อมการใช้ by กับ in"
+      },
+      "difficulty": 3,
+      "sortOrder": 7
+    },
+    {
+      "slug": "future-in-the-past",
+      "title": {
+        "zh-TW": "第 8 關：過去未來式（would vs. was/were going to · Unit 12）",
+        "zh-CN": "第 8 关：过去将来时（would vs. was/were going to · Unit 12）",
+        "en": "Level 8: Future in the Past (would vs. was/were going to)",
+        "ja": "ステージ 8：過去未来（would vs. was/were going to・Unit 12）",
+        "th": "ด่านที่ 8: Future in the Past (would vs. was/were going to · Unit 12)"
+      },
+      "description": {
+        "zh-TW": "站在過去回看當時的「未來」：區分過去預測／承諾（would + V）與過去計畫／打算（was/were going to + V），避開被動誤用陷阱。",
+        "zh-CN": "站在过去回看当时的“未来”：区分过去预测／承诺（would + V）与过去计划／打算（was/were going to + V），避开被动误用陷阱。",
+        "en": "Look forward from a past viewpoint: contrast past predictions & promises (would + V) against past plans & intentions (was/were going to + V).",
+        "ja": "過去時点から見た未来：予測・約束（would＋V）と過去の計画・予定（was/were going to＋V）を明確に区別。",
+        "th": "มองอนาคตจากมุมมองในอดีต: แยกการคาดการณ์/สัญญา (would + V.1) กับแผนเดิมในอดีต (was/were going to + V.1)"
+      },
+      "difficulty": 3,
+      "sortOrder": 8
+    },
+    {
+      "slug": "future-panorama-blind-mastery",
+      "title": {
+        "zh-TW": "第 9 關：全未來時態全景盲測終極挑戰",
+        "zh-CN": "第 9 关：全将来时态全景盲测终极挑战",
+        "en": "Level 9: All-6 Future Tenses Blind Panorama",
+        "ja": "ステージ 9：全未来表現ミックス実力テスト",
+        "th": "ด่านที่ 9: แบบทดสอบรวมอนาคตกาลครบทั้ง 6 รูปแบบ"
+      },
+      "description": {
+        "zh-TW": "將 will、be going to、現在進行式、現在簡單式、未來進行式、未來完成式與過去未來式全部打亂橫向對比，真正做到一秒選對！",
+        "zh-CN": "将 will、be going to、现在进行时、一般现在时、将来进行时、将来完成时与过去将来时全部打乱横向对比，真正做到一秒选对！",
+        "en": "Blind cross-comparison mixing all 6 future forms—simple future, continuous, perfect, schedules, and future in the past.",
+        "ja": "will / be going to / 現在進行形 / 現在形 / 未来進行形 / 未来完了形 / 過去未来をすべてシャッフル対比！",
+        "th": "สุ่มผสมอนาคตกาลทั้งหมดทั้ง 6 รูปแบบมาเปรียบเทียบกันในสถานการณ์จริง"
+      },
+      "difficulty": 4,
+      "sortOrder": 9
     }
   ],
   "questions": [
@@ -4607,6 +4720,2086 @@
       "difficulty": 3,
       "sortOrder": 12,
       "sourceTag": "Real-World Writing"
+    },
+    {
+      "id": "sf-m7-01",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這個句子屬於哪一種未來表達邏輯：",
+        "zh-CN": "判断下面这个句子属于哪一种将来表达逻辑：",
+        "en": "Which future-time function best matches the sentence below?",
+        "ja": "次の文はどの未来表現の用法に当てはまりますか？",
+        "th": "ประโยคด้านล่างตรงกับหลักการใช้รูปแบบอนาคตแบบใด?"
+      },
+      "contextSentence": "I am going on vacation on Saturday. This time next week I will be lying on a beach.",
+      "options": [
+        {
+          "value": "Future Perfect",
+          "label": {
+            "zh-TW": "未來完成式 will have + p.p.（在未來某截止時間點「之前已經完成」）",
+            "zh-CN": "将来完成时 will have + p.p.（在将来某截止时间点“之前已经完成”）",
+            "en": "Future Perfect: will have + p.p. (finished BEFORE a future deadline — by / in)",
+            "ja": "未来完了形 will have + 過去分詞（未来の期限までに完了している）",
+            "th": "Future Perfect: will have + V.3 (จะทำเสร็จก่อนเส้นตายในอนาคต — by / in)"
+          }
+        },
+        {
+          "value": "Future Continuous",
+          "label": {
+            "zh-TW": "未來進行式 will be + V-ing（未來特定時刻「正在進行中」的動作）",
+            "zh-CN": "将来进行时 will be + V-ing（将来特定时刻“正在进行中”的动作）",
+            "en": "Future Continuous: will be + V-ing (in progress at a specific future moment)",
+            "ja": "未来進行形 will be + V-ing（未来の特定時点で進行中の動作）",
+            "th": "Future Continuous: will be + V-ing (กำลังทำอยู่ ณ จุดเวลาหนึ่งในอนาคต)"
+          }
+        },
+        {
+          "value": "Future in the Past (Plan)",
+          "label": {
+            "zh-TW": "過去未來式 was/were going to（過去曾計畫／打算做某事，常後來生變）",
+            "zh-CN": "过去将来时 was/were going to（过去曾计划／打算做某事，常后来生变）",
+            "en": "Future in the Past: was/were going to (past plan or intention, often changed)",
+            "ja": "過去未来 was/were going to（過去の計画・意図、途中で変更になることが多い）",
+            "th": "Future in the Past: was/were going to (แผนหรือความตั้งใจในอดีต มักมีการเปลี่ยนแปลง)"
+          }
+        },
+        {
+          "value": "Future in the Past (Prediction/Promise)",
+          "label": {
+            "zh-TW": "過去未來式 would + V（站在過去視角預測、承諾、主動答應會發生的事）",
+            "zh-CN": "过去将来时 would + V（站在过去视角预测、承诺、主动答应会发生的事）",
+            "en": "Future in the Past: would + V (past prediction, promise, or reported future)",
+            "ja": "過去未来 would + V（過去時点からの予測・約束・申し出）",
+            "th": "Future in the Past: would + V.1 (การคาดการณ์/สัญญา/เล่าต่อจากมุมมองในอดีต)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Future Continuous"
+      ],
+      "explanation": {
+        "zh-TW": "`This time next week`（下週的這個時候）鎖定未來的一個特定時間點，強調屆時「正躺在海灘上（進行中）」，這是未來進行式 `will be + V-ing` 的教科書經典用法！",
+        "zh-CN": "`This time next week`（下周的这个时候）锁定将来的一个特定时间点，强调届时“正躺在海滩上（进行中）”，这是将来进行时 `will be + V-ing` 的教科书经典用法！",
+        "en": "\"This time next week\" points to a specific moment in the future when the action will be in progress → Future Continuous (\"will be lying\").",
+        "ja": "「来週の今頃（This time next week）」という未来の特定時点で進行中なので未来進行形（will be lying）です。",
+        "th": "\"This time next week\" เจาะจงจุดเวลาในอนาคตที่เหตุการณ์จะกำลังดำเนินอยู่ จึงเป็น Future Continuous (will be lying)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來進行式 · This time next week",
+        "zh-CN": "将来进行时 · This time next week",
+        "en": "Future Continuous · This time next week",
+        "ja": "未来進行形・This time next week",
+        "th": "Future Continuous · This time next week"
+      },
+      "tip": {
+        "zh-TW": "看到 `this time tomorrow / this time next week / at 4 o'clock tomorrow` → 優先考慮 `will be + V-ing`！",
+        "zh-CN": "看到 `this time tomorrow / this time next week / at 4 o'clock tomorrow` → 优先考虑 `will be + V-ing`！",
+        "en": "\"This time tomorrow/next week\" + \"at X o'clock\" → Future Continuous!",
+        "ja": "this time tomorrow / next week / at 4 o'clock → 未来進行形！",
+        "th": "เห็น this time tomorrow/next week หรือ at 4 o'clock → Future Continuous"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Unit 9 Table"
+    },
+    {
+      "id": "sf-m7-02",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這個句子屬於哪一種未來表達邏輯：",
+        "zh-CN": "判断下面这个句子属于哪一种将来表达逻辑：",
+        "en": "Which future-time function best matches the sentence below?",
+        "ja": "次の文はどの未来表現の用法に当てはまりますか？",
+        "th": "ประโยคด้านล่างตรงกับหลักการใช้รูปแบบอนาคตแบบใด?"
+      },
+      "contextSentence": "I promise I will have done all the work by next Saturday.",
+      "options": [
+        {
+          "value": "Future Continuous",
+          "label": {
+            "zh-TW": "未來進行式 will be + V-ing（未來特定時刻「正在進行中」的動作）",
+            "zh-CN": "将来进行时 will be + V-ing（将来特定时刻“正在进行中”的动作）",
+            "en": "Future Continuous: will be + V-ing (in progress at a specific future moment)",
+            "ja": "未来進行形 will be + V-ing（未来の特定時点で進行中の動作）",
+            "th": "Future Continuous: will be + V-ing (กำลังทำอยู่ ณ จุดเวลาหนึ่งในอนาคต)"
+          }
+        },
+        {
+          "value": "Future in the Past (Plan)",
+          "label": {
+            "zh-TW": "過去未來式 was/were going to（過去曾計畫／打算做某事，常後來生變）",
+            "zh-CN": "过去将来时 was/were going to（过去曾计划／打算做某事，常后来生变）",
+            "en": "Future in the Past: was/were going to (past plan or intention, often changed)",
+            "ja": "過去未来 was/were going to（過去の計画・意図、途中で変更になることが多い）",
+            "th": "Future in the Past: was/were going to (แผนหรือความตั้งใจในอดีต มักมีการเปลี่ยนแปลง)"
+          }
+        },
+        {
+          "value": "Future Perfect",
+          "label": {
+            "zh-TW": "未來完成式 will have + p.p.（在未來某截止時間點「之前已經完成」）",
+            "zh-CN": "将来完成时 will have + p.p.（在将来某截止时间点“之前已经完成”）",
+            "en": "Future Perfect: will have + p.p. (finished BEFORE a future deadline — by / in)",
+            "ja": "未来完了形 will have + 過去分詞（未来の期限までに完了している）",
+            "th": "Future Perfect: will have + V.3 (จะทำเสร็จก่อนเส้นตายในอนาคต — by / in)"
+          }
+        },
+        {
+          "value": "Future in the Past (Prediction/Promise)",
+          "label": {
+            "zh-TW": "過去未來式 would + V（站在過去視角預測、承諾、主動答應會發生的事）",
+            "zh-CN": "过去将来时 would + V（站在过去视角预测、承诺、主动答应会发生的事）",
+            "en": "Future in the Past: would + V (past prediction, promise, or reported future)",
+            "ja": "過去未来 would + V（過去時点からの予測・約束・申し出）",
+            "th": "Future in the Past: would + V.1 (การคาดการณ์/สัญญา/เล่าต่อจากมุมมองในอดีต)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Future Perfect"
+      ],
+      "explanation": {
+        "zh-TW": "`by next Saturday`（不晚於下週六之前）表示未來的截止點，強調在那之前工作「肯定已經全部做完」（雖然不確定是週四還是週五做完），這正是未來完成式 `will have + p.p.` 的核心！",
+        "zh-CN": "`by next Saturday`（不晚于下周六之前）表示将来的截止点，强调在那之前工作“肯定已经全部做完”（虽然不确定是周四还是周五做完），这正是将来完成时 `will have + p.p.` 的核心！",
+        "en": "\"By next Saturday\" means \"not later than next Saturday\"—the work will be completed before that deadline → Future Perfect (\"will have done\").",
+        "ja": "「来週の土曜までに（by next Saturday）」は未来の期限を表し、それ以前に完了していることを示す未来完了形です。",
+        "th": "\"by next Saturday\" แปลว่าไม่ช้ากว่าวันเสาร์หน้า เน้นว่างานจะเสร็จสิ้นก่อนเส้นตายนั้น จึงเป็น Future Perfect"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來完成式 · by + 未來截止點",
+        "zh-CN": "将来完成时 · by + 将来截止点",
+        "en": "Future Perfect · by + deadline",
+        "ja": "未来完了形・by＋期限",
+        "th": "Future Perfect · by + เส้นตาย"
+      },
+      "tip": {
+        "zh-TW": "記住 `by`（不晚於某時間點前）和 `in ... time`（在某段時間內完成）是未來完成式的兩大王牌訊號！",
+        "zh-CN": "记住 `by`（不晚于某时间点前）和 `in ... time`（在某段时间内完成）是将完成时的两大王牌信号！",
+        "en": "\"By + future time\" & \"in + period of time\" are top Future Perfect signals.",
+        "ja": "by（〜までに）と in（〜後／〜以内に）は未来完了形の2大サイン！",
+        "th": "by (ภายใน/ก่อน...) และ in (ในอีก...) เป็นสัญญาณหลักของ Future Perfect"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 9 Table"
+    },
+    {
+      "id": "sf-m7-03",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Don't call her at 4 o'clock this afternoon—she ______ a presentation to the board then.",
+      "options": [
+        {
+          "value": "will be giving",
+          "label": "will be giving"
+        },
+        {
+          "value": "will have given",
+          "label": "will have given"
+        },
+        {
+          "value": "will giving",
+          "label": "will giving"
+        },
+        {
+          "value": "will be given",
+          "label": "will be given"
+        }
+      ],
+      "acceptedAnswers": [
+        "will be giving"
+      ],
+      "explanation": {
+        "zh-TW": "「別在下午 4 點打給她」，因為下午 4 點當下她「正在做簡報」，因此選未來進行式 `will be giving`！`will giving` 漏了 `be`；`will be given` 變成被動語態（她被人給了）；`will have given` 意為 4 點前早就報告完了，與「別打給她」矛盾。",
+        "zh-CN": "“别在下午 4 点打给她”，因为下午 4 点当下她“正在做简报”，因此选将来进行时 `will be giving`！`will giving` 漏了 `be`；`will be given` 变成被动语态（她被人给了）；`will have given` 意为 4 点前早就报告完了，与“别打给她”矛盾。",
+        "en": "At 4:00 she will be in the middle of giving a presentation → \"will be giving\". (\"will giving\" misses \"be\", \"will be given\" is passive, and \"will have given\" means she already finished.)",
+        "ja": "午後4時ちょうどにプレゼンの真っ最中なので will be giving が正解！will giving は be 抜け、will be given は受動態になってしまいます。",
+        "th": "ตอน 4 โมงเย็นเธอจะกำลังนำเสนออยู่พอดี จึงใช้ will be giving (อย่าลืม be และอย่าสับสนกับรูปถูกกระทำ will be given)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來進行式 · 特定時刻正在進行",
+        "zh-CN": "将来进行时 · 特定时刻正在进行",
+        "en": "Future Continuous · Busy at a specific time",
+        "ja": "未来進行形・特定時刻の進行中",
+        "th": "Future Continuous · กำลังทำอยู่ตามเวลา"
+      },
+      "tip": {
+        "zh-TW": "will 後面絕不能直接接 V-ing！必須寫全 `will + be + V-ing`！",
+        "zh-CN": "will 后面绝不能直接接 V-ing！必须写全 `will + be + V-ing`！",
+        "en": "Never drop \"be\": ALWAYS will + BE + V-ing!",
+        "ja": "will の直後に V-ing はNG！必ず will be ＋ V-ing！",
+        "th": "ห้ามลืม be เด็ดขาด: ต้องเป็น will + be + V-ing เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Unit 9 Table"
+    },
+    {
+      "id": "sf-m7-04",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Paul is tired of this role. He ______ his job by the time summer arrives.",
+      "options": [
+        {
+          "value": "will has quitted",
+          "label": "will has quitted"
+        },
+        {
+          "value": "will be quitting",
+          "label": "will be quitting"
+        },
+        {
+          "value": "has quit",
+          "label": "has quit"
+        },
+        {
+          "value": "will have quit",
+          "label": "will have quit"
+        }
+      ],
+      "acceptedAnswers": [
+        "will have quit"
+      ],
+      "explanation": {
+        "zh-TW": "直接對準課本 Unit 9 第 4 題的紅筆錯題！① `will` 是情態助動詞，後面**永遠用原形 `have`**（絕不可寫成 `will has`！）；② `quit` 的三態在美式英語為 `quit – quit – quit`，加上 `by the time summer arrives` → `will have quit`！",
+        "zh-CN": "直接对准课本 Unit 9 第 4 题的红笔错题！① `will` 是情态助动词，后面**永远用原形 `have`**（绝不可写成 `will has`！）；② `quit` 的三态在美式英语为 `quit – quit – quit`，加上 `by the time summer arrives` → `will have quit`！",
+        "en": "Directly targeting Unit 9 Ex.1 Q4! (1) After modal \"will\", ALWAYS use base \"have\" (NEVER \"will has\" even for he/she!); (2) \"quit – quit – quit\" + \"by summer\" → \"will have quit\".",
+        "ja": "Unit 9 演習4番の頻出ミス対策！①主語が He でも will の後は必ず原形 have（will has は絶対NG！）②quit の過去分詞は quit → will have quit！",
+        "th": "แก้จุดผิดจาก Unit 9 ข้อ 4! 1) หลัง will ใช้ have เสมอแม้ประธานเป็น He (ห้ามใช้ will has!) 2) กริยาช่อง 3 ของ quit คือ quit → will have quit"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來完成式鐵律 · 第三人稱仍用 will have",
+        "zh-CN": "将来完成时铁律 · 第三人称仍用 will have",
+        "en": "Future Perfect rule · Always will HAVE (never has)",
+        "ja": "未来完了鉄則・主語がHeでも will have",
+        "th": "กฎเหล็ก · หลัง will ใช้ have เสมอแม้ประธานเอกพจน์"
+      },
+      "tip": {
+        "zh-TW": "不管是 I / you / he / she / Paul，未來完成式永遠是 `will have + p.p.`，沒有 `will has`！",
+        "zh-CN": "不管是 I / you / he / she / Paul，将来完成时永远是 `will have + p.p.`，没有 `will has`！",
+        "en": "Every subject (including he/she/Paul) takes \"will have + p.p.\"—NEVER \"will has\"!",
+        "ja": "どの主語でも will have + p.p.（will has は存在しません！）。",
+        "th": "ทุกประธานใช้ will have + V.3 เสมอ ไม่มีคำว่า will has!"
+      },
+      "difficulty": 3,
+      "sortOrder": 4,
+      "sourceTag": "Unit 9 Ex.1 Q4"
+    },
+    {
+      "id": "sf-m7-05",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Can I drop in for a while? ______ on Saturday afternoon?",
+      "options": [
+        {
+          "value": "Will be you working",
+          "label": "Will be you working"
+        },
+        {
+          "value": "Will you be working",
+          "label": "Will you be working"
+        },
+        {
+          "value": "Will you have worked",
+          "label": "Will you have worked"
+        },
+        {
+          "value": "Are you be working",
+          "label": "Are you be working"
+        }
+      ],
+      "acceptedAnswers": [
+        "Will you be working"
+      ],
+      "explanation": {
+        "zh-TW": "直接鎖定課本 Unit 9 第 5 題！未來進行式的疑問句語序是 **`Will + 主詞 + be + V-ing`**，也就是 `Will you be working`（千萬別把 `be` 提前寫成 `Will be you working`！）。",
+        "zh-CN": "直接锁定课本 Unit 9 第 5 题！将来进行时的疑问句语序是 **`Will + 主语 + be + V-ing`**，也就是 `Will you be working`（千万别把 `be` 提前写成 `Will be you working`！）。",
+        "en": "Straight from Unit 9 Ex.1 Q5! Future Continuous question word order puts the subject right after \"Will\": \"Will you be working?\" (NOT \"Will be you working?\").",
+        "ja": "Unit 9 演習5番！未来進行形の疑問文は「Will ＋ 主語 ＋ be ＋ V-ing」の語順（Will you be working）。be を主語の前に出さない！",
+        "th": "จาก Unit 9 ข้อ 5! รูปคำถาม Future Continuous คือ Will + ประธาน + be + V-ing → Will you be working (ห้ามสลับ be มาหน้า you!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來進行式疑問語序 · Will + S + be + V-ing",
+        "zh-CN": "将来进行时疑问语序 · Will + S + be + V-ing",
+        "en": "Future Continuous question order",
+        "ja": "未来進行形の疑問文語順",
+        "th": "โครงสร้างคำถาม Future Continuous"
+      },
+      "tip": {
+        "zh-TW": "疑問句只把第一個助動詞 `Will` 移到主詞前面，其餘 `be working` / `have finished` 留在主詞後面！",
+        "zh-CN": "疑问句只把第一个助动词 `Will` 移到主语前面，其余 `be working` / `have finished` 留在主语后面！",
+        "en": "In questions, invert ONLY the first auxiliary (\"Will\"): Will + subject + be V-ing / have p.p.",
+        "ja": "疑問文で主語の前に出すのは最初の Will だけ！",
+        "th": "ในประโยคคำถาม ย้ายเฉพาะ Will มาหน้าประธาน ส่วน be/have ไว้หลังประธาน"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 9 Ex.1 Q5"
+    },
+    {
+      "id": "sf-m7-06",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "We need to lock the front gate at 12:00 a.m. ______ by midnight?",
+      "options": [
+        {
+          "value": "Will you be returning",
+          "label": "Will you be returning"
+        },
+        {
+          "value": "Will have you returned",
+          "label": "Will have you returned"
+        },
+        {
+          "value": "Will you have returned",
+          "label": "Will you have returned"
+        },
+        {
+          "value": "Did you return",
+          "label": "Did you return"
+        }
+      ],
+      "acceptedAnswers": [
+        "Will you have returned"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 9 第 3 題！關鍵在 **`by midnight`**（午夜之前完成歸來，這樣才能鎖大門），因此用未來完成式疑問句 `Will you have returned`（只把 `Will` 放主詞前，不可寫 `Will have you returned`）。",
+        "zh-CN": "课本 Unit 9 第 3 题！关键在 **`by midnight`**（午夜之前完成归来，这样才能锁大门），因此用将来完成时疑问句 `Will you have returned`（只把 `Will` 放主语前，不可写 `Will have you returned`）。",
+        "en": "From Unit 9 Ex.1 Q3! \"By midnight\" sets a completion deadline (before locking the gate) → Future Perfect question: \"Will you have returned?\"",
+        "ja": "Unit 9 演習3番！「真夜中までに戻っているか（by midnight）」という完了の確認なので Will you have returned が正解！",
+        "th": "จาก Unit 9 ข้อ 3! \"by midnight\" เป็นเส้นตายที่ต้องกลับมาเสร็จก่อนล็อกประตู จึงใช้ Will you have returned"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來完成式疑問句 · Will you have + p.p. by...?",
+        "zh-CN": "将来完成时疑问句 · Will you have + p.p. by...?",
+        "en": "Future Perfect question · by midnight",
+        "ja": "未来完了の疑問文・by midnight",
+        "th": "คำถาม Future Perfect · by midnight"
+      },
+      "tip": {
+        "zh-TW": "看到 `by midnight / by Friday / by 2030` 問句 → `Will + S + have + p.p.`！",
+        "zh-CN": "看到 `by midnight / by Friday / by 2030` 问句 → `Will + S + have + p.p.`！",
+        "en": "\"By + deadline\" question → Will + subject + have + p.p.?",
+        "ja": "by＋期限の疑問文 → Will ＋ 主語 ＋ have ＋ 過去分詞！",
+        "th": "คำถามที่มี by + เส้นตาย → Will + ประธาน + have + V.3?"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Unit 9 Ex.1 Q3"
+    },
+    {
+      "id": "sf-m7-07",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "We don't know the exact day, but the contractors will have finished the roof ______ Friday, and the whole project will be done ______ two weeks' time.",
+      "options": [
+        {
+          "value": "by / in",
+          "label": "by / in"
+        },
+        {
+          "value": "in / by",
+          "label": "in / by"
+        },
+        {
+          "value": "at / by",
+          "label": "at / by"
+        },
+        {
+          "value": "until / on",
+          "label": "until / on"
+        }
+      ],
+      "acceptedAnswers": [
+        "by / in"
+      ],
+      "explanation": {
+        "zh-TW": "精準對應課本 Unit 9 表格中 `by` vs. `in` 的核心定義：`by Friday` = 不晚於某個**特定時間點**（not later than a particular time）；`in two weeks' time` = 在某**一段時間**之內（within a period of time）！",
+        "zh-CN": "精准对应课本 Unit 9 表格中 `by` vs. `in` 的核心定义：`by Friday` = 不晚于某个**特定时间点**（not later than a particular time）；`in two weeks' time` = 在某**一段时间**之内（within a period of time）！",
+        "en": "Directly tests Unit 9's \"by\" vs. \"in\" rule: \"by\" + specific deadline (\"by Friday\"), and \"in\" + period of time (\"in two weeks' time\").",
+        "ja": "Unit 9 表の重要ルール！「by＋特定の期限（by Friday）」vs.「in＋一定の期間（in two weeks' time）」。",
+        "th": "ตรงตามตาราง Unit 9: \"by\" + จุดเวลาเส้นตาย (by Friday) และ \"in\" + ช่วงระยะเวลา (in two weeks' time)"
+      },
+      "grammarPoint": {
+        "zh-TW": "介系詞精細區分 · by（截止點）vs. in（時間段）",
+        "zh-CN": "介词精细区分 · by（截止点）vs. in（时间段）",
+        "en": "Preposition contrast · by vs. in",
+        "ja": "前置詞の使い分け・by と in",
+        "th": "แยกการใช้ by กับ in"
+      },
+      "tip": {
+        "zh-TW": "by + 時間點（by 5 p.m. / by Friday / by 2028）；in + 一段時間（in 3 days / in two years' time）！",
+        "zh-CN": "by + 时间点（by 5 p.m. / by Friday / by 2028）；in + 一段时间（in 3 days / in two years' time）！",
+        "en": "by + point in time; in + length of time.",
+        "ja": "by＋時点、in＋期間！",
+        "th": "by + จุดเวลา; in + ช่วงเวลา"
+      },
+      "difficulty": 3,
+      "sortOrder": 7,
+      "sourceTag": "Unit 9 Table"
+    },
+    {
+      "id": "sf-m7-08",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "In two years' time, I ______ (finish) my university studies.",
+      "options": [],
+      "acceptedAnswers": [
+        "will have finished",
+        "'ll have finished"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 9 第 1 題！在兩年之內（`In two years' time`）我將已經完成學業，必須寫全未來完成式三元件 `will have finished`（絕不可漏掉 `have` 寫成 `will finished`，也不可漏掉 `-ed` 寫成 `will have finish`！）。",
+        "zh-CN": "课本 Unit 9 第 1 题！在两年之内（`In two years' time`）我将已经完成学业，必须写全将来完成时三元件 `will have finished`（绝不可漏掉 `have` 写成 `will finished`，也不可漏掉 `-ed` 写成 `will have finish`！）。",
+        "en": "Unit 9 Ex.1 Q1! Include all 3 parts of Future Perfect: \"will have finished\" (never drop \"have\" or \"-ed\"!).",
+        "ja": "Unit 9 演習1番！未来完了形の3要素を漏れなく：will have finished（have 抜けも -ed 抜けもNG！）。",
+        "th": "Unit 9 ข้อ 1! เขียนให้ครบ 3 ส่วนของ Future Perfect: will have finished (ห้ามตก have และห้ามลืม -ed)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來完成式填空 · will have finished",
+        "zh-CN": "将来完成时填空 · will have finished",
+        "en": "Future Perfect fill-in · will have finished",
+        "ja": "未来完了穴埋め・will have finished",
+        "th": "เติมคำ Future Perfect · will have finished"
+      },
+      "tip": {
+        "zh-TW": "檢查三元件：will + have + 過去分詞（finished）！",
+        "zh-CN": "检查三元件：will + have + 过去分词（finished）！",
+        "en": "3-part check: will + have + past participle (finished).",
+        "ja": "3点セット確認：will ＋ have ＋ 過去分詞！",
+        "th": "เช็ก 3 ส่วนให้ครบ: will + have + V.3"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 9 Ex.1 Q1"
+    },
+    {
+      "id": "sf-m7-09",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "Tomorrow at 8 o'clock I ______ (travel) to my office as usual.",
+      "options": [],
+      "acceptedAnswers": [
+        "will be traveling",
+        "'ll be traveling",
+        "will be travelling",
+        "'ll be travelling"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 9 第 2 題！`Tomorrow at 8 o'clock` 指定明天早上八點當下正處於通勤途中，用未來進行式 `will be traveling`（美式單 l / 英式雙 ll 均接受；千萬別漏了 `be`！）。",
+        "zh-CN": "课本 Unit 9 第 2 题！`Tomorrow at 8 o'clock` 指定明天早上八点当下正处于通勤途中，用将来进行时 `will be traveling`（美式单 l / 英式双 ll 均接受；千万别漏了 `be`！）。",
+        "en": "Unit 9 Ex.1 Q2! \"Tomorrow at 8 o'clock\" pinpoints a moment when commuting will be in progress → \"will be traveling\" (US/UK spelling both accepted; don't forget \"be\"!).",
+        "ja": "Unit 9 演習2番！明日の8時ちょうどに通勤途中なので will be traveling（be を忘れないこと！）。",
+        "th": "Unit 9 ข้อ 2! พรุ่งนี้ตอน 8 โมงตรงจะกำลังเดินทางไปออฟฟิศ ใช้ will be traveling (อย่าลืม be!)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未來進行式填空 · will be traveling",
+        "zh-CN": "将来进行时填空 · will be traveling",
+        "en": "Future Continuous fill-in · will be traveling",
+        "ja": "未来進行形穴埋め・will be traveling",
+        "th": "เติมคำ Future Continuous · will be traveling"
+      },
+      "tip": {
+        "zh-TW": "別漏了 `be`：will + **be** + traveling！",
+        "zh-CN": "别漏了 `be`：will + **be** + traveling！",
+        "en": "Remember all 3 parts: will + be + V-ing.",
+        "ja": "will ＋ be ＋ V-ing の be を忘れずに！",
+        "th": "อย่าลืม be ตรงกลาง: will + be + V-ing"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 9 Ex.1 Q2"
+    },
+    {
+      "id": "sf-m7-10",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在時態、結構或拼字上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在时态、结构或拼写上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a tense, structure, or verb-form error. Choose the completely correct revision:",
+        "ja": "次の文には時制・構造・動詞の形に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องกาล โครงสร้าง หรือรูปกริยา จงเลือกประโยคที่แก้ไขถูกต้องสมบูรณ์:"
+      },
+      "contextSentence": "❌ In two years' time, I will have finish my studies and start working.",
+      "options": [
+        {
+          "value": "In two years' time, I will finished my studies and start working.",
+          "label": "In two years' time, I will finished my studies and start working."
+        },
+        {
+          "value": "In two years' time, I will be finish my studies and start working.",
+          "label": "In two years' time, I will be finish my studies and start working."
+        },
+        {
+          "value": "In two years' time, I have finished my studies and start working.",
+          "label": "In two years' time, I have finished my studies and start working."
+        },
+        {
+          "value": "In two years' time, I will have finished my studies and started working.",
+          "label": "In two years' time, I will have finished my studies and started working."
+        }
+      ],
+      "acceptedAnswers": [
+        "In two years' time, I will have finished my studies and started working."
+      ],
+      "explanation": {
+        "zh-TW": "原句犯了未來完成式最常見錯誤：`will have` 後面必須接過去分詞 `finished`（不是原形 `finish`）！同時 `will finished` 少了 `have`、`will be finish` 結構錯誤。",
+        "zh-CN": "原句犯了将来完成时最常见错误：`will have` 后面必须接过去分词 `finished`（不是原形 `finish`）！同时 `will finished` 少了 `have`、`will be finish` 结构错误。",
+        "en": "\"Will have\" MUST be followed by a past participle (\"finished\", not \"finish\"), and \"will finished\" is missing \"have\".",
+        "ja": "will have の後ろは過去分詞 finished が必須（finish は誤り、will finished も have 抜け）。",
+        "th": "หลัง will have ต้องตามด้วยกริยาช่อง 3 (finished) ไม่ใช่ finish และห้ามตัด have ออกเป็น will finished"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · will have + 過去分詞",
+        "zh-CN": "错句诊断 · will have + 过去分词",
+        "en": "Error fix · will have + past participle",
+        "ja": "誤文訂正・will have＋過去分詞",
+        "th": "แก้ประโยคผิด · will have + V.3"
+      },
+      "tip": {
+        "zh-TW": "任何完成式（have / has / had / will have）後面一律接過去分詞（V-ed / p.p.）！",
+        "zh-CN": "任何完成时（have / has / had / will have）后面一律接过去分词（V-ed / p.p.）！",
+        "en": "Every Perfect form (have/has/had/will have) requires a past participle.",
+        "ja": "すべての完了形は必ず過去分詞とセット！",
+        "th": "Perfect ทุกรูปแบบต้องตามด้วยกริยาช่อง 3 เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 10,
+      "sourceTag": "Unit 9 Ex.1 Q1"
+    },
+    {
+      "id": "sf-m7-11",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「我保證下週六之前會把所有工作都做完。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“我保证下周六之前会把所有工作都做完。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"I promise I will have done all the work by next Saturday.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「来週の土曜日までに仕事を全部終わらせると約束します。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"ฉันสัญญาว่าจะทำงานทั้งหมดให้เสร็จภายในวันเสาร์หน้า\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：承諾在未來截止日之前完成所有工作。",
+        "zh-CN": "场景：承诺在将来截止日之前完成所有工作。",
+        "en": "Context: Promising to complete all work before a future deadline.",
+        "ja": "場面：未来の期限までに仕事を終えることを約束する。",
+        "th": "สถานการณ์: สัญญาว่าจะทำงานเสร็จก่อนเส้นตายในอนาคต"
+      },
+      "options": [
+        {
+          "value": "all the work",
+          "label": "all the work"
+        },
+        {
+          "value": "by next Saturday.",
+          "label": "by next Saturday."
+        },
+        {
+          "value": "I promise",
+          "label": "I promise"
+        },
+        {
+          "value": "will have done",
+          "label": "will have done"
+        },
+        {
+          "value": "I",
+          "label": "I"
+        },
+        {
+          "value": "will be doing",
+          "label": "will be doing"
+        },
+        {
+          "value": "in next Saturday.",
+          "label": "in next Saturday."
+        }
+      ],
+      "acceptedAnswers": [
+        "I promise I will have done all the work by next Saturday."
+      ],
+      "explanation": {
+        "zh-TW": "截止時間點「下週六前」用 `by next Saturday.`（剔除 `in next Saturday.`），且強調「屆時已完成」用 `will have done`（剔除 `will be doing`）。",
+        "zh-CN": "截止时间点“下周六前”用 `by next Saturday.`（剔除 `in next Saturday.`），且强调“届时已完成”用 `will have done`（剔除 `will be doing`）。",
+        "en": "Deadline \"next Saturday\" takes \"by\" (not \"in\") and completion takes \"will have done\" (not \"will be doing\").",
+        "ja": "特定の期限には by next Saturday、完了には will have done を選びます。",
+        "th": "เส้นตายใช้ by next Saturday และทำเสร็จก่อนกำหนดใช้ will have done"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · will have done + by",
+        "zh-CN": "语序拼装 · will have done + by",
+        "en": "Word order · will have done + by",
+        "ja": "語順並べ替え・will have done＋by",
+        "th": "เรียงประโยค · will have done + by"
+      },
+      "tip": {
+        "zh-TW": "do – did – done，別漏了過去分詞 `done`！",
+        "zh-CN": "do – did – done，别漏了过去分词 `done`！",
+        "en": "do – did – done.",
+        "ja": "do の過去分詞は done！",
+        "th": "กริยาช่อง 3 ของ do คือ done"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 9 Table"
+    },
+    {
+      "id": "sf-m7-12",
+      "moduleSlug": "future-continuous-vs-perfect",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請寫出完整英文問句，表達「你星期六早上十點會正在開會嗎？」（使用 have a meeting / at 10 a.m. on Saturday）：",
+        "zh-CN": "请写出完整英文问句，表达“你星期六早上十点会正在开会吗？”（使用 have a meeting / at 10 a.m. on Saturday）：",
+        "en": "Write a complete Future Continuous question asking if someone will be having a meeting at 10 a.m. on Saturday:",
+        "ja": "「土曜の午前10時に会議をしているところですか？」という未来進行形の疑問文を書いてください（have a meeting / at 10 a.m. on Saturday）：",
+        "th": "เขียนประโยคคำถามว่า \"คุณจะกำลังประชุมอยู่ตอน 10 โมงเช้าวันเสาร์ไหม?\" (ใช้ have a meeting / at 10 a.m. on Saturday):"
+      },
+      "contextSentence": "Prompt: you / have a meeting / at 10 a.m. on Saturday?",
+      "options": [],
+      "acceptedAnswers": [
+        "Will you be having a meeting at 10 a.m. on Saturday?",
+        "Will you be having a meeting at 10:00 a.m. on Saturday?",
+        "Will you be having a meeting on Saturday at 10 a.m.?"
+      ],
+      "explanation": {
+        "zh-TW": "未來進行式疑問句公式：`Will + 主詞 + be + V-ing`，且 `have` 去 e 加 `-ing` 變成 `having`：`Will you be having a meeting at 10 a.m. on Saturday?`",
+        "zh-CN": "将来进行时疑问句公式：`Will + 主语 + be + V-ing`，且 `have` 去 e 加 `-ing` 变成 `having`：`Will you be having a meeting at 10 a.m. on Saturday?`",
+        "en": "Future Continuous question: \"Will + subject + be + V-ing\" (drop silent \"e\" in \"having\"): \"Will you be having a meeting at 10 a.m. on Saturday?\"",
+        "ja": "未来進行形の疑問文：Will you be having a meeting at 10 a.m. on Saturday?（have→having のスペルに注意！）。",
+        "th": "คำถาม Future Continuous: Will you be having a meeting at 10 a.m. on Saturday? (ตัด e ใน have เป็น having)"
+      },
+      "grammarPoint": {
+        "zh-TW": "造句實戰 · 未來進行式疑問句",
+        "zh-CN": "造句实战 · 将来进行时疑问句",
+        "en": "Writing · Future Continuous question",
+        "ja": "英作文・未来進行形の疑問文",
+        "th": "การเขียน · คำถาม Future Continuous"
+      },
+      "tip": {
+        "zh-TW": "檢查三點：① Will 放句首、be 放 you 後面；② having 去 e；③ 句尾加 `?`！",
+        "zh-CN": "检查三点：① Will 放句首、be 放 you 后面；② having 去 e；③ 句尾加 `?`！",
+        "en": "Check: (1) Will you be... (2) having (no \"e\") (3) question mark \"?\"",
+        "ja": "①Will you be の語順 ②having のつづり ③文末の ? を確認！",
+        "th": "เช็ก 3 จุด: 1) Will you be... 2) having ไม่มี e 3) ใส่เครื่องหมาย ?"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Unit 9 Writing"
+    },
+    {
+      "id": "sf-m8-01",
+      "moduleSlug": "future-in-the-past",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這個句子屬於哪一種未來表達邏輯：",
+        "zh-CN": "判断下面这个句子属于哪一种将来表达逻辑：",
+        "en": "Which future-time function best matches the sentence below?",
+        "ja": "次の文はどの未来表現の用法に当てはまりますか？",
+        "th": "ประโยคด้านล่างตรงกับหลักการใช้รูปแบบอนาคตแบบใด?"
+      },
+      "contextSentence": "I was going to call you last night, but my phone battery died.",
+      "options": [
+        {
+          "value": "Future in the Past (Prediction/Promise)",
+          "label": {
+            "zh-TW": "過去未來式 would + V（站在過去視角預測、承諾、主動答應會發生的事）",
+            "zh-CN": "过去将来时 would + V（站在过去视角预测、承诺、主动答应会发生的事）",
+            "en": "Future in the Past: would + V (past prediction, promise, or reported future)",
+            "ja": "過去未来 would + V（過去時点からの予測・約束・申し出）",
+            "th": "Future in the Past: would + V.1 (การคาดการณ์/สัญญา/เล่าต่อจากมุมมองในอดีต)"
+          }
+        },
+        {
+          "value": "Future Continuous",
+          "label": {
+            "zh-TW": "未來進行式 will be + V-ing（未來特定時刻「正在進行中」的動作）",
+            "zh-CN": "将来进行时 will be + V-ing（将来特定时刻“正在进行中”的动作）",
+            "en": "Future Continuous: will be + V-ing (in progress at a specific future moment)",
+            "ja": "未来進行形 will be + V-ing（未来の特定時点で進行中の動作）",
+            "th": "Future Continuous: will be + V-ing (กำลังทำอยู่ ณ จุดเวลาหนึ่งในอนาคต)"
+          }
+        },
+        {
+          "value": "Future in the Past (Plan)",
+          "label": {
+            "zh-TW": "過去未來式 was/were going to（過去曾計畫／打算做某事，常後來生變）",
+            "zh-CN": "过去将来时 was/were going to（过去曾计划／打算做某事，常后来生变）",
+            "en": "Future in the Past: was/were going to (past plan or intention, often changed)",
+            "ja": "過去未来 was/were going to（過去の計画・意図、途中で変更になることが多い）",
+            "th": "Future in the Past: was/were going to (แผนหรือความตั้งใจในอดีต มักมีการเปลี่ยนแปลง)"
+          }
+        },
+        {
+          "value": "Future Perfect",
+          "label": {
+            "zh-TW": "未來完成式 will have + p.p.（在未來某截止時間點「之前已經完成」）",
+            "zh-CN": "将来完成时 will have + p.p.（在将来某截止时间点“之前已经完成”）",
+            "en": "Future Perfect: will have + p.p. (finished BEFORE a future deadline — by / in)",
+            "ja": "未来完了形 will have + 過去分詞（未来の期限までに完了している）",
+            "th": "Future Perfect: will have + V.3 (จะทำเสร็จก่อนเส้นตายในอนาคต — by / in)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Future in the Past (Plan)"
+      ],
+      "explanation": {
+        "zh-TW": "表達「昨晚原本打算打給你（過去的計畫／意圖），但後來手機沒電沒打成」，正是 `was/were going to + 原形動詞` 的經典用法！",
+        "zh-CN": "表达“昨晚原本打算打给你（过去的计划／意图），但后来手机没电没打成”，正是 `was/were going to + 原形动词` 的经典用法！",
+        "en": "\"Was going to call\" expresses a past plan or intention that changed or went unfulfilled (\"but my battery died\").",
+        "ja": "「昨夜電話するつもりだった（でも電池が切れた）」という過去の計画・意図なので was going to の用法です。",
+        "th": "\"was going to call\" แสดงแผนหรือความตั้งใจในอดีตที่ไม่ได้เกิดขึ้นจริง (แบตหมดเสียก่อน)"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去未來式 · was/were going to 表過去原本計畫",
+        "zh-CN": "过去将来时 · was/were going to 表过去原本计划",
+        "en": "Future in the Past · was/were going to (plan)",
+        "ja": "過去未来・was/were going to（過去の予定）",
+        "th": "Future in the Past · was/were going to (แผนเดิม)"
+      },
+      "tip": {
+        "zh-TW": "看到「原本打算……，但是……（..., but ...）」→ 立刻想到 `was/were going to + V`！",
+        "zh-CN": "看到“原本打算……，但是……（..., but ...）”→ 立刻想到 `was/were going to + V`！",
+        "en": "\"Intended to..., but...\" → was/were going to + base verb.",
+        "ja": "「〜するつもりだったのに、…」は was/were going to！",
+        "th": "โครงสร้าง \"ตั้งใจจะทำ... แต่...\" ใช้ was/were going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 1,
+      "sourceTag": "Unit 12 Table"
+    },
+    {
+      "id": "sf-m8-02",
+      "moduleSlug": "future-in-the-past",
+      "type": "category_match",
+      "prompt": {
+        "zh-TW": "判斷下面這個句子屬於哪一種未來表達邏輯：",
+        "zh-CN": "判断下面这个句子属于哪一种将来表达逻辑：",
+        "en": "Which future-time function best matches the sentence below?",
+        "ja": "次の文はどの未来表現の用法に当てはまりますか？",
+        "th": "ประโยคด้านล่างตรงกับหลักการใช้รูปแบบอนาคตแบบใด?"
+      },
+      "contextSentence": "He promised he would send me the slides before Monday.",
+      "options": [
+        {
+          "value": "Future in the Past (Prediction/Promise)",
+          "label": {
+            "zh-TW": "過去未來式 would + V（站在過去視角預測、承諾、主動答應會發生的事）",
+            "zh-CN": "过去将来时 would + V（站在过去视角预测、承诺、主动答应会发生的事）",
+            "en": "Future in the Past: would + V (past prediction, promise, or reported future)",
+            "ja": "過去未来 would + V（過去時点からの予測・約束・申し出）",
+            "th": "Future in the Past: would + V.1 (การคาดการณ์/สัญญา/เล่าต่อจากมุมมองในอดีต)"
+          }
+        },
+        {
+          "value": "Future in the Past (Plan)",
+          "label": {
+            "zh-TW": "過去未來式 was/were going to（過去曾計畫／打算做某事，常後來生變）",
+            "zh-CN": "过去将来时 was/were going to（过去曾计划／打算做某事，常后来生变）",
+            "en": "Future in the Past: was/were going to (past plan or intention, often changed)",
+            "ja": "過去未来 was/were going to（過去の計画・意図、途中で変更になることが多い）",
+            "th": "Future in the Past: was/were going to (แผนหรือความตั้งใจในอดีต มักมีการเปลี่ยนแปลง)"
+          }
+        },
+        {
+          "value": "Future Continuous",
+          "label": {
+            "zh-TW": "未來進行式 will be + V-ing（未來特定時刻「正在進行中」的動作）",
+            "zh-CN": "将来进行时 will be + V-ing（将来特定时刻“正在进行中”的动作）",
+            "en": "Future Continuous: will be + V-ing (in progress at a specific future moment)",
+            "ja": "未来進行形 will be + V-ing（未来の特定時点で進行中の動作）",
+            "th": "Future Continuous: will be + V-ing (กำลังทำอยู่ ณ จุดเวลาหนึ่งในอนาคต)"
+          }
+        },
+        {
+          "value": "Future Perfect",
+          "label": {
+            "zh-TW": "未來完成式 will have + p.p.（在未來某截止時間點「之前已經完成」）",
+            "zh-CN": "将来完成时 will have + p.p.（在将来某截止时间点“之前已经完成”）",
+            "en": "Future Perfect: will have + p.p. (finished BEFORE a future deadline — by / in)",
+            "ja": "未来完了形 will have + 過去分詞（未来の期限までに完了している）",
+            "th": "Future Perfect: will have + V.3 (จะทำเสร็จก่อนเส้นตายในอนาคต — by / in)"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Future in the Past (Prediction/Promise)"
+      ],
+      "explanation": {
+        "zh-TW": "在過去轉述動詞 `He promised` 之後，將原來的承諾 `I will send...` 往過去退一格變成 `would send`，屬於 `would + V` 表示過去視角的承諾／預測／主動答應！",
+        "zh-CN": "在过去转述动词 `He promised` 之后，将原来的承诺 `I will send...` 往过去退一格变成 `would send`，属于 `would + V` 表示过去视角的承诺／预测／主动答应！",
+        "en": "After past reporting verb \"promised\", original \"will send\" backshifts to \"would send\"—a past promise/volunteered action.",
+        "ja": "過去動詞 promised の後ろで will send が would send に時制の一致をした「過去の約束」の用法です。",
+        "th": "หลังกริยาบอกเล่าในอดีต (promised) คำสัญญา will send เปลี่ยนเป็น would send เพื่อบอกสัญญาจากมุมมองอดีต"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去未來式 · would 表過去承諾與轉述",
+        "zh-CN": "过去将来时 · would 表过去承诺与转述",
+        "en": "Future in the Past · would (promise/report)",
+        "ja": "過去未来・would（約束・予測）",
+        "th": "Future in the Past · would (คำสัญญา/คาดการณ์)"
+      },
+      "tip": {
+        "zh-TW": "就像現在看未來用 will，站在過去看未來（promised / knew / thought / said）就退格用 would！",
+        "zh-CN": "就像现在看未来用 will，站在过去看未来（promised / knew / thought / said）就退格用 would！",
+        "en": "Now → will; Past viewpoint (knew/promised/thought) → would.",
+        "ja": "現在から未来＝will、過去から未来＝would！",
+        "th": "ปัจจุบันมองอนาคต = will; อดีตมองอนาคต = would"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Unit 12 Table"
+    },
+    {
+      "id": "sf-m8-03",
+      "moduleSlug": "future-in-the-past",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "I wondered how she ______ when she heard the unexpected news.",
+      "options": [
+        {
+          "value": "would be reacted",
+          "label": "would be reacted"
+        },
+        {
+          "value": "will react",
+          "label": "will react"
+        },
+        {
+          "value": "was reacted",
+          "label": "was reacted"
+        },
+        {
+          "value": "would react",
+          "label": "would react"
+        }
+      ],
+      "acceptedAnswers": [
+        "would react"
+      ],
+      "explanation": {
+        "zh-TW": "直接狙擊課本 Unit 12 練習第 3 題的紅筆錯題！① 主要子句是過去式 `I wondered`，從屬子句必須用過去未來式 `would`（不能用 `will`）；② **`react`（反應）是不及物動詞，不能用被動語態**，所以是主動 `would react`，絕不可寫 `would be reacted`！",
+        "zh-CN": "直接狙击课本 Unit 12 练习第 3 题的红笔错题！① 主句是过去式 `I wondered`，从句必须用过去将来时 `would`（不能用 `will`）；② **`react`（反应）是不及物动词，不能用被动语态**，所以是主动 `would react`，绝不可写 `would be reacted`！",
+        "en": "Directly fixes Unit 12 Ex.1 Q3! (1) Past \"wondered\" requires \"would\" (not \"will\"); (2) \"react\" is an intransitive active verb—NEVER passive (\"would be reacted\" is wrong)!",
+        "ja": "Unit 12 演習3番の重要ポイント！①wondered が過去形なので would ②react（反応する）は自動詞なので受動態（would be reacted）にはできず能動の would react！",
+        "th": "แก้จุดผิดจาก Unit 12 ข้อ 3! 1) wondered เป็นอดีตจึงใช้ would; 2) react เป็นอกรรมกริยาใช้รูปถูกกระทำไม่ได้ ต้องใช้ would react เท่านั้น!"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去未來式 + 不及物主動陷阱 · would react",
+        "zh-CN": "过去将来时 + 不及物主动陷阱 · would react",
+        "en": "Future in the Past + active intransitive · would react",
+        "ja": "過去未来＋自動詞トラップ・would react",
+        "th": "Future in the Past + กริยาไม่ต้องมีกรรม · would react"
+      },
+      "tip": {
+        "zh-TW": "記住：react / happen / arrive / appear 都是不及物動詞，絕不加 `be + p.p.`！",
+        "zh-CN": "记住：react / happen / arrive / appear 都是不及物动词，绝不加 `be + p.p.`！",
+        "en": "Intransitive verbs (react, happen, arrive) can NEVER be passive.",
+        "ja": "自動詞（react / happen / arrive）は受動態にしない！",
+        "th": "กริยาอกรรม (react, happen, arrive) ห้ามทำเป็น Passive เด็ดขาด"
+      },
+      "difficulty": 3,
+      "sortOrder": 3,
+      "sourceTag": "Unit 12 Ex.1 Q3"
+    },
+    {
+      "id": "sf-m8-04",
+      "moduleSlug": "future-in-the-past",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "We ______ buy a new sofa last weekend, but we decided to repair the old one instead.",
+      "options": [
+        {
+          "value": "would",
+          "label": "would"
+        },
+        {
+          "value": "were going to",
+          "label": "were going to"
+        },
+        {
+          "value": "are going to",
+          "label": "are going to"
+        },
+        {
+          "value": "were going",
+          "label": "were going"
+        }
+      ],
+      "acceptedAnswers": [
+        "were going to"
+      ],
+      "explanation": {
+        "zh-TW": "表達上週末「原本計畫好要買新沙發，但最後改變心意」，強調過去的既定計畫／意圖，必須用 `were going to`（`would` 不能單獨用來表示未實現的過去計畫，`are going to` 時態錯位，`were going` 少了 `to`）。",
+        "zh-CN": "表达上周末“原本计划好要买新沙发，但最后改变心意”，强调过去的既定计划／意图，必须用 `were going to`（`would` 不能单独用来表示未实现的过去计划，`are going to` 时态错位，`were going` 少了 `to`）。",
+        "en": "An unfulfilled past plan (\"last weekend, but we decided...\") requires \"were going to\" (never standalone \"would\" for an unfulfilled plan, and don't omit \"to\").",
+        "ja": "「先週末買うつもりだったが変更した」という過去の計画には were going to を使います（would 単独は不可）。",
+        "th": "แผนเดิมในอดีตที่เปลี่ยนใจภายหลังใช้ were going to (ไม่ใช้ would ลำพัง และห้ามลืม to)"
+      },
+      "grammarPoint": {
+        "zh-TW": "未實現的過去計畫 · were going to",
+        "zh-CN": "未实现的过去计划 · were going to",
+        "en": "Unfulfilled past plan · were going to",
+        "ja": "実現しなかった過去計画・were going to",
+        "th": "แผนในอดีตที่ไม่ได้ทำ · were going to"
+      },
+      "tip": {
+        "zh-TW": "「原本要……但沒做」一律用 `was/were going to + 原形動詞`，不要用 `would`！",
+        "zh-CN": "“原本要……但没做”一律用 `was/were going to + 原形动词`，不要用 `would`！",
+        "en": "Unfulfilled past plan = ALWAYS was/were going to (not would).",
+        "ja": "未実行の過去予定＝常に was/were going to！",
+        "th": "แผนที่ตั้งใจจะทำแต่ไม่ได้ทำ = was/were going to เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "Unit 12 Expansion"
+    },
+    {
+      "id": "sf-m8-05",
+      "moduleSlug": "future-in-the-past",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "I knew you ______ help me with the presentation as soon as I asked!",
+      "options": [
+        {
+          "value": "would",
+          "label": "would"
+        },
+        {
+          "value": "will",
+          "label": "will"
+        },
+        {
+          "value": "were going to be",
+          "label": "were going to be"
+        },
+        {
+          "value": "are going to",
+          "label": "are going to"
+        }
+      ],
+      "acceptedAnswers": [
+        "would"
+      ],
+      "explanation": {
+        "zh-TW": "課本 Unit 12 經典結構！在過去認知動詞 `I knew` 後面表達「我當時就知道你會願意幫我（預測／意願）」，用 `would + 原形動詞`（`I knew you would help`）。",
+        "zh-CN": "课本 Unit 12 经典结构！在过去认知动词 `I knew` 后面表达“我当时就知道你会愿意帮我（预测／意愿）”，用 `would + 原形动词`（`I knew you would help`）。",
+        "en": "After past \"I knew\", predicting someone's willingness/action uses \"would\" + base verb: \"I knew you would help\".",
+        "ja": "過去動詞 I knew の後で相手の協力や未来を予測していた場合は would を使います。",
+        "th": "หลัง I knew ในอดีต การคาดการณ์ว่าอีกฝ่ายจะช่วยใช้ would + กริยาช่อง 1"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去預測與意願 · I knew you would...",
+        "zh-CN": "过去预测与意愿 · I knew you would...",
+        "en": "Past expectation · I knew you would...",
+        "ja": "過去の確信・I knew you would...",
+        "th": "ความมั่นใจในอดีต · I knew you would..."
+      },
+      "tip": {
+        "zh-TW": "口語超高頻句型：`I knew you would...!` / `I told you it would...!`",
+        "zh-CN": "口语超高频句型：`I knew you would...!` / `I told you it would...!`",
+        "en": "High-frequency spoken frames: \"I knew you would...\" / \"I thought it would...\"",
+        "ja": "定番口語表現：I knew you would... / I told you it would...！",
+        "th": "รูปประโยคพูดบ่อย: I knew you would... / I thought it would..."
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Unit 12 Table"
+    },
+    {
+      "id": "sf-m8-06",
+      "moduleSlug": "future-in-the-past",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Look at how dark the sky got! Earlier today, we could tell it ______ rain at any minute.",
+      "options": [
+        {
+          "value": "is going to",
+          "label": "is going to"
+        },
+        {
+          "value": "would be",
+          "label": "would be"
+        },
+        {
+          "value": "was going to",
+          "label": "was going to"
+        },
+        {
+          "value": "will",
+          "label": "will"
+        }
+      ],
+      "acceptedAnswers": [
+        "was going to"
+      ],
+      "explanation": {
+        "zh-TW": "把 Unit 8「眼前證據用 `be going to`」整個移到過去時間點（`Earlier today, we could tell`）：當時看到天色驟暗的證據，知道馬上要下雨，就用過去未來式 `was going to`！",
+        "zh-CN": "把 Unit 8“眼前证据用 `be going to`”整个移到过去时间点（`Earlier today, we could tell`）：当时看到天色骤暗的证据，知道马上要下雨，就用过去将来时 `was going to`！",
+        "en": "This shifts Unit 8's \"evidence-based be going to\" into the past (\"Earlier today, we could tell\"): \"was going to rain\"!",
+        "ja": "Unit 8 の「目の前の根拠＝be going to」を過去視点に移した形！Earlier today, we could tell → was going to rain！",
+        "th": "คือการย้ายหลัก \"หลักฐานตรงหน้า = be going to\" จาก Unit 8 มาไว้ในอดีต (Earlier today, we could tell) จึงใช้ was going to rain!"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去的眼前證據預測 · was going to",
+        "zh-CN": "过去的眼前证据预测 · was going to",
+        "en": "Past evidence-based prediction · was going to",
+        "ja": "過去時点の根拠ある予測・was going to",
+        "th": "การคาดการณ์จากหลักฐานในอดีต · was going to"
+      },
+      "tip": {
+        "zh-TW": "超好記對應：現在看到烏雲 `is going to rain` → 過去當時看到烏雲 `was going to rain`！",
+        "zh-CN": "超好记对应：现在看到乌云 `is going to rain` → 过去当时看到乌云 `was going to rain`！",
+        "en": "Present evidence: is going to rain → Past evidence: was going to rain.",
+        "ja": "今の証拠＝is going to、過去の証拠＝was going to！",
+        "th": "หลักฐานตอนนี้ = is going to; หลักฐานตอนนั้น = was going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Unit 12 + Unit 8 Link"
+    },
+    {
+      "id": "sf-m8-07",
+      "moduleSlug": "future-in-the-past",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "She told me last month that she ______ start her own bakery, and she just signed the lease yesterday!",
+      "options": [
+        {
+          "value": "is going to",
+          "label": "is going to"
+        },
+        {
+          "value": "would to",
+          "label": "would to"
+        },
+        {
+          "value": "will",
+          "label": "will"
+        },
+        {
+          "value": "was going to",
+          "label": "was going to"
+        }
+      ],
+      "acceptedAnswers": [
+        "was going to"
+      ],
+      "explanation": {
+        "zh-TW": "她上個月告訴我（`told me last month`）她打算開烘焙坊（事先已有的計畫），站在過去轉述她的計畫就是 `was going to`（`would to` 多了 `to`，`is going to / will` 沒有配合過去動詞 `told`）。",
+        "zh-CN": "她上个月告诉我（`told me last month`）她打算开烘焙坊（事先已有的计划），站在过去转述她的计划就是 `was going to`（`would to` 多了 `to`，`is going to / will` 没有配合过去动词 `told`）。",
+        "en": "Reporting her prior plan from last month (\"told me last month\") backshifts \"am going to\" to \"was going to\". (\"would to\" is ungrammatical.)",
+        "ja": "先月彼女が語っていた計画（am going to）を過去形で伝えるので was going to にします。",
+        "th": "เล่าต่อแผนที่เธอบอกเมื่อเดือนก่อน (told me last month) เปลี่ยนจาก is going to เป็น was going to"
+      },
+      "grammarPoint": {
+        "zh-TW": "轉述過去的計畫 · told me ... was going to",
+        "zh-CN": "转述过去的计划 · told me ... was going to",
+        "en": "Reported past plan · was going to",
+        "ja": "過去の計画の伝聞・was going to",
+        "th": "เล่าต่อแผนในอดีต · was going to"
+      },
+      "tip": {
+        "zh-TW": "記住：原話是 `I'm going to...` → 過去轉述變 `she was going to...`；原話是 `I'll...` → 過去轉述變 `she would...`！",
+        "zh-CN": "记住：原话是 `I'm going to...` → 过去转述变 `she was going to...`；原话是 `I'll...` → 过去转述变 `she would...`！",
+        "en": "Backshift mirror: am/is/are going to → was/were going to; will → would.",
+        "ja": "時制の一致：be going to → was/were going to、will → would！",
+        "th": "การผันเวลา: am/is/are going to → was/were going to; will → would"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Unit 12 Expansion"
+    },
+    {
+      "id": "sf-m8-08",
+      "moduleSlug": "future-in-the-past",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "I ______ (be going to / tell) you the secret yesterday, but you left before I got the chance.",
+      "options": [],
+      "acceptedAnswers": [
+        "was going to tell"
+      ],
+      "explanation": {
+        "zh-TW": "過去原本打算告訴你卻沒機會講（`yesterday, but you left`），主詞 `I` 配單數過去式 `was going to tell`。",
+        "zh-CN": "过去原本打算告诉你却没机会讲（`yesterday, but you left`），主语 `I` 配单数过去式 `was going to tell`。",
+        "en": "Unfulfilled past intention with subject \"I\" → \"was going to tell\".",
+        "ja": "主語が I で「昨日話すつもりだったのに」という過去の意図なので was going to tell を入れます。",
+        "th": "ความตั้งใจในอดีตที่ไม่ได้ทำกับประธาน I ใช้ was going to tell"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去未來式填空 · was going to tell",
+        "zh-CN": "过去将来时填空 · was going to tell",
+        "en": "Fill-in · was going to tell",
+        "ja": "穴埋め・was going to tell",
+        "th": "เติมคำ · was going to tell"
+      },
+      "tip": {
+        "zh-TW": "I / he / she / it 用 was going to；you / we / they 用 were going to！",
+        "zh-CN": "I / he / she / it 用 was going to；you / we / they 用 were going to！",
+        "en": "I/he/she/it → was going to; you/we/they → were going to.",
+        "ja": "I/he/she/it＝was going to、you/we/they＝were going to。",
+        "th": "I/he/she/it ใช้ was going to; you/we/they ใช้ were going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Unit 12 Ex.1"
+    },
+    {
+      "id": "sf-m8-09",
+      "moduleSlug": "future-in-the-past",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "Mark assured everyone that the repairs ______ (not / take) longer than two days.",
+      "options": [],
+      "acceptedAnswers": [
+        "wouldn't take",
+        "would not take"
+      ],
+      "explanation": {
+        "zh-TW": "主要子句是過去式 `Mark assured everyone`（保證），從屬子句把 `won't take` 退格為過去未來式否定：`wouldn't take` 或 `would not take`。",
+        "zh-CN": "主句是过去时 `Mark assured everyone`（保证），从句把 `won't take` 退格为过去将来时否定：`wouldn't take` 或 `would not take`。",
+        "en": "After past \"assured\", negative future \"won't take\" shifts to \"wouldn't take\" / \"would not take\".",
+        "ja": "過去形 assured の後ろで won't take が時制の一致を起こし wouldn't take（would not take）になります。",
+        "th": "หลัง assured ในอดีต ปฏิเสธของ will (won't take) ผันเป็น wouldn't take หรือ would not take"
+      },
+      "grammarPoint": {
+        "zh-TW": "過去未來式否定 · wouldn't + V",
+        "zh-CN": "过去将来时否定 · wouldn't + V",
+        "en": "Negative Future in the Past · wouldn't + V",
+        "ja": "過去未来否定・wouldn't + V",
+        "th": "ปฏิเสธ Future in the Past · wouldn't + V.1"
+      },
+      "tip": {
+        "zh-TW": "won't 的過去對應就是 wouldn't，後面一樣接原形動詞！",
+        "zh-CN": "won't 的过去对应就是 wouldn't，后面一样接原形动词！",
+        "en": "won't → wouldn't + base verb.",
+        "ja": "won't の過去形は wouldn't ＋ 原形！",
+        "th": "รูปอดีตของ won't คือ wouldn't + กริยาช่อง 1"
+      },
+      "difficulty": 2,
+      "sortOrder": 9,
+      "sourceTag": "Unit 12 Expansion"
+    },
+    {
+      "id": "sf-m8-10",
+      "moduleSlug": "future-in-the-past",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在時態、結構或拼字上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在时态、结构或拼写上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a tense, structure, or verb-form error. Choose the completely correct revision:",
+        "ja": "次の文には時制・構造・動詞の形に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องกาล โครงสร้าง หรือรูปกริยา จงเลือกประโยคที่แก้ไขถูกต้องสมบูรณ์:"
+      },
+      "contextSentence": "❌ I wondered how she would be reacted when she saw the surprise.",
+      "options": [
+        {
+          "value": "I wondered how she will react when she saw the surprise.",
+          "label": "I wondered how she will react when she saw the surprise."
+        },
+        {
+          "value": "I wondered how she would react when she saw the surprise.",
+          "label": "I wondered how she would react when she saw the surprise."
+        },
+        {
+          "value": "I wondered how would she react when she saw the surprise.",
+          "label": "I wondered how would she react when she saw the surprise."
+        },
+        {
+          "value": "I wondered how she was reacted when she saw the surprise.",
+          "label": "I wondered how she was reacted when she saw the surprise."
+        }
+      ],
+      "acceptedAnswers": [
+        "I wondered how she would react when she saw the surprise."
+      ],
+      "explanation": {
+        "zh-TW": "一次排掉三個大雷！① `react` 是不及物動詞，絕不寫被動 `would be reacted`；② 配合過去式 `wondered` 用 `would` 不用 `will`；③ 名詞子句（間接問句）用直述語序 `how she would react`，絕不倒裝成 `how would she react`！",
+        "zh-CN": "一次排掉三个大雷！① `react` 是不及物动词，绝不写被动 `would be reacted`；② 配合过去时 `wondered` 用 `would` 不用 `will`；③ 宾语从句（间接问句）用陈述语序 `how she would react`，绝不倒装成 `how would she react`！",
+        "en": "Fixes 3 traps at once: (1) active \"react\" (never passive \"be reacted\"); (2) past \"would\" (matching \"wondered\"); (3) indirect question word order \"how she would react\" (no inversion)!",
+        "ja": "3つの罠を一掃！①reactは能動 ②wonderedに合わせてwould ③間接疑問文は平叙文語順（how she would react）！",
+        "th": "แก้ 3 กับดักรวดเดียว: 1) react ใช้รูปกระทำเอง 2) ใช้ would ตาม wondered 3) คำถามซ้อนไม่สลับประธานกริยา (how she would react)"
+      },
+      "grammarPoint": {
+        "zh-TW": "錯句診斷 · 不及物主動 + 間接問句語序",
+        "zh-CN": "错句诊断 · 不及物主动 + 间接问句语序",
+        "en": "Error fix · Active verb + indirect question order",
+        "ja": "誤文訂正・自動詞能動＋間接疑問語順",
+        "th": "แก้ประโยคผิด · กริยาอกรรม + ลำดับคำถามซ้อน"
+      },
+      "tip": {
+        "zh-TW": "`I wondered how + 主詞 + would + 原形動詞` — 切記不要倒裝，也不要誤加 `be -ed`！",
+        "zh-CN": "`I wondered how + 主语 + would + 原形动词` — 切记不要倒装，也不要误加 `be -ed`！",
+        "en": "I wondered how + S + would + base verb (no inversion, no passive).",
+        "ja": "I wondered how ＋ S ＋ would ＋ 原形（倒置・受動態ともにNG！）。",
+        "th": "I wondered how + ประธาน + would + V.1 (ไม่สลับที่และไม่ใส่ passive)"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Unit 12 Ex.1 Q3"
+    },
+    {
+      "id": "sf-m8-11",
+      "moduleSlug": "future-in-the-past",
+      "type": "clause_order",
+      "prompt": {
+        "zh-TW": "請點選下方詞塊，拼出「他們原本計畫去年夏天要買一棟房子，但價格漲太高了。」（注意剔除干擾詞塊）：",
+        "zh-CN": "请点击下方词块，拼出“他们原本计划去年夏天要买一栋房子，但价格涨太高了。”（注意剔除干扰词块）：",
+        "en": "Arrange the blocks to form: \"They were going to buy a house last summer, but prices rose too high.\" (ignore decoy blocks):",
+        "ja": "下のブロックを並べ替えて「彼らは去年の夏に家を買うつもりでしたが、価格が上がりすぎました。」という文を作ってください（ダミー語句に注意）：",
+        "th": "เรียงบล็อกให้เป็นประโยค \"พวกเขาตั้งใจจะซื้อบ้านเมื่อฤดูร้อนที่แล้ว แต่ราคาสูงขึ้นเกินไป\" (ระวังตัวลวง):"
+      },
+      "contextSentence": {
+        "zh-TW": "情境：描述去年夏天原本打算執行卻因故放棄的計畫。",
+        "zh-CN": "场景：描述去年夏天原本打算执行却因故放弃的计划。",
+        "en": "Context: Describing a past plan from last summer that was cancelled.",
+        "ja": "場面：去年の夏に予定していたが中止になった計画を説明する。",
+        "th": "สถานการณ์: เล่าแผนการซื้อบ้านเมื่อฤดูร้อนที่แล้วที่ต้องยกเลิก"
+      },
+      "options": [
+        {
+          "value": "they",
+          "label": "they"
+        },
+        {
+          "value": "buy a house",
+          "label": "buy a house"
+        },
+        {
+          "value": "were going to",
+          "label": "were going to"
+        },
+        {
+          "value": "last summer,",
+          "label": "last summer,"
+        },
+        {
+          "value": "but prices rose too high.",
+          "label": "but prices rose too high."
+        },
+        {
+          "value": "are going to",
+          "label": "are going to"
+        },
+        {
+          "value": "would",
+          "label": "would"
+        }
+      ],
+      "acceptedAnswers": [
+        "They were going to buy a house last summer, but prices rose too high."
+      ],
+      "explanation": {
+        "zh-TW": "表達未實現的過去計畫用 `They were going to buy`（剔除現在式 `are going to` 與不能表未實現計畫的 `would`），並以 `, but` 連接轉折結果。",
+        "zh-CN": "表达未实现的过去计划用 `They were going to buy`（剔除现在时 `are going to` 与不能表未实现计划的 `would`），并以 `, but` 连接转折结果。",
+        "en": "Use \"were going to buy\" for an unfulfilled past plan (excluding \"are going to\" and \"would\"), joined by \", but\".",
+        "ja": "未実現の過去計画には were going to buy を使い、are going to と would を除外します。",
+        "th": "แผนเดิมในอดีตที่ไม่ได้ทำใช้ were going to buy (ตัด are going to และ would ออก)"
+      },
+      "grammarPoint": {
+        "zh-TW": "語序拼裝 · were going to + , but",
+        "zh-CN": "语序拼装 · were going to + , but",
+        "en": "Word order · were going to + , but",
+        "ja": "語順並べ替え・were going to＋but",
+        "th": "เรียงประโยค · were going to + , but"
+      },
+      "tip": {
+        "zh-TW": "複數主詞 They 記得配 `were going to`！",
+        "zh-CN": "复数主语 They 记得配 `were going to`！",
+        "en": "Plural \"they\" takes \"were going to\".",
+        "ja": "複数主語 they には were going to！",
+        "th": "ประธานพหูพจน์ they ใช้ were going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 11,
+      "sourceTag": "Unit 12 Expansion"
+    },
+    {
+      "id": "sf-m8-12",
+      "moduleSlug": "future-in-the-past",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請寫出完整英文句子，表達「我知道他會準時抵達。」（使用 I knew / he / arrive on time）：",
+        "zh-CN": "请写出完整英文句子，表达“我知道他会准时抵达。”（使用 I knew / he / arrive on time）：",
+        "en": "Write a complete sentence using Future in the Past: \"I knew he would arrive on time.\"",
+        "ja": "「彼が時間通りに着くと分かっていました。」という意味の英文を書いてください（I knew / he / arrive on time）：",
+        "th": "เขียนประโยคภาษาอังกฤษว่า \"ฉันรู้อยู่แล้วว่าเขาจะมาถึงตรงเวลา\" (ใช้ I knew / he / arrive on time):"
+      },
+      "contextSentence": "Prompt: I knew / he / arrive on time",
+      "options": [],
+      "acceptedAnswers": [
+        "I knew he would arrive on time.",
+        "I knew that he would arrive on time.",
+        "I knew he'd arrive on time.",
+        "I knew that he'd arrive on time."
+      ],
+      "explanation": {
+        "zh-TW": "在過去式 `I knew` 之後用過去未來式 `would arrive`（可選加 `that` 或縮寫 `he'd`），絕不可在過去時態主幹後寫 `will arrive`！",
+        "zh-CN": "在过去时 `I knew` 之后用过去将来时 `would arrive`（可选加 `that` 或缩写 `he'd`），绝不可在过去时态主干后写 `will arrive`！",
+        "en": "Match past \"I knew\" with Future in the Past \"would arrive\" (\"that\" is optional, and \"he'd\" is also accepted).",
+        "ja": "過去形 I knew に時制を合わせて would arrive にします（that や短縮形 he'd も可）。",
+        "th": "ผันตาม I knew ในอดีตเป็น would arrive (ใส่ that หรือย่อเป็น he'd ก็ได้)"
+      },
+      "grammarPoint": {
+        "zh-TW": "造句實戰 · I knew ... would + V",
+        "zh-CN": "造句实战 · I knew ... would + V",
+        "en": "Writing · I knew ... would + V",
+        "ja": "英作文・I knew ... would + V",
+        "th": "การเขียน · I knew ... would + V.1"
+      },
+      "tip": {
+        "zh-TW": "主幹過去式（knew / said / thought / promised）→ 後面 will 一律退一格成 would！",
+        "zh-CN": "主干过去式（knew / said / thought / promised）→ 后面 will 一律退一格成 would！",
+        "en": "Past main verb (knew/said/thought) → backshift will to would!",
+        "ja": "主節が過去形なら will → would に時制の一致！",
+        "th": "ประโยคหลักเป็นอดีต (knew/said/thought) → ผัน will เป็น would เสมอ"
+      },
+      "difficulty": 2,
+      "sortOrder": 12,
+      "sourceTag": "Unit 12 Writing"
+    },
+    {
+      "id": "sf-m9-01",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "By the time we land in Tokyo tonight, we ______ for more than twelve hours.",
+      "options": [
+        {
+          "value": "will be flying",
+          "label": "will be flying"
+        },
+        {
+          "value": "are flying",
+          "label": "are flying"
+        },
+        {
+          "value": "will have been flying",
+          "label": "will have been flying"
+        },
+        {
+          "value": "would fly",
+          "label": "would fly"
+        }
+      ],
+      "acceptedAnswers": [
+        "will have been flying"
+      ],
+      "explanation": {
+        "zh-TW": "高階盲測！句首 `By the time we land`（今晚降落前截止）+ 持續時長 `for more than twelve hours`，強調截至未來某刻已累計飛行超過 12 小時，必須用未來完成進行式 `will have been flying`（而非僅表當下進行的 `will be flying`）！",
+        "zh-CN": "高阶盲测！句首 `By the time we land`（今晚降落前截止）+ 持续时长 `for more than twelve hours`，强调截至未来某刻已累计飞行超过 12 小时，必须用将来完成进行时 `will have been flying`（而非仅表当下进行的 `will be flying`）！",
+        "en": "\"By the time we land\" (future deadline) + duration (\"for more than twelve hours\") calls for Future Perfect Continuous: \"will have been flying\".",
+        "ja": "「着陸する頃には（By the time）」＋「12時間以上（期間）」なので未来完了進行形 will have been flying が正解です！",
+        "th": "\"By the time we land\" (จุดจบในอนาคต) + ระยะเวลา (for more than twelve hours) ต้องใช้ will have been flying"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · By the time + 時長（未來完成進行）",
+        "zh-CN": "全景盲测 · By the time + 时长（将来完成进行）",
+        "en": "Panorama · By the time + duration",
+        "ja": "全景テスト・未来完了進行形",
+        "th": "รวมอนาคตกาล · By the time + ระยะเวลา"
+      },
+      "tip": {
+        "zh-TW": "同時看到 `By the time` + `for + 一段時間` → `will have been + V-ing`；只有 `By` 沒有時長 → `will have + p.p.`！",
+        "zh-CN": "同时看到 `By the time` + `for + 一段时间` → `will have been + V-ing`；只有 `By` 没有时长 → `will have + p.p.`！",
+        "en": "By + for duration → will have been V-ing; By + completion → will have p.p.",
+        "ja": "By＋期間＝will have been V-ing、By＋完了＝will have p.p.！",
+        "th": "By + ระยะเวลา = will have been V-ing; By + เสร็จสิ้น = will have V.3"
+      },
+      "difficulty": 4,
+      "sortOrder": 1,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-02",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "A: \"Oh no, I forgot to bring my wallet!\"  B: \"Don't worry, I ______ for lunch today.\"",
+      "options": [
+        {
+          "value": "will pay",
+          "label": "will pay"
+        },
+        {
+          "value": "will be paying",
+          "label": "will be paying"
+        },
+        {
+          "value": "am going to pay",
+          "label": "am going to pay"
+        },
+        {
+          "value": "will have paid",
+          "label": "will have paid"
+        }
+      ],
+      "acceptedAnswers": [
+        "will pay"
+      ],
+      "explanation": {
+        "zh-TW": "把 Unit 8 和 Unit 9 混在一起盲測！B 是剛聽到 A 忘帶錢包「當下立刻主動幫忙」，千萬別過度使用複雜時態，直接用最道地的 `will pay`（或 `'ll pay`）！",
+        "zh-CN": "把 Unit 8 和 Unit 9 混在一起盲测！B 是刚听到 A 忘带钱包“当下立刻主动帮忙”，千万别过度使用复杂时态，直接用最地道的 `will pay`（或 `'ll pay`）！",
+        "en": "Mixed blind test! B offers help on the spot right after hearing the problem → Simple Future \"will pay\", not Continuous or Perfect.",
+        "ja": "Unit 8とUnit 9のミックス！その場の申し出なのでシンプルに will pay が最も自然です。",
+        "th": "แบบทดสอบผสม! B เสนอตัวช่วยทันทีที่ได้ยินปัญหา จึงใช้ Simple Future ธรรมดา: will pay"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 即時主動幫忙用 will",
+        "zh-CN": "全景盲测 · 即时主动帮忙用 will",
+        "en": "Panorama · Instant offer → will",
+        "ja": "全景テスト・その場の申し出は will",
+        "th": "รวมอนาคตกาล · เสนอช่วยทันทีใช้ will"
+      },
+      "tip": {
+        "zh-TW": "學了進階未來式後，別忘了「當下臨時決定／主動幫忙」依舊用最俐落的 `will + V`！",
+        "zh-CN": "学了进阶将来时后，别忘了“当下临时决定／主动帮忙”依旧用最利落的 `will + V`！",
+        "en": "Don't overcomplicate instant offers—Simple \"will + V\" is still king!",
+        "ja": "その場の申し出は基本の will＋原形が一番自然！",
+        "th": "เสนอตัวช่วยทันทีใช้ will + V.1 เหมือนเดิม ไม่ต้องทำให้ซับซ้อน"
+      },
+      "difficulty": 2,
+      "sortOrder": 2,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-03",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Look at that toddler reaching for the hot mug! He ______ spill coffee all over himself!",
+      "options": [
+        {
+          "value": "will be",
+          "label": "will be"
+        },
+        {
+          "value": "will have",
+          "label": "will have"
+        },
+        {
+          "value": "was going to",
+          "label": "was going to"
+        },
+        {
+          "value": "is going to",
+          "label": "is going to"
+        }
+      ],
+      "acceptedAnswers": [
+        "is going to"
+      ],
+      "explanation": {
+        "zh-TW": "現在當下的緊急眼前證據（`Look at that toddler...`），馬上就要發生 → `is going to`（`was going to` 是過去視角，與 `Look!` 衝突）。",
+        "zh-CN": "现在当下的紧急眼前证据（`Look at that toddler...`），马上就要发生 → `is going to`（`was going to` 是过去视角，与 `Look!` 冲突）。",
+        "en": "Immediate present evidence (\"Look at that toddler!\") requires present \"is going to\" (not past \"was going to\").",
+        "ja": "今まさに目の前で起きそうな証拠（Look!）なので現在基準の is going to が正解です。",
+        "th": "หลักฐานตรงหน้าในปัจจุบัน (Look at...) ใช้ is going to (ไม่ใช่ was going to ซึ่งเป็นอดีต)"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 現在證據 vs. 過去證據",
+        "zh-CN": "全景盲测 · 现在证据 vs. 过去证据",
+        "en": "Panorama · Present vs. past evidence",
+        "ja": "全景テスト・現在の根拠 vs 過去の根拠",
+        "th": "รวมอนาคตกาล · หลักฐานปัจจุบัน vs อดีต"
+      },
+      "tip": {
+        "zh-TW": "Look!（現在）→ is going to；Earlier we saw...（過去）→ was going to！",
+        "zh-CN": "Look!（现在）→ is going to；Earlier we saw...（过去）→ was going to！",
+        "en": "Look! → is going to; Yesterday we saw → was going to.",
+        "ja": "Look!＝is going to、Yesterday we saw＝was going to！",
+        "th": "Look! = is going to; เมื่อวานเห็น = was going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 3,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-04",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "Hurry up! Our ferry ______ at 7:15 sharp, and we still need to buy tickets.",
+      "options": [
+        {
+          "value": "will be leaving",
+          "label": "will be leaving"
+        },
+        {
+          "value": "leaves",
+          "label": "leaves"
+        },
+        {
+          "value": "will have left",
+          "label": "will have left"
+        },
+        {
+          "value": "was going to leave",
+          "label": "was going to leave"
+        }
+      ],
+      "acceptedAnswers": [
+        "leaves"
+      ],
+      "explanation": {
+        "zh-TW": "渡輪官方發船時刻表（`at 7:15 sharp`），在全部未來表達中，交通工具固定時刻表最精準簡潔的就是**現在簡單式** `leaves`！",
+        "zh-CN": "渡轮官方发船时刻表（`at 7:15 sharp`），在全部将来表达中，交通工具固定时刻表最精准简洁的就是**一般现在时** `leaves`！",
+        "en": "Public transport timetables (\"Our ferry ... at 7:15 sharp\") use Simple Present: \"leaves\".",
+        "ja": "フェリーの公式出発時刻表（at 7:15 sharp）なので現在形 leaves が最も正確です。",
+        "th": "ตารางเวลาเรือสาธารณะ (at 7:15 sharp) ใช้ Simple Present: leaves"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 固定時刻表用現在簡單式",
+        "zh-CN": "全景盲测 · 固定时刻表用一般现在时",
+        "en": "Panorama · Fixed timetable → Simple Present",
+        "ja": "全景テスト・時刻表は現在形",
+        "th": "รวมอนาคตกาล · ตารางเวลาใช้ Simple Present"
+      },
+      "tip": {
+        "zh-TW": "航班、火車、渡輪、電影開場、課表 → Simple Present（別忘第三人稱加 -s）！",
+        "zh-CN": "航班、火车、渡轮、电影开场、课表 → Simple Present（别忘第三人称加 -s）！",
+        "en": "Flights, trains, ferries, movies, classes → Simple Present (+ -s).",
+        "ja": "乗り物・映画・授業の時刻表＝現在形（三単現の-s忘れずに！）。",
+        "th": "เที่ยวบิน รถไฟ เรือ หนัง ชั้นเรียน → Simple Present (เติม -s)"
+      },
+      "difficulty": 2,
+      "sortOrder": 4,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-05",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "This time tomorrow night, we ______ dinner with our old college friends in Osaka.",
+      "options": [
+        {
+          "value": "will have had",
+          "label": "will have had"
+        },
+        {
+          "value": "have",
+          "label": "have"
+        },
+        {
+          "value": "will be having",
+          "label": "will be having"
+        },
+        {
+          "value": "would have",
+          "label": "would have"
+        }
+      ],
+      "acceptedAnswers": [
+        "will be having"
+      ],
+      "explanation": {
+        "zh-TW": "`This time tomorrow night` 指向明天晚上的某個精準時刻，強調屆時「正在享用晚餐」，選未來進行式 `will be having`！",
+        "zh-CN": "`This time tomorrow night` 指向明天晚上的某个精准时刻，强调届时“正在享用晚餐”，选将来进行时 `will be having`！",
+        "en": "\"This time tomorrow night\" spotlights an action in progress at that exact future moment → \"will be having\".",
+        "ja": "「明日の夜今頃」という未来の特定時点で食事中なので未来進行形 will be having！",
+        "th": "\"This time tomorrow night\" เจาะจงเวลาที่กำลังทานอาหารอยู่ในอนาคต จึงใช้ will be having"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 未來特定時刻進行中",
+        "zh-CN": "全景盲测 · 将来特定时刻进行中",
+        "en": "Panorama · In progress at future point",
+        "ja": "全景テスト・未来特定時点の進行",
+        "th": "รวมอนาคตกาล · กำลังทำ ณ จุดหนึ่งในอนาคต"
+      },
+      "tip": {
+        "zh-TW": "注意區分：`This time tomorrow`（正在進行）→ `will be V-ing`；`By tomorrow night`（屆時已完成）→ `will have p.p.`！",
+        "zh-CN": "注意区分：`This time tomorrow`（正在进行）→ `will be V-ing`；`By tomorrow night`（届时已完成）→ `will have p.p.`！",
+        "en": "\"This time tomorrow\" → will be V-ing; \"By tomorrow night\" → will have p.p.",
+        "ja": "This time tomorrow＝will be V-ing、By tomorrow night＝will have p.p.！",
+        "th": "This time tomorrow = will be V-ing; By tomorrow night = will have V.3"
+      },
+      "difficulty": 2,
+      "sortOrder": 5,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-06",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "I ______ resign last month, but then my manager offered me a promotion and a flexible schedule.",
+      "options": [
+        {
+          "value": "was going to",
+          "label": "was going to"
+        },
+        {
+          "value": "will have",
+          "label": "will have"
+        },
+        {
+          "value": "am going to",
+          "label": "am going to"
+        },
+        {
+          "value": "would",
+          "label": "would"
+        }
+      ],
+      "acceptedAnswers": [
+        "was going to"
+      ],
+      "explanation": {
+        "zh-TW": "「上個月原本打算離職，但經理給了升遷」＝過去未實現的計畫，用過去未來式 `was going to`！",
+        "zh-CN": "“上个月原本打算离职，但经理给了升迁”＝过去未实现的计划，用过去将来时 `was going to`！",
+        "en": "A past intention (\"last month\") that changed when the manager offered a promotion → \"was going to\".",
+        "ja": "「先月辞めるつもりだった（でも昇進した）」という未実現の過去予定は was going to！",
+        "th": "แผนเดิมเมื่อเดือนก่อนที่เปลี่ยนใจภายหลังใช้ was going to"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 過去未實現計畫",
+        "zh-CN": "全景盲测 · 过去未实现计划",
+        "en": "Panorama · Unfulfilled past plan",
+        "ja": "全景テスト・未実現の過去予定",
+        "th": "รวมอนาคตกาล · แผนเดิมในอดีตที่เปลี่ยนไป"
+      },
+      "tip": {
+        "zh-TW": "看到 `last month ..., but then ...`（過去本來要…但後來…）→ `was/were going to`！",
+        "zh-CN": "看到 `last month ..., but then ...`（过去本来要…但后来…）→ `was/were going to`！",
+        "en": "Past time + \", but then...\" → was/were going to.",
+        "ja": "過去時点＋but then の転機は was/were going to！",
+        "th": "เวลาอดีต + but then มักคู่กับ was/were going to"
+      },
+      "difficulty": 2,
+      "sortOrder": 6,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-07",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "By the end of this year, the team ______ over two hundred customer interviews.",
+      "options": [
+        {
+          "value": "will be completing",
+          "label": "will be completing"
+        },
+        {
+          "value": "completes",
+          "label": "completes"
+        },
+        {
+          "value": "would complete",
+          "label": "would complete"
+        },
+        {
+          "value": "will have completed",
+          "label": "will have completed"
+        }
+      ],
+      "acceptedAnswers": [
+        "will have completed"
+      ],
+      "explanation": {
+        "zh-TW": "`By the end of this year`（今年年底前）+ 完成數量 `over two hundred customer interviews`，完全命中未來完成式 `will have completed`！",
+        "zh-CN": "`By the end of this year`（今年年底前）+ 完成数量 `over two hundred customer interviews`，完全命中将来完成时 `will have completed`！",
+        "en": "\"By the end of this year\" + completed milestone (\"over 200 interviews\") → Future Perfect \"will have completed\".",
+        "ja": "「今年末までに（By the end of this year）」＋完了件数なので未来完了形 will have completed！",
+        "th": "\"By the end of this year\" + เป้าหมายที่ทำสำเร็จ (over 200 interviews) ใช้ will have completed"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 年底前完成里程碑",
+        "zh-CN": "全景盲测 · 年底前完成里程碑",
+        "en": "Panorama · Future milestone → Future Perfect",
+        "ja": "全景テスト・年末までの達成",
+        "th": "รวมอนาคตกาล · เป้าหมายเสร็จก่อนสิ้นปี"
+      },
+      "tip": {
+        "zh-TW": "`By the end of ...` 幾乎是未來完成式的專屬開場白！",
+        "zh-CN": "`By the end of ...` 几乎是将完成时的专属开场白！",
+        "en": "\"By the end of [future period]\" almost always signals Future Perfect.",
+        "ja": "By the end of〜（未来）を見たら未来完了形を真っ先にチェック！",
+        "th": "เห็น By the end of + อนาคต ให้คิดถึง Future Perfect ทันที"
+      },
+      "difficulty": 2,
+      "sortOrder": 7,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-08",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "single_choice",
+      "prompt": {
+        "zh-TW": "根據語境與時間線索，選出文法最準確的選項：",
+        "zh-CN": "根据语境与时间线索，选出语法最准确的选项：",
+        "en": "Choose the most accurate option based on the context and time clues:",
+        "ja": "文脈と時間のヒントから、文法的に最も正確な選択肢を選んでください：",
+        "th": "เลือกตัวเลือกที่ถูกต้องตามหลักไวยากรณ์มากที่สุดจากบริบทและคำบอกเวลา:"
+      },
+      "contextSentence": "I have already booked the clinic appointment—I ______ the dentist at 3 p.m. on Thursday.",
+      "options": [
+        {
+          "value": "will have seen",
+          "label": "will have seen"
+        },
+        {
+          "value": "am seeing",
+          "label": "am seeing"
+        },
+        {
+          "value": "was going to see",
+          "label": "was going to see"
+        },
+        {
+          "value": "will see maybe",
+          "label": "will see maybe"
+        }
+      ],
+      "acceptedAnswers": [
+        "am seeing"
+      ],
+      "explanation": {
+        "zh-TW": "已經預約好診所（`already booked`）且有明確未來時間（`at 3 p.m. on Thursday`），屬於已敲定的個人固定行程，最自然的是現在進行式 `am seeing`！",
+        "zh-CN": "已经预约好诊所（`already booked`）且有明确将来时间（`at 3 p.m. on Thursday`），属于已敲定的个人固定行程，最自然的是现在进行时 `am seeing`！",
+        "en": "Already booked appointment + exact future time → Present Continuous \"am seeing\" (confirmed personal arrangement).",
+        "ja": "予約済み（already booked）＋ 確定日時なので現在進行形 am seeing が最も自然です！",
+        "th": "จองนัดเรียบร้อยแล้ว + เวลาอนาคตชัดเจน ใช้ Present Continuous: am seeing"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景盲測 · 已預約個人行程用現在進行式",
+        "zh-CN": "全景盲测 · 已预约个人行程用现在进行时",
+        "en": "Panorama · Booked appointment → Present Continuous",
+        "ja": "全景テスト・予約済み予定は現在進行形",
+        "th": "รวมอนาคตกาล · นัดที่จองแล้วใช้ Present Continuous"
+      },
+      "tip": {
+        "zh-TW": "別忘了 `see a dentist/doctor` 表「看診約會」時可以用現在進行式 `am seeing`！",
+        "zh-CN": "别忘了 `see a dentist/doctor` 表“看诊约会”时可以用现在进行时 `am seeing`！",
+        "en": "\"See\" meaning \"meet/have an appointment with\" CAN take Present Continuous.",
+        "ja": "「会う・診察を受ける」意味の see は進行形（am seeing）OK！",
+        "th": "see ที่แปลว่าไปพบหมอ/นัดเจอ ใช้รูปกำลังทำ (am seeing) ได้"
+      },
+      "difficulty": 2,
+      "sortOrder": 8,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-09",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "Call me as soon as your flight ______ (land) in Seoul—I will be waiting near Gate B.",
+      "options": [],
+      "acceptedAnswers": [
+        "lands"
+      ],
+      "explanation": {
+        "zh-TW": "複習 Unit 8「主將從現」與 Unit 9 未來進行式的完美結合！`as soon as` 引導的時間子句內禁用 `will`，須用現在簡單式，且主詞 `your flight` 為單數 → `lands`！",
+        "zh-CN": "复习 Unit 8“主将从现”与 Unit 9 将来进行时的完美结合！`as soon as` 引导的时间从句内禁用 `will`，须用一般现在时，且主语 `your flight` 为单数 → `lands`！",
+        "en": "Combines Unit 8 & Unit 9: never use \"will\" inside an \"as soon as\" time clause—use Simple Present with third-person singular \"-s\": \"lands\".",
+        "ja": "Unit 8と9の融合！as soon as 節の中は未来でも現在形（三単現の -s を付けて lands）！",
+        "th": "รวม Unit 8 และ 9: ในอนุประโยค as soon as ห้ามใช้ will ต้องใช้ Simple Present เติม -s → lands"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景填空 · 時間子句主將從現 + 單數 -s",
+        "zh-CN": "全景填空 · 时间从句主将从现 + 单数 -s",
+        "en": "Panorama fill-in · Time clause + -s",
+        "ja": "全景穴埋め・時条件節の現在形",
+        "th": "เติมคำ · อนุประโยคเวลา + -s"
+      },
+      "tip": {
+        "zh-TW": "主詞 `your flight` 是單數第三人稱，記得加 `-s`！",
+        "zh-CN": "主语 `your flight` 是单数第三人称，记得加 `-s`！",
+        "en": "Singular \"your flight\" → lands (don't forget \"-s\"!).",
+        "ja": "単数主語 your flight なので -s を忘れずに！",
+        "th": "ประธานเอกพจน์ your flight อย่าลืมเติม -s"
+      },
+      "difficulty": 3,
+      "sortOrder": 9,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-10",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "fill_blank",
+      "prompt": {
+        "zh-TW": "請根據語境，在下方填入括號中動詞的正確未來形式：",
+        "zh-CN": "请根据语境，在下方填入括号中动词的正确将来形式：",
+        "en": "Type the correct future verb form for the blank based on the context:",
+        "ja": "文脈に合わせて、空欄に入る正しい未来表現の形を入力してください：",
+        "th": "พิมพ์รูปกริยาอนาคตที่ถูกต้องลงในช่องว่างตามบริบท:"
+      },
+      "contextSentence": "By 9 p.m. tonight, the kids ______ (fall) asleep, so we can finally watch our movie.",
+      "options": [],
+      "acceptedAnswers": [
+        "will have fallen",
+        "'ll have fallen"
+      ],
+      "explanation": {
+        "zh-TW": "`By 9 p.m. tonight`（今晚 9 點前已完成入睡），填未來完成式 `will have fallen`（注意不規則過去分詞 `fall – fell – fallen`！）。",
+        "zh-CN": "`By 9 p.m. tonight`（今晚 9 点前已完成入睡），填将来完成时 `will have fallen`（注意不规则过去分词 `fall – fell – fallen`！）。",
+        "en": "\"By 9 p.m. tonight\" sets a future completion point → Future Perfect \"will have fallen\" (fall – fell – fallen).",
+        "ja": "「今夜9時までには眠っている」という未来完了なので will have fallen（fall の過去分詞は fallen！）。",
+        "th": "\"By 9 p.m. tonight\" เป็นจุดที่เสร็จสิ้นในอนาคต ใช้ will have fallen (fall – fell – fallen)"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景填空 · 未來完成式不規則分詞 fallen",
+        "zh-CN": "全景填空 · 将来完成时不规则分词 fallen",
+        "en": "Panorama fill-in · will have fallen",
+        "ja": "全景穴埋め・will have fallen",
+        "th": "เติมคำ · will have fallen"
+      },
+      "tip": {
+        "zh-TW": "別跟 feel – felt – felt 搞混：fall – fell – fallen！",
+        "zh-CN": "别跟 feel – felt – felt 搞混：fall – fell – fallen！",
+        "en": "Watch out: fall – fell – fallen (vs. feel – felt – felt).",
+        "ja": "fall-fell-fallen と feel-felt-felt を混同しないよう注意！",
+        "th": "ระวังสับสน: fall-fell-fallen ต่างจาก feel-felt-felt"
+      },
+      "difficulty": 3,
+      "sortOrder": 10,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-11",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "error_correction",
+      "prompt": {
+        "zh-TW": "下面這句話在時態、結構或拼字上有錯誤，請選出修改後完全正確的一句：",
+        "zh-CN": "下面这句话在时态、结构或拼写上有错误，请选出修改后完全正确的一句：",
+        "en": "The sentence below contains a tense, structure, or verb-form error. Choose the completely correct revision:",
+        "ja": "次の文には時制・構造・動詞の形に誤りがあります。正しく直した文を選んでください：",
+        "th": "ประโยคด้านล่างมีข้อผิดพลาดเรื่องกาล โครงสร้าง หรือรูปกริยา จงเลือกประโยคที่แก้ไขถูกต้องสมบูรณ์:"
+      },
+      "contextSentence": "❌ She promised she will have finish the draft by Friday evening.",
+      "options": [
+        {
+          "value": "She promised she will have finished the draft by Friday evening.",
+          "label": "She promised she will have finished the draft by Friday evening."
+        },
+        {
+          "value": "She promised she would have finish the draft by Friday evening.",
+          "label": "She promised she would have finish the draft by Friday evening."
+        },
+        {
+          "value": "She promised she would have finished the draft by Friday evening.",
+          "label": "She promised she would have finished the draft by Friday evening."
+        },
+        {
+          "value": "She promised she would be finished the draft by Friday evening.",
+          "label": "She promised she would be finished the draft by Friday evening."
+        }
+      ],
+      "acceptedAnswers": [
+        "She promised she would have finished the draft by Friday evening."
+      ],
+      "explanation": {
+        "zh-TW": "高階雙重診斷！① 主幹是過去式 `She promised`，後面 `will` 應退格為過去未來式 `would`；② `have` 後必須接過去分詞 `finished`（不是原形 `finish`）！合起來正是 `would have finished`！",
+        "zh-CN": "高阶双重诊断！① 主干是过去式 `She promised`，后面 `will` 应退格为过去将来时 `would`；② `have` 后必须接过去分词 `finished`（不是原形 `finish`）！合起来正是 `would have finished`！",
+        "en": "Double fix: (1) past \"promised\" shifts \"will\" to \"would\"; (2) \"have\" requires past participle \"finished\" (not \"finish\") → \"would have finished\"!",
+        "ja": "2つの修正が必要：①promised が過去なので would ②have の後ろは過去分詞 finished → would have finished！",
+        "th": "แก้ 2 จุด: 1) promised เป็นอดีตจึงเปลี่ยน will เป็น would 2) หลัง have ต้องเป็น finished → would have finished!"
+      },
+      "grammarPoint": {
+        "zh-TW": "高階錯句 · 過去未來完成式 would have + p.p.",
+        "zh-CN": "高阶错句 · 过去将来完成时 would have + p.p.",
+        "en": "Advanced error fix · would have + p.p.",
+        "ja": "上級誤文訂正・would have＋過去分詞",
+        "th": "แก้ประโยคขั้นสูง · would have + V.3"
+      },
+      "tip": {
+        "zh-TW": "同時把 Unit 9（have + p.p.）和 Unit 12（past → would）合併運用！",
+        "zh-CN": "同时把 Unit 9（have + p.p.）和 Unit 12（past → would）合并运用！",
+        "en": "Combines Unit 9 (have + p.p.) + Unit 12 (past backshift → would)!",
+        "ja": "Unit 9（have＋過去分詞）と Unit 12（would）の合わせ技！",
+        "th": "ผสานกฎ Unit 9 (have + V.3) และ Unit 12 (อดีต → would)"
+      },
+      "difficulty": 4,
+      "sortOrder": 11,
+      "sourceTag": "Future Panorama"
+    },
+    {
+      "id": "sf-m9-12",
+      "moduleSlug": "future-panorama-blind-mastery",
+      "type": "sentence_combine",
+      "prompt": {
+        "zh-TW": "請寫出完整英文句子，表達「我原本打算搭 8 點的火車，但它提前五分鐘開走了。」（使用 was going to take / the 8:00 train / left five minutes early）：",
+        "zh-CN": "请写出完整英文句子，表达“我原本打算搭 8 点的火车，但它提前五分钟开走了。”（使用 was going to take / the 8:00 train / left five minutes early）：",
+        "en": "Write a complete sentence expressing: \"I was going to take the 8:00 train, but it left five minutes early.\"",
+        "ja": "「8時の電車に乗るつもりでしたが、5分早く出発してしまいました。」という意味の英文を書いてください（was going to take / the 8:00 train / left five minutes early）：",
+        "th": "เขียนประโยคภาษาอังกฤษว่า \"ฉันตั้งใจจะขึ้นรถไฟรอบ 8 โมง แต่มันออกก่อนเวลา 5 นาที\" (ใช้ was going to take / the 8:00 train / left five minutes early):"
+      },
+      "contextSentence": "Prompt: I / be going to take / the 8:00 train / but / it / leave / five minutes early",
+      "options": [],
+      "acceptedAnswers": [
+        "I was going to take the 8:00 train, but it left five minutes early.",
+        "I was going to take the 8 o'clock train, but it left five minutes early.",
+        "I was going to take the 8:00 train, but it left 5 minutes early."
+      ],
+      "explanation": {
+        "zh-TW": "前半句過去未實現計畫用 `I was going to take the 8:00 train`，後半句過去發生的事實用過去簡單式 `it left five minutes early`，並以 `, but` 連接！",
+        "zh-CN": "前半句过去未实现计划用 `I was going to take the 8:00 train`，后半句过去发生的事实用一般过去时 `it left five minutes early`，并以 `, but` 连接！",
+        "en": "Combine unfulfilled past plan (\"I was going to take...\") with Simple Past result (\", but it left five minutes early.\").",
+        "ja": "前半の未実現予定（I was going to take...）と後半の過去事実（, but it left...）を自然につなぎます。",
+        "th": "เชื่อมแผนเดิมในอดีต (I was going to take...) กับผลที่เกิดขึ้นจริง (, but it left five minutes early.)"
+      },
+      "grammarPoint": {
+        "zh-TW": "全景寫作 · 過去未來式 + 過去簡單式",
+        "zh-CN": "全景写作 · 过去将来时 + 一般过去时",
+        "en": "Panorama writing · Future in the Past + Simple Past",
+        "ja": "全景英作文・過去未来＋過去形",
+        "th": "การเขียนรวม · Future in the Past + Simple Past"
+      },
+      "tip": {
+        "zh-TW": "別忘了 leave 的過去式是 `left`，且兩個獨立子句中間要加逗號 `, but`！",
+        "zh-CN": "别忘了 leave 的过去式是 `left`，且两个独立主句中间要加逗号 `, but`！",
+        "en": "leave → left, and place a comma before \"but\" joining two independent clauses!",
+        "ja": "leave→left と、独立節2つをつなぐ「, but」のカンマを確認！",
+        "th": "leave → left และใส่จุลภาคหน้า but เมื่อเชื่อมสองประโยคหลัก"
+      },
+      "difficulty": 3,
+      "sortOrder": 12,
+      "sourceTag": "Future Panorama"
     }
   ],
   "category": "grammar"
