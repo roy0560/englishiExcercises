@@ -25,7 +25,12 @@ let sharedAudioEl: HTMLAudioElement | null = null;
 let sharedAudioSrc = '';
 
 function getSharedAudio(audioFile: string): HTMLAudioElement {
-  const url = `/api/listening/audio/${encodeURIComponent(audioFile)}`;
+  const encodedPath = audioFile
+    .split('/')
+    .filter(Boolean)
+    .map((seg) => encodeURIComponent(seg))
+    .join('/');
+  const url = `/api/listening/audio/${encodedPath}`;
   if (!sharedAudioEl) {
     sharedAudioEl = new Audio();
     sharedAudioEl.preload = 'auto';

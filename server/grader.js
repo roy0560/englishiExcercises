@@ -59,9 +59,11 @@ function expandDictationTokens(str) {
     .replace(/[“”]/g, '"')
     .replace(/\*+/g, '')
     .replace(/([A-Za-z])\.([A-Za-z])\./g, '$1$2') // a.m. -> am, p.m. -> pm, U.S. -> US
+    .replace(/(?<=\d),(?=\d{3}\b)/g, '') // $4,099 -> $4099
+    .replace(/\.{2,}|…/g, ' ') // ellipsis as pause separator
     .replace(/—|–/g, ' ')
     .replace(/\$([0-9]+(?:\.[0-9]+)?)/g, '$1 dollars')
-    .replace(/([A-Za-z0-9])-([A-Za-z0-9])/g, '$1 $2')
+    .replace(/(?<=[A-Za-z0-9])-(?=[A-Za-z0-9])/g, ' ')
     .trim();
 
   if (!cleaned) return [];

@@ -80,23 +80,63 @@ const AUDIO_DIRS = [
   path.resolve(process.cwd(), 'lerningContent', 'listening', 'audios'),
 ].filter(Boolean);
 
-function resolveAudioPath(filename) {
-  if (!/^[A-Za-z0-9_.-]+\.mp3$/i.test(filename)) return null;
+function resolveAudioPath(folder, filename) {
+  if (!/^[A-Za-z0-9_.-]+\.mp3$/i.test(filename) || filename.includes('..')) return null;
+
+  if (folder) {
+    if (!/^[A-Za-z0-9_-]{1,64}$/.test(folder)) return null;
+    for (const dir of AUDIO_DIRS) {
+      if (!fs.existsSync(dir)) continue;
+      const scoped = path.join(dir, folder, filename);
+      if (fs.existsSync(scoped)) return scoped;
+    }
+    // Graceful fallback for legacy flat L3 deployments before moving Developing_*.mp3 into L3/
+    if (folder === 'L3') {
+      for (const dir of AUDIO_DIRS) {
+        if (!fs.existsSync(dir)) continue;
+        const legacyFlat = path.join(dir, filename);
+        if (fs.existsSync(legacyFlat)) return legacyFlat;
+      }
+    }
+    return null;
+  }
+
+  // Legacy un-scoped /api/listening/audio/:filename route
   for (const dir of AUDIO_DIRS) {
-    const candidate = path.join(dir, filename);
-    if (fs.existsSync(candidate)) return candidate;
+    if (!fs.existsSync(dir)) continue;
+    const direct = path.join(dir, filename);
+    if (fs.existsSync(direct)) return direct;
+    try {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (!entry.isDirectory()) continue;
+        const nested = path.join(dir, entry.name, filename);
+        if (fs.existsSync(nested)) return nested;
+      }
+    } catch {
+      // Ignore unreadable directory entries
+    }
   }
   return null;
 }
 
-app.get('/api/listening/audio/:filename', (req, res) => {
-  const filename = String(req.params.filename || '');
-  const fullPath = resolveAudioPath(filename);
+function serveAudioFile(res, folder, filename) {
+  const fullPath = resolveAudioPath(folder, filename);
   if (!fullPath) {
-    return res.status(404).json({ error: 'AUDIO_FILE_MISSING', filename });
+    const label = folder ? `${folder}/${filename}` : filename;
+    return res.status(404).json({ error: 'AUDIO_FILE_MISSING', filename: label });
   }
   res.setHeader('Cache-Control', 'public, max-age=86400');
   return res.sendFile(fullPath);
+}
+
+// Preferred subfolder-scoped route (e.g. /api/listening/audio/L1/TFL_B_01_01.mp3)
+app.get('/api/listening/audio/:folder/:filename', (req, res) => {
+  return serveAudioFile(res, String(req.params.folder || ''), String(req.params.filename || ''));
+});
+
+// Backward-compatible flat route (e.g. /api/listening/audio/Developing_01_01.mp3)
+app.get('/api/listening/audio/:filename', (req, res) => {
+  return serveAudioFile(res, '', String(req.params.filename || ''));
 });
 
 function requireAdmin(req, res, next) {

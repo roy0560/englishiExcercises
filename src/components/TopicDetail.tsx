@@ -57,6 +57,9 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
   const { t, pick, pickField } = useI18n();
   const [tab, setTab] = useState<'practice' | 'guide'>('practice');
   const [unitFilter, setUnitFilter] = useState<string>('all');
+  React.useEffect(() => {
+    setUnitFilter('all');
+  }, [topic.slug]);
   const category: TopicCategory = topic.category || 'grammar';
   const theme = CATEGORY_THEMES[category];
   const catMeta = t.categories[category];
