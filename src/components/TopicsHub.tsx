@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   BookOpen,
+  BookMarked,
   MessageSquareText,
   Headphones,
   ArrowRight,
@@ -31,6 +32,8 @@ function getCategoryIcon(category: TopicCategory) {
       return <BookOpen className="h-6 w-6" />;
     case 'patterns':
       return <MessageSquareText className="h-6 w-6" />;
+    case 'vocabulary':
+      return <BookMarked className="h-6 w-6" />;
     case 'listening':
       return <Headphones className="h-6 w-6" />;
   }
@@ -115,13 +118,13 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
         </div>
 
         {loading ? (
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {[0, 1, 2].map((i) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {[0, 1, 2, 3].map((i) => (
               <div key={i} className="h-80 rounded-3xl bg-white border border-slate-200 animate-pulse" />
             ))}
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
             {CATEGORY_ORDER.map((catId) => {
               const theme = CATEGORY_THEMES[catId];
               const meta = t.categories[catId];

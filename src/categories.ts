@@ -19,7 +19,7 @@ export interface CategoryTheme {
   breadcrumbPill: string;
 }
 
-export const CATEGORY_ORDER: TopicCategory[] = ['grammar', 'patterns', 'listening'];
+export const CATEGORY_ORDER: TopicCategory[] = ['grammar', 'patterns', 'vocabulary', 'listening'];
 
 export const CATEGORY_THEMES: Record<TopicCategory, CategoryTheme> = {
   grammar: {
@@ -58,9 +58,27 @@ export const CATEGORY_THEMES: Record<TopicCategory, CategoryTheme> = {
     ctaText: 'text-emerald-700 group-hover:text-white',
     breadcrumbPill: 'bg-emerald-50 text-emerald-700 border-emerald-200/80',
   },
+  vocabulary: {
+    id: 'vocabulary',
+    orderLabel: '03',
+    englishTag: 'Vocabulary & Phrasal',
+    topBar: 'from-amber-500 via-orange-500 to-rose-500',
+    bannerBg: 'from-amber-600 via-orange-600 to-rose-600',
+    bannerShadow: 'shadow-amber-200/60',
+    iconBg: 'bg-amber-50 text-amber-600',
+    iconHover: 'group-hover:bg-amber-600 group-hover:text-white',
+    pillBg: 'bg-amber-50 border-amber-200/80',
+    pillText: 'text-amber-700',
+    cardHoverBorder: 'hover:border-amber-300 hover:shadow-amber-100/70',
+    leftAccent: 'bg-gradient-to-b from-amber-500 to-orange-500',
+    progressBar: 'from-amber-500 to-orange-500',
+    ctaBg: 'bg-amber-50/80 group-hover:bg-amber-600',
+    ctaText: 'text-amber-700 group-hover:text-white',
+    breadcrumbPill: 'bg-amber-50 text-amber-700 border-amber-200/80',
+  },
   listening: {
     id: 'listening',
-    orderLabel: '03',
+    orderLabel: '04',
     englishTag: 'Listening',
     topBar: 'from-sky-500 via-sky-600 to-blue-600',
     bannerBg: 'from-sky-600 via-sky-700 to-blue-700',

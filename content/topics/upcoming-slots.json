@@ -1,34 +1,5 @@
 [
   {
-    "slug": "relative-clauses",
-    "title": {
-      "zh-TW": "形容詞子句（關係子句）與關係代名詞",
-      "zh-CN": "定语从句与关系代词",
-      "en": "Relative Clauses & Pronouns",
-      "ja": "関係代名詞と関係節",
-      "th": "อนุประโยคคุณานุประโยคและสรรพนามเชื่อมความ"
-    },
-    "subtitle": {
-      "zh-TW": "即將推出 · Relative Clauses (who / which / that / whose)",
-      "zh-CN": "即将推出 · Relative Clauses (who / which / that / whose)",
-      "en": "Upcoming · Relative Clauses (who / which / that / whose)",
-      "ja": "近日公開 · Relative Clauses (who / which / that / whose)",
-      "th": "เร็วๆ นี้ · Relative Clauses (who / which / that / whose)"
-    },
-    "description": {
-      "zh-TW": "預留擴展板塊：將新課程筆記或照片放入 lerningContent 資料夾，即可快速擴充形容詞子句（關係子句）專項題庫。",
-      "zh-CN": "预留扩展板块：将新课程笔记或照片放入 lerningContent 文件夹，即可快速扩充定语从句专项题库。",
-      "en": "Reserved expansion slot: drop new class notes or photos into lerningContent to generate a full Relative Clauses question bank.",
-      "ja": "拡張予定スロット：新しい教材写真やノートを lerningContent に追加すると、関係節の問題集をすぐ拡充できます。",
-      "th": "ช่องขยายบทเรียนสำรอง: ใส่รูปภาพหรือโน้ตบทเรียนใหม่ใน lerningContent เพื่อสร้างคลังข้อสอบเรื่อง Relative Clauses ได้ทันที"
-    },
-    "icon": "link",
-    "color": "emerald",
-    "status": "coming_soon",
-    "sortOrder": 90,
-    "category": "grammar"
-  },
-  {
     "slug": "custom-next-topic",
     "title": {
       "zh-TW": "自訂新學習板塊",

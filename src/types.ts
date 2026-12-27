@@ -27,7 +27,7 @@ export interface TopicProgress {
   bestScore: number;
 }
 
-export type TopicCategory = 'grammar' | 'patterns' | 'listening';
+export type TopicCategory = 'grammar' | 'patterns' | 'vocabulary' | 'listening';
 
 export interface TopicSummary {
   id: number;

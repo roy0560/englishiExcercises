@@ -2,18 +2,22 @@ import React from 'react';
 import {
   ArrowLeft,
   ArrowRight,
+  BookMarked,
   BookOpen,
   CheckCircle2,
   ChevronRight,
   Clock,
+  Compass,
   GitBranch,
   Headphones,
   History,
   Layers,
   Link2,
   MessageSquareText,
+  PenTool,
   Shuffle,
   Trophy,
+  Zap,
 } from 'lucide-react';
 import { CATEGORY_THEMES } from '../categories';
 import { useI18n } from '../i18n';
@@ -32,6 +36,8 @@ function getCategoryIcon(cat: TopicCategory, cls = 'h-6 w-6') {
       return <BookOpen className={cls} />;
     case 'patterns':
       return <MessageSquareText className={cls} />;
+    case 'vocabulary':
+      return <BookMarked className={cls} />;
     case 'listening':
       return <Headphones className={cls} />;
   }
@@ -51,6 +57,14 @@ function getTopicIcon(icon: string) {
       return <Clock className="h-5 w-5" />;
     case 'message-square':
       return <MessageSquareText className="h-5 w-5" />;
+    case 'compass':
+      return <Compass className="h-5 w-5" />;
+    case 'book-marked':
+      return <BookMarked className="h-5 w-5" />;
+    case 'zap':
+      return <Zap className="h-5 w-5" />;
+    case 'pen-tool':
+      return <PenTool className="h-5 w-5" />;
     case 'headphones':
       return <Headphones className="h-5 w-5" />;
     default:

@@ -5,6 +5,7 @@ data/
 .DS_Store
 *.log
 DEPLOY_VPS.md
+PROJECT_LEARNING_GUIDE.md
 lerningContent/
 data/listening-audios/
 *.mp3

@@ -151,6 +151,8 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                   ? t.tabGuideListening
                   : category === 'patterns'
                   ? t.tabGuidePatterns
+                  : category === 'vocabulary'
+                  ? t.tabGuideVocabulary
                   : t.tabGuide}
               </span>
             </button>
