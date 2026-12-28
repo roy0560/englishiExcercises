@@ -5,6 +5,7 @@ import type {
   InProgressSession,
   Learner,
   LearnerHistoryData,
+  PatternCheatSheetBook,
   PracticeQuestion,
   PublicStats,
   SaveAnswerResult,
@@ -73,6 +74,10 @@ export const api = {
   getTopicDetail(slug: string, learnerId?: number) {
     const qs = learnerId ? `?learnerId=${learnerId}` : '';
     return request<TopicDetailData>(`/api/topics/${encodeURIComponent(slug)}${qs}`);
+  },
+
+  getPatternCheatSheet() {
+    return request<{ books: PatternCheatSheetBook[] }>('/api/patterns/cheatsheet');
   },
 
   getPracticeQuestions(params: {

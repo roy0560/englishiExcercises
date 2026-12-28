@@ -54,6 +54,24 @@ export interface GrammarCategory {
   examples: string[];
 }
 
+export interface PatternSheetItem {
+  code: string;
+  pattern: string;
+  intro: LocalizedText;
+  usage: LocalizedText;
+  follows: LocalizedText[];
+  scenarios: LocalizedText;
+  examples: string[];
+}
+
+export interface PatternCheatSheetBook {
+  slug: string;
+  title: string;
+  i18n?: I18nFieldMap;
+  sortOrder: number;
+  patterns: PatternSheetItem[];
+}
+
 export interface GrammarGuide {
   overview?: LocalizedText;
   commaRule?: {
@@ -62,6 +80,7 @@ export interface GrammarGuide {
   };
   categories?: GrammarCategory[];
   keyTraps?: { title: LocalizedText; detail: LocalizedText }[];
+  patterns?: PatternSheetItem[];
 }
 
 export type ModuleStatus = 'not_started' | 'in_progress' | 'completed';

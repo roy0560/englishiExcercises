@@ -408,6 +408,31 @@ app.get('/api/topics/:slug', (req, res) => {
   });
 });
 
+// ---------- All-Patterns Master Cheat Sheet ----------
+app.get('/api/patterns/cheatsheet', (_req, res) => {
+  const rows = db
+    .prepare(
+      `SELECT slug, title, sort_order, i18n_json, grammar_guide_json
+       FROM topics
+       WHERE category = 'patterns' AND status = 'active'
+       ORDER BY sort_order ASC, id ASC`
+    )
+    .all();
+
+  const books = rows.map((r) => {
+    const guide = parseJsonSafe(r.grammar_guide_json, {});
+    return {
+      slug: r.slug,
+      title: r.title,
+      sortOrder: r.sort_order,
+      i18n: parseJsonSafe(r.i18n_json, {}),
+      patterns: Array.isArray(guide.patterns) ? guide.patterns : [],
+    };
+  });
+
+  res.json({ books });
+});
+
 // ---------- Practice Questions & Grading ----------
 app.get('/api/practice/questions', (req, res) => {
   const { topicSlug, mode = 'module', moduleSlug, learnerId, limit } = req.query;

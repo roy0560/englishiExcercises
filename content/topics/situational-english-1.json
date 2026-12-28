@@ -25,7 +25,7 @@
   "color": "emerald",
   "category": "patterns",
   "status": "active",
-  "sortOrder": 2,
+  "sortOrder": 3,
   "grammarGuide": {
     "overview": {
       "zh-TW": "《Situational English 1》整合「日常會話變化式（Conversation Essentials）」與 30 個高頻情境句型（Patterns 1–30），幫你告別千篇一律的「I'm fine.」！掌握三大核心：① 用自然道地的問候、近況與告別說法打破制式對話；② 熟記每個句型的後接結構（`+ V-ing` / `+ to V` / `+ 原形 V` / `+ 直述句語序`）；③ 結合片語動詞與慣用語（`get rid of`、`figure out`、`cut corners`、`turn over a new leaf`），在職場、飯店訂房、旅遊規劃與朋友對話中靈活切換。",
@@ -317,6 +317,1399 @@
           "ja": "• 提案：How about grabbing…（V-ing）vs. Why don't you grab…（原形）\n• 助言：If I were you, I would…（If I would be you はNG）\n• 驚き：I can hardly believe…（hardly自体が否定なので can't hardly はNG！）",
           "th": "• ข้อเสนอแนะ: How about grabbing... (V-ing) ต่างจาก Why don't you grab... (V.1)\n• คำแนะนำ: If I were you, I would... (ห้ามใช้ If I would be you)\n• ความไม่อยากเชื่อ: I can hardly believe... (hardly เป็นปฏิเสธอยู่แล้ว ห้ามใช้ can't hardly!)"
         }
+      }
+    ],
+    "patterns": [
+      {
+        "code": "Essentials",
+        "pattern": "How are you? / I'm fine / Nice to meet you / I have to leave (Variations)",
+        "intro": {
+          "zh-TW": "跳脫制式的「How are you? — I'm fine.」，用自然道地的變化說法來問候、回應近況、初次見面寒暄與禮貌告別。",
+          "zh-CN": "跳脱刻板的“How are you? — I'm fine.”，用自然地道的替换表达来问候、回应近况、初次见面寒暄与礼貌告别。",
+          "en": "Natural everyday variations to replace robotic greetings, routine replies, first-meeting pleasantries, and abrupt goodbyes.",
+          "ja": "定番の「How are you? — I'm fine.」から抜け出し、自然な挨拶・近況の返答・初対面の挨拶・スマートな別れ際フレーズを使い分ける表現集です。",
+          "th": "ชุดสำนวนสนทนาประจำวันที่หลากหลาย ใช้แทนคำทักทาย ตอบสารทุกข์สุกดิบ ทำความรู้จัก และบอกลาแบบเดิมๆ ให้ฟังเป็นธรรมชาติ"
+        },
+        "usage": {
+          "zh-TW": "依親近程度與心情選用：問候可用 What's up? / What have you been up to? / How's everything?；回應可從平淡（Same old, same old / Nothing much）到精神飽滿（Fit as a fiddle / Couldn't be better / I feel like a million dollars）；告別在朋友間可用 I gotta run / I'm outta here，正式場合則用 I'm afraid I must be going / I'd better be off。",
+          "zh-CN": "根据亲疏程度与心情选用：问候可用 What's up? / What have you been up to? / How's everything?；回应可从平淡（Same old, same old / Nothing much）到状态极佳（Fit as a fiddle / Couldn't be better / I feel like a million dollars）；告别在熟人间可用 I gotta run / I'm outta here，正式场合用 I'm afraid I must be going / I'd better be off。",
+          "en": "Match register to the situation: casual greetings (What's up?, What's cooking?, How've you been?), replies from neutral (Nothing much, Same old, same old) to upbeat (Fit as a fiddle, Couldn't be better), introductions (Nice meeting you when parting), and sign-offs from casual (I gotta run) to polite (I'm afraid I must be going).",
+          "ja": "相手との距離感や気分で使い分けます。挨拶は What's up? / What have you been up to?、返答は普通なら Same old, same old / Nothing much、絶好調なら Fit as a fiddle / Couldn't be better。別れ際はカジュアルに I gotta run、丁寧に I'm afraid I must be going / I'd better be off と使い分けましょう。",
+          "th": "เลือกใช้ตามระดับความสนิทและอารมณ์: ทักทายใช้ What's up? / What have you been up to? ตอบแบบเรื่อยๆ ใช้ Nothing much / Same old, same old หรือถ้าดีมากใช้ Fit as a fiddle / Couldn't be better ส่วนการบอกลาแบบกันเองใช้ I gotta run และแบบสุภาพใช้ I'm afraid I must be going / I'd better be off"
+        },
+        "follows": [
+          {
+            "zh-TW": "獨立完整句（視語境搭配問候、回應或告別）",
+            "zh-CN": "独立完整句（视语境搭配问候、回应或告别）",
+            "en": "Standalone expressions (greeting / reply / intro / sign-off)",
+            "ja": "独立した定型フレーズ（挨拶・返答・初対面・別れ際）",
+            "th": "ประโยคสำเร็จรูปที่ใช้ได้ทันทีตามบริบท"
+          },
+          {
+            "zh-TW": "初次見面：Nice to meet you（開場）vs. Nice meeting you（道別）",
+            "zh-CN": "初次见面：Nice to meet you（开场）vs. Nice meeting you（道别）",
+            "en": "First meetings: Nice to meet you (opening) vs. Nice meeting you (parting)",
+            "ja": "初対面：Nice to meet you（最初）vs. Nice meeting you（別れ際）",
+            "th": "เจอกันครั้งแรก: Nice to meet you (ตอนเริ่มคุย) vs. Nice meeting you (ตอนลา)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "開學第一天和同學聊天、在走廊巧遇同事朋友、趕時間必須禮貌結束對話時。",
+          "zh-CN": "开学第一天和同学聊天、在走廊偶遇同事朋友、赶时间需要礼貌结束对话时。",
+          "en": "First day of class with classmates, bumping into friends or coworkers, or excusing yourself when rushing to your next appointment.",
+          "ja": "新学期初日のクラスメートとの会話、廊下で同僚や友人に会ったとき、次の予定があり会話を切り上げたいとき。",
+          "th": "วันเปิดเทอมคุยกับเพื่อนร่วมชั้น บังเอิญเจอเพื่อนหรือเพื่อนร่วมงาน หรือต้องรีบขอตัวไปทำธุระต่อ"
+        },
+        "examples": [
+          "What have you been up to? — Same old, same old, just keeping busy.",
+          "How's everything? — Couldn't be better! I feel like a million dollars today.",
+          "It was a pleasure meeting you, but I'm afraid I must be going now."
+        ]
+      },
+      {
+        "code": "P1",
+        "pattern": "I spend a lot of time + V-ing",
+        "intro": {
+          "zh-TW": "表達「我花很多時間做某件事」，用來描述日常習慣、興趣嗜好或某段時期投入最多心力的活動。",
+          "zh-CN": "表达“我花很多时间做某件事”，用来描述日常习惯、兴趣爱好或某段时期投入最多精力的活动。",
+          "en": "Expresses that you devote a large amount of time to an activity—ideal for habits, hobbies, or heavy workloads.",
+          "ja": "「〜するのに多くの時間を費やす」と、習慣や趣味、最近力を入れている活動を伝える定番表現です。",
+          "th": "ใช้บอกว่า “ฉันใช้เวลามากมายในการทำสิ่งใดสิ่งหนึ่ง” เหมาะสำหรับเล่ากิจวัตร งานอดิเรก หรือสิ่งที่ทุ่มเทเวลาให้"
+        },
+        "usage": {
+          "zh-TW": "最常見錯誤是在 spend time 後面接 to V！spend + 時間之後必須直接接動名詞 V-ing（省略介系詞 in），若接名詞則用 on + 名詞（如 spend a lot of time on my project）。描述過去經驗時改為過去式 I spent a lot of time + V-ing。",
+          "zh-CN": "最常见错误是在 spend time 后接 to V！spend + 时间之后必须直接接动名词 V-ing（省略介词 in），若接名词则用 on + 名词（如 spend a lot of time on my project）。谈论过去经历时改为过去式 I spent a lot of time + V-ing。",
+          "en": "Never use 'to + verb' after spend time! Always follow 'spend + time' with V-ing (or 'on + noun', e.g., spend a lot of time on my project). Shift to 'I spent a lot of time + V-ing' for past routines or recent effort.",
+          "ja": "spend time の後ろに to V を置くのはNG！必ず動名詞（V-ing）を続けます（名詞なら on ＋ 名詞）。過去の習慣や最近の作業を語る場合は過去形 I spent a lot of time + V-ing にします。",
+          "th": "ข้อผิดพลาดที่พบบ่อยคือใช้ to + V หลัง spend time ซึ่งผิด! ต้องตามด้วย V-ing เสมอ (หรือ on + คำนาม เช่น spend a lot of time on this report) และเปลี่ยนเป็น spent เมื่อเล่าเรื่องในอดีต"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ V-ing（動名詞，絕不接 to V）",
+            "zh-CN": "+ V-ing（动名词，绝不接 to V）",
+            "en": "+ V-ing (gerund — never 'to V')",
+            "ja": "+ V-ing（動名詞・to V は不可）",
+            "th": "+ V-ing (ห้ามใช้ to + V.1)"
+          },
+          {
+            "zh-TW": "+ on + 名詞（如 on homework / on social media）",
+            "zh-CN": "+ on + 名词（如 on homework / on social media）",
+            "en": "+ on + Noun (e.g., on my presentation)",
+            "ja": "+ on + 名詞（例：on my project）",
+            "th": "+ on + คำนาม (เช่น on my project)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "自我介紹聊週末嗜好、解釋為何最近看起來很累、回憶學生時期或上週末的生活。",
+          "zh-CN": "自我介绍聊周末爱好、解释最近为什么看起来很累、回忆学生时期或上周末的日常。",
+          "en": "Talking about weekend hobbies, explaining why you look exhausted, or reminiscing about childhood and college days.",
+          "ja": "自己紹介で週末の趣味を話すとき、疲れている理由を説明するとき、学生時代や先週末を振り返るとき。",
+          "th": "แนะนำตัวเล่าเรื่องงานอดิเรก อธิบายเหตุผลที่ดูเหนื่อยล้า หรือย้อนเล่าความหลังสมัยเรียน"
+        },
+        "examples": [
+          "I spend a lot of time playing soccer with my friends on weekends.",
+          "I spent a lot of time preparing for my speech, so I barely slept.",
+          "When I was in college, I spent a lot of time reading in the library."
+        ]
+      },
+      {
+        "code": "P2",
+        "pattern": "I'm (not) someone who + V",
+        "intro": {
+          "zh-TW": "表達「我是（／不是）那種會……的人」，用來說明個人性格、價值觀、能力或原則立場。",
+          "zh-CN": "表达“我是（/不是）那种会……的人”，用来说明个人性格、价值观、能力或原则立场。",
+          "en": "Defines your personality, values, habits, or boundaries by saying what kind of person you are (or are not).",
+          "ja": "「私は〜する（しない）タイプの人間だ」と、自分の性格・価値観・こだわり・スタンスを明確に伝える表現です。",
+          "th": "ใช้บอกว่า “ฉันเป็น (หรือไม่ได้เป็น) คนประเภทที่...” เพื่ออธิบายนิสัย ทัศนคติ ความถนัด หรือจุดยืนของตัวเอง"
+        },
+        "usage": {
+          "zh-TW": "關係代名詞 who 的先行詞是單數 someone，因此後面的現在式動詞必須用「第三人稱單數」形式（is / puts / uses / likes），千萬別因為主詞是 I 而寫成 who am 或 who use！若接助動詞（can / will / would），助動詞後直接接原形動詞。",
+          "zh-CN": "关系代词 who 的先行词是单数 someone，因此后面的现在时动词必须用“第三人称单数”形式（is / puts / uses / likes），千万别因为主语是 I 而写成 who am 或 who use！若接情态动词（can / will / would），其后直接接动词原形。",
+          "en": "Because 'who' refers to singular 'someone', present-tense verbs after 'who' MUST be 3rd-person singular (is, puts, uses, likes)—never 'who am' or 'who use'. With modals (can, would), use the base verb.",
+          "ja": "関係代名詞 who の先行詞は単数の someone なので、後ろの現在形動詞は必ず三人称単数（is / puts / uses など）にします。主語が I だからといって who am / who use にしないよう注意！助動詞（can 等）の後ろは原形です。",
+          "th": "เนื่องจาก who ขยาย someone ซึ่งเป็นเอกพจน์ กริยาในรูปปัจจุบันที่ตามหลัง who ต้องเติม -s/-es หรือใช้ is เสมอ (ห้ามใช้ who am หรือ who use) แต่ถ้าตามด้วยกริยาช่วยอย่าง can ก็ใช้กริยาช่อง 1 ได้เลย"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 第三人稱單數動詞（puts / uses / gives up）",
+            "zh-CN": "+ 第三人称单数动词（puts / uses / gives up）",
+            "en": "+ 3rd-person singular verb (puts / uses / likes)",
+            "ja": "+ 三人称単数動詞（puts / uses / enjoys）",
+            "th": "+ กริยาเอกพจน์ (เติม s/es เช่น puts / uses)"
+          },
+          {
+            "zh-TW": "+ is + 形容詞 / 片語（is patient / is willing to V）",
+            "zh-CN": "+ is + 形容词 / 短语（is patient / is willing to V）",
+            "en": "+ is + Adj / Phrase (is patient / is willing to V)",
+            "ja": "+ is + 形容詞・句（is enthusiastic / is willing to V）",
+            "th": "+ is + คำคุณศัพท์ (เช่น is patient / is willing to V)"
+          },
+          {
+            "zh-TW": "+ 助動詞 + 原形 V（can work / would put off）",
+            "zh-CN": "+ 情态动词 + 原形 V（can work / would put off）",
+            "en": "+ modal + base V (can swim / can work long hours)",
+            "ja": "+ 助動詞 + 原形 V（can swim / can work long hours）",
+            "th": "+ กริยาช่วย + V.1 (เช่น can swim / can work long hours)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "求職面試介紹工作風格、向朋友澄清誤會、婉拒不適合自己的活動（如高風險運動）。",
+          "zh-CN": "求职面试介绍工作风格、向朋友澄清误会、婉拒不适合自己的活动（如高风险运动）。",
+          "en": "Job interviews describing your work ethic, defending yourself against a misunderstanding, or declining activities outside your comfort zone.",
+          "ja": "就職面接で仕事スタイルを語るとき、誤解を解くとき、自分の性格に合わない誘いをやんわり断るとき。",
+          "th": "สัมภาษณ์งานเพื่ออธิบายสไตล์การทำงาน ชี้แจงเมื่อถูกเข้าใจผิด หรือปฏิเสธกิจกรรมที่ไม่ใช่แนวของตัวเอง"
+        },
+        "examples": [
+          "I'm someone who puts my family first no matter how busy work gets.",
+          "I'm not someone who uses other people's things without asking permission.",
+          "I'm not someone who is willing to take big risks without a backup plan."
+        ]
+      },
+      {
+        "code": "P3",
+        "pattern": "I'm scheduled to + V",
+        "intro": {
+          "zh-TW": "表達「我預定／排定要……」，語氣比 I'm going to 更正式明確，強調已列入行程表或事前安排妥當。",
+          "zh-CN": "表达“我预定/排定要……”，语气比 I'm going to 更正式明确，强调已列入日程表或提前安排妥当。",
+          "en": "States an official, confirmed, or calendared plan—more structured and formal than 'I'm going to'.",
+          "ja": "「〜する予定が入っている」と、スケジュール帳に決まっている公式・確定済みの予定を伝える表現です。",
+          "th": "ใช้บอกว่า “ฉันมีกำหนดการที่จะ...” ฟังดูเป็นทางการและแน่นอนกว่า I'm going to เพราะเน้นว่าลงตารางไว้เรียบร้อยแล้ว"
+        },
+        "usage": {
+          "zh-TW": "be scheduled to 後面接「原形動詞」；若要接事件名詞或時間點，改用 be scheduled for（例如 The meeting is scheduled for Friday）。主詞也可以換成 we / she / the flight 等。",
+          "zh-CN": "be scheduled to 后接“动词原形”；若要接事件名词或时间点，改用 be scheduled for（例如 The meeting is scheduled for Friday）。主语也可以换成 we / she / the flight 等。",
+          "en": "Always follow 'scheduled to' with a base verb. Use 'scheduled for' before a date, time, or noun event (e.g., 'scheduled for Friday'). Works with any subject (We are / The flight is scheduled to...).",
+          "ja": "be scheduled to の後ろは必ず「動詞の原形」。日時やイベント名詞を続ける場合は be scheduled for（例：scheduled for Friday）にします。主語は we や the flight にも変えられます。",
+          "th": "หลัง scheduled to ต้องตามด้วยกริยาช่อง 1 เสมอ หากต้องการระบุวันเวลาหรือชื่อกิจกรรมให้ใช้ scheduled for แทน (เช่น scheduled for Friday) สามารถเปลี่ยนประธานเป็น we หรือ the flight ได้"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（give / travel / submit）",
+            "zh-CN": "+ 动词原形 V（give / travel / submit）",
+            "en": "+ base verb V (travel / present / meet)",
+            "ja": "+ 動詞の原形 V（travel / give / report）",
+            "th": "+ กริยาช่อง 1 (เช่น travel / present / meet)"
+          },
+          {
+            "zh-TW": "變化形：be scheduled for + 時間 / 活動名詞",
+            "zh-CN": "变化形：be scheduled for + 时间 / 活动名词",
+            "en": "Variant: be scheduled for + time / noun event",
+            "ja": "応用：be scheduled for + 日時・名詞",
+            "th": "รูปใกล้เคียง: be scheduled for + เวลา / คำนาม"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "向同事或主管報告行程安排、婉拒邀約時說明已有既定行程、告知出差或簡報日期。",
+          "zh-CN": "向同事或主管汇报日程安排、婉拒邀约时说明已有既定行程、告知出差或汇报日期。",
+          "en": "Sharing work calendars, politely declining an invitation due to a prior commitment, or mentioning upcoming presentations and trips.",
+          "ja": "同僚や上司への予定共有、先約があるため誘いを断るとき、出張やプレゼンの予定を伝えるとき。",
+          "th": "แจ้งตารางงานให้เพื่อนร่วมงานหรือหัวหน้า ปฏิเสธคำชวนเพราะติดนัดอื่น หรือบอกกำหนดการเดินทางและพรีเซนต์งาน"
+        },
+        "examples": [
+          "I'm really worried because I'm scheduled to give a presentation at work on Friday.",
+          "I'm scheduled to travel to San Juan this coming weekend.",
+          "I'd love to join you, but unfortunately I'm scheduled to meet a client at 3 PM."
+        ]
+      },
+      {
+        "code": "P4",
+        "pattern": "I've been working (+ for / since / as)",
+        "intro": {
+          "zh-TW": "用現在完成進行式表達「我一直在……工作（至今仍在持續）」，常搭配時間長度、起始點或職稱補充資歷。",
+          "zh-CN": "用现在完成进行时表达“我一直在……工作（至今仍在持续）”，常搭配时间长度、起始点或职位补充资历。",
+          "en": "Uses the present perfect continuous to state ongoing work history—combining duration (for), starting point (since), and role (as).",
+          "ja": "現在完了進行形で「（今までずっと）〜で働いている」と継続中の職歴を述べ、期間・開始時期・職種を添える表現です。",
+          "th": "ใช้ Present Perfect Continuous เพื่อบอกว่า “ฉันทำงานที่นี่มาตลอดจนถึงตอนนี้” พร้อมขยายความด้วยระยะเวลา จุดเริ่มต้น หรือตำแหน่งงาน"
+        },
+        "usage": {
+          "zh-TW": "區分三大介系詞：for + 一段時間（for three years / for six months）、since + 過去時間點（since last year / since 2022）、as + 職稱（as a teacher / as a designer）。工作場所常用 at / in + 公司名；也可換成其他動詞（I've been studying English for two years）。",
+          "zh-CN": "区分三大介词：for + 一段时间（for three years / for six months）、since + 过去时间点（since last year / since 2022）、as + 职位（as a teacher / as a designer）。工作地点常用 at / in + 公司名；也可换成其他动词（I've been studying English for two years）。",
+          "en": "Keep the three prepositions distinct: 'for' + duration (for three years), 'since' + starting point (since 2022 / since last year), and 'as' + job title (as a teacher). You can swap 'working' for any ongoing action verb (e.g., studying, living).",
+          "ja": "3つの前置詞を使い分けます：for＋期間（for three years）、since＋起点（since last year）、as＋職種（as a teacher）。working を studying や living などの動詞に入れ替えて応用できます。",
+          "th": "แยกบุพบท 3 ตัวให้ชัดเจน: for + ช่วงเวลา (for three years), since + จุดเริ่มต้น (since last year), as + ตำแหน่งงาน (as a teacher) และสามารถเปลี่ยน working เป็นกริยาอื่นที่ทำต่อเนื่องได้ เช่น studying"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ for + 時間長度（for three years / for a while）",
+            "zh-CN": "+ for + 时间长度（for three years / for a while）",
+            "en": "+ for + duration (for three years / for six months)",
+            "ja": "+ for + 期間（for three years / for quite a while）",
+            "th": "+ for + ช่วงเวลา (for three years / for six months)"
+          },
+          {
+            "zh-TW": "+ since + 過去時間點（since 2022 / since last year）",
+            "zh-CN": "+ since + 过去时间点（since 2022 / since last year）",
+            "en": "+ since + start point (since last year / since 2022)",
+            "ja": "+ since + 開始時点（since last year / since 2022）",
+            "th": "+ since + จุดเริ่มต้นเวลา (since last year / since 2022)"
+          },
+          {
+            "zh-TW": "+ as + 職稱 / 角色（as a teacher / as an engineer）",
+            "zh-CN": "+ as + 职位 / 角色（as a teacher / as an engineer）",
+            "en": "+ as + job role (as a teacher / as a manager)",
+            "ja": "+ as + 役職・職種（as a teacher / as a designer）",
+            "th": "+ as + ตำแหน่งงาน (as a teacher / as a designer)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "認識新同事寒暄、求職面試介紹工作經歷、向久違的朋友說明目前正在忙的專案。",
+          "zh-CN": "认识新同事寒暄、求职面试介绍工作经历、向久违的朋友说明目前正在忙的项目。",
+          "en": "Meeting new coworkers, answering interview questions about your career history, or catching up with old friends.",
+          "ja": "新しい同僚との挨拶、面接での職務経歴の説明、久しぶりに会った友人に近況を話すとき。",
+          "th": "ทำความรู้จักเพื่อนร่วมงานใหม่ ตอบคำถามสัมภาษณ์เรื่องประสบการณ์ทำงาน หรืออัปเดตชีวิตกับเพื่อนเก่า"
+        },
+        "examples": [
+          "I've been working here as a teacher for six months now.",
+          "I've been working at that company since last year.",
+          "I've been working on a new proposal all week, so I'm ready for a break."
+        ]
+      },
+      {
+        "code": "P5",
+        "pattern": "I haven't been able to + V",
+        "intro": {
+          "zh-TW": "表達「（直到現在為止）我一直沒辦法做到……」，語氣帶有歉意或無奈，強調持續至今的阻礙。",
+          "zh-CN": "表达“（直到现在为止）我一直没办法做到……”，语气带有歉意或无奈，强调持续至今的阻碍。",
+          "en": "Means you have been unable to do something up to the present moment—often used to explain delays or ongoing difficulties.",
+          "ja": "「（今までずっと）〜できていない」と、現在まで続く支障や未完了の状況を申し訳なさや困った気持ちとともに伝える表現です。",
+          "th": "ใช้บอกว่า “(ตั้งแต่ตอนนั้นจนถึงตอนนี้) ฉันยังไม่สามารถทำ...ได้เลย” สื่อถึงอุปสรรคหรือความล่าช้าที่ยังแก้ไม่ได้"
+        },
+        "usage": {
+          "zh-TW": "英文裡沒有 haven't could 這種寫法！完成式要表達「不能」，必須使用 haven't been able to + 原形動詞。句尾常搭配 lately / since ... / yet / until now 來點出持續的時間範圍。",
+          "zh-CN": "英语里没有 haven't could 这种写法！完成时要表达“不能”，必须使用 haven't been able to + 动词原形。句尾常搭配 lately / since ... / yet / until now 来点出持续的时间范围。",
+          "en": "You can NEVER say 'haven't could'—use 'haven't been able to + base verb' for the present perfect of 'can't'. Often paired with time markers like lately, yet, since I arrived, or all week.",
+          "ja": "英語に haven't could という形はありません！現在完了で「できていない」と言うときは必ず haven't been able to ＋ 動詞原形 を使います。lately / yet / since 〜 を添えると自然です。",
+          "th": "ในภาษาอังกฤษไม่มีรูป haven't could! ต้องใช้ haven't been able to + V.1 เสมอ และนิยมปิดท้ายด้วยคำบอกเวลา เช่น lately, yet, since... เพื่อเน้นว่าเกิดขึ้นต่อเนื่องจนถึงปัจจุบัน"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（sleep / finish / figure out）",
+            "zh-CN": "+ 动词原形 V（sleep / finish / figure out）",
+            "en": "+ base verb V (sleep / finish / reach)",
+            "ja": "+ 動詞の原形 V（sleep / finish / figure out）",
+            "th": "+ กริยาช่อง 1 (เช่น sleep / finish / figure out)"
+          },
+          {
+            "zh-TW": "常接時間副詞：lately / yet / since + 過去時間",
+            "zh-CN": "常接时间状语：lately / yet / since + 过去时间",
+            "en": "Often paired with: lately / yet / since + past time",
+            "ja": "よく伴う語句：lately / yet / since ＋ 過去の起点",
+            "th": "มักตามด้วยคำบอกเวลา: lately / yet / since + อดีต"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "向主管說明報告還沒完成、向醫生或朋友傾訴失眠困擾、解釋為何一直聯絡不上某人。",
+          "zh-CN": "向主管说明报告还没完成、向医生或朋友倾诉失眠困扰、解释为何一直联系不上某人。",
+          "en": "Updating your boss on an unfinished report, telling a friend about insomnia, or explaining why you haven't solved a problem yet.",
+          "ja": "上司にレポートの遅れを謝るとき、不眠や体調不良を話すとき、課題がまだ解決できていないことを伝えるとき。",
+          "th": "แจ้งหัวหน้าว่ารายงานยังไม่เสร็จ ปรึกษาเพื่อนเรื่องนอนไม่หลับ หรืออธิบายว่ายังแก้ปัญหาไม่ตก"
+        },
+        "examples": [
+          "I'm sorry, sir. I haven't been able to finish the report yet.",
+          "I haven't been able to sleep well since I arrived here.",
+          "I haven't been able to figure out how to shut off the alarm."
+        ]
+      },
+      {
+        "code": "P6",
+        "pattern": "I wish I + past tense",
+        "intro": {
+          "zh-TW": "表達「真希望我……（但事實相反）」，用來抒發對現況的渴望或對過去決定的遺憾。",
+          "zh-CN": "表达“真希望我……（但事实相反）”，用来抒发对现状的渴望或对过去决定的遗憾。",
+          "en": "Expresses a regret or an unreal wish—something you want to be true now or wish had happened differently.",
+          "ja": "「〜だったらいいのに／〜すればよかったのに」と、現実とは異なる願望や後悔を表す仮定法の定番表現です。",
+          "th": "ใช้บอกว่า “ฉันหวังว่าฉันจะ... (แต่ความจริงไม่ได้เป็นแบบนั้น)” เพื่อแสดงความปรารถนาที่ขัดกับความจริงหรือความเสียดาย"
+        },
+        "usage": {
+          "zh-TW": "I wish 後方子句必須退一個時態：對「現在」事實相反用過去式（be 動詞在正式用法多用 were，如 I wish I were taller；情態助動詞用 could / would）；在口語中也常見 I wish I + 過去式表遺憾（I wish I got her number），而正式文法若強調對「過去」事件的懊悔則用過去完成式（I wish I had studied English earlier）。",
+          "zh-CN": "I wish 后方从句必须退一个时态：对“现在”事实相反用过去时（be 动词在正式用法多用 were，如 I wish I were taller；情态动词用 could / would）；口语中也常见 I wish I + 过去时表遗憾（I wish I got her number），正式语法强调对“过去”事件的懊悔则用过去完成时（I wish I had studied English earlier）。",
+          "en": "Backshift the verb after 'I wish': use past simple (or 'were' / 'could') for present wishes ('I wish I spoke French'), and past perfect ('had + p.p.') in formal English for past regrets ('I wish I had gotten her number')—though casual speech often uses simple past ('I wish I got her number'). Never use 'will' or present tense.",
+          "ja": "I wish の後ろは時制を1つずらします。現在と反する願望は過去形（be動詞は were、can は could）、過去の出来事への後悔は本来過去完了（had ＋ 過去分詞）ですが、会話では過去形（I wish I got her number）もよく使われます。現在形や will はNG。",
+          "th": "หลัง I wish ต้องถอย Tense ลง 1 ขั้น: หากตรงข้ามกับปัจจุบันใช้ V.2 (นิยมใช้ were แทน was และ could แทน can) หากเสียดายเรื่องในอดีตตามไวยากรณ์ทางการใช้ had + V.3 แต่ภาษาพูดในชีวิตประจำวันมักใช้ V.2 ได้เช่นกัน (ห้ามใช้รูปปัจจุบันหรือ will)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 過去式動詞（got / studied / knew）",
+            "zh-CN": "+ 过去式动词（got / studied / knew）",
+            "en": "+ past simple verb (knew / had / got)",
+            "ja": "+ 過去形動詞（knew / studied / got）",
+            "th": "+ กริยาช่อง 2 (เช่น knew / studied / got)"
+          },
+          {
+            "zh-TW": "+ were / could + V（與現在事實相反的假設）",
+            "zh-CN": "+ were / could + V（与现在事实相反的假设）",
+            "en": "+ were / could + base V (present unreal wish)",
+            "ja": "+ were / could + 原形 V（現在の仮定）",
+            "th": "+ were / could + V.1 (สมมติขัดกับปัจจุบัน)"
+          },
+          {
+            "zh-TW": "+ had + p.p.（正式表對過去的懊悔）",
+            "zh-CN": "+ had + p.p.（正式表对过去的懊悔）",
+            "en": "+ had + past participle (formal past regret)",
+            "ja": "+ had + 過去分詞（過去の後悔の正式表現）",
+            "th": "+ had + V.3 (เสียดายอดีตแบบทางการ)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "約會結束後悔沒要聯絡方式、感嘆早點學英文就好了、後悔錯失工作或旅行機會。",
+          "zh-CN": "约会结束后悔没要联系方式、感叹早点学英语就好了、后悔错失工作或旅行机会。",
+          "en": "Regretting a missed chance after a date, wishing you had started learning English sooner, or lamenting a turned-down offer.",
+          "ja": "デート後に連絡先を聞き忘れたとき、もっと早く英語を勉強すればよかったと思うとき、好機を逃した後悔を語るとき。",
+          "th": "เสียดายที่ไม่ได้ขอเบอร์หลังเดต บ่นว่าน่าจะเรียนภาษาอังกฤษให้เร็วกว่านี้ หรือเสียดายโอกาสดีๆ ที่ปล่อยหลุดมือไป"
+        },
+        "examples": [
+          "The date went really well; I just wish I had gotten her number.",
+          "I wish I had studied English earlier before moving abroad.",
+          "I wish I could get along with my roommate more easily."
+        ]
+      },
+      {
+        "code": "P7",
+        "pattern": "It will cost me a lot of money to + V",
+        "intro": {
+          "zh-TW": "表達「做這件事會花我一大筆錢」，用來評估昂貴的計畫、開銷或猶豫是否要執行某項決定。",
+          "zh-CN": "表达“做这件事会花我一大笔钱”，用来评估昂贵的计划、开销或犹豫是否要执行某项决定。",
+          "en": "Highlights that doing something will be very expensive—useful when weighing big purchases, trips, or life plans.",
+          "ja": "「〜するには大金がかかるだろう」と、高額な出費が見込まれる計画や決断について述べる表現です。",
+          "th": "ใช้บอกว่า “การทำสิ่งนี้จะต้องใช้เงินเยอะมาก” เพื่อประเมินค่าใช้จ่ายก้อนใหญ่หรือเหตุผลที่ลังเลใจ"
+        },
+        "usage": {
+          "zh-TW": "本句是虛主詞 It 句型，真正的主詞是後面的「to + 原形動詞」，因此不可漏掉 to，也不能接 V-ing！受詞 me 可換成 us / you / them；金額詞 a lot of money 也可換成具體金額或 a fortune（It will cost us a fortune to fly there）。注意人當主詞不用 cost，而用 spend。",
+          "zh-CN": "本句是形式主语 It 句型，真正的主语是后面的“to + 动词原形”，因此不可漏掉 to，也不能接 V-ing！宾语 me 可换成 us / you / them；a lot of money 也可换成具体金额或 a fortune（It will cost us a fortune to fly there）。注意人作主语不用 cost，而用 spend。",
+          "en": "Here 'It' is a dummy subject for the infinitive 'to + base verb'—never use V-ing after cost here. Swap 'me' for 'us/you/them', and remember 'cost' takes a thing or 'It' as subject (people 'spend', things 'cost').",
+          "ja": "形式主語 It の構文なので、後ろは必ず「to ＋ 動詞の原形」（V-ing は不可）です。me は us / you などに変更可能。「人が主語なら spend、物事や It が主語なら cost」という違いも押さえましょう。",
+          "th": "It เป็นประธานหลอก ส่วนประธานจริงคือ to + V.1 ด้านหลัง ดังนั้นห้ามใช้ V-ing! สามารถเปลี่ยน me เป็น us/them และเปลี่ยน a lot of money เป็นจำนวนเงินหรือ a fortune ได้ (จำไว้ว่าคนใช้ spend สิ่งของหรือ It ใช้ cost)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（buy / study / repair）",
+            "zh-CN": "+ 动词原形 V（buy / study / repair）",
+            "en": "+ base verb V (get / study / travel)",
+            "ja": "+ 動詞の原形 V（get / study / fix）",
+            "th": "+ กริยาช่อง 1 (เช่น get / study / fix)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "討論出國留學、買新車、辦婚禮、規劃長途旅遊或評估約會與修車開銷時。",
+          "zh-CN": "讨论出国留学、买新车、办婚礼、规划长途旅行或评估约会与修车开销时。",
+          "en": "Discussing studying abroad, buying a car, planning a wedding or vacation, or realizing how expensive a habit or date can be.",
+          "ja": "海外留学・車の購入・旅行計画・結婚式・修理費など、大きな出費を相談したりためらったりするとき。",
+          "th": "คุยเรื่องเรียนต่อต่างประเทศ ซื้อรถใหม่ วางแผนเที่ยว หรือประเมินค่าใช้จ่ายที่สูงเกินงบ"
+        },
+        "examples": [
+          "It will cost me a lot of money to study in the USA for two years.",
+          "After that fancy dinner, I realized it will cost me a lot of money to go out with her again.",
+          "It will cost us a lot of money to fly to Boracay during peak season."
+        ]
+      },
+      {
+        "code": "P8",
+        "pattern": "I was told that + clause",
+        "intro": {
+          "zh-TW": "表達「我聽說／有人告訴我……」，用被動語態自然轉述消息，而不必特別點出是誰說的。",
+          "zh-CN": "表达“我听说/有人告诉我……”，用被动语态自然转述消息，而不必特别点出是谁说的。",
+          "en": "Reports hearsay or information you received from someone without needing to name the exact source.",
+          "ja": "「〜だと聞いた／〜と言われた」と、情報源をあえて特定せずに伝聞や事前情報を伝える受動態の表現です。",
+          "th": "ใช้บอกว่า “ฉันได้ยินมาว่า / มีคนบอกฉันว่า...” เป็นรูป Passive Voice ที่ใช้เล่าข่าวหรือข้อมูลที่ได้ฟังมาโดยไม่ต้องระบุชื่อคนบอก"
+        },
+        "usage": {
+          "zh-TW": "I was told 是被動式（有人告訴我），千萬別寫成主動 I told that（那會變成「我告訴別人」且少了受詞）！that 在口語中可省略，後方必須接完整「主詞 + 動詞」子句。若陳述普遍事實可用現在式，若轉述過去發生的事或推測則依時間搭配過去式／would／might。",
+          "zh-CN": "I was told 是被动语态（有人告诉我），千万别写成主动 I told that（那会变成“我告诉别人”且少了宾语）！that 在口语中可省略，后面必须接完整“主语 + 动词”从句。陈述普遍事实可用现在时，转述过去的事则搭配过去时 / would / might。",
+          "en": "Always keep the passive 'was told'—writing 'I told that...' is incorrect. 'That' is optional in speech, and it must be followed by a full subject + verb clause. Use present tense for ongoing facts or past/modal forms for past reports.",
+          "ja": "必ず受動態 I was told にします（I told that... は誤り）。that は口語で省略でき、後ろには必ず「主語＋動詞」の完全な節を続けます。",
+          "th": "ต้องใช้รูปถูกกระทำ was told เสมอ (ห้ามใช้ I told that...) คำว่า that สามารถละไว้ได้ในภาษาพูด และตามด้วยประโยคสมบูรณ์ (ประธาน + กริยา)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整子句（S + V，口語可省略 that）",
+            "zh-CN": "+ 完整从句（S + V，口语可省略 that）",
+            "en": "+ full clause (S + V; 'that' is optional)",
+            "ja": "+ 完全な節（S + V・口語では that 省略可）",
+            "th": "+ ประโยคสมบูรณ์ (ประธาน + กริยา, ละ that ได้)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "轉述考試延期或公司公告、分享朋友推薦的餐廳與景點、向主管確認聽來的消息。",
+          "zh-CN": "转述考试延期或公司公告、分享朋友推荐的餐厅与景点、向主管确认听来的消息。",
+          "en": "Passing along schedule changes, sharing recommendations about schools or cafés, or verifying workplace news.",
+          "ja": "試験の延期や社内連絡を伝えるとき、人づてに聞いたおすすめスポットを話すとき、事実確認の前置きに。",
+          "th": "บอกต่อประกาศเลื่อนสอบหรือข่าวในที่ทำงาน แชร์ร้านอร่อยที่มีคนแนะนำมา หรือเกริ่นก่อนเช็กข้อมูลกับอีกฝ่าย"
+        },
+        "examples": [
+          "I was told that the test has been postponed until next Monday.",
+          "Before the date, I was told that I should wear my best suit.",
+          "I was told that Wakee's is a really nice place to hang out for coffee."
+        ]
+      },
+      {
+        "code": "P9",
+        "pattern": "I'm so sorry if + clause",
+        "intro": {
+          "zh-TW": "表達「如果……我真的很抱歉」，用於委婉道歉、事前致歉，或在準備說出較直接的話前先緩和語氣。",
+          "zh-CN": "表达“如果……我真的很抱歉”，用于委婉道歉、提前致歉，或在准备说出较直接的话前先缓和语气。",
+          "en": "A warm, polite way to apologize for a possible inconvenience, a past slip-up, or before saying something blunt.",
+          "ja": "「もし〜なら本当にごめんなさい」と、迷惑をかけたことへの丁寧な謝罪や、率直な本音を言う前のクッションとして使う表現です。",
+          "th": "ใช้บอกว่า “ฉันขอโทษจริงๆ นะถ้า...” สำหรับขอโทษอย่างนุ่มนวล ขอโทษล่วงหน้า หรือออกตัวก่อนพูดความจริงที่อาจตรงไปตรงมา"
+        },
+        "usage": {
+          "zh-TW": "if 引導完整子句（主詞 + 動詞），可依語境搭配不同時態：過去失誤用過去式（if I wasn't able to attend）、當下狀況用現在進行式（if I'm running late / if I'm interrupting）、準備直言時常用 if I sound blunt / if this seems sudden。注意不要在 if 子句裡誤用逗號切斷句意。",
+          "zh-CN": "if 引导完整从句（主语 + 动词），可依语境搭配不同时态：过去失误用过去时（if I wasn't able to attend）、当下状况用现在进行时（if I'm running late / if I'm interrupting）、准备直言时常用 if I sound blunt / if this seems sudden。",
+          "en": "Follow 'if' with a full clause matching the time frame: past for a missed event ('if I missed your call'), present/continuous for right now ('if I'm running late' / 'if I sound blunt'). Softens tough feedback naturally.",
+          "ja": "if の後ろに「主語＋動詞」の節を置き、過去の不手際なら過去形、今の状況なら現在・進行形を使います。言いにくいことを切り出す前の「ぶしつけで申し訳ないのですが（if I sound blunt）」にも便利です。",
+          "th": "หลัง if ตามด้วยประโยคสมบูรณ์โดยเลือก Tense ตามเวลาจริง เช่น อดีตใช้ V.2 (ถ้าพลาดนัด) ปัจจุบันใช้ V.1 หรือ V-ing (ถ้ากำลังรบกวนหรือมาสาย) และนิยมใช้เกริ่นก่อนพูดเรื่องที่ฟังยาก"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整子句（S + V，依時間使用過去／現在／進行式）",
+            "zh-CN": "+ 完整从句（S + V，依时间使用过去/现在/进行时）",
+            "en": "+ full clause (S + V in past, present, or continuous)",
+            "ja": "+ 完全な節（S + V・状況に応じた時制）",
+            "th": "+ ประโยคสมบูรณ์ (ประธาน + กริยา ตาม Tense จริง)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "因故缺席會議或遲到致歉、向朋友坦承想法怕冒犯對方、擔心打擾到別人時。",
+          "zh-CN": "因故缺席会议或迟到致歉、向朋友坦诚想法怕冒犯对方、担心打扰到别人时。",
+          "en": "Apologizing for missing a meeting or running late, softening honest feedback, or checking that you haven't offended someone.",
+          "ja": "会議の欠席や遅刻を謝るとき、率直な意見を言う前のクッション、相手に不快な思いをさせていないか気遣うとき。",
+          "th": "ขอโทษที่พลาดประชุมหรือมาสาย ออกตัวก่อนพูดตรงๆ หรือขอโทษเมื่อกลัวว่าคำพูดหรือการกระทำจะทำให้อีกฝ่ายไม่สบายใจ"
+        },
+        "examples": [
+          "I'm so sorry if I wasn't able to attend the meeting yesterday.",
+          "I'm so sorry if I'm running a few minutes late—traffic is terrible today.",
+          "I'm so sorry if I sound blunt, but I don't think this plan will work out."
+        ]
+      },
+      {
+        "code": "P10",
+        "pattern": "Do you know if + S + V?",
+        "intro": {
+          "zh-TW": "表達「請問你知道是否……嗎？」，比直接問 Is/Does/Will...? 更禮貌委婉，用來打聽是非類資訊。",
+          "zh-CN": "表达“请问你知道是否……吗？”，比直接问 Is/Does/Will...? 更礼貌委婉，用来打听是非类信息。",
+          "en": "A polite indirect yes/no question asking whether something is true, available, or required.",
+          "ja": "「〜かどうかご存じですか？」と、Yes/No で答えられる情報を丁寧に尋ねる間接疑問文です。",
+          "th": "ใช้ถามอย่างสุภาพว่า “คุณพอจะทราบไหมว่า...หรือไม่?” เป็นคำถามทางอ้อมสำหรับเรื่องที่ตอบใช่หรือไม่ใช่"
+        },
+        "usage": {
+          "zh-TW": "頭號必考陷阱：if 後面一律用「主詞 + 動詞」的直述句語序，絕對不可倒裝，也不要多加助動詞 do/does/did！例：✅ Do you know if the nurse will come today?（❌ ...if will the nurse come?）；✅ Do you know if our teacher got our emails?（❌ ...if did our teacher get?）。較正式時可用 whether 取代 if。",
+          "zh-CN": "头号必考陷阱：if 后面一律用“主语 + 动词”的陈述句语序，绝对不可倒装，也不要多加助动词 do/does/did！例：✅ Do you know if the nurse will come today?（❌ ...if will the nurse come?）；✅ Do you know if our teacher got our emails?（❌ ...if did our teacher get?）。较正式时可用 whether 替代 if。",
+          "en": "Top grammar rule: NEVER invert subject and verb or insert 'do/does/did' after 'if'! Always use statement word order (S + V): 'Do you know if the nurse will come?' (NOT 'if will the nurse come?'). 'Whether' can replace 'if' in formal contexts.",
+          "ja": "最大の注意点：if の後ろは必ず「主語＋動詞」の平叙文語順！倒置したり余計な do/does/did を入れたりしません（○ if the nurse will come / × if will the nurse come）。フォーマルには whether も可。",
+          "th": "กฎเหล็กที่ต้องระวัง: หลัง if ต้องเรียงเป็นประโยคบอกเล่า (ประธาน + กริยา) เสมอ ห้ามสลับกริยาช่วยไว้หน้าประธาน และห้ามเติม do/does/did เกินมา (ถูก: if the nurse will come / ผิด: if will the nurse come)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 主詞 + 動詞（直述句語序，絕不倒裝）",
+            "zh-CN": "+ 主语 + 动词（陈述句语序，绝不倒装）",
+            "en": "+ S + V (statement word order — NO inversion)",
+            "ja": "+ 主語 + 動詞（平叙文の語順・倒置しない）",
+            "th": "+ ประธาน + กริยา (เรียงแบบบอกเล่า ห้ามสลับรูปคำถาม)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "詢問飯店或餐廳是否需要預約、向櫃檯確認服務項目、向同學或同事打聽通知與天氣。",
+          "zh-CN": "询问酒店或餐厅是否需要预约、向前台确认服务项目、向同学或同事打听通知与天气。",
+          "en": "Checking if a reservation is needed, asking front-desk staff about services, or confirming schedules and emails with classmates or coworkers.",
+          "ja": "ホテルやレストランで予約が必要か尋ねるとき、受付でサービスを確認するとき、同僚に予定やメール受信を聞くとき。",
+          "th": "ถามว่าต้องจองร้านอาหารหรือโรงแรมล่วงหน้าไหม สอบถามบริการที่เคาน์เตอร์ หรือเช็กตารางเวลาและอีเมลกับเพื่อนร่วมงาน"
+        },
+        "examples": [
+          "Do you know if the nurse will come to the campus today?",
+          "Do you know if we need to make a reservation for the island tour?",
+          "Do you know if the laundry shop offers dry-cleaning service?"
+        ]
+      },
+      {
+        "code": "P11",
+        "pattern": "Do you know how (+ to V / S + V / much)?",
+        "intro": {
+          "zh-TW": "表達「你知道怎麼……嗎／你知道……多少錢（或程度如何）嗎？」，一套三用的高頻禮貌問句。",
+          "zh-CN": "表达“你知道怎么……吗 / 你知道……多少钱（或程度如何）吗？”，一套三用的高频礼貌问句。",
+          "en": "A versatile polite question pattern to ask how to do something, how an event happened, or how much/many/far something is.",
+          "ja": "「〜のやり方を知っていますか？」「どうやって〜したか／いくらするかご存じですか？」と方法・経緯・程度を丁寧に尋ねる万能表現です。",
+          "th": "รูปคำถามสารพัดประโยชน์ที่ใช้ถามอย่างสุภาพได้ทั้ง “รู้วิธีทำ...ไหม” “รู้ไหมว่า...อย่างไร” และ “รู้ไหมว่า...ราคา/มากเท่าไหร่”"
+        },
+        "usage": {
+          "zh-TW": "掌握三種後接結構：① 問方法技能用 how to + 原形 V（Do you know how to cook pasta?）；② 問某人怎麼做到某事用 how + 主詞 + 動詞（直述語序，不倒裝！）；③ 問價錢／距離／時間用 how much / far / long + 主詞 + 動詞（✅ how much it costs，❌ how much does it cost）。",
+          "zh-CN": "掌握三种后接结构：① 问方法技能用 how to + 动词原形（Do you know how to cook pasta?）；② 问某人怎么做到某事用 how + 主语 + 动词（陈述语序，不倒装！）；③ 问价钱/距离/时间用 how much / far / long + 主语 + 动词（✅ how much it costs，❌ how much does it cost）。",
+          "en": "Three key forms: (1) 'how to + base V' for skills/steps; (2) 'how + S + V' (statement order!) for process/manner; (3) 'how much/far/long + S + V' (statement order!) for price or degree. Never write 'how much does it cost' after 'Do you know'.",
+          "ja": "3つの形を押さえましょう：①方法・スキルは how to ＋ 原形、②経緯・手段は how ＋ S ＋ V、③値段や程度は how much/far/long ＋ S ＋ V。②③は必ず平叙文の語順（how much it costs / × how much does it cost）にします。",
+          "th": "จำให้แม่น 3 รูปแบบ: (1) ถามวิธีทำใช้ how to + V.1 (2) ถามว่าใครทำอะไรอย่างไรใช้ how + ประธาน + กริยา และ (3) ถามราคา/ระยะทางใช้ how much/far/long + ประธาน + กริยา โดยแบบ (2) และ (3) ต้องเรียงแบบบอกเล่าเท่านั้น!"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ to + 原形 V（問技能／步驟：how to cook pasta）",
+            "zh-CN": "+ to + 原形 V（问技能/步骤：how to cook pasta）",
+            "en": "+ to + base V (skills/steps: how to cook pasta)",
+            "ja": "+ to + 原形 V（手順・スキル：how to cook pasta）",
+            "th": "+ to + V.1 (ถามวิธีทำ: how to cook pasta)"
+          },
+          {
+            "zh-TW": "+ S + V（直述語序：how Ross got his permit）",
+            "zh-CN": "+ S + V（陈述语序：how Ross got his permit）",
+            "en": "+ S + V (statement order: how he got it)",
+            "ja": "+ S + V（平叙文語順：how Ross got his permit）",
+            "th": "+ ประธาน + กริยา (บอกเล่า: how Ross got his permit)"
+          },
+          {
+            "zh-TW": "+ much / far / long + S + V（how much it costs）",
+            "zh-CN": "+ much / far / long + S + V（how much it costs）",
+            "en": "+ much/far/long + S + V (how much it is)",
+            "ja": "+ much / far / long + S + V（how much it is）",
+            "th": "+ much / far / long + ประธาน + กริยา"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "旅行規劃詢問租車或房價、向同事請教流程辦事方法、問朋友會不會做某道料理或操作軟體。",
+          "zh-CN": "旅行规划询问租车或房价、向同事请教流程办事方法、问朋友会不会做某道菜或操作软件。",
+          "en": "Planning a trip (hotel rates, van rentals), asking coworkers how a process works, or asking friends if they know a skill.",
+          "ja": "旅行計画でホテル代やレンタカー手配を聞くとき、職場で手続きの方法を尋ねるとき、料理やアプリの使い方を聞くとき。",
+          "th": "วางแผนเที่ยวถามราคาที่พักหรือวิธีเช่ารถ ถามเพื่อนร่วมงานเรื่องขั้นตอนการดำเนินการ หรือถามเพื่อนว่าทำสิ่งนั้นเป็นไหม"
+        },
+        "examples": [
+          "Do you know how to cook pasta from scratch?",
+          "Do you know how Ross got his work permit so quickly?",
+          "Do you know how much it costs to stay at this hotel for one night?"
+        ]
+      },
+      {
+        "code": "P12",
+        "pattern": "Could you show me how to + V?",
+        "intro": {
+          "zh-TW": "表達「請問你可以示範教我怎麼……嗎？」，比 Can you tell me 更具體且禮貌，請對方一步步帶你操作。",
+          "zh-CN": "表达“请问你可以示范教我怎么……吗？”，比 Can you tell me 更具体且礼貌，请对方一步步带你操作。",
+          "en": "A polite request asking someone to demonstrate step-by-step how to perform an action or use a tool.",
+          "ja": "「〜のやり方を実際に見せて教えていただけますか？」と、操作や手順を実演付きで丁寧にお願いする表現です。",
+          "th": "ใช้ขอร้องอย่างสุภาพว่า “ช่วยสาธิตวิธี...ให้ฉันดูหน่อยได้ไหม?” เน้นให้ช่วยทำให้ดูเป็นขั้นตอน"
+        },
+        "usage": {
+          "zh-TW": "how to 後面務必接「原形動詞」，千萬別漏掉 to（❌ show me how upload）或加 -ing（❌ how to uploading）。Could you 語氣委婉得體，適合對同事、店員、老師或陌生人使用；想更客氣時可在句尾加上 please。",
+          "zh-CN": "how to 后面务必接“动词原形”，千万别漏掉 to（❌ show me how upload）或加 -ing（❌ how to uploading）。Could you 语气委婉得体，适合对同事、店员、老师或陌生人使用；想更客气时可在句尾加上 please。",
+          "en": "Always keep 'to + base verb' after 'show me how'—never drop 'to' or use V-ing. 'Could you' keeps the request courteous with strangers, coworkers, and teachers.",
+          "ja": "show me how の後ろは必ず「to ＋ 動詞の原形」にします（to の脱落や V-ing はNG）。Could you を使うことで、同僚・店員・先生など誰に対しても丁寧な印象になります。",
+          "th": "ต้องมี to + V.1 หลัง show me how เสมอ ห้ามตัด to ออกและห้ามเติม -ing การขึ้นต้นด้วย Could you ช่วยให้คำขอฟังสุภาพ เหมาะใช้กับทั้งเพื่อนร่วมงาน ครู หรือพนักงาน"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（upload / connect / use）",
+            "zh-CN": "+ 动词原形 V（upload / connect / use）",
+            "en": "+ base verb V (upload / connect / activate)",
+            "ja": "+ 動詞の原形 V（upload / connect / use）",
+            "th": "+ กริยาช่อง 1 (เช่น upload / connect / use)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "請人教連 Wi-Fi、用 App 叫車、上傳影片、操作新設備或開通預付儲值卡。",
+          "zh-CN": "请人教连 Wi-Fi、用 App 打车、上传视频、操作新设备或开通预付充值卡。",
+          "en": "Asking for help connecting to Wi-Fi, hailing a taxi via an app, uploading a video, or using office equipment and prepaid cards.",
+          "ja": "Wi-Fi接続・配車アプリ・動画アップロード・新しい機器やプリペイドカードの使い方を教えてもらうとき。",
+          "th": "ขอให้ช่วยสอนต่อ Wi-Fi เรียกรถผ่านแอป อัปโหลดวิดีโอ ใช้เครื่องมือใหม่ หรือเปิดใช้งานบัตรเติมเงิน"
+        },
+        "examples": [
+          "Could you show me how to connect to the office Wi-Fi?",
+          "Could you show me how to book a taxi using this app?",
+          "Could you show me how to upload a video to the shared drive?"
+        ]
+      },
+      {
+        "code": "P13",
+        "pattern": "How long does it take to + V?",
+        "intro": {
+          "zh-TW": "表達「做這件事需要花多久時間？」，用來詢問交通車程、任務耗時或完成某件事所需的時間。",
+          "zh-CN": "表达“做这件事需要花多久时间？”，用来询问交通车程、任务耗时或完成某件事所需的时间。",
+          "en": "Asks how much time is required to complete an action or reach a destination.",
+          "ja": "「〜するのにどのくらい時間がかかりますか？」と、移動時間や作業の所要時間を尋ねる必須表現です。",
+          "th": "ใช้ถามว่า “ต้องใช้เวลานานเท่าไหร่ในการทำ...?” สำหรับถามเวลาเดินทางหรือระยะเวลาทำงานให้เสร็จ"
+        },
+        "usage": {
+          "zh-TW": "虛主詞 it 搭配第三人稱單數助動詞 does + 原形 take + to + 原形動詞 V。若要指定「某人」花多久，把受詞放在 take 後面（How long does it take you to get ready?）。回答時固定用 It takes (about) + 時間（如 It takes around five hours）。",
+          "zh-CN": "形式主语 it 搭配第三人称单数助动词 does + 原形 take + to + 动词原形 V。若要指定“某人”花多久，把宾语放在 take 后面（How long does it take you to get ready?）。回答时固定用 It takes (about) + 时间（如 It takes around five hours）。",
+          "en": "Use dummy subject 'it' with 'does it take (someone) to + base V'. Answer with 'It takes (about) + duration'. Never confuse 'take' with 'spend' here—'It takes' takes 'to V', not V-ing.",
+          "ja": "形式主語 it に合わせ does it take (人) to ＋ 原形V の形にします。答えは It takes (about) ＋ 時間。spend（V-ing）と混同して to を落とさないよう注意しましょう。",
+          "th": "ใช้ประธาน it คู่กับ does it take (+ คน) + to + V.1 เสมอ (ห้ามสับสนกับ spend ที่ตามด้วย V-ing) เวลาตอบให้ใช้ It takes (about) + ระยะเวลา"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（reach / bake / get ready）",
+            "zh-CN": "+ 动词原形 V（reach / bake / get ready）",
+            "en": "+ base verb V (reach / bake / finish)",
+            "ja": "+ 動詞の原形 V（reach / bake / read）",
+            "th": "+ กริยาช่อง 1 (เช่น reach / bake / get ready)"
+          },
+          {
+            "zh-TW": "變化形：How long does it take + 受詞 + to V?",
+            "zh-CN": "变化形：How long does it take + 宾语 + to V?",
+            "en": "Variant: How long does it take + person + to V?",
+            "ja": "応用：How long does it take ＋ 人 ＋ to V?",
+            "th": "รูปขยาย: How long does it take + คน + to V?"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "包車出遊問司機車程、問烘焙或烹飪時間、估算準備出門或完成專案的工時。",
+          "zh-CN": "包车出游问司机车程、问烘焙或烹饪时间、估算准备出门或完成项目的工时。",
+          "en": "Asking a driver about travel time, checking cooking or baking times, or estimating how long it takes to get ready or finish a task.",
+          "ja": "旅行で運転手に移動時間を尋ねるとき、料理や焼き時間を聞くとき、支度や作業の所要時間を見積もるとき。",
+          "th": "ถามคนขับรถเรื่องเวลาเดินทาง ถามเวลาทำอาหารหรืออบขนม หรือประเมินเวลาที่ใช้เตรียมตัวและทำงาน"
+        },
+        "examples": [
+          "How long does it take to reach Hundred Islands from Baguio?",
+          "How long does it take to bake a chocolate ganache cake?",
+          "How long does it take you to get ready in the morning?"
+        ]
+      },
+      {
+        "code": "P14",
+        "pattern": "Tell you what, ...",
+        "intro": {
+          "zh-TW": "表達「不如這樣吧／聽我說，有個好主意……」，口語中極自然地用來提出折衷方案、交換條件或新點子。",
+          "zh-CN": "表达“不如这样吧 / 听我说，有个好主意……”，口语中非常自然地用来提出折中方案、交换条件或新点子。",
+          "en": "A friendly, conversational opener meaning 'Here's an idea' or 'Let's make a deal'—used to suggest a practical compromise or solution.",
+          "ja": "「こうしよう／いいことを考えたよ」と、会話の中で代替案や妥協案、いいアイデアを気さくに切り出す定番フレーズです。",
+          "th": "สำนวนภาษาพูดที่แปลว่า “เอาอย่างนี้ดีกว่า / ฟังฉันนะ...” ใช้เกริ่นก่อนเสนอทางออก ไอเดียใหม่ หรือข้อตกลงแบบเป็นกันเอง"
+        },
+        "usage": {
+          "zh-TW": "是 I'll tell you what 的口語簡化，後面加逗號後可接「完整陳述句」、「祈使句（原形動詞開頭）」或「建議問句（如 How about ...?）」。語氣親切熱心，適合朋友、同事或親切的店員對顧客提替代方案。",
+          "zh-CN": "是 I'll tell you what 的口语简化，后面加逗号后可接“完整陈述句”、“祈使句（动词原形开头）”或“建议问句（如 How about ...?）”。语气亲切热心，适合朋友、同事或热心的店员对顾客提替代方案。",
+          "en": "Short for 'I'll tell you what'. Follow the comma with a complete statement, an imperative command ('call me tomorrow'), or a suggestion ('why don't we...'). Sounds helpful, upbeat, and natural in spoken English.",
+          "ja": "I'll tell you what の口語短縮形。カンマの後ろには「平叙文」「命令文」「提案の疑問文」のいずれも置けます。親しみやすく前向きな響きで、友人や店員の代替案提示に最適です。",
+          "th": "ย่อมาจาก I'll tell you what หลังเครื่องหมายจุลภาคสามารถตามด้วยประโยคบอกเล่า ประโยคคำสั่ง (V.1) หรือประโยคเสนอแนะก็ได้ น้ำเสียงเป็นกันเองและดูพร้อมช่วยเหลือ"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整子句（we have new items coming tomorrow）",
+            "zh-CN": "+ 完整从句（we have new items coming tomorrow）",
+            "en": "+ full statement (we have new stock arriving tomorrow)",
+            "ja": "+ 平叙文（we have new items coming tomorrow）",
+            "th": "+ ประโยคบอกเล่า (เช่น we have new items coming tomorrow)"
+          },
+          {
+            "zh-TW": "+ 祈使句（call me tomorrow / let's meet at six）",
+            "zh-CN": "+ 祈使句（call me tomorrow / let's meet at six）",
+            "en": "+ imperative (call me tomorrow / let's try this)",
+            "ja": "+ 命令文・提案（call me tomorrow / why don't we...）",
+            "th": "+ ประโยคคำสั่ง/ชวน (เช่น call me tomorrow / let's...)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "商品缺貨時店員提供補貨方案、預算太高時提議換個旅遊地點、跟朋友敲定折衷計畫。",
+          "zh-CN": "商品缺货时店员提供补货方案、预算太高时提议换个旅行地点、跟朋友敲定折中计划。",
+          "en": "A salesperson offering a workaround for a sold-out item, proposing a cheaper travel destination, or negotiating plans with a friend.",
+          "ja": "売り切れ時に店員が代案を出すとき、予算オーバーの旅行先を変更提案するとき、友人と予定を調整するとき。",
+          "th": "พนักงานขายเสนอทางเลือกเมื่อสินค้าหมด เสนอเปลี่ยนที่เที่ยวที่ประหยัดกว่า หรือหาข้อตกลงร่วมกันกับเพื่อน"
+        },
+        "examples": [
+          "Tell you what, call me tomorrow and I'll let you know if your size is back in stock.",
+          "Tell you what, Boracay will cost us too much—how about Pagudpud instead?",
+          "Tell you what, I'll buy dinner tonight if you drive us home."
+        ]
+      },
+      {
+        "code": "P15",
+        "pattern": "I thought you might want to + V",
+        "intro": {
+          "zh-TW": "表達「我想你可能想……」，用過去式 thought + might 營造體貼、無壓力的建議或貼心告知。",
+          "zh-CN": "表达“我想你可能想……”，用过去时 thought + might 营造体贴、无压力的建议或贴心告知。",
+          "en": "A thoughtful, low-pressure way to suggest an activity or share helpful info that you think the listener would appreciate.",
+          "ja": "「〜したいかもしれないと思って」と、過去形 thought ＋ might を使って押し付けがましくなく気遣いある提案をする表現です。",
+          "th": "ใช้บอกว่า “ฉันคิดว่าคุณอาจจะอยาก...” การใช้ thought คู่กับ might ช่วยให้คำแนะนำฟังดูใส่ใจ นุ่มนวล และไม่กดดันอีกฝ่าย"
+        },
+        "usage": {
+          "zh-TW": "固定接「原形動詞 V」（因前面已有 want to）。使用過去式 thought 與 might 並非指事情已經結束，而是英文裡禮貌降低壓迫感的說法；若對方不方便，也能輕鬆婉拒而不尷尬。",
+          "zh-CN": "固定接“动词原形 V”（因前面已有 want to）。使用过去时 thought 与 might 并非指事情已经结束，而是英语里礼貌降低压迫感的说法；若对方不方便，也能轻松婉拒而不尴尬。",
+          "en": "Always follow 'want to' with a base verb. Using past 'thought' and 'might' softens the tone so it feels considerate rather than pushy—making it easy for the other person to say yes or no.",
+          "ja": "want to の後ろは必ず動詞の原形。thought と might を使うことで「もしよかったら…」という配慮のニュアンスが生まれ、相手も気楽に返事できます。",
+          "th": "หลัง want to ต้องตามด้วยกริยาช่อง 1 เสมอ การใช้รูปอดีต thought และ might เป็นวิธีทำให้ประโยคสุภาพและลดความรู้สึกบังคับ ทำให้อีกฝ่ายตอบรับหรือปฏิเสธได้อย่างสบายใจ"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（rest / eat out / know）",
+            "zh-CN": "+ 动词原形 V（rest / eat out / know）",
+            "en": "+ base verb V (rest / grab coffee / know)",
+            "ja": "+ 動詞の原形 V（rest / eat out / join）",
+            "th": "+ กริยาช่อง 1 (เช่น rest / eat out / know)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "逛街走累時提議去喝杯咖啡休息、邀朋友吃飯或爬山、主動告知對方可能關心的重要消息。",
+          "zh-CN": "逛街走累时提议去喝杯咖啡休息、邀朋友吃饭或爬山、主动告知对方可能关心的重要消息。",
+          "en": "Suggesting a coffee break after hours of shopping, inviting a friend to dinner or a hike, or giving someone a friendly heads-up.",
+          "ja": "歩き疲れた友人に休憩を提案するとき、食事やハイキングに誘うとき、相手が気になりそうな情報をそっと伝えるとき。",
+          "th": "ชวนเพื่อนพักดื่มกาแฟหลังเดินช้อปปิ้งมานาน ชวนไปกินข้าวหรือเดินป่า หรือแจ้งข่าวที่คิดว่าอีกฝ่ายน่าจะอยากรู้"
+        },
+        "examples": [
+          "We've been walking for five hours—I thought you might want to rest at a café.",
+          "I thought you might want to eat out tonight instead of cooking.",
+          "I thought you might want to know that the deadline was moved to Friday."
+        ]
+      },
+      {
+        "code": "P16",
+        "pattern": "How about + V-ing / clause?",
+        "intro": {
+          "zh-TW": "表達「……怎麼樣？／不如……如何？」，語氣輕鬆自然，是日常提出點子、約時間或分工的首選問句。",
+          "zh-CN": "表达“……怎么样？/ 不如……如何？”，语气轻松自然，是日常提出点子、约时间或分工的首选问句。",
+          "en": "A casual, upbeat way to toss out an idea, propose an activity, or negotiate who does what.",
+          "ja": "「〜するのはどう？」と、気軽にアイデア・予定・役割分担を提案する日常会話の超定番フレーズです。",
+          "th": "ใช้เสนอไอเดียหรือชวนทำกิจกรรมแบบเป็นกันเองว่า “...ดีไหม? / เอาเป็น...เป็นไง?” ใช้ได้บ่อยมากในชีวิตประจำวัน"
+        },
+        "usage": {
+          "zh-TW": "about 是介系詞，所以接動作時「必須用 V-ing」（How about grabbing a taxi?），絕不可接原形 V 或 to V！也可直接接名詞（How about pizza?），或接完整子句提議分工（How about I do the cooking while you do the laundry?）。與 What about...? 用法高度相近。",
+          "zh-CN": "about 是介词，所以接动作时“必须用 V-ing”（How about grabbing a taxi?），绝不可接原形 V 或 to V！也可直接接名词（How about pizza?），或接完整从句提议分工（How about I do the cooking while you do the laundry?）。与 What about...? 用法高度相近。",
+          "en": "Because 'about' is a preposition, any verb right after it MUST be V-ing ('How about grabbing a taxi?'—never 'grab' or 'to grab'). You can also follow it with a noun ('How about coffee?') or a full clause ('How about I cook while you clean?').",
+          "ja": "前置詞 about の後ろに動詞を置くときは必ず V-ing（× How about grab / to grab）！名詞（How about coffee?）や、役割分担を言うときの「主語＋動詞」の節（How about I cook...?）も続けられます。",
+          "th": "เพราะ about เป็นบุพบท ถ้าตามด้วยกริยาต้องเติม -ing เสมอ (ห้ามใช้ V.1 หรือ to V) นอกจากนี้ยังตามด้วยคำนาม (How about coffee?) หรือประโยคสมบูรณ์เพื่อแบ่งหน้าที่กันได้ด้วย"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ V-ing（動名詞：grabbing a taxi / going away）",
+            "zh-CN": "+ V-ing（动名词：grabbing a taxi / going away）",
+            "en": "+ V-ing (gerund: grabbing a taxi / trying that café)",
+            "ja": "+ V-ing（動名詞：grabbing a taxi / going out）",
+            "th": "+ V-ing (เช่น grabbing a taxi / going out)"
+          },
+          {
+            "zh-TW": "+ 名詞（Friday night / Japanese food）",
+            "zh-CN": "+ 名词（Friday night / Japanese food）",
+            "en": "+ Noun (Friday evening / Italian food)",
+            "ja": "+ 名詞（Friday / Thai food）",
+            "th": "+ คำนาม (เช่น Friday / Thai food)"
+          },
+          {
+            "zh-TW": "+ 完整子句（I cook while you wash the dishes）",
+            "zh-CN": "+ 完整从句（I cook while you wash the dishes）",
+            "en": "+ full clause (I drive and you navigate)",
+            "ja": "+ 節（I do the cooking while you do the laundry）",
+            "th": "+ ประโยคสมบูรณ์ (เช่น I cook while you clean)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "跟朋友討論去哪吃飯喝咖啡、搭車方式、週末出遊地點，或和室友／家人分配家事。",
+          "zh-CN": "跟朋友讨论去哪吃饭喝咖啡、出行方式、周末出游地点，或和室友/家人分配家务。",
+          "en": "Choosing a café or dinner spot, deciding how to commute, picking weekend plans, or splitting chores with roommates.",
+          "ja": "友人との食事・カフェ選び、移動手段の相談、週末の計画、ルームメートや家族との家事分担に。",
+          "th": "ชวนเพื่อนเลือกร้านอาหารหรือคาเฟ่ เสนอวิธีเดินทาง วางแผนเที่ยววันหยุด หรือแบ่งงานบ้านกับรูมเมต"
+        },
+        "examples": [
+          "The taxi line is huge—how about grabbing a ride through the app?",
+          "How about I do the cooking while you do the laundry?",
+          "How about going away to the beach for the long weekend?"
+        ]
+      },
+      {
+        "code": "P17",
+        "pattern": "Why don't (you/we) + V?",
+        "intro": {
+          "zh-TW": "表達「你／我們何不……呢？」，看似問句其實是友善熱情的建議或邀請，而非質問原因。",
+          "zh-CN": "表达“你/我们何不……呢？”，看似问句其实是友善热情的建议或邀请，而非质问原因。",
+          "en": "Looks like a question, but functions as a warm, friendly suggestion or invitation ('Why not do this?').",
+          "ja": "「〜したらどう？／一緒に〜しない？」と、理由を詰問するのではなく親しみを込めて提案・お誘いをする表現です。",
+          "th": "รูปคำถามที่จริงแล้วคือการเสนอแนะหรือชักชวนอย่างเป็นมิตรว่า “ทำไมคุณ/เราไม่ลอง...ดูล่ะ?” ไม่ใช่การถามหาเหตุผล"
+        },
+        "usage": {
+          "zh-TW": "don't 後方必須直接接「原形動詞 V」（絕不加 to，也不加 -ing）！Why don't you + V 偏向給對方建議或邀請（Why don't you join us?）；Why don't we + V 則是邀請雙方一起做（語意接近 Let's）。注意和 How about + V-ing 區分詞性！",
+          "zh-CN": "don't 后方必须直接接“动词原形 V”（绝不加 to，也不加 -ing）！Why don't you + V 偏向给对方建议或邀请（Why don't you join us?）；Why don't we + V 则是邀请双方一起做（语义接近 Let's）。注意和 How about + V-ing 区分结构！",
+          "en": "Always follow 'Why don't you/we' with a bare base verb (NEVER 'to V' or V-ing). 'Why don't you' gives friendly advice or invites the listener; 'Why don't we' suggests doing something together (like 'Let's').",
+          "ja": "don't の後ろは必ず動詞の原形（to や -ing は不可）！Why don't you は相手への助言・お誘い、Why don't we は「一緒に〜しようよ（Let's）」のニュアンスです。How about ＋ V-ing と混同しないように！",
+          "th": "หลัง don't ต้องตามด้วยกริยาช่อง 1 โดยตรง (ห้ามใส่ to หรือ -ing) โดย Why don't you ใช้แนะนำหรือชวนอีกฝ่าย ส่วน Why don't we ใช้ชวนทำด้วยกัน (ความหมายใกล้เคียง Let's)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（hang out / cook / take a break）",
+            "zh-CN": "+ 动词原形 V（hang out / cook / take a break）",
+            "en": "+ base verb V (join / cook / try)",
+            "ja": "+ 動詞の原形 V（hang out / cook / make）",
+            "th": "+ กริยาช่อง 1 (เช่น hang out / cook / try)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "邀朋友一起聚會、提議幫家人準備驚喜、建議同事先休息一下或試試新方法。",
+          "zh-CN": "邀朋友一起聚会、提议帮家人准备惊喜、建议同事先休息一下或试试新方法。",
+          "en": "Inviting friends to hang out, suggesting a family surprise, or nudging a tired coworker to take a break.",
+          "ja": "友人を遊びに誘うとき、家族へのサプライズを提案するとき、疲れた同僚に休憩を勧めるとき。",
+          "th": "ชวนเพื่อนไปเที่ยวด้วยกัน เสนอทำเซอร์ไพรส์ให้พ่อแม่ หรือแนะนำเพื่อนร่วมงานให้พักสักหน่อย"
+        },
+        "examples": [
+          "Why don't you hang out with us after class today?",
+          "Why don't we cook dinner for Mom and Dad this Sunday?",
+          "Why don't you make a handmade card for her birthday?"
+        ]
+      },
+      {
+        "code": "P18",
+        "pattern": "If I were you, I would + V",
+        "intro": {
+          "zh-TW": "表達「如果我是你，我會……」，用假設語氣設身處地給出中肯建議，比直接下指令（You should...）更有同理心。",
+          "zh-CN": "表达“如果我是你，我会……”，用虚拟语气设身处地给出中肯建议，比直接下指令（You should...）更有同理心。",
+          "en": "A classic second-conditional advice pattern ('In your shoes, I'd...')—stronger than a casual idea, yet warmer than 'You should'.",
+          "ja": "「もし私があなたなら〜するよ」と、相手の立場に立って親身にアドバイスする仮定法過去の定番表現です。",
+          "th": "ใช้ให้คำแนะนำอย่างเห็นอกเห็นใจว่า “ถ้าฉันเป็นคุณ ฉันจะ...” ฟังดูนุ่มนวลและเอาใจเขามาใส่ใจเรามากกว่าสั่งว่า You should"
+        },
+        "usage": {
+          "zh-TW": "假設與現在事實相反，條件句固定用 If I were you（正式英文皆用 were 而非 was，且絕不寫 If I would be you！），主要子句用 I would (I'd) + 原形動詞 V；否定建議則是 I wouldn't + 原形 V。也可把 you 換成具體人物（If I were him, I'd accept the offer）。",
+          "zh-CN": "与现在事实相反的虚拟语气，条件句固定用 If I were you（正式英语皆用 were 而非 was，且绝不写 If I would be you！），主句用 I would (I'd) + 动词原形 V；否定建议则是 I wouldn't + 原形 V。也可把 you 换成具体人物（If I were him, I'd accept the offer）。",
+          "en": "Standard second conditional: always use 'If I were you' (never 'If I would be you'), followed by 'I would / I'd + base verb' (or 'I wouldn't + base verb' for warnings). You can also swap 'you' for someone else ('If I were her...').",
+          "ja": "仮定法過去なので条件節は必ず If I were you（If I would be you はNG！）、主節は I would (I'd) ＋ 原形V（否定なら I wouldn't ＋ 原形V）にします。",
+          "th": "เป็นประโยคสมมติแบบ Second Conditional: ส่วนเงื่อนไขต้องใช้ If I were you (ห้ามใช้ If I would be you!) และส่วนหลักใช้ I would (I'd) + V.1 หรือ I wouldn't + V.1 เมื่อเตือนไม่ให้ทำ"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（take / try on / consider）",
+            "zh-CN": "+ 动词原形 V（take / try on / consider）",
+            "en": "+ base verb V (take / try on / apologize)",
+            "ja": "+ 動詞の原形 V（take / try on / consider）",
+            "th": "+ กริยาช่อง 1 (เช่น take / try on / consider)"
+          },
+          {
+            "zh-TW": "否定形：If I were you, I wouldn't + 原形 V",
+            "zh-CN": "否定形：If I were you, I wouldn't + 原形 V",
+            "en": "Negative: If I were you, I wouldn't + base V",
+            "ja": "否定形：If I were you, I wouldn't + 原形 V",
+            "th": "รูปปฏิเสธ: If I were you, I wouldn't + V.1"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "朋友猶豫要不要換工作或接受邀約、店員建議顧客親自來試穿衣服、感情或職場煩惱諮詢。",
+          "zh-CN": "朋友犹豫要不要换工作或接受邀约、店员建议顾客亲自来试穿衣服、感情或职场烦恼咨询。",
+          "en": "Advising a friend on a job offer or tough boss, a clerk recommending you try clothes on in person, or helping someone make a tough choice.",
+          "ja": "転職や内定の相談に乗るとき、店員が来店試着を勧めるとき、恋愛や人間関係の悩みにアドバイスするとき。",
+          "th": "ให้คำปรึกษาเพื่อนเรื่องเปลี่ยนงานหรือหัวหน้า พนักงานแนะนำให้มาลองเสื้อที่ร้านด้วยตัวเอง หรือช่วยเพื่อนตัดสินใจเรื่องสำคัญ"
+        },
+        "examples": [
+          "If I were you, I would come by the store and try the shirts on first.",
+          "If I were you, I would take the job—it's a great opportunity.",
+          "If I were you, I would consider looking for another job with a kinder boss."
+        ]
+      },
+      {
+        "code": "P19",
+        "pattern": "There's no reason to + V",
+        "intro": {
+          "zh-TW": "表達「沒必要……／完全沒有理由……」，用來安撫焦慮、勸阻多餘的擔心，或反駁不合理的舉動。",
+          "zh-CN": "表达“没必要…… / 完全没有理由……”，用来安抚焦虑、劝阻多余的担心，或反驳不合理的举动。",
+          "en": "Reassures someone that a worry or action is unnecessary—great for calming nerves or pushing back calmly.",
+          "ja": "「〜する理由（必要）なんてないよ」と、相手の不安を和らげたり、不要な行動や過度な心配を止めたりする表現です。",
+          "th": "ใช้บอกว่า “ไม่มีเหตุผลที่จะต้อง...เลย” เพื่อปลอบใจให้คลายกังวล หรือบอกว่าสิ่งนั้นไม่จำเป็นต้องทำ"
+        },
+        "usage": {
+          "zh-TW": "no reason to 後面接「原形動詞 V」（若是形容詞如 nervous / frightened，別忘了加上 be：There's no reason to be nervous）。也可用 There's no need to + V 表達相近的「沒必要」；若接名詞則用 There's no reason for + N（no reason for panic）。",
+          "zh-CN": "no reason to 后接“动词原形 V”（若是形容词如 nervous / frightened，别忘了加上 be：There's no reason to be nervous）。也可用 There's no need to + V 表达相近的“没必要”；若接名词则用 There's no reason for + N（no reason for panic）。",
+          "en": "Follow 'no reason to' with a base verb—remember to add 'be' before adjectives ('no reason to be nervous / frightened'). Use 'no reason for + noun' when followed by a noun.",
+          "ja": "no reason to の後ろは動詞の原形。nervous や frightened のような形容詞を続けるときは必ず be を入れます（to be nervous）。名詞なら There's no reason for ＋ 名詞 にします。",
+          "th": "หลัง no reason to ต้องตามด้วยกริยาช่อง 1 เสมอ ถ้าจะใช้คำคุณศัพท์อย่าง nervous หรือ frightened อย่าลืมใส่ be ข้างหน้า (to be nervous) หากตามด้วยคำนามให้ใช้ no reason for + คำนาม"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（worry / panic / suspect）",
+            "zh-CN": "+ 动词原形 V（worry / panic / suspect）",
+            "en": "+ base verb V (worry / take a taxi / suspect)",
+            "ja": "+ 動詞の原形 V（worry / take / suspect）",
+            "th": "+ กริยาช่อง 1 (เช่น worry / panic / suspect)"
+          },
+          {
+            "zh-TW": "+ be + 形容詞（be nervous / be frightened of）",
+            "zh-CN": "+ be + 形容词（be nervous / be frightened of）",
+            "en": "+ be + Adj (be nervous / be afraid)",
+            "ja": "+ be + 形容詞（be nervous / be frightened）",
+            "th": "+ be + คำคุณศัพท์ (เช่น be nervous / be afraid)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "上台簡報前安撫朋友緊張情緒、出門前說明不必搭計程車或早起、澄清對某人的懷疑。",
+          "zh-CN": "上台汇报前安抚朋友紧张情绪、出门前说明不必打车或早起、澄清对某人的怀疑。",
+          "en": "Calming someone before a speech, reassuring coworkers about traffic or logistics, or defending an innocent friend.",
+          "ja": "スピーチ前の緊張をほぐすとき、渋滞や移動の心配を打ち消すとき、無実の相手への疑いを晴らすとき。",
+          "th": "ปลอบเพื่อนก่อนขึ้นพูดหน้าเวที บอกให้คลายกังวลเรื่องรถติดหรือการเดินทาง หรือช่วยแก้ต่างให้คนที่ถูกสงสัย"
+        },
+        "examples": [
+          "There's no reason to worry about traffic—I know a shortcut.",
+          "There's no reason to be nervous; you've practiced this speech all week.",
+          "There's no reason to take a taxi because the restaurant is just around the corner."
+        ]
+      },
+      {
+        "code": "P20",
+        "pattern": "One thing (we) have to remember is that + clause",
+        "intro": {
+          "zh-TW": "表達「我們必須記住的一件事是……」，用來點出不可遺漏的重點、核心原則或行前關鍵提醒。",
+          "zh-CN": "表达“我们必须记住的一件事是……”，用来点出不可遗漏的重点、核心原则或行前关键提醒。",
+          "en": "Spotlights one crucial point, rule, or reminder that must not be overlooked.",
+          "ja": "「私たちが覚えておくべきことの1つは〜だ」と、見落としてはいけない最重要ポイントや原則を強調する表現です。",
+          "th": "ใช้เน้นย้ำประเด็นสำคัญหรือสิ่งที่ห้ามลืมเด็ดขาดว่า “สิ่งหนึ่งที่เราต้องจำไว้ให้ดีก็คือ...”"
+        },
+        "usage": {
+          "zh-TW": "整句主詞是單數 One thing，因此核心動詞一定要用單數「is」（絕不寫 are）！have to 也可替換為 need to / must，主詞 we 可換成 you / everyone；口語中可省略 that，後面必須接完整的「主詞 + 動詞」子句。",
+          "zh-CN": "整句主语是单数 One thing，因此核心动词一定要用单数“is”（绝不写 are）！have to 也可替换为 need to / must，主语 we 可换成 you / everyone；口语中可省略 that，后面必须接完整的“主语 + 动词”从句。",
+          "en": "Because the subject is singular 'One thing', the linking verb is ALWAYS 'is' (never 'are'). You can swap 'have to' with 'need to' and 'we' with 'you'. 'That' is optional, followed by a complete S + V clause.",
+          "ja": "主語は単数の One thing なので、be動詞は必ず単数の is にします（are はNG）。have to は need to に言い換え可能。that は省略でき、後ろに「主語＋動詞」の完全な節を続けます。",
+          "th": "ประธานหลักคือ One thing (เอกพจน์) กริยาจึงต้องใช้ is เสมอ (ห้ามใช้ are) สามารถสลับ have to เป็น need to และเปลี่ยน we เป็น you ได้ หลัง that (ซึ่งละได้ในภาษาพูด) ต้องเป็นประโยคสมบูรณ์"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整子句（S + V，口語可省略 that）",
+            "zh-CN": "+ 完整从句（S + V，口语可省略 that）",
+            "en": "+ full clause (S + V; 'that' is optional)",
+            "ja": "+ 完全な節（S + V・口語では that 省略可）",
+            "th": "+ ประโยคสมบูรณ์ (ประธาน + กริยา, ละ that ได้)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "活動出發前清點必帶物品（證件、隊服）、團隊開會強調核心原則、提醒朋友人生或學習觀念。",
+          "zh-CN": "活动出发前清点必带物品（证件、队服）、团队开会强调核心原则、提醒朋友人生或学习观念。",
+          "en": "Doing a pre-event checklist (IDs, team shirts), highlighting key project rules in a meeting, or sharing practical life advice.",
+          "ja": "イベント出発前の持ち物確認（ID・ユニフォーム）、会議での重要ルールの共有、友人への大切な助言に。",
+          "th": "เช็กลิสต์ของสำคัญก่อนออกเดินทาง (บัตรประจำตัว เสื้อทีม) ย้ำกติกาสำคัญในที่ประชุม หรือเตือนสติเพื่อนเรื่องการใช้ชีวิต"
+        },
+        "examples": [
+          "One thing we have to remember is that we must bring our IDs and team T-shirts.",
+          "One thing you need to remember is that you can't please everybody.",
+          "One thing we have to remember is that the station gets crowded with commuters at 8 AM."
+        ]
+      },
+      {
+        "code": "P21",
+        "pattern": "You will be sorry if you don't + V",
+        "intro": {
+          "zh-TW": "表達「如果你不……，你一定會後悔」，語氣鮮明有力，用來提出鄭重警告或強烈催促。",
+          "zh-CN": "表达“如果你不……，你一定会后悔”，语气鲜明有力，用来提出郑重警告或强烈催促。",
+          "en": "A strong, direct warning that failing to do something will lead to regret.",
+          "ja": "「〜しないと後悔するよ」と、はっきりした口調で相手に強い警告や忠告を与える表現です。",
+          "th": "ใช้เตือนอย่างจริงจังและชัดเจนว่า “คุณจะต้องเสียใจแน่ถ้าไม่...” เพื่อกระตุ้นให้อีกฝ่ายรีบลงมือทำก่อนสายเกินไป"
+        },
+        "usage": {
+          "zh-TW": "屬於第一類條件句（真實可能發生的未來結果）：主句用未來式 You will (You'll) be sorry，if 條件句用「現在簡單式 don't + 原形動詞 V」（絕不可在 if 子句裡寫 if you won't！）。對自己立警語時可改成 I'll be sorry if I don't + V。",
+          "zh-CN": "属于第一类条件句（真实可能发生的未来结果）：主句用将来时 You will (You'll) be sorry，if 条件句用“一般现在时 don't + 动词原形 V”（绝不可在 if 从句里写 if you won't！）。对自己立警语时可改成 I'll be sorry if I don't + V。",
+          "en": "First conditional for real future consequences: main clause uses 'will (You'll) be sorry', and the 'if' clause uses present simple 'don't + base verb' (NEVER 'if you won't'). Change to 'I'll be sorry if I don't...' for personal reminders.",
+          "ja": "実現可能な未来の結果を表す条件文：主節は未来形 You will (You'll) be sorry、if節は必ず現在形 don't ＋ 原形V にします（if you won't はNG！）。自分への戒めなら I'll be sorry if I don't... にします。",
+          "th": "เป็นประโยคเงื่อนไขแบบที่ 1 (First Conditional): ส่วนหลักใช้ will (You'll) be sorry ส่วนหลัง if ต้องใช้ Present Simple คือ don't + V.1 เสมอ (ห้ามใช้ if you won't!)"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（clean / delete / speak）",
+            "zh-CN": "+ 动词原形 V（clean / delete / speak）",
+            "en": "+ base verb V (clean / delete / bring)",
+            "ja": "+ 動詞の原形 V（clean / delete / try）",
+            "th": "+ กริยาช่อง 1 (เช่น clean / delete / bring)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "提醒朋友趕快整理髒亂的車子或房間、警告對方刪除失當貼文、督促自己或同學把握學習機會。",
+          "zh-CN": "提醒朋友赶快整理脏乱的车子或房间、警告对方删除失当帖子、督促自己或同学把握学习机会。",
+          "en": "Urging a friend to clean a messy car before a crush rides in it, warning someone to delete an embarrassing post, or setting firm personal goals.",
+          "ja": "デート前に汚れた車を掃除するよう忠告するとき、まずい投稿の削除を促すとき、自分への戒めや注意喚起ポスターに。",
+          "th": "เตือนเพื่อนให้รีบล้างรถก่อนพาคนสำคัญขึ้นรถ เตือนให้ลบรูปที่ไม่เหมาะสม หรือเขียนเตือนใจตัวเองให้ปรับปรุงตัว"
+        },
+        "examples": [
+          "You'll be sorry if you don't clean up your car before Lucy gets in.",
+          "You will be sorry if you don't delete that photo you just uploaded.",
+          "You will be sorry if you don't try to turn over a new leaf this semester."
+        ]
+      },
+      {
+        "code": "P22",
+        "pattern": "When you think about it, ...",
+        "intro": {
+          "zh-TW": "表達「仔細想想的話……／換個角度一想……」，用來引出理性反思、意外領悟或溫和翻轉原先的看法。",
+          "zh-CN": "表达“仔细想想的话…… / 换个角度一想……”，用来引出理性反思、意外领悟或温和翻转原先的看法。",
+          "en": "Introduces a thoughtful realization, a shift in perspective, or a calmer second look at a situation.",
+          "ja": "「よく考えてみれば〜」と、一歩引いた視点からの気づきや、最初の印象を覆す冷静な見方を切り出す表現です。",
+          "th": "ใช้เกริ่นก่อนพูดข้อคิดหรือมุมมองที่เพิ่งตกผลึกได้ว่า “พอลองคิดดูดีๆ แล้ว...” เหมาะสำหรับมองเรื่องเดิมในมุมใหม่"
+        },
+        "usage": {
+          "zh-TW": "這裡的 you 是泛指「任何人（人們）」而非單指聽話者。逗號後面直接接「完整陳述句」，常用來承接他人的抱怨並提出更平衡的觀點（例如別人嫌去年活動很糟，你緩頰說其實沒那麼差）。",
+          "zh-CN": "这里的 you 是泛指“任何人（人们）”而非单指听话者。逗号后面直接接“完整陈述句”，常用来承接他人的抱怨并提出更平衡的观点（例如别人嫌去年活动很糟，你缓颊说其实没那么差）。",
+          "en": "Here 'you' means people in general, not strictly the listener. Follow the comma with a complete statement—ideal for stepping back, offering a balanced take, or sharing a sudden realization.",
+          "ja": "ここでの you は特定の相手ではなく「一般の人」を指します。カンマの後ろに完全な文を続け、相手の愚痴に対して冷静な別視点を示したり、ふとした気づきを語るときに使います。",
+          "th": "คำว่า you ในที่นี้หมายถึงคนทั่วไปไม่ได้เจาะจงแค่ผู้ฟัง หลังเครื่องหมายจุลภาคตามด้วยประโยคบอกเล่าสมบูรณ์ เหมาะใช้รับลูกคำบ่นของเพื่อนแล้วชวนมองอีกมุมอย่างมีเหตุผล"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整陳述句（S + V）",
+            "zh-CN": "+ 完整陈述句（S + V）",
+            "en": "+ full statement (S + V)",
+            "ja": "+ 完全な平叙文（S + V）",
+            "th": "+ ประโยคบอกเล่าสมบูรณ์ (ประธาน + กริยา)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "回顧去年活動或決定發現其實沒那麼糟、討論網路利弊或諺語真偽、分享生活中的小領悟。",
+          "zh-CN": "回顾去年活动或决定发现其实没那么糟、讨论网络利弊或谚语真伪、分享生活中的小领悟。",
+          "en": "Re-evaluating a past event more fairly, debating pros and cons of the internet, or sharing everyday realizations with friends.",
+          "ja": "過去のイベントを振り返って「案外悪くなかった」と気づくとき、ネットの功罪やことわざについて議論するとき。",
+          "th": "ย้อนนึกถึงเหตุการณ์ที่ผ่านมาแล้วพบว่าไม่ได้แย่อย่างที่คิด ถกประเด็นข้อดีข้อเสียของอินเทอร์เน็ต หรือแชร์ข้อคิดชีวิตกับเพื่อน"
+        },
+        "examples": [
+          "When you think about it, last year's team building wasn't that bad after all.",
+          "When you think about it, the internet made the world smaller but also harder to trust.",
+          "When you think about it, the manager actually made the right decision."
+        ]
+      },
+      {
+        "code": "P23",
+        "pattern": "Let me check (if)...",
+        "intro": {
+          "zh-TW": "表達「讓我查看一下（是否）……」，用於即時替對方查證庫存、時間、位置或資料是否正確。",
+          "zh-CN": "表达“让我查看一下（是否）……”，用于即时替对方查证库存、时间、位置或资料是否正确。",
+          "en": "Signals that you are going to verify a fact, item, or availability right now before answering.",
+          "ja": "「（〜かどうか）ちょっと確認させて」と、その場で在庫・予定・事実関係を調べる前にひと言添える表現です。",
+          "th": "ใช้บอกว่า “เดี๋ยวฉันขอเช็กดูก่อนนะ (ว่า...)” เพื่อขอเวลาตรวจสอบข้อมูล สินค้า หรือตารางเวลาก่อนให้คำตอบ"
+        },
+        "usage": {
+          "zh-TW": "有兩種主要接法：① 直接接名詞（Let me check my drawer / my schedule）；② 接 if + 主詞 + 動詞（注意直述句語序，不可倒裝：✅ Let me check if he is in the office，❌ ...if is he in the office）。區分三兄弟：check = 我現在去查證；know = 請你通知我；see if I can = 我試著想辦法安排。",
+          "zh-CN": "有两种主要接法：① 直接接名词（Let me check my drawer / my schedule）；② 接 if + 主语 + 动词（注意陈述句语序，不可倒装：✅ Let me check if he is in the office，❌ ...if is he in the office）。区分三兄弟：check = 我现在去查证；know = 请你通知我；see if I can = 我试着想办法安排。",
+          "en": "Two clean forms: (1) 'Let me check + noun' (my drawer, the schedule); (2) 'Let me check if + S + V' (statement order—NO inversion!). Contrast the 'Let me' trio: check = verify now; know = update me; see if I can = try to arrange.",
+          "ja": "2つの形があります：① Let me check ＋ 名詞（my drawer / my schedule）、② Let me check if ＋ S ＋ V（必ず平叙文語順！）。3つの Let me の違い：check＝今確認する／know＝知らせて／see if I can＝調整してみる。",
+          "th": "ใช้ได้ 2 แบบ: (1) Let me check + คำนาม (my drawer / my schedule) และ (2) Let me check if + ประธาน + กริยา (เรียงแบบบอกเล่า ห้ามสลับคำถาม!) แยกให้ชัด: check = ขอไปเช็กให้, know = บอกให้ฉันรู้ด้วย, see if I can = ขอลองดูว่าจะจัดการให้ได้ไหม"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ if + S + V（直述語序，不倒裝）",
+            "zh-CN": "+ if + S + V（陈述语序，不倒装）",
+            "en": "+ if + S + V (statement word order)",
+            "ja": "+ if + S + V（平叙文の語順）",
+            "th": "+ if + ประธาน + กริยา (เรียงแบบบอกเล่า)"
+          },
+          {
+            "zh-TW": "+ 名詞（my drawer / my calendar / the system）",
+            "zh-CN": "+ 名词（my drawer / my calendar / the system）",
+            "en": "+ Noun (my drawer / my schedule / the stock)",
+            "ja": "+ 名詞（my drawer / my schedule）",
+            "th": "+ คำนาม (เช่น my drawer / my schedule)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "店員查詢是否還有某個顏色尺寸、室友翻抽屜找頭痛藥、老師或同事核對答案與人員去向。",
+          "zh-CN": "店员查询是否还有某个颜色尺码、室友翻抽屉找头痛药、老师或同事核对答案与人员去向。",
+          "en": "A clerk checking stock for a color/size, a roommate looking in a drawer for medicine, or verifying whether someone is in the office.",
+          "ja": "店員が在庫や色を確認するとき、ルームメートが薬を探すとき、オフィスに担当者がいるか確認するとき。",
+          "th": "พนักงานเช็กสต็อกสีหรือไซซ์ รูมเมตช่วยหายาแก้ปวดในลิ้นชัก หรือเช็กดูว่าเพื่อนร่วมงานอยู่ที่ออฟฟิศไหม"
+        },
+        "examples": [
+          "Hold on—let me check my drawer to see if I still have those headache capsules.",
+          "Let me check if we still have that shirt in your color and size.",
+          "Let me check if the manager is in his office right now."
+        ]
+      },
+      {
+        "code": "P24",
+        "pattern": "Let me know if...",
+        "intro": {
+          "zh-TW": "表達「如果……的話請讓我知道（通知我）」，禮貌請對方在狀況變化、需要協助或確定計畫時回報。",
+          "zh-CN": "表达“如果……的话请让我知道（通知我）”，礼貌请对方在状况变化、需要协助或确定计划时回报。",
+          "en": "A polite, helpful closing asking someone to update you if plans change, they need help, or something comes up.",
+          "ja": "「もし〜なら教えてね／連絡してください」と、予定変更や手助けが必要なときに気軽に声をかけてもらう定番フレーズです。",
+          "th": "ใช้บอกอย่างสุภาพและมีน้ำใจว่า “ถ้า...เมื่อไหร่บอกฉันได้เลยนะ” เพื่อขอให้อีกฝ่ายอัปเดตหรือทักมาเมื่อต้องการความช่วยเหลือ"
+        },
+        "usage": {
+          "zh-TW": "if 後面接完整「主詞 + 動詞」直述句，多用現在簡單式或現在進行式表條件（Let me know if you need anything / if you're feeling better），也可用 if you'll be coming 表意願安排。除了 if，也可接 when / what / whether（如 Let me know when you arrive）。",
+          "zh-CN": "if 后接完整“主语 + 动词”陈述句，多用一般现在时或现在进行时表条件（Let me know if you need anything / if you're feeling better），也可用 if you'll be coming 表意愿安排。除了 if，也可接 when / what / whether（如 Let me know when you arrive）。",
+          "en": "Follow 'if' with a full statement clause (usually present simple or continuous: 'if you need help', 'if you're feeling better'). You can also pair 'Let me know' with 'when' or 'what' ('Let me know when you get home').",
+          "ja": "if の後ろは「主語＋動詞」の平叙文。条件なので現在形・現在進行形がよく使われます（if you need anything / if you're feeling better）。when や what を続ける応用も便利です。",
+          "th": "หลัง if ตามด้วยประโยคบอกเล่าสมบูรณ์ โดยมักใช้ Present Simple หรือ Continuous (เช่น if you need anything / if you're feeling better) และยังใช้คู่กับ when หรือ what ได้ด้วย"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ S + V（直述語序：you need help / you're feeling better）",
+            "zh-CN": "+ S + V（陈述语序：you need help / you're feeling better）",
+            "en": "+ S + V (statement order: you need anything / you can make it)",
+            "ja": "+ S + V（平叙文語順：you need help / you're feeling better）",
+            "th": "+ ประธาน + กริยา (บอกเล่า: you need help / you're free)"
+          },
+          {
+            "zh-TW": "變化形：Let me know + when / what / where + S + V",
+            "zh-CN": "变化形：Let me know + when / what / where + S + V",
+            "en": "Variant: Let me know + when / what + S + V",
+            "ja": "応用：Let me know + when / what + S + V",
+            "th": "รูปขยาย: Let me know + when / what + ประธาน + กริยา"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "主管准病假並叮嚀好轉時報平安、出門買咖啡順便問同事要不要帶一杯、確認聚餐人數好訂位。",
+          "zh-CN": "主管批病假并叮嘱好转时报平安、出门买咖啡顺便问同事要不要带一杯、确认聚餐人数好订座。",
+          "en": "A boss telling a sick employee to check in later, offering to grab coffee for a coworker, or confirming headcount for a reservation.",
+          "ja": "体調不良の部下に回復連絡を頼むとき、カフェのついでに同僚に声をかけるとき、席予約のため出欠確認をするとき。",
+          "th": "หัวหน้าบอกให้ลูกน้องที่ลาป่วยส่งข่าวเมื่ออาการดีขึ้น ถามเพื่อนว่าอยากฝากซื้อกาแฟไหม หรือเช็กจำนวนคนก่อนจองโต๊ะ"
+        },
+        "examples": [
+          "Take the day off, and let me know if you're feeling better tomorrow.",
+          "Let me know if you want me to grab you a coffee on my way back.",
+          "Let me know if you'll be coming so I can reserve a seat for you."
+        ]
+      },
+      {
+        "code": "P25",
+        "pattern": "Let me see if I can + V",
+        "intro": {
+          "zh-TW": "表達「我看看能不能……」，語氣積極幫忙但保留彈性，不把話說死，最適合協調行程或爭取資源。",
+          "zh-CN": "表达“我看看能不能……”，语气积极帮忙但保留弹性，不把话说死，最适合协调日程或争取资源。",
+          "en": "Shows willingness to try to arrange or solve something without making an absolute promise yet.",
+          "ja": "「〜できるかやってみるね／調整してみるよ」と、前向きに動きつつも確約は避けるスマートな表現です。",
+          "th": "ใช้บอกว่า “เดี๋ยวฉันลองดูนะว่าจะสามารถ...ได้ไหม” แสดงความตั้งใจอยากช่วยเต็มที่ แต่ยังไม่รับปากร้อยเปอร์เซ็นต์"
+        },
+        "usage": {
+          "zh-TW": "can 是情態助動詞，後面務必直接接「原形動詞 V」（絕不加 to，也不加 -ing）！比 I will 更有緩衝空間，萬一最後無法達成也不會失信；適合對客戶、上司或朋友回應臨時請求。",
+          "zh-CN": "can 是情态动词，后面务必直接接“动词原形 V”（绝不加 to，也不加 -ing）！比 I will 更有缓冲空间，万一最后无法达成也不会失信；适合对客户、上司或朋友回应临时请求。",
+          "en": "Always follow 'can' with a base verb (never 'to V' or V-ing). It sounds cooperative and proactive while leaving room in case it turns out not to be possible.",
+          "ja": "助動詞 can の後ろは必ず動詞の原形！I will ほど断定せず、できない場合の余地を残しながら誠実に対応したいときに重宝します。",
+          "th": "หลัง can ต้องตามด้วยกริยาช่อง 1 เสมอ ให้ความรู้สึกกระตือรือร้นพร้อมช่วย แต่ยังมีพื้นที่ให้ยืดหยุ่นหากทำไม่ได้จริง"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（move / clear / get / send）",
+            "zh-CN": "+ 动词原形 V（move / clear / get / send）",
+            "en": "+ base verb V (move / reschedule / get / send)",
+            "ja": "+ 動詞の原形 V（move / get / send）",
+            "th": "+ กริยาช่อง 1 (เช่น move / reschedule / get)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "改約午餐或會議時間、幫忙調貨找其他顏色、確認今天下午能否趕出包裹或清出空檔。",
+          "zh-CN": "改约午餐或会议时间、帮忙调货找其他颜色、确认今天下午能否赶出包裹或腾出空档。",
+          "en": "Rescheduling a meeting, trying to find another color for a customer, or seeing if you can clear your Monday calendar or ship a package today.",
+          "ja": "会議の時間変更を調整するとき、別カラーを探してみるとき、スケジュールを空けられるか確認するとき。",
+          "th": "ลองเลื่อนเวลานัดประชุม ช่วยหาสินค้าสีอื่นให้ลูกค้า หรือดูว่าจะเคลียร์ตารางวันจันทร์หรือส่งพัสดุให้ทันบ่ายนี้ได้ไหม"
+        },
+        "examples": [
+          "Let me see if I can move my lunch meeting with Mr. Corleone to 4 PM.",
+          "Let me see if I can clear my schedule on Monday before I say yes.",
+          "Let me see if I can get you another color from our back stock."
+        ]
+      },
+      {
+        "code": "P26",
+        "pattern": "Whatever you do, ...",
+        "intro": {
+          "zh-TW": "表達「不管你做什麼，都（千萬／一定要）……」，用來發出最強烈的叮囑、原則要求或無奈感嘆。",
+          "zh-CN": "表达“不管你做什么，都（千万/一定要）……”，用来发出最强烈的叮嘱、原则要求或无奈感叹。",
+          "en": "Adds strong emphasis before a crucial command, warning, or general truth ('No matter what you do...').",
+          "ja": "「何をするにしても絶対に〜」「どんなことをしても〜」と、強い念押しや忠告、あるいはあきらめを強調する前置き表現です。",
+          "th": "ใช้เน้นย้ำอย่างหนักแน่นว่า “ไม่ว่าคุณจะทำอะไรก็ตาม...” มักนำหน้าคำเตือนสำคัญ ข้อห้าม หรือความจริงที่หลีกเลี่ยงไม่ได้"
+        },
+        "usage": {
+          "zh-TW": "逗號後面最常接「祈使句」（肯定用原形動詞開頭，如 stick to the plan / do it quietly；強烈警告用否定祈使句 don't + 原形 V，如 don't cut corners / don't tell anyone），也可接完整陳述句表達無奈或必然結果（Whatever you do, it will never be enough）。",
+          "zh-CN": "逗号后面最常接“祈使句”（肯定用动词原形开头，如 stick to the plan / do it quietly；强烈警告用否定祈使句 don't + 原形 V，如 don't cut corners / don't tell anyone），也可接完整陈述句表达无奈或必然结果（Whatever you do, it will never be enough）。",
+          "en": "Most often followed by a strong imperative—positive ('stick to the plan', 'do it quietly') or negative ('don't cut corners!', 'don't forget your passport!')—or by a full clause expressing an inevitable outcome.",
+          "ja": "カンマの後ろは強い命令文（肯定の原形V／否定の don't ＋ 原形V）が最も一般的で、禁止や徹底を強調します。「何をしてもうまくいかない」など平叙文を続ける形もあります。",
+          "th": "หลังเครื่องหมายจุลภาคมักตามด้วยประโยคคำสั่งหรือคำห้ามที่หนักแน่น (V.1 หรือ don't + V.1) เพื่อย้ำข้อสำคัญ และสามารถตามด้วยประโยคบอกเล่าเพื่อสื่อว่าผลลัพธ์จะเป็นแบบนั้นเสมอ"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 肯定祈使句（do it quietly / stick to a plan）",
+            "zh-CN": "+ 肯定祈使句（do it quietly / stick to a plan）",
+            "en": "+ positive imperative (stick to a plan / do it quietly)",
+            "ja": "+ 肯定命令文（do it quietly / stick to a plan）",
+            "th": "+ ประโยคคำสั่งบอกเล่า (V.1 เช่น stick to a plan)"
+          },
+          {
+            "zh-TW": "+ 否定祈使句（don't + 原形 V，表強烈警告）",
+            "zh-CN": "+ 否定祈使句（don't + 原形 V，表强烈警告）",
+            "en": "+ negative imperative (don't + base V for strong warnings)",
+            "ja": "+ 否定命令文（don't + 原形 V・強い警告）",
+            "th": "+ ประโยคห้าม (don't + V.1 เพื่อเตือนอย่างจริงจัง)"
+          },
+          {
+            "zh-TW": "+ 完整陳述句（it will never be enough）",
+            "zh-CN": "+ 完整陈述句（it will never be enough）",
+            "en": "+ full statement (it will never be enough)",
+            "ja": "+ 平叙文（it will never be enough）",
+            "th": "+ ประโยคบอกเล่า (เช่น it will never be enough)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "請室友降低音量別打擾讀書、叮嚀同事千萬別偷工減料、提醒出國旅伴絕對別弄丟護照。",
+          "zh-CN": "请室友降低音量别打扰学习、叮嘱同事千万别偷工减料、提醒出国旅伴绝对别弄丢护照。",
+          "en": "Asking a noisy roommate to keep it down, warning a teammate not to cut corners, or giving urgent advice before a trip or interview.",
+          "ja": "勉強中にルームメートへ静かにしてと頼むとき、仕事で手抜きを戒めるとき、旅行前の重要な注意喚起に。",
+          "th": "ขอให้รูมเมตเบาเสียงตอนอ่านหนังสือ เตือนทีมงานห้ามทำงานลวกๆ หรือย้ำข้อห้ามสำคัญก่อนเดินทาง"
+        },
+        "examples": [
+          "I'm studying right now, so whatever you do, please do it quietly.",
+          "Whatever you do, don't cut corners on the safety inspection.",
+          "Whatever you do, stick to your plan and work at it with all your heart."
+        ]
+      },
+      {
+        "code": "P27",
+        "pattern": "I dare say + clause",
+        "intro": {
+          "zh-TW": "表達「我敢說……／依我看八成……」，語氣略帶文雅與自信，用來提出有把握的判斷或推測。",
+          "zh-CN": "表达“我敢说…… / 依我看八成……”，语气略带文雅与自信，用来提出有把握的判断或推测。",
+          "en": "A slightly formal, confident way to say 'I'm pretty sure' or 'I would venture to say' when offering a judgment or prediction.",
+          "ja": "「あえて言わせてもらえば〜／おそらく〜に違いない」と、少し上品で自信のある口調で見解や推量を述べる表現です。",
+          "th": "ใช้แสดงความเห็นหรือคาดการณ์อย่างมั่นใจและฟังดูสุภาพภูมิฐานว่า “ฉันกล้าพูดได้เลยว่า... / ฉันว่าน่าจะ...”"
+        },
+        "usage": {
+          "zh-TW": "固定搭配 I dare say（也可連寫成 daresay），後方直接接完整子句（that 通常省略），不必加 to！注意主詞幾乎固定為 I，語氣帶有「我大膽判斷、十之八九如此」的自信，比 I think 更有份量。",
+          "zh-CN": "固定搭配 I dare say（也可连写成 daresay），后方直接接完整从句（that 通常省略），不必加 to！注意主语几乎固定为 I，语气带有“我大胆判断、十有八九如此”的自信，比 I think 更有分量。",
+          "en": "Fixed expression (also spelled 'I daresay'). Follow it directly with a full clause ('that' is usually omitted)—never add 'to'. Stronger and more eloquent than 'I think' or 'I guess'.",
+          "ja": "固定表現（I daresay とも表記）。後ろに that を省いた完全な節を直接続けます（to は不要）。I think よりも確信度が高く、少し知的な響きがあります。",
+          "th": "เป็นสำนวนตายตัว (เขียนติดกันว่า I daresay ก็ได้) ตามด้วยประโยคสมบูรณ์ทันทีโดยมักละ that (ห้ามเติม to) ให้ความรู้สึกมั่นใจและมีน้ำหนักมากกว่า I think"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 完整子句（S + V，通常省略 that）",
+            "zh-CN": "+ 完整从句（S + V，通常省略 that）",
+            "en": "+ full clause (S + V; 'that' usually omitted)",
+            "ja": "+ 完全な節（S + V・that は通常省略）",
+            "th": "+ ประโยคสมบูรณ์ (ประธาน + กริยา, มักละ that)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "評論朋友搬去阿拉斯加的大膽決定、看好某人在比賽勝出、推測同事可能忘了下週研討會。",
+          "zh-CN": "评论朋友搬去阿拉斯加的大胆决定、看好某人在比赛胜出、推测同事可能忘了下周研讨会。",
+          "en": "Commenting on a friend's bold move abroad, predicting someone's success in a competition, or guessing why a colleague missed a memo.",
+          "ja": "友人の大胆な移住計画を評するとき、大会での勝利を予想するとき、同僚が予定を忘れていると推測するとき。",
+          "th": "ออกความเห็นต่อการตัดสินใจครั้งใหญ่ของเพื่อน ทำนายว่าใครจะชนะการแข่งขัน หรือคาดเดาว่าเพื่อนร่วมงานอาจลืมนัดสัมมนา"
+        },
+        "examples": [
+          "I dare say moving to Alaska to teach is an adventurous thing to do.",
+          "I dare say you will succeed in the speech competition next week.",
+          "I dare say he has completely forgotten about the seminar tomorrow."
+        ]
+      },
+      {
+        "code": "P28",
+        "pattern": "I thought (you) might + V",
+        "intro": {
+          "zh-TW": "表達「我原本以為／我想你可能會……」，既可用來體貼提出點子，也可用來說明自己先前的猜想。",
+          "zh-CN": "表达“我原本以为 / 我想你可能会……”，既可用来体贴提出点子，也可用来说明自己先前的猜想。",
+          "en": "Expresses a polite assumption or thoughtful idea—either proposing something the listener might enjoy or sharing what you expected.",
+          "ja": "「（あなたは）〜するかもしれないと思って」と、相手の好みを気遣う提案にも、自分の事前の推測を伝えるのにも使える表現です。",
+          "th": "ใช้บอกว่า “ฉันคิดว่า(คุณ)อาจจะ...” ใช้ได้ทั้งเสนอไอเดียที่คิดว่าอีกฝ่ายน่าจะชอบ หรือเล่าสิ่งที่เราคาดเดาไว้ก่อนหน้า"
+        },
+        "usage": {
+          "zh-TW": "might 後方一律接「原形動詞 V」（如 might like / might be interested in / might enjoy）。括號內的主詞可換成 it（I thought it might be better to...）或他人（I thought he might forget）。與 P15 相比，P15 聚焦對方「想做」的動作（might want to + V），P28 範圍更廣，可接感受、喜好或狀態（might like / might be...）。",
+          "zh-CN": "might 后方一律接“动词原形 V”（如 might like / might be interested in / might enjoy）。括号内的主语可换成 it（I thought it might be better to...）或他人（I thought he might forget）。与 P15 相比，P15 聚焦对方“想做”的动作（might want to + V），P28 范围更广，可接感受、喜好或状态（might like / might be...）。",
+          "en": "Always follow 'might' with a base verb (like, enjoy, be interested in, lose). You can swap 'you' for 'it' ('I thought it might be better...') or another person. Broader than P15 ('might want to'), covering feelings, preferences, and possibilities.",
+          "ja": "助動詞 might の後ろは必ず動詞の原形（like / be interested in など）。主語は you 以外に it や三人称も可。P15（might want to）より広く、相手の好みや可能性全般に使えます。",
+          "th": "หลัง might ต้องตามด้วยกริยาช่อง 1 เสมอ (เช่น like, enjoy, be interested in) เปลี่ยนประธานเป็น it หรือบุคคลอื่นได้ ใช้ได้กว้างกว่า P15 เพราะครอบคลุมทั้งความชอบ ความรู้สึก และการคาดการณ์ทั่วไป"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 原形動詞 V（like / enjoy / need）",
+            "zh-CN": "+ 动词原形 V（like / enjoy / need）",
+            "en": "+ base verb V (like / enjoy / lose)",
+            "ja": "+ 動詞の原形 V（like / enjoy / need）",
+            "th": "+ กริยาช่อง 1 (เช่น like / enjoy / need)"
+          },
+          {
+            "zh-TW": "+ be + 形容詞 / 片語（be interested in / be better to V）",
+            "zh-CN": "+ be + 形容词 / 短语（be interested in / be better to V）",
+            "en": "+ be + Adj / Phrase (be interested in / be better to V)",
+            "ja": "+ be + 形容詞・句（be interested in / be better）",
+            "th": "+ be + คำคุณศัพท์/วลี (เช่น be interested in / be better)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "提議週末去滑雪或參加夏令營、順手帶禮物或點心給朋友、給買車或選方案的委婉建議。",
+          "zh-CN": "提议周末去滑雪或参加夏令营、顺手带礼物或点心给朋友、给买车或选方案的委婉建议。",
+          "en": "Suggesting a ski trip or summer camp, bringing a thoughtful gift or snack, or gently suggesting a smarter option.",
+          "ja": "週末のスキーやサマーキャンプに誘うとき、差し入れを渡すとき、より良い選択肢をさりげなく勧めるとき。",
+          "th": "ชวนไปเล่นสกีหรือเข้าค่ายฤดูร้อน ซื้อขนมหรือของฝากมาให้เพื่อน หรือแนะนำทางเลือกที่ดีกว่าแบบนุ่มนวล"
+        },
+        "examples": [
+          "I thought you might like skiing at San Juan this weekend.",
+          "I thought you might be interested in joining the summer camp.",
+          "I thought it might be better for you to compare a few brands before buying a car."
+        ]
+      },
+      {
+        "code": "P29",
+        "pattern": "I can hardly believe (that)...",
+        "intro": {
+          "zh-TW": "表達「我簡直不敢相信……」，用來抒發強烈的驚訝、震驚、難以置信（好消息或壞消息皆可）。",
+          "zh-CN": "表达“我简直不敢相信……”，用来抒发强烈的惊讶、震惊、难以置信（好消息或坏消息皆可）。",
+          "en": "Expresses genuine shock, amazement, or disbelief—works equally well for astonishing good news or stunning bad news.",
+          "ja": "「〜なんてとても信じられない！」と、嬉しい驚きにもショックな出来事にも使える強い驚嘆の表現です。",
+          "th": "ใช้แสดงความตกใจหรือทึ่งอย่างมากว่า “ฉันแทบไม่อยากจะเชื่อเลยว่า...” ใช้ได้ทั้งกับข่าวดีสุดเซอร์ไพรส์และข่าวร้ายที่คาดไม่ถึง"
+        },
+        "usage": {
+          "zh-TW": "頭號陷阱：hardly 本身就是否定副詞（「幾乎不」），因此前面必須用肯定 can，絕對不可寫成雙重否定 I can't hardly believe！後方可接 (that) + 完整子句、what + 子句（what I have seen），或直接接名詞片語（my ears / my eyes）。",
+          "zh-CN": "头号陷阱：hardly 本身就是否定副词（“几乎不”），因此前面必须用肯定 can，绝对不可写成双重否定 I can't hardly believe！后方可接 (that) + 完整从句、what + 从句（what I have seen），或直接接名词短语（my ears / my eyes）。",
+          "en": "Watch out for double negatives: 'hardly' already means 'almost not', so ALWAYS say 'I can hardly believe'—NEVER 'I can't hardly believe'! Follow it with '(that) + clause', 'what + clause', or a noun ('my ears / my eyes').",
+          "ja": "最大の注意点：hardly 自体が否定の意味（「ほとんど〜ない」）なので、必ず肯定の can と組み合わせます（× I can't hardly believe は二重否定でNG！）。後ろには (that)＋節、what＋節、または名詞（my ears / my eyes）を置けます。",
+          "th": "ข้อควรระวังอันดับหนึ่ง: hardly มีความหมายปฏิเสธในตัวอยู่แล้ว (“แทบจะไม่”) จึงต้องใช้กับ can ห้ามใช้ I can't hardly believe เด็ดขาด! สามารถตามด้วย (that) + ประโยค, what + ประโยค หรือคำนามอย่าง my ears / my eyes ก็ได้"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ (that) + 完整子句（S + V）",
+            "zh-CN": "+ (that) + 完整从句（S + V）",
+            "en": "+ (that) + full clause (S + V)",
+            "ja": "+ (that) + 完全な節（S + V）",
+            "th": "+ (that) + ประโยคสมบูรณ์ (ประธาน + กริยา)"
+          },
+          {
+            "zh-TW": "+ what + S + V（what I just saw）",
+            "zh-CN": "+ what + S + V（what I just saw）",
+            "en": "+ what + S + V (what I have seen)",
+            "ja": "+ what + S + V（what I have seen）",
+            "th": "+ what + ประธาน + กริยา (เช่น what I just saw)"
+          },
+          {
+            "zh-TW": "+ 名詞片語（my ears / my eyes / this news）",
+            "zh-CN": "+ 名词短语（my ears / my eyes / this news）",
+            "en": "+ Noun phrase (my ears / my eyes / it)",
+            "ja": "+ 名詞句（my ears / my eyes）",
+            "th": "+ คำนาม (เช่น my ears / my eyes)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "突然聽到裁員或醜聞消息、讚嘆某人驚人的才華或表現、目睹難以置信的奇景或大逆轉。",
+          "zh-CN": "突然听到裁员或丑闻消息、赞叹某人惊人的才华或表现、目睹难以置信的奇景或大逆转。",
+          "en": "Reacting to sudden layoff news or a scandal, marveling at someone's remarkable talent, or witnessing something astonishing.",
+          "ja": "突然のリストラや驚きのニュースを聞いたとき、誰かの素晴らしい能力に感嘆するとき、信じがたい光景を目にしたとき。",
+          "th": "ตกใจเมื่อได้ยินข่าวเลิกจ้างหรือข่าวช็อก ทึ่งในความสามารถอันน่าเหลือเชื่อของใครบางคน หรือเห็นเหตุการณ์ไม่คาดฝันกับตา"
+        },
+        "examples": [
+          "I can hardly believe my ears—I never thought I would lose my job here!",
+          "I can hardly believe that Paul was put in prison for bribery.",
+          "I can hardly believe what I have just seen."
+        ]
+      },
+      {
+        "code": "P30",
+        "pattern": "I've had enough of + N / V-ing",
+        "intro": {
+          "zh-TW": "表達「我受夠……了！」，情緒直白強烈，表示忍耐已達極限、決定不再繼續容忍。",
+          "zh-CN": "表达“我受够……了！”，情绪直白强烈，表示忍耐已达极限、决定不再继续容忍。",
+          "en": "Forcefully states that you have reached your breaking point and can no longer tolerate a person, habit, or situation.",
+          "ja": "「〜にはもううんざりだ／我慢の限界だ！」と、怒りや苛立ちが限界に達したことをはっきり伝える強い表現です。",
+          "th": "ใช้ระบายความอัดอั้นอย่างตรงไปตรงมาว่า “ฉันทนกับ...ไม่ไหวแล้ว / พอทีกับ...!” สื่อว่าความอดทนถึงขีดสุดแล้ว"
+        },
+        "usage": {
+          "zh-TW": "of 是介系詞，後面「只能接名詞（片語）或動名詞 V-ing」，絕對不可接原形動詞或 to V（✅ enough of waiting / enough of this nonsense，❌ enough of wait / to wait）！也可用 I've had enough! 單獨成句表示「我受夠了！」。語氣強烈，職場上對上司或客戶須慎用。",
+          "zh-CN": "of 是介词，后面“只能接名词（短语）或动名词 V-ing”，绝对不可接动词原形或 to V（✅ enough of waiting / enough of this nonsense，❌ enough of wait / to wait）！也可用 I've had enough! 单独成句表示“我受够了！”。语气强烈，职场上对上司或客户须慎用。",
+          "en": "Because 'of' is a preposition, it MUST be followed by a noun/noun phrase or V-ing (NEVER a base verb or 'to V'). Can also stand alone as 'I've had enough!' Strong emotional tone—use carefully in formal settings.",
+          "ja": "前置詞 of の後ろは必ず「名詞（句）」か「V-ing」（原形や to V は絶対NG！）。単独で I've had enough!（もう十分だ／うんざりだ！）とも言えます。強い表現なので目上の人への使用は注意。",
+          "th": "เพราะ of เป็นบุพบท ต้องตามด้วยคำนามหรือ V-ing เท่านั้น (ห้ามใช้ V.1 หรือ to V เด็ดขาด!) สามารถพูดสั้นๆ ว่า I've had enough! (ฉันทนไม่ไหวแล้ว!) ได้เลย แต่ควรระวังน้ำเสียงในสถานการณ์ทางการ"
+        },
+        "follows": [
+          {
+            "zh-TW": "+ 名詞／名詞片語（this city / your excuses / this nonsense）",
+            "zh-CN": "+ 名词/名词短语（this city / your excuses / this nonsense）",
+            "en": "+ Noun / Noun phrase (this city / this nonsense / your mischief)",
+            "ja": "+ 名詞・名詞句（this city / this nonsense / your excuses）",
+            "th": "+ คำนาม/นามวลี (เช่น this city / this nonsense / your excuses)"
+          },
+          {
+            "zh-TW": "+ V-ing（動名詞：waiting / being stuck in traffic / their quarreling）",
+            "zh-CN": "+ V-ing（动名词：waiting / being stuck in traffic / their quarreling）",
+            "en": "+ V-ing (gerund: waiting / being stuck in traffic)",
+            "ja": "+ V-ing（動名詞：waiting / their quarreling）",
+            "th": "+ V-ing (เช่น waiting / being stuck in traffic)"
+          }
+        ],
+        "scenarios": {
+          "zh-TW": "厭倦城市喧囂與塞車想搬家、受夠室友或同事無止境的爭吵與藉口、對荒謬話題喊停。",
+          "zh-CN": "厌倦城市喧嚣与堵车想搬家、受够室友或同事无止境的争吵与借口、对荒谬话题喊停。",
+          "en": "Venting about city noise and traffic jams, calling out endless arguing or excuses, or shutting down a pointless debate.",
+          "ja": "都会の騒音や渋滞に嫌気が差したとき、終わらない口論や言い訳にうんざりしたとき、不毛な議論を打ち切るとき。",
+          "th": "เบื่อรถติดและความวุ่นวายในเมืองจนอยากย้ายออก ทนฟังเสียงทะเลาะหรือข้ออ้างซ้ำซากไม่ไหว หรืออยากตัดบทเรื่องไร้สาระ"
+        },
+        "examples": [
+          "You know, I've had enough of this city—I'm thinking about moving to the countryside.",
+          "I've had enough of their constant quarreling over tiny things.",
+          "I've had enough of being stuck in traffic for two hours every morning."
+        ]
       }
     ]
   },

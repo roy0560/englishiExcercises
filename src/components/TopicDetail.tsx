@@ -18,6 +18,7 @@ import { CATEGORY_THEMES } from '../categories';
 import { useI18n } from '../i18n';
 import { extractSpokenEnglish } from '../speech';
 import { AudioButton } from './AudioButton';
+import { PatternCheatSheet } from './PatternCheatSheet';
 import type { TopicCategory, TopicDetailData } from '../types';
 
 interface TopicDetailProps {
@@ -429,6 +430,13 @@ export const TopicDetail: React.FC<TopicDetailProps> = ({
                 {pick(topic.grammarGuide.overview)}
               </p>
             </div>
+          )}
+
+          {topic.grammarGuide.patterns && topic.grammarGuide.patterns.length > 0 && (
+            <PatternCheatSheet
+              singleBookTitle={pickField(topic.i18n, 'title', topic.title)}
+              patterns={topic.grammarGuide.patterns}
+            />
           )}
 
           {topic.grammarGuide.categories && (
