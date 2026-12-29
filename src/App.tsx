@@ -2,7 +2,6 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   BookOpen,
   History,
-  ShieldCheck,
   UserCheck,
   RefreshCw,
 } from 'lucide-react';
@@ -14,7 +13,6 @@ import type {
   Learner,
   LearnerHistoryData,
   PracticeQuestion,
-  PublicStats,
   SessionDetail,
   TopicCategory,
   TopicDetailData,
@@ -80,22 +78,12 @@ export default function App() {
   const [topicDetail, setTopicDetail] = useState<TopicDetailData | null>(null);
   const [historyData, setHistoryData] = useState<LearnerHistoryData | null>(null);
   const [historyLoading, setHistoryLoading] = useState(false);
-  const [publicStats, setPublicStats] = useState<PublicStats | null>(null);
   const [toastError, setToastError] = useState('');
 
   const visitRecordedRef = useRef(false);
   const topicsCountRef = useRef(0);
   const topicDetailCacheRef = useRef<Map<string, TopicDetailData>>(new Map());
   const activeTopicSlugRef = useRef<string | null>(null);
-
-  const loadPublicStats = useCallback(async () => {
-    try {
-      const stats = await api.getPublicStats();
-      setPublicStats(stats);
-    } catch {
-      // non-critical
-    }
-  }, []);
 
   const loadTopics = useCallback(
     async (learnerId?: number) => {
@@ -135,16 +123,6 @@ export default function App() {
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
-  const navigateToAdmin = () => {
-    if (!isAdminPath()) {
-      window.history.pushState({}, '', '/admin');
-    }
-    setShowNameModal(false);
-    activeTopicSlugRef.current = null;
-    setView({ name: 'admin' });
-    window.scrollTo(0, 0);
-  };
-
   const navigateToHub = useCallback(() => {
     if (isAdminPath()) {
       window.history.pushState({}, '', '/');
@@ -179,16 +157,16 @@ export default function App() {
         api.recordVisit(window.location.pathname, currentLearner?.name || '').catch(() => {});
       }
 
-      await Promise.all([loadTopics(currentLearner?.id), loadPublicStats()]);
+      await loadTopics(currentLearner?.id);
     }
     init();
-  }, [loadPublicStats, loadTopics, refreshLearner]);
+  }, [loadTopics, refreshLearner]);
 
   async function handleIdentifySubmit(name: string) {
     const identified = await refreshLearner(name);
     setShowNameModal(false);
     setIsSwitchingName(false);
-    await Promise.all([loadTopics(identified.id), loadPublicStats()]);
+    await loadTopics(identified.id);
     if (view.name === 'topic') {
       const detail = await api.getTopicDetail(view.slug, identified.id);
       topicDetailCacheRef.current.set(`${identified.id}:${view.slug}`, detail);
@@ -332,7 +310,6 @@ export default function App() {
       Promise.all([
         refreshLearner(learner.name),
         loadTopics(learner.id),
-        loadPublicStats(),
       ]).catch(() => {});
     }
   }
@@ -474,7 +451,6 @@ export default function App() {
           <TopicsHub
             learner={learner}
             topics={topics}
-            publicStats={publicStats}
             loading={topicsLoading}
             onSelectCategory={openCategory}
             onSelectTopic={openTopic}
@@ -572,36 +548,10 @@ export default function App() {
             onContentSynced={() => {
               topicDetailCacheRef.current.clear();
               loadTopics(learner?.id);
-              loadPublicStats();
             }}
           />
         )}
       </main>
-
-      {/* Footer */}
-      <footer className="border-t border-slate-200/80 bg-white py-4 mt-8">
-        <div className="mx-auto max-w-6xl px-3.5 sm:px-6 flex items-center justify-between gap-2 text-[11px] sm:text-xs text-slate-400">
-          {publicStats ? (
-            <span className="leading-relaxed">
-              {t.footerStats(
-                publicStats.totalVisits,
-                publicStats.uniqueVisitors,
-                publicStats.totalSessions
-              )}
-            </span>
-          ) : (
-            <span />
-          )}
-          <button
-            type="button"
-            onClick={navigateToAdmin}
-            className="p-1 shrink-0 text-slate-300 hover:text-slate-500 transition cursor-pointer"
-            aria-label="Admin"
-          >
-            <ShieldCheck className="h-3.5 w-3.5" />
-          </button>
-        </div>
-      </footer>
 
       {/* Name Gate Modal */}
       {showNameModal && (

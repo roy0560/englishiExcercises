@@ -8,18 +8,15 @@ import {
   CheckCircle2,
   Layers,
   Sparkles,
-  Eye,
-  Users,
   ChevronRight,
 } from 'lucide-react';
 import { CATEGORY_ORDER, CATEGORY_THEMES } from '../categories';
 import { useI18n } from '../i18n';
-import type { Learner, PublicStats, TopicCategory, TopicSummary } from '../types';
+import type { Learner, TopicCategory, TopicSummary } from '../types';
 
 interface TopicsHubProps {
   learner: Learner | null;
   topics: TopicSummary[];
-  publicStats: PublicStats | null;
   loading: boolean;
   onSelectCategory: (category: TopicCategory) => void;
   onSelectTopic: (slug: string) => void;
@@ -42,7 +39,6 @@ function getCategoryIcon(category: TopicCategory) {
 export const TopicsHub: React.FC<TopicsHubProps> = ({
   learner,
   topics,
-  publicStats,
   loading,
   onSelectCategory,
   onSelectTopic,
@@ -102,19 +98,6 @@ export const TopicsHub: React.FC<TopicsHubProps> = ({
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-0.5">{t.activeTopicsSub}</p>
           </div>
-          {publicStats && (
-            <div className="hidden sm:flex items-center gap-4 text-xs text-slate-500 bg-white border border-slate-200/80 rounded-full px-4 py-1.5">
-              <span className="inline-flex items-center gap-1.5">
-                <Eye className="h-3.5 w-3.5 text-indigo-500" />
-                {t.totalVisitsLabel} <strong className="text-slate-700">{publicStats.totalVisits}</strong>
-              </span>
-              <span className="h-3 w-px bg-slate-200" />
-              <span className="inline-flex items-center gap-1.5">
-                <Users className="h-3.5 w-3.5 text-emerald-500" />
-                {t.learnersLabel} <strong className="text-slate-700">{publicStats.totalLearners}</strong>
-              </span>
-            </div>
-          )}
         </div>
 
         {loading ? (
